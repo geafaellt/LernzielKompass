@@ -1,0 +1,495 @@
+{
+  "id": "MA-152",
+  "date": "2026-11-28",
+  "base_commit": "ad7c096ea8c6b91b9cb2eb658c1b4087df4869e5",
+  "scope": "GS3-187200: bekannte periodische Plus-/Minusregel mit bekannter StartphaseAddition als alternativerFall aufMA134.",
+  "source_verification": {
+    "html": "GS-Muster-/Folgenhierarchie undFSP-Rechen-/Knobelblöcke online gelesen.",
+    "pdf": "Gespeicherte amtlichePDFs textuell geprüft: beideDefinitionenS.V/PDF5,GS S.23/PDF33,FSP S.12,16,17,23/PDF24,28,29,35. Prüfsummen bestätigt;kein neuerDownload/Rendernachweis.",
+    "sha256": {
+      "gs": "9684d32196fc4e78c72add1597a32db936be7ddfb5c4864f05335dd471052dfe",
+      "fsp": "add2caa630599bb287cb7e6c6f78b2b18ca054d5cb1889d480ef6a74ff9b44a2"
+    }
+  },
+  "source_excerpts": [
+    {
+      "id": "page912_2064",
+      "level": 1,
+      "parent_target_id": "page912_2064",
+      "target": "Übertragen des Wissens über die Addition und Subtraktion auf das Rechnen im Zahlenraum bis 1 000",
+      "remarks": "Operationsverständnis",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2064",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "operator": "Übertragen",
+      "version": "2026"
+    },
+    {
+      "id": "page912_187199",
+      "level": 2,
+      "parent_target_id": "page912_2064",
+      "target": "Erkennen, Beschreiben und Fortsetzen von arithmetischen Mustern",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187199",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "operator": "",
+      "version": "2026"
+    },
+    {
+      "id": "page912_187200",
+      "level": 3,
+      "parent_target_id": "page912_2064",
+      "target": "Untersuchen von Zahlenfolgen",
+      "remarks": "anspruchsvolle Bildungsregeln Startzahlen nach Regeln verändern Fibonacci-Folge",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187200",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "operator": "",
+      "version": "2026"
+    },
+    {
+      "id": "page139_37851",
+      "grade": "1/2",
+      "area_id": "MA-page139_37744",
+      "area": "Lernbereich 2: Die Welt um mich herum",
+      "level": 1,
+      "parent_target_id": "page139_37851",
+      "operator": "Einblick gewinnen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37851",
+      "version": "2019"
+    },
+    {
+      "id": "page139_37885",
+      "grade": "1/2",
+      "area_id": "MA-page139_37744",
+      "area": "Lernbereich 2: Die Welt um mich herum",
+      "level": 3,
+      "parent_target_id": "page139_37851",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37885",
+      "version": "2019"
+    },
+    {
+      "id": "page139_37931",
+      "grade": "1/2",
+      "area_id": "MA-page139_37745",
+      "area": "Lernbereich 3: Natur entdecken und erleben",
+      "level": 1,
+      "parent_target_id": "page139_37931",
+      "operator": "Beherrschen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37931",
+      "version": "2019"
+    },
+    {
+      "id": "page139_37950",
+      "grade": "1/2",
+      "area_id": "MA-page139_37745",
+      "area": "Lernbereich 3: Natur entdecken und erleben",
+      "level": 3,
+      "parent_target_id": "page139_37931",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37950",
+      "version": "2019"
+    },
+    {
+      "id": "page139_37952",
+      "grade": "1/2",
+      "area_id": "MA-page139_37745",
+      "area": "Lernbereich 3: Natur entdecken und erleben",
+      "level": 3,
+      "parent_target_id": "page139_37931",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37952",
+      "version": "2019"
+    },
+    {
+      "id": "page139_38021",
+      "level": 1,
+      "parent_target_id": "page139_38021",
+      "target": "Einblick gewinnen in Strategien beim Lösen von Knobel- und Denkaufgaben",
+      "remarks": "Rätselzeitungen, Kinderzeitschriften Einsatz von digitalen Lernspielen Kettenaufgaben",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38021",
+      "grade": "1/2",
+      "area_id": "MA-page139_37750",
+      "area": "Wahlbereich 4: Zahlenzauberei",
+      "operator": "Einblick gewinnen",
+      "version": "2019"
+    },
+    {
+      "id": "page139_38022",
+      "level": 2,
+      "parent_target_id": "page139_38021",
+      "target": "Lösen durch Probieren und Probehandeln",
+      "remarks": "Tangram",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38022",
+      "grade": "1/2",
+      "area_id": "MA-page139_37750",
+      "area": "Wahlbereich 4: Zahlenzauberei",
+      "operator": "",
+      "version": "2019"
+    },
+    {
+      "id": "page139_38035",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38035",
+      "parent_target_id": "page139_38021",
+      "target": "Prüfen, ob das Problem rechnerisch lösbar ist",
+      "level": 2,
+      "operator": "",
+      "grade": "1/2",
+      "source_note": "S.16/PDF28 und gespeicherte amtliche HTML-Zeile; nur Kandidatennachweis im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_38037",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38037",
+      "parent_target_id": "page139_38021",
+      "target": "Lösen durch Skizze",
+      "level": 2,
+      "operator": "",
+      "grade": "1/2",
+      "source_note": "S.16/PDF28 und gespeicherte amtliche HTML-Zeile; nur Kandidatennachweis im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35439",
+      "grade": "3/4",
+      "area_id": "MA-page139_35416",
+      "area": "Lernbereich 1: Einer braucht den anderen",
+      "level": 1,
+      "parent_target_id": "page139_35439",
+      "operator": "Kennen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35439",
+      "version": "2019"
+    },
+    {
+      "id": "page139_35442",
+      "grade": "3/4",
+      "area_id": "MA-page139_35416",
+      "area": "Lernbereich 1: Einer braucht den anderen",
+      "level": 2,
+      "parent_target_id": "page139_35439",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35442",
+      "version": "2019",
+      "target": "Entdecken und Nutzen verschiedener Lösungswege",
+      "remarks": "Lösungswege selbst finden, ausprobieren und werten Skizzieren, Zurückführen auf fortgesetzte Addition Folgen der 2, 5 und 10 als Kernaufgaben Umkehraufgaben, Arbeit mit \"Vierergruppen\": 7 · 8 = 56 56 : 8 = 7 8 · 7 = 56 56 : 7 = 8 Nutzen des Vertauschens bei der Multiplikation 8 · 3 = 24, weil 3 · 8 = 24 Nachbaraufgaben: 5 · 8 = 40, so 6 · 8 = 48"
+    },
+    {
+      "id": "page139_35461",
+      "grade": "3/4",
+      "area_id": "MA-page139_35417",
+      "area": "Lernbereich 2: Die Welt um mich herum",
+      "level": 1,
+      "parent_target_id": "page139_35461",
+      "operator": "Beherrschen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35461",
+      "version": "2019"
+    },
+    {
+      "id": "page139_35466",
+      "grade": "3/4",
+      "area_id": "MA-page139_35417",
+      "area": "Lernbereich 2: Die Welt um mich herum",
+      "level": 2,
+      "parent_target_id": "page139_35461",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35466",
+      "version": "2019"
+    },
+    {
+      "id": "page139_35470",
+      "grade": "3/4",
+      "area_id": "MA-page139_35417",
+      "area": "Lernbereich 2: Die Welt um mich herum",
+      "level": 1,
+      "parent_target_id": "page139_35470",
+      "operator": "Übertragen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35470",
+      "version": "2019",
+      "target": "Übertragen des Wissens über Rechenhandlungen auf das Erschließen der Lebenswelt",
+      "remarks": "⇒ Bildung für nachhaltige Entwicklung"
+    },
+    {
+      "id": "page139_35479",
+      "grade": "3/4",
+      "area_id": "MA-page139_35417",
+      "area": "Lernbereich 2: Die Welt um mich herum",
+      "level": 2,
+      "parent_target_id": "page139_35470",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35479",
+      "version": "2019",
+      "target": "Addieren und Subtrahieren im Zahlenraum bis 100",
+      "remarks": "von der bildlichen zur symbolischen Ebene kommen individuelle Rechenstrategien entwickeln mit Umkehroperation und Taschenrechner kontrollieren Differenzierung: unterschiedlicher Abstraktionsgrad bei Darstellung und Lösung von Aufgaben"
+    },
+    {
+      "id": "page139_35485",
+      "level": 3,
+      "parent_target_id": "page139_35470",
+      "target": "Entdecken und Nutzen verschiedener Lösungswege",
+      "remarks": "verschiedene Wege unter Nutzung von Material erarbeiten, individuelle Strategien auswählen, über Lösungswege kommunizieren Zahlbildungsprinzip 30 + 8 = 38 57 – 7 = 50 Nacheinanderausführen von Teilschritten 17 + 9 = 17 + 3 + 6 57 – 29 = 57 – 20 – 7 – 2 57 – 29 = 57 – 7 – 20 – 2 Zurückführen auf bekannte Aufgaben, insbesondere Grundaufgaben Nutzen des Vertauschens bei der Addition Nutzen der Beziehung zwischen Aufgabe und Umkehraufgabe Nachbaraufgaben Differenzierung: mündliche oder halbschriftliche Verfahren",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35485",
+      "grade": "3/4",
+      "area_id": "MA-page139_35417",
+      "area": "Lernbereich 2: Die Welt um mich herum",
+      "operator": "",
+      "version": "2019"
+    },
+    {
+      "id": "page139_35504",
+      "level": 1,
+      "parent_target_id": "page139_35504",
+      "target": "Einblick gewinnen in Strategien zum Bearbeiten von Sachverhalten mit mathematischen Mitteln",
+      "remarks": "Handlungen, Situationsbilder, Texte aus dem aktuellen Geschehen und dem Erfahrungsbereich der Schüler Einbeziehung aller Grundrechenarten Aufgaben mit bis zu zwei Rechenschritten mit und ohne Fragestellung",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35504",
+      "grade": "3/4",
+      "area_id": "MA-page139_35418",
+      "area": "Lernbereich 3: Natur entdecken und erleben",
+      "operator": "Einblick gewinnen",
+      "version": "2019"
+    },
+    {
+      "id": "page139_35509",
+      "level": 2,
+      "parent_target_id": "page139_35504",
+      "target": "Abwägen von Lösungsvarianten und mathematisches Darstellen",
+      "remarks": "Skizzieren, Probieren, Überschlagen oder mündliches Rechnen schriftliches Rechnen: Term oder Gleichung mit Platzhalter, Pfeilschreibweise, Kettenaufgabe, Tabelle Taschenrechner als Rechenhilfsmittel",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35509",
+      "grade": "3/4",
+      "area_id": "MA-page139_35418",
+      "area": "Lernbereich 3: Natur entdecken und erleben",
+      "operator": "",
+      "version": "2019"
+    },
+    {
+      "id": "page139_35571",
+      "level": 1,
+      "parent_target_id": "page139_35571",
+      "target": "Kennen von ausgewählten Lösungsstrategien bei Knobel- und Denkaufgaben",
+      "remarks": "Informationen aus verschiedenen traditionellen und digitalen Medien entnehmen ⇒ Förderung kognitiver Fähigkeiten ⇒ Förderung der Lern- und Leistungsvoraussetzungen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "grade": "3/4",
+      "area_id": "MA-page139_35421",
+      "area": "Wahlbereich 2: Zahlenzauberei",
+      "operator": "Kennen",
+      "version": "2019"
+    },
+    {
+      "id": "page139_35577",
+      "level": 2,
+      "parent_target_id": "page139_35571",
+      "target": "Probieren",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35577",
+      "grade": "3/4",
+      "area_id": "MA-page139_35421",
+      "area": "Wahlbereich 2: Zahlenzauberei",
+      "operator": "",
+      "version": "2019"
+    },
+    {
+      "id": "page139_35578",
+      "level": 2,
+      "parent_target_id": "page139_35571",
+      "target": "Zurückführen auf bekannte Aufgaben",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35578",
+      "grade": "3/4",
+      "area_id": "MA-page139_35421",
+      "area": "Wahlbereich 2: Zahlenzauberei",
+      "operator": "",
+      "version": "2019"
+    },
+    {
+      "id": "page139_35580",
+      "level": 2,
+      "parent_target_id": "page139_35571",
+      "target": "Beschreiben eigener Lösungswege",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35580",
+      "grade": "3/4",
+      "area_id": "MA-page139_35421",
+      "area": "Wahlbereich 2: Zahlenzauberei",
+      "operator": "",
+      "version": "2019"
+    },
+    {
+      "id": "page139_35582",
+      "level": 1,
+      "parent_target_id": "page139_35582",
+      "target": "Anwenden von Lösungsstrategien beim Berechnen von Sachverhalten aus der Tierwelt",
+      "remarks": "Informationen aus verschiedenen traditionellen und digitalen Medien entnehmen Zahlenmaterial zu Lebensweise, Alter, Nachwuchs, Aufzucht, Futter sammeln ➔ DE - HKS, Kl. 3/4, LB 6",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35582",
+      "grade": "3/4",
+      "area_id": "MA-page139_35422",
+      "area": "Wahlbereich 3: Zahlen in der Tierwelt",
+      "operator": "Anwenden",
+      "version": "2019"
+    },
+    {
+      "id": "page139_35590",
+      "level": 2,
+      "parent_target_id": "page139_35582",
+      "target": "Berechnung und/oder Überschlag ausführen, Antwort formulieren",
+      "remarks": "mit Hilfe von Skizzen, Gleichungen Grundrechenarten",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35590",
+      "grade": "3/4",
+      "area_id": "MA-page139_35422",
+      "area": "Wahlbereich 3: Zahlen in der Tierwelt",
+      "operator": "",
+      "version": "2019"
+    },
+    {
+      "id": "page139_35593",
+      "level": 2,
+      "parent_target_id": "page139_35582",
+      "target": "den Lösungsweg reflektieren",
+      "remarks": "unterschiedliche Lösungswege kommentieren, vergleichen, bewerten",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35593",
+      "grade": "3/4",
+      "area_id": "MA-page139_35422",
+      "area": "Wahlbereich 3: Zahlen in der Tierwelt",
+      "operator": "",
+      "version": "2019"
+    }
+  ],
+  "decisions": [
+    {
+      "gs_id": "page912_187200",
+      "first_review": false,
+      "status": "limited_connection_extended",
+      "card": "MA-134",
+      "finding": "MA-152 ergänzt die bestehende Karte MA-134 um eine alternative bekannte periodische Plus-/Minusregel: Ein festgelegter Zuwachs und ein festgelegter Abzug wechseln sich ab; die bekannte Startphase ist Addition. Die Wiederholung der bekannten Zweischrittregel wird auf bekannte Rechenbeziehungen zurückgeführt und im eigenen Lösungsweg beschrieben. GS187200 unter187199/Übertragen2064 und FSP35578/35580 unterKennen35571 tragen den begrenzten Strategieanschluss. Die konkrete Periodenregel, Startphase und endliche Länge sind didaktische Konkretisierungen, kein ausdrücklich amtlich vorgeschriebenes FSP-Folgenformat. Die bisherige additive Bildung aus zwei unmittelbar vorherigen Gliedern bleibt als eigener alternativer Fall erhalten; beide Fälle werden nicht kombiniert.",
+      "learning_levels": "Amtliche Lernzielebenen bleiben GS Übertragen aus2064 und FSP Kennen aus35571. Übertragen bedeutet Verwendung bekannter Kenntnisse in vergleichbaren Kontexten; Kennen bezieht sich auf den gelernten Kontext (beide Pläne S.V/PDF5). Fortsetzen, Zurückführen und Beschreiben sind Zielhandlungen. Die gegenübergestellten Hauptzielebenen ändern sich durch den Periodenfall nicht. Übertragen35470 aus dem Rechenblock und Einblick gewinnen38021 werden nicht auf35571 übertragen.",
+      "number_scope": "GS bis 1 000 ausdrücklich aus2064; FSP bis 100 didaktisch aus dem übergreifenden Bandziel35415 abgeleitet.35571/35578/35580 nennen keine eigene Zahlenraumobergrenze. Die100 aus35479 wird nicht als Grenze des Knobel-Wahlbereichs ausgegeben. Keine vollständige GS-Zieldeckung: Zahlen oberhalb100 bis1000, freie Regelentdeckung, allgemeine Regeluntersuchung und systematische Startzahlvariation sind nicht abgedeckt.",
+      "prerequisites": "Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Jeweils einen bekannten Fall auswählen: additive Bildung aus zwei unmittelbaren Vorgängern oder periodischer Wechsel eines festen Zuwachses und eines festen Abzugs. Für den periodischen Fall sind Startwert, beide nichtnegativen Operanden, Reihenfolge und die Startphase Addition vorgegeben und bekannt. Die Lehrkraft legt eine konkrete endliche Länge mit mindestens drei neuen Gliedern fest, damit die Rückkehr zum ersten Schritt erkennbar wird. Diese Mindestzahl und die Zweischrittperiode sind didaktisch, keine amtlichen Längengrenzen. Die Regel ist im FSP gelernten Knobelzusammenhang verfügbar; GS verwendet sie in einem vergleichbaren Kontext. Nur aus einer vollständig ausgeschriebenen Operationsliste richtig zu rechnen zeigt den Bezug zur Periodenregel noch nicht.",
+      "uncertainty_and_limits": "Keine freie Regelentdeckung, unbekannte Startphase, Änderung der Operanden oder Phase, beliebige Periodenlänge oder systematische Startzahlvariation eingeschlossen. Zahlenwerte müssen nicht periodisch wiederkehren: Bei verschiedenem Zuwachs und Abzug verändert sich der Wert nach jeder vollständigen Periode. Null als Operand ist zulässig; positive Operanden werden nicht als amtliche Untergrenze erfunden. Die vorgegebene Regel und der eigene Weg werden beschrieben; kein allgemeiner Eindeutigkeits- oder Vollständigkeitsbeweis.",
+      "remaining_scope": "MA134 deckt nun zwei alternative bekannte Regeln ab: additive Bildung aus zwei Vorgängern und wiederkehrender fester Plus-/Minuswechsel mit bekannter Startphase Addition. Allgemeine Regelentdeckung und systematische Startzahlvariation außerhalb der festen Kettenbegrenzung bleiben offen. MA130/MA132 bleiben unter187201 unverändert; weder Periodenphasen noch Regelrekonstruktion werden dort stillschweigend ergänzt. Keine neue Karte nur für eine andere Länge oder ein anderes Startpaar."
+    }
+  ],
+  "band_selection": {
+    "1/2": "37885 unterEinblick gewinnen37851 belegtRechenvorteilebis20;38021/38022 unterEinblick gewinnen allgemeineeinführendeKnobelstrategien mitKettenbeispiel. PositivevorbereitendeBezüge,keinAusschlusswegen20. Für denKnobelblock wäre20aus37739 didaktisch abzuleiten. Der stufenbandpassende gelernteStrategie-/Beschreibungsbezug3/4 wird bevorzugt.",
+    "3/4": "35479/35485 unterÜbertragen35470 ist positiverRechenbelegbis100imLebensweltkontext;dieBemerkungTeilschritte trägt nicht allein denPeriodenstrukturbezug. MA130/MA132 werden deshalb nicht allein wegen rechnerischerDarstellbarkeit alsKette erweitert.35578/35580 unterKennen35571 trägt dagegen die ausgewähltegelernteRückführung undeigeneWegbeschreibung imgewähltenKnobelbereich. BekanntePeriode undPhase sinddidaktisch konkretisiert;100aus35415 abgeleitet. KeineUmdeutungzuamtlicherPeriodenkompetenz."
+  },
+  "existing_cards_rechecked": [
+    "MA-130",
+    "MA-132",
+    "MA-133",
+    "MA-134"
+  ],
+  "existing_card_review": "MA134 deckt nun zwei alternative bekannte Regeln ab: additive Bildung aus zwei Vorgängern und wiederkehrender fester Plus-/Minuswechsel mit bekannter Startphase Addition. Allgemeine Regelentdeckung und systematische Startzahlvariation außerhalb der festen Kettenbegrenzung bleiben offen. MA130/MA132 bleiben unter187201 unverändert; weder Periodenphasen noch Regelrekonstruktion werden dort stillschweigend ergänzt. Keine neue Karte nur für eine andere Länge oder ein anderes Startpaar.",
+  "counts": {
+    "cards_total": 134,
+    "same_band": 105,
+    "cross_band": 29,
+    "new_cards": 0,
+    "updated_cards": 1,
+    "first_reviews_this_batch": 0,
+    "open_questions_total": 27,
+    "new_open_questions": 0,
+    "no_direct_connections_total": 15,
+    "inventory_rows": 220,
+    "new_inventory_rows": 0,
+    "source_links": 304,
+    "target_anchors": 302
+  },
+  "mathematical_check": {
+    "script": "scripts/test-mathematik-periodic-audit.py",
+    "results": {
+      "status": "passed",
+      "exhaustive_frame": 20,
+      "ordered_start_and_operand_triples": 9261,
+      "finite_prefix_cases": 64827,
+      "valid_prefix_cases": 11776,
+      "endpoint_only_false_acceptances": 12132,
+      "additional_boundary_frames": [
+        20,
+        100,
+        1000
+      ],
+      "limits": "Lengths2..8 and zero-test30 are audit samples, not curricular limits. Fixed known phase and operands only; not a proof of a curricular connection."
+    },
+    "interpretation": "Bei bekanntemWechsel+p,-q undfesterStartphase lautenWerteanPosition2k:a+k(p-q),an2k+1:a+k(p-q)+p. Das ist eineinterne mathematischeAbleitung,keinamtlicherZieltext. Zwischenmaxima könnenüberdemzulässigenEndwertliegen. StartwertänderungbeiunverändertenfestenOperationenwirktkonstant;Phasen-/Regelwechselnichtgleichsetzen. Testsbis8SchritteundNulltest30sindkeineLehrplangrenzen."
+  },
+  "tests": {
+    "status": "local_targeted_and_levels_passed_full_browser_environment_blocked",
+    "scripts": [
+      {
+        "script": "update-mathematik.py",
+        "exit": 0,
+        "output": ""
+      },
+      {
+        "script": "check-deutsch.py",
+        "exit": 0,
+        "output": "PASS: 178 German cards, 117 block decisions, valid source anchors and scripts; Sachunterricht unchanged.\n"
+      },
+      {
+        "script": "prepare-pages.py",
+        "exit": 0,
+        "output": "PASS: teacher information embedded (10 reviewed cases, independent of planning)\nPASS: Pages entry synchronized; updated 2026-11-28\n"
+      },
+      {
+        "script": "check-mathematik.py",
+        "exit": 0,
+        "output": "PASS: 134 mathematics cards, 304 source links (302 target anchors, 2 context sources), synchronized Pages entry.\n"
+      },
+      {
+        "script": "test-mathematik-scope.py",
+        "exit": 0,
+        "output": "PASS: 134 mathematics cards, 304 source links (302 target anchors, 2 context sources), synchronized Pages entry.\nPASS: missing scope, exceeded limits, missing context evidence and invented bound rejected; all valid scopes accepted.\nPASS: reused GS evidence preserves parent/operator/source and separates coverage from context.\nPASS: explicit target-row bounds reject wrong parents, foreign anchors, stage-goal relabelling and inconsistent limits.\nPASS: missing, disabled, hidden or wrongly sourced elective prerequisites rejected.\nPASS: operatorless content requires reviewed evidence; invented, foreign and erased operators rejected.\nPASS: single main targets require matching remark evidence; missing, foreign, invented, child-only, empty and duplicate evidence rejected.\nPASS: evidenced Gestalten accepted; borrowed levels and child actions rejected.\nPASS: nominal single-row evidence rejects invented levels, missing/foreign proof and unrelated child targets.\n"
+      },
+      {
+        "script": "check-learning-objects.py",
+        "exit": 0,
+        "output": "PASS: all 313 reviewed learning objects, 125 isolated copy overrides, source references, counts, selection conditions and synchronized payload.\n"
+      },
+      {
+        "script": "test-mathematik-periodic-audit.py",
+        "exit": 0,
+        "output": "{\"status\": \"passed\", \"exhaustive_frame\": 20, \"ordered_start_and_operand_triples\": 9261, \"finite_prefix_cases\": 64827, \"valid_prefix_cases\": 11776, \"endpoint_only_false_acceptances\": 12132, \"additional_boundary_frames\": [20, 100, 1000], \"limits\": \"Lengths2..8 and zero-test30 are audit samples, not curricular limits. Fixed known phase and operands only; not a proof of a curricular connection.\"}\n"
+      },
+      {
+        "script": "test-mathematik-recurrence.py",
+        "exit": 0,
+        "output": "{\"status\": \"passed\", \"exhaustive_frames\": [{\"maximum\": 20, \"ordered_start_pairs\": 441, \"finite_prefix_cases\": 3087, \"valid_prefix_cases\": 201}, {\"maximum\": 100, \"ordered_start_pairs\": 10201, \"finite_prefix_cases\": 71407, \"valid_prefix_cases\": 4087}], \"boundary_frames\": [20, 100, 1000], \"test_lengths_only\": \"2..8 new terms; this is a test sample, not a curricular length limit\", \"findings\": \"All generated terms match independent coefficients. Start bounds alone are insufficient. Zero starts impose no universal maximum length. Start changes do not create a constant offset.\"}\n"
+      }
+    ],
+    "local_browser": {
+      "targeted": "PASS: targeted MA-031/MA-124/MA-132/MA-122/MA-123/MA-125/MA-126/MA-127/MA-128/MA-129/MA-130/MA-131/MA-133/MA-134 mathematics cards: shared-object display/adoption/output and preserved teacher learning-object text; visible scope in cards/goals/output, source links, goal adoption, empty task/aid fields, unchanged teacher drafts, subject isolation and mobile layout; MA-084 operatorless content and mobile320/390.",
+      "learning_levels": "PASS: 447 Karten, 894 Kartenseiten, amtliche Belege, Ausschluss von Zielhandlungen, Quellenvererbung und Fachwechsel.",
+      "failed_attempts": [
+        "Targeted attempt1: click #applyFSP on unchanged MA-133 stalled during automatic scrolling.",
+        "Targeted attempt2: click #connectionNotes > summary on unchanged MA-131 stalled during automatic scrolling.",
+        "Full mathematics run: click #prev on unchanged MA-022 stalled during automatic scrolling, even after explicit scrolling.",
+        "Full mathematics retry with GPU disabled failed at browser startup: ANGLE/Vulkan extensions unavailable; no app assertions executed."
+      ],
+      "test_adjustment": "Targeted script scrolls the control into view instantly before normal Playwright click. Visibility/stability/actionability checks remain enabled; no forced click or scripted activation. Targeted run then passed. Full runner adaptation was temporary and is not committed.",
+      "runtime": "Chromium headless shell1234 / Playwright; Metal rendering for successful runs.",
+      "full_browser": "Not passed in this environment. No app UI logic changed in MA-152."
+    },
+    "integrity": {
+      "only_changed_math_card": "MA-134",
+      "other_133_math_cards_unchanged": true,
+      "source_registry_unchanged": true,
+      "deutsch_files_byte_unchanged": true,
+      "root_dist_byte_equal": true
+    },
+    "limits": [
+      "No new complete semantic review of all existing cards in this batch.",
+      "No fresh PDF download or page rendering.",
+      "Full mathematics functional browser regression remains unverified for this release; targeted cards and all learning-level displays passed."
+    ],
+    "live_browser": "pending"
+  },
+  "publication": {
+    "batch": "MA-152",
+    "status": "pending_publication",
+    "app_version": "1.451"
+  },
+  "continuation": "GS3-187200: systematische Startzahlvariation außerhalb der bereits belegten festen Kettenbegrenzung abschließend prüfen. Konkrete Änderung eines Startglieds bei bekannter additiver Rekursion von bloßem Neuberechnen und vom Beschreiben/Begründen der veränderten Folge unterscheiden;35578/35580 unterKennen35571,35485 unterÜbertragen35470 und beideFSP-Bänder prüfen. MA134 trägt bekannte additive und periodische Fortsetzung,keine Veränderungsregel. MA132 bleibt bei sonst festen zweiten Operanden. Danach verbleibende187200-Frage mit positiven Teilanschlüssen und begründeten Grenzen abschließen;keine weitere Karte allein fürLänge/Startpaar. Mauer-/Dreiecks- und gekoppelteUnbekanntenfragen bleiben eigenständig.134Karten,105stufengleich,29stufenübergreifend,27Fragen,15ganzeNichtanschlüsse,220Inventurzeilen. Keine neueErstzählung;Deutsch abgeschlossen(DE-UZ-052).",
+  "started_on": "2026-11-28",
+  "validation_continued_on": "2026-11-29"
+}
