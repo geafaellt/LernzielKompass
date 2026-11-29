@@ -4,7 +4,7 @@ Der LernzielKompass unterstützt Lehrkräfte bei der Planung lernzieldifferenzie
 
 Lernzielebenen wie „Kennen“ oder „Anwenden“ beschreiben die Anforderungen eines Lehrplanziels. Aufgabenoperatoren wie „nenne“ oder „erkläre“ geben die konkrete Tätigkeit in einer Aufgabe vor. Die bestehenden technischen Feldnamen `gs_operator`, `fsp_operator` und `operator_relation` bleiben aus Kompatibilitätsgründen erhalten. Die Felder können auch Zielhandlungen und Hinweise aus der konkreten Zielzeile enthalten. Gespeicherte Bewertungsentwürfe behalten ihre bisherigen Schlüssel.
 
-**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.451** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
+**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.452** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
 
 Diese Übersicht wurde am 08.11.2026 mit den Projektnachweisen abgeglichen. Maßgeblich sind die unten verlinkten Prüfdateien; ältere Prüfpakete dokumentieren historische Stände.
 
@@ -515,3 +515,8 @@ Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Additive Regel, räumliche
 GS3-187201: Zahlenmauerrest bündeln und abschließend prüfen. MA-135 trägt die bekannte dreireihige additive Mauer mit vorgegebener Zielzahl und zwei äußeren unteren Werten. Weniger Vorgaben bzw. freie untere Werte, weitere Reihen und Veränderungsbeziehungen jeweils von bereits bekannten lokalen Ergänzungen unterscheiden; FSP1/2-38017/38019 unterAnwenden,38021 unterEinblick gewinnen und FSP3/4-35571/35577/35578/35580 unterKennen sowie35485 unterÜbertragen getrennt. Keine neue Karte allein für andere Höhe; keinen Auftrag zum Finden aller Mauern hinzuerfinden. Danach Rechendreiecke und übrige gekoppelte Kettenfragen.135 Karten,106 stufengleich,29 stufenübergreifend,26 offene Anschlussfragen,15 ganze Nichtanschlüsse,220 Inventurzeilen. Deutsch abgeschlossen(DE-UZ-052);187200 geschlossen halten.
 
 Prüf- und Veröffentlichungsnachweise: curriculum/mathematik/review_batch_154.json.
+
+
+### MA-154 · Veröffentlichungsnachweis
+
+App 1.452 ist mit Commit `621a7d258eb2bd715b35359c72db6db19c378b4e` auf main veröffentlicht. GitHub Pages-Lauf `46294942265` erfolgreich; die tatsächlich ausgelieferte App stimmt bytegenau mit `index.html` und `dist/index.html` überein (5862118 Bytes; SHA-256 `0caac43897fa153c9c799a083febea6d52138028b8cd497c05a74c6db2a7e316`). Alle sieben Daten-/Scope-/Mathematikprüfungen bestanden. Vollständige lokale Funktionsprüfung aller 135 Mathematikkarten mit nativer Tastaturaktivierung bestanden; gezielter Browserlauf und Lernzielebenenprüfung für 448 Karten / 896 Seiten lokal und live bestanden. Die separate Automatisierungslücke beim Scrollen für Mausklicks besteht fort. Kein vollständiger Maus- oder Barrierefreiheitsnachweis und keine neue vollständige semantische Prüfung aller Bestandskarten. Deutsch bleibt mit DE-UZ-052 abgeschlossen. Fortsetzung: Zahlenmauerrest 187201, danach Rechendreiecke und übrige gekoppelte Kettenfragen; 26 Anschlussfragen bleiben offen.

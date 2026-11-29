@@ -296,7 +296,7 @@
     }
   },
   "tests": {
-    "status": "local_data_full_keyboard_browser_and_levels_passed",
+    "status": "data_local_full_keyboard_browser_live_targeted_and_levels_passed",
     "scripts": [
       {
         "script": "update-mathematik.py",
@@ -337,7 +337,8 @@
     "local_browser_targeted": "PASS: targeted MA-031/MA-124/MA-132/MA-122/MA-123/MA-125/MA-126/MA-127/MA-128/MA-129/MA-130/MA-131/MA-133/MA-134/MA-135 mathematics cards: shared-object display/adoption/output and preserved teacher learning-object text; visible scope in cards/goals/output, source links, goal adoption, empty task/aid fields, unchanged teacher drafts, subject isolation and mobile layout; MA-084 operatorless content and mobile320/390.",
     "browser_interaction": "Native Enter activation after explicit visibility/enabled checks and focus. Not a complete keyboard accessibility/tab-order audit. Pointer mode remains default in scripts.",
     "failed_attempts": [
-      "Local targeted pointer run stopped at #prev on unchanged MA-132 during automatic scrolling. No assertion failure; MA-135 had not yet been reached."
+      "Local targeted pointer run stopped at #prev on unchanged MA-132 during automatic scrolling. No assertion failure; MA-135 had not yet been reached.",
+      "First live invocation used the wrong working directory and stopped before browser startup (MODULE_NOT_FOUND). Repeated from /tmp/lzk-run154 successfully."
     ],
     "integrity": "134 existing mathematics cards,447 existing level records,304 sources and all Deutsch files unchanged. Exactly1newcard MA135 and1newlearning-level record.135cards,448levelrecords,26openquestions,220auditrows. Root/dist byteequal.",
     "limits": [
@@ -346,12 +347,26 @@
     ],
     "local_browser_full_keyboard": "PASS: 135 mathematics cards: shared-object display/adoption/output and preserved teacher learning-object text; visible scope in cards/goals/output, source links, goal adoption, empty task/aid fields, unchanged teacher drafts, subject isolation and mobile layout; MA-084 operatorless content and mobile320/390.",
     "local_learning_levels": "PASS: 448 Karten, 896 Kartenseiten, amtliche Belege, Ausschluss von Zielhandlungen, Quellenvererbung und Fachwechsel.",
-    "live_browser": "pending"
+    "live_browser": "PASS: targeted MA-031/MA-124/MA-132/MA-122/MA-123/MA-125/MA-126/MA-127/MA-128/MA-129/MA-130/MA-131/MA-133/MA-134/MA-135 mathematics cards: shared-object display/adoption/output and preserved teacher learning-object text; visible scope in cards/goals/output, source links, goal adoption, empty task/aid fields, unchanged teacher drafts, subject isolation and mobile layout; MA-084 operatorless content and mobile320/390.",
+    "live_learning_levels": "PASS: 448 Karten, 896 Kartenseiten, amtliche Belege, Ausschluss von Zielhandlungen, Quellenvererbung und Fachwechsel."
   },
   "publication": {
     "batch": "MA-154",
-    "status": "pending_publication",
-    "app_version": "1.452"
+    "status": "published_verified",
+    "app_version": "1.452",
+    "app_commit": "621a7d258eb2bd715b35359c72db6db19c378b4e",
+    "app_tree": "ad1359c784808563403edfa929d1ec0648c40dac",
+    "html_blob": "40d50b6b48c40cf2bcdf627e1ebaee6822d56ea5",
+    "pages_run": 46294942265,
+    "pages_conclusion": "success",
+    "live_bytes": 5862118,
+    "live_sha256": "0caac43897fa153c9c799a083febea6d52138028b8cd497c05a74c6db2a7e316",
+    "live_byte_identical": true,
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.452-ma154",
+    "live_browser": "PASS: targeted MA-031/MA-124/MA-132/MA-122/MA-123/MA-125/MA-126/MA-127/MA-128/MA-129/MA-130/MA-131/MA-133/MA-134/MA-135 mathematics cards: shared-object display/adoption/output and preserved teacher learning-object text; visible scope in cards/goals/output, source links, goal adoption, empty task/aid fields, unchanged teacher drafts, subject isolation and mobile layout; MA-084 operatorless content and mobile320/390.",
+    "live_learning_levels": "PASS: 448 Karten, 896 Kartenseiten, amtliche Belege, Ausschluss von Zielhandlungen, Quellenvererbung und Fachwechsel.",
+    "verified_at": "2026-11-29T18:28:02.923853+00:00",
+    "limits": "Vollständige lokale Funktionsprüfung aller 135 Mathematikkarten mit nativer Tastaturaktivierung bestanden; gezielter Browserlauf und Lernzielebenenprüfung für 448 Karten / 896 Seiten lokal und live bestanden. Die separate Automatisierungslücke beim Scrollen für Mausklicks besteht fort. Kein vollständiger Maus- oder Barrierefreiheitsnachweis und keine neue vollständige semantische Prüfung aller Bestandskarten."
   },
   "continuation": "GS3-187201: Zahlenmauerrest bündeln und abschließend prüfen. MA-135 trägt die bekannte dreireihige additive Mauer mit vorgegebener Zielzahl und zwei äußeren unteren Werten. Weniger Vorgaben bzw. freie untere Werte, weitere Reihen und Veränderungsbeziehungen jeweils von bereits bekannten lokalen Ergänzungen unterscheiden; FSP1/2-38017/38019 unterAnwenden,38021 unterEinblick gewinnen und FSP3/4-35571/35577/35578/35580 unterKennen sowie35485 unterÜbertragen getrennt. Keine neue Karte allein für andere Höhe; keinen Auftrag zum Finden aller Mauern hinzuerfinden. Danach Rechendreiecke und übrige gekoppelte Kettenfragen.135 Karten,106 stufengleich,29 stufenübergreifend,26 offene Anschlussfragen,15 ganze Nichtanschlüsse,220 Inventurzeilen. Deutsch abgeschlossen(DE-UZ-052);187200 geschlossen halten."
 }
