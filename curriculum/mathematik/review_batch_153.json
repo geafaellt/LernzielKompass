@@ -1,0 +1,510 @@
+{
+  "id": "MA-153",
+  "date": "2026-11-29",
+  "base_commit": "e329fa07cf61261567ba480f4cc3538400b36eb5",
+  "scope": "GS3-187200: Startzahlvariation und Regelrest abschließend bündeln; Audit ohne Appänderung.",
+  "source_verification": {
+    "checked_on": "2026-11-29",
+    "html": "GS912 und FSP139 online gelesen; neue Variationsanker38001/35505 samt Eltern37997/35504 aus amtlichem HTML geprüft.",
+    "pdf": "Beide amtlichen PDFs frisch heruntergeladen, Prüfsummen stimmen mit Vorprüfungen überein. Definitionen beider Pläne S.V/PDF5, GS S.22–23/PDF32–33, FSP S.9,12,14,16,17,19–21,23/PDF21,24,26,28,29,31–33,35 textuell gelesen. GS S.23/PDF33 sowie FSP S.14/PDF26 undS.23/PDF35 gerendert und visuell auf Ziel-/Bemerkungsspalte und Hauptzielgrenzen geprüft.",
+    "sha256": {
+      "gs": "9684d32196fc4e78c72add1597a32db936be7ddfb5c4864f05335dd471052dfe",
+      "fsp": "add2caa630599bb287cb7e6c6f78b2b18ca054d5cb1889d480ef6a74ff9b44a2"
+    },
+    "render_note": "Erster Poppler-Aufruf meldete fehlende Fontconfig-Konfiguration. Wiederholung mit temporärer Schriftkonfiguration und beschreibbarem Cache erfolgreich; Renderbilder visuell geprüft."
+  },
+  "source_excerpts": [
+    {
+      "id": "page912_2064",
+      "level": 1,
+      "parent_target_id": "page912_2064",
+      "target": "Übertragen des Wissens über die Addition und Subtraktion auf das Rechnen im Zahlenraum bis 1 000",
+      "remarks": "Operationsverständnis",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2064",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "operator": "Übertragen",
+      "version": "2026"
+    },
+    {
+      "id": "page912_187199",
+      "level": 2,
+      "parent_target_id": "page912_2064",
+      "target": "Erkennen, Beschreiben und Fortsetzen von arithmetischen Mustern",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187199",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "operator": "",
+      "version": "2026"
+    },
+    {
+      "id": "page912_187200",
+      "level": 3,
+      "parent_target_id": "page912_2064",
+      "target": "Untersuchen von Zahlenfolgen",
+      "remarks": "anspruchsvolle Bildungsregeln Startzahlen nach Regeln verändern Fibonacci-Folge",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187200",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "operator": "",
+      "version": "2026"
+    },
+    {
+      "id": "page139_37851",
+      "level": 1,
+      "parent_target_id": "page139_37851",
+      "target": "Einblick gewinnen in das Erschließen der Welt durch Rechenhandlungen",
+      "remarks": "Heftführung und -gestaltung ⇒ Sprachförderung ⇒ Förderung kognitiver Fähigkeiten",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37851",
+      "grade": "1/2",
+      "version": "2019",
+      "operator": "Einblick gewinnen",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_37885",
+      "level": 3,
+      "parent_target_id": "page139_37851",
+      "target": "Probieren verschiedener Rechenwege, und Nutzen von Rechenvorteilen im Zahlenraum bis 20",
+      "remarks": "Möglichkeiten des Zerlegens von Mengen in Teilmengen Nachbaraufgabe: 7 + 3 = 10, so 7 + 4 = 11 Vertauschen: 3 + 8 = 11, weil 8 + 3 = 11 Umkehraufgaben: 7 + 8 = 15, so 15 – 8 = 7 8 + 7 = 15, so 15 – 7 = 8 Übertragen: 4 + 2 = 6, so 14 + 2 = 16 Beziehung zwischen Addition und Subtraktion: 11 – 9 =  ⇒ 9 +  = 11",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37885",
+      "grade": "1/2",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_37931",
+      "level": 1,
+      "parent_target_id": "page139_37931",
+      "target": "Beherrschen von Zählhandlungen beim Erkunden der Natur",
+      "remarks": "Naturmaterialien, Applikationen ⇒ Sprachförderung ⇒ Bildung für nachhaltige Entwicklung",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37931",
+      "grade": "1/2",
+      "version": "2019",
+      "operator": "Beherrschen",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_37950",
+      "level": 3,
+      "parent_target_id": "page139_37931",
+      "target": "Zählen in Schritten",
+      "remarks": "Differenzierung: 2er-, 5er-, evtl. auch 3er-Schritte",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37950",
+      "grade": "1/2",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_37952",
+      "level": 3,
+      "parent_target_id": "page139_37931",
+      "target": "Vorwärts- und Rückwärtszählen",
+      "remarks": "Zählen von ... bis ..., Unterbrechen und Fortsetzen des Zählvorganges ⇒ Förderung kognitiver Fähigkeiten",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37952",
+      "grade": "1/2",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_37997",
+      "level": 1,
+      "parent_target_id": "page139_37997",
+      "target": "Einblick gewinnen in mathematische Bezüge im Märchen",
+      "remarks": "⇒ Förderung des sozial-emotionalen Verhaltens ➔ DE - HKS, Kl. 1/2, LB 7",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37997",
+      "grade": "1/2",
+      "version": "2019",
+      "operator": "Einblick gewinnen",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_38001",
+      "level": 2,
+      "parent_target_id": "page139_37997",
+      "target": "Verändern von Mengen, Variieren von Rechenaufgaben",
+      "remarks": "Ordnen, Zuordnen, Vergleichen, Vergrößern, Verkleinern, Addieren und Subtrahieren",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38001",
+      "grade": "1/2",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_38021",
+      "level": 1,
+      "parent_target_id": "page139_38021",
+      "target": "Einblick gewinnen in Strategien beim Lösen von Knobel- und Denkaufgaben",
+      "remarks": "Rätselzeitungen, Kinderzeitschriften Einsatz von digitalen Lernspielen Kettenaufgaben",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38021",
+      "grade": "1/2",
+      "version": "2019",
+      "operator": "Einblick gewinnen",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_38022",
+      "level": 2,
+      "parent_target_id": "page139_38021",
+      "target": "Lösen durch Probieren und Probehandeln",
+      "remarks": "Tangram",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38022",
+      "grade": "1/2",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_38035",
+      "level": 2,
+      "parent_target_id": "page139_38021",
+      "target": "Prüfen, ob das Problem rechnerisch lösbar ist",
+      "remarks": "Scherzaufgaben",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38035",
+      "grade": "1/2",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_38037",
+      "level": 2,
+      "parent_target_id": "page139_38021",
+      "target": "Lösen durch Skizze",
+      "remarks": "Strichliste, Bündelung, Schritte an der Geraden, 8 + 3 + 5 – 2 = 14",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38037",
+      "grade": "1/2",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35439",
+      "level": 1,
+      "parent_target_id": "page139_35439",
+      "target": "Kennen von Rechenhandlungen",
+      "remarks": "Organisation von Partner- und Gruppenspielen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35439",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "Kennen",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35442",
+      "level": 2,
+      "parent_target_id": "page139_35439",
+      "target": "Entdecken und Nutzen verschiedener Lösungswege",
+      "remarks": "Lösungswege selbst finden, ausprobieren und werten Skizzieren, Zurückführen auf fortgesetzte Addition Folgen der 2, 5 und 10 als Kernaufgaben Umkehraufgaben, Arbeit mit \"Vierergruppen\": 7 · 8 = 56 56 : 8 = 7 8 · 7 = 56 56 : 7 = 8 Nutzen des Vertauschens bei der Multiplikation 8 · 3 = 24, weil 3 · 8 = 24 Nachbaraufgaben: 5 · 8 = 40, so 6 · 8 = 48",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35442",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35461",
+      "level": 1,
+      "parent_target_id": "page139_35461",
+      "target": "Beherrschen der Zahlen bis 100 in Alltagssituationen",
+      "remarks": "Darstellen auf gegenständlich-praktischer, anschaulich-bildlicher und symbolisch-sprachlicher Ebene Seitenzahlen von Büchern, Schülerzahlen, Entfernungen, Preise, Kalender, Zeitangaben",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35461",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "Beherrschen",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35466",
+      "level": 2,
+      "parent_target_id": "page139_35461",
+      "target": "Zählen und Abzählen",
+      "remarks": "vor- und rückwärts zählen unter Beachtung der Zehnerübergänge Zählen in Schritten, Zählen von ... bis ... Nachbarzahlen, Nachbarzehner",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35466",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35470",
+      "level": 1,
+      "parent_target_id": "page139_35470",
+      "target": "Übertragen des Wissens über Rechenhandlungen auf das Erschließen der Lebenswelt",
+      "remarks": "⇒ Bildung für nachhaltige Entwicklung",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35470",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "Übertragen",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35479",
+      "level": 2,
+      "parent_target_id": "page139_35470",
+      "target": "Addieren und Subtrahieren im Zahlenraum bis 100",
+      "remarks": "von der bildlichen zur symbolischen Ebene kommen individuelle Rechenstrategien entwickeln mit Umkehroperation und Taschenrechner kontrollieren Differenzierung: unterschiedlicher Abstraktionsgrad bei Darstellung und Lösung von Aufgaben",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35479",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35485",
+      "level": 3,
+      "parent_target_id": "page139_35470",
+      "target": "Entdecken und Nutzen verschiedener Lösungswege",
+      "remarks": "verschiedene Wege unter Nutzung von Material erarbeiten, individuelle Strategien auswählen, über Lösungswege kommunizieren Zahlbildungsprinzip 30 + 8 = 38 57 – 7 = 50 Nacheinanderausführen von Teilschritten 17 + 9 = 17 + 3 + 6 57 – 29 = 57 – 20 – 7 – 2 57 – 29 = 57 – 7 – 20 – 2 Zurückführen auf bekannte Aufgaben, insbesondere Grundaufgaben Nutzen des Vertauschens bei der Addition Nutzen der Beziehung zwischen Aufgabe und Umkehraufgabe Nachbaraufgaben Differenzierung: mündliche oder halbschriftliche Verfahren",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35485",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35504",
+      "level": 1,
+      "parent_target_id": "page139_35504",
+      "target": "Einblick gewinnen in Strategien zum Bearbeiten von Sachverhalten mit mathematischen Mitteln",
+      "remarks": "Handlungen, Situationsbilder, Texte aus dem aktuellen Geschehen und dem Erfahrungsbereich der Schüler Einbeziehung aller Grundrechenarten Aufgaben mit bis zu zwei Rechenschritten mit und ohne Fragestellung",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35504",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "Einblick gewinnen",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35505",
+      "level": 2,
+      "parent_target_id": "page139_35504",
+      "target": "Variieren von Sachverhalten zu mathematischen Inhalten",
+      "remarks": "unterschiedliche Fragestellungen finden mit gleichem Zahlenmaterial die Sachverhalte verändern selbstständig Sachaufgaben bilden ⇒ Förderung kognitiver Fähigkeiten ⇒ Sprachförderung",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35505",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35509",
+      "level": 2,
+      "parent_target_id": "page139_35504",
+      "target": "Abwägen von Lösungsvarianten und mathematisches Darstellen",
+      "remarks": "Skizzieren, Probieren, Überschlagen oder mündliches Rechnen schriftliches Rechnen: Term oder Gleichung mit Platzhalter, Pfeilschreibweise, Kettenaufgabe, Tabelle Taschenrechner als Rechenhilfsmittel",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35509",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35571",
+      "level": 1,
+      "parent_target_id": "page139_35571",
+      "target": "Kennen von ausgewählten Lösungsstrategien bei Knobel- und Denkaufgaben",
+      "remarks": "Informationen aus verschiedenen traditionellen und digitalen Medien entnehmen ⇒ Förderung kognitiver Fähigkeiten ⇒ Förderung der Lern- und Leistungsvoraussetzungen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "Kennen",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35577",
+      "level": 2,
+      "parent_target_id": "page139_35571",
+      "target": "Probieren",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35577",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35578",
+      "level": 2,
+      "parent_target_id": "page139_35571",
+      "target": "Zurückführen auf bekannte Aufgaben",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35578",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35580",
+      "level": 2,
+      "parent_target_id": "page139_35571",
+      "target": "Beschreiben eigener Lösungswege",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35580",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35582",
+      "level": 1,
+      "parent_target_id": "page139_35582",
+      "target": "Anwenden von Lösungsstrategien beim Berechnen von Sachverhalten aus der Tierwelt",
+      "remarks": "Informationen aus verschiedenen traditionellen und digitalen Medien entnehmen Zahlenmaterial zu Lebensweise, Alter, Nachwuchs, Aufzucht, Futter sammeln ➔ DE - HKS, Kl. 3/4, LB 6",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35582",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "Anwenden",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35593",
+      "level": 2,
+      "parent_target_id": "page139_35582",
+      "target": "den Lösungsweg reflektieren",
+      "remarks": "unterschiedliche Lösungswege kommentieren, vergleichen, bewerten",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35593",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    }
+  ],
+  "learning_levels": "GS187200 steht über187199 unter Übertragen2064: bekannte Kenntnisse in vergleichbaren Kontexten verwenden. FSP35578/35580 stehen unter Kennen35571: gelernte Kenntnisse und Zusammenhänge. Beide Definitionstabellen S.V/PDF5. Verändern, Vergleichen, Zurückführen und Beschreiben sind Zielhandlungen, keine Ersatzebenen. Die FSP-Blöcke Übertragen35470, Einblick gewinnen37997/38021/35504 und Kennen35439 bleiben getrennt; ihre Ebenen werden nicht auf35571 übertragen. Selbstständiges Beschreiben im gelernten Kontext allein hebt Kennen nicht auf Anwenden oder Problemlösen.",
+  "decisions": [
+    {
+      "gs_id": "page912_187200",
+      "aspect": "known_recomputation",
+      "status": "existing_limited_connection_confirmed",
+      "finding": "Ein anderes zulässiges, vorgegebenes Startpaar bei unverändert bekannter additiver Bildung ist bereits innerhalb der variablen Startwerte vonMA-134 möglich. Das erneute korrekte Berechnen jeder einzeln gewählten endlichen Folge samt Beschreibung des bekannten Wegs benötigt keine neue Karte. Das ist kein Nachweis, dass eine Person eine Beziehung zwischen den beiden Folgen erkennt. Eine bereits bekannte feste Plus-/Minusperiode mit anderer zulässiger Startzahl bleibt ebenfalls bekannte Fortsetzung; MA-134 wird dadurch nicht zu einer Karte für Variationsgesetze. MA-132 belegt unter187201 nur die dokumentierten Veränderungen bei festen zweiten Operanden und wird nicht stillschweigend auf rekursive Folgen oder187200 übertragen.",
+      "cards": [
+        "MA-134",
+        "MA-132"
+      ]
+    },
+    {
+      "gs_id": "page912_187200",
+      "aspect": "recursive_start_dependence",
+      "status": "additional_general_demand_not_directly_evidenced",
+      "finding": "Die lokale Nachbarbeziehung aus37885 und35485 bleibt ein positiver Rechen-/Strategiebeleg. Bei einer additiven Folge aus zwei Vorgängern ändern sich nach einer Startwertänderung jedoch später beide jeweils verwendeten Summanden. Der Effekt ist positionsabhängig und nicht durchgehend derselbe Zuschlag. Daher trägt die bekannte konstante Änderung ausMA-132 diese rekursive Beziehung nicht. 35578/35580 erlaubt gelernte Rückführung und eigene Wegbeschreibung; daraus folgt keine uneingeschränkte Freigabe des selbstständigen Ermittelns und Begründens einer noch unbekannten allgemeinen Startwertabhängigkeit. Eine von der Lehrkraft eigens eingeführte endliche Vergleichsbeziehung wäre eine zusätzliche didaktische Konkretisierung und müsste mit konkret festgelegtem Inhalt und Anspruch geprüft werden; sie wird hier nicht als bereits amtlich ausgewiesenes Feinziel oder automatisch validierter Freitext ausgegeben.",
+      "prerequisites": "Bekannte Regel, geordnete Startwerte, konkret festgelegte endliche Länge und zulässige Werte voraussetzen. Neuberechnen, konkrete Beobachtung und allgemeine Begründung unterscheiden.",
+      "uncertainty": "Eine später fachlich konkretisierte zusätzliche didaktische Vergleichsbeziehung bleibt möglich; keine pauschale Negativfreigabe für jedes denkbare Teilziel."
+    },
+    {
+      "gs_id": "page912_187200",
+      "aspect": "additional_variation_candidates",
+      "status": "positive_preparatory_connections_with_distinct_contexts",
+      "finding": "FSP1/2-38001 unter Einblick gewinnen37997 belegt ausdrücklich Mengenänderung und Variation von Rechenaufgaben im Märchenkontext (S.14/PDF26). Das ist ein positiver vorbereitender Variationsbezug, kein Beleg einer rekursiven Änderungsgesetzmäßigkeit und kein kontextfreier Knobelblock. FSP3/4-35505 unter Einblick gewinnen35504 betrifft veränderte Sachverhalte/Fragestellungen bei gleichem Zahlenmaterial (S.21/PDF33); dies ist nicht dieselbe Variation wie geänderte Startzahlen bei gleichbleibender Folgenregel. Die Bemerkung bis zu zwei Rechenschritten gehört zum dortigen Sachstrategieblock. Weder dessen Grenze noch sein Operator werden dem Knobel-Wahlbereich entnommen oder zugeordnet."
+    },
+    {
+      "gs_id": "page912_187200",
+      "aspect": "question_closure",
+      "status": "resolved_with_limited_connections_and_documented_limits",
+      "finding": "Die seitMA-130 offene Anschlussfrage zu187200 wird mit bestätigten Teilanschlüssen und begründeter Grenze geschlossen. MA-124 trägt bekannte gleichschrittige Folgen, MA-133 die begrenzte Auswahl aus vorgegebenen bekannten festen Plus-/Minusregeln, MA-134 bekannte additive bzw. periodische Fortsetzung samt Wegbeschreibung. Neue zulässige Startwerte sind im jeweils gewählten bekannten Fall möglich, ohne eigene neue Karte. Für darüber hinausgehende freie Regelentdeckung und das selbstständige Ermitteln/Begründen einer allgemeinen rekursiven Startwertabhängigkeit ist aus den geprüften Zielblöcken kein hinreichend bestimmter direkter Anschluss freigegeben. Das ist keine Aussage, dass solche Lernprozesse im FSP unmöglich oder unzulässig wären, und kein Nichtanschluss für die ganze GS-Zeile. Die GS-Bemerkungen anspruchsvolle Bildungsregeln, Startzahlen nach Regeln verändern und Fibonacci sind keine drei zusätzlichen Hauptziele; eine allgemeine Formel oder ein Vollständigkeits-/Eindeutigkeitsbeweis wird nicht zur GS-Pflicht hinzuerfunden. Kleinere Zahlenräume oder fehlende Formatnamen begründen die Grenze nicht.",
+      "remaining_scope": "GS187200 ist im Abgleich mit den dokumentierten Teilanschlüssen und fachlichen Grenzen abgeschlossen; vollständige GS-Zieldeckung wird nicht behauptet. Ausgenommen bleiben insbesondere der GS-Zahlenraum über100 bis1000 und die nicht hinreichend belegte allgemeine Regel-/Startwertuntersuchung. Keine ganze Zeile neu als Nichtanschluss zählen. Die eigenständigen Fragen zu187201 (Zahlenmauern, Rechendreiecke, weiterführende gekoppelte Unbekannte) bleiben offen."
+    }
+  ],
+  "number_scope": "GS2064 nennt bis1000 ausdrücklich. MA-124 nutzt FSP100 ausdrücklich aus35461, MA-132 aus35479. MA-133/134 leiten100 didaktisch aus dem übergreifenden Ziel35415 ab;35571/35578/35580 nennen keine eigene Obergrenze. FSP1/2-37885 nennt20 ausdrücklich; bei38001/38021 wäre20 aus37739 didaktisch abzuleiten. Für beide verglichenen Folgen müssten sämtliche Start-, Zwischen-, End- und Kontrollwerte im gewählten Rahmen liegen; zulässige Startwerte allein genügen nicht. Interne vorzeichenbehaftete Differenzen und Koeffizienten sind keine neu zugelassenen Lernenden-Zahlenräume oder Feinziele. Keine allgemeine Längenobergrenze erfinden; keine Übertragung auf Einheiten oder Dezimalnotation.",
+  "band_selection": {
+    "1/2": "37885 unter37851: lokale Rechenvorteile20.37950/37952 unter37931: bekannte Zählhandlungen.38001 unter37997: Variation im Märchen.38021 undUnterziele: einführende Knobelstrategien. Positive Vorbezüge werden erhalten; weder20 noch niedrigeres Band ist allein Ausschlussgrund.",
+    "3/4": "Stufenbandpassende bekannte Strategien35578/35580 unterKennen35571 und bestehendeMA124/133/134 werden bevorzugt.35485 unterÜbertragen35470 trägt den begrenzten Nachbarbezug;35442 unterKennen35439 betrifft multiplikative Rechenwege.35505/35509 unterEinblick gewinnen35504 variieren Sachverhalt bzw. Lösungsvarianten.35593 unterAnwenden35582 betrifft Tierweltreflexion. Kein fremder Kontext/Operator wird für eine allgemeine rekursive Abhängigkeit ausgeliehen."
+  },
+  "existing_cards_rechecked": [
+    "MA-124",
+    "MA-130",
+    "MA-132",
+    "MA-133",
+    "MA-134"
+  ],
+  "existing_card_review": "Zielzeilen, amtliche Ebenen, scope-Felder, Feinziele und Kriterien der genannten Bestandskarten gelesen. Keine Änderung: alle134Mathematikkarten samt Quellen und447Ebeneneinträgen bleiben bytegleich. Keine Erweiterung der automatischen Planungsfreigabe.",
+  "mathematical_check": {
+    "script": "scripts/test-mathematik-start-variation.py",
+    "interpretation": "Bei x0=a,x1=b,xn=x(n-2)+x(n-1) folgt intern Δxn=F(n-1)Δa+FnΔb für n>=2. Die Koeffizienten hängen von der Position ab; konstante Fortpflanzung aus festen Ketten ist nicht übertragbar. Beide endlichen Folgen müssen zulässig sein. Formeln und Testwerte sind ausschließlich interne Prüfung, keine Aufgaben oder Lernhandlungen für Lernende.",
+    "results": {
+      "status": "passed",
+      "exhaustive_frame": 20,
+      "finite_prefix_cases": 11760,
+      "both_prefixes_valid": 644,
+      "original_valid_changed_outside": 79,
+      "additional_boundary_frames": [
+        20,
+        100,
+        1000
+      ],
+      "interpretation": "One changed start propagates with position-dependent additive coefficients. Both complete finite prefixes must fit; legal starts alone do not suffice.",
+      "limits": "Internal proof checks only. Signed differences, binomial coefficients and lengths2..8 are not learner goals, source evidence or curricular bounds."
+    }
+  },
+  "counts": {
+    "cards_total": 134,
+    "same_band": 105,
+    "cross_band": 29,
+    "new_cards": 0,
+    "updated_cards": 0,
+    "first_reviews_this_batch": 0,
+    "open_questions_before": 27,
+    "open_questions_total": 26,
+    "resolved_questions_this_batch": 1,
+    "no_direct_connections_total": 15,
+    "new_whole_row_no_direct_connections": 0,
+    "inventory_rows": 220,
+    "source_links": 304,
+    "target_anchors": 302
+  },
+  "tests": {
+    "status": "passed_audit_checks",
+    "scripts": [
+      {
+        "script": "check-deutsch.py",
+        "exit": 0,
+        "output": "PASS: 178 German cards, 117 block decisions, valid source anchors and scripts; Sachunterricht unchanged.\n"
+      },
+      {
+        "script": "check-mathematik.py",
+        "exit": 0,
+        "output": "PASS: 134 mathematics cards, 304 source links (302 target anchors, 2 context sources), synchronized Pages entry.\n"
+      },
+      {
+        "script": "test-mathematik-scope.py",
+        "exit": 0,
+        "output": "PASS: 134 mathematics cards, 304 source links (302 target anchors, 2 context sources), synchronized Pages entry.\nPASS: missing scope, exceeded limits, missing context evidence and invented bound rejected; all valid scopes accepted.\nPASS: reused GS evidence preserves parent/operator/source and separates coverage from context.\nPASS: explicit target-row bounds reject wrong parents, foreign anchors, stage-goal relabelling and inconsistent limits.\nPASS: missing, disabled, hidden or wrongly sourced elective prerequisites rejected.\nPASS: operatorless content requires reviewed evidence; invented, foreign and erased operators rejected.\nPASS: single main targets require matching remark evidence; missing, foreign, invented, child-only, empty and duplicate evidence rejected.\nPASS: evidenced Gestalten accepted; borrowed levels and child actions rejected.\nPASS: nominal single-row evidence rejects invented levels, missing/foreign proof and unrelated child targets.\n"
+      },
+      {
+        "script": "check-learning-objects.py",
+        "exit": 0,
+        "output": "PASS: all 313 reviewed learning objects, 125 isolated copy overrides, source references, counts, selection conditions and synchronized payload.\n"
+      },
+      {
+        "script": "test-mathematik-start-variation.py",
+        "exit": 0,
+        "output": "{\"status\": \"passed\", \"exhaustive_frame\": 20, \"finite_prefix_cases\": 11760, \"both_prefixes_valid\": 644, \"original_valid_changed_outside\": 79, \"additional_boundary_frames\": [20, 100, 1000], \"interpretation\": \"One changed start propagates with position-dependent additive coefficients. Both complete finite prefixes must fit; legal starts alone do not suffice.\", \"limits\": \"Internal proof checks only. Signed differences, binomial coefficients and lengths2..8 are not learner goals, source evidence or curricular bounds.\"}\n"
+      },
+      {
+        "script": "test-mathematik-recurrence.py",
+        "exit": 0,
+        "output": "{\"status\": \"passed\", \"exhaustive_frames\": [{\"maximum\": 20, \"ordered_start_pairs\": 441, \"finite_prefix_cases\": 3087, \"valid_prefix_cases\": 201}, {\"maximum\": 100, \"ordered_start_pairs\": 10201, \"finite_prefix_cases\": 71407, \"valid_prefix_cases\": 4087}], \"boundary_frames\": [20, 100, 1000], \"test_lengths_only\": \"2..8 new terms; this is a test sample, not a curricular length limit\", \"findings\": \"All generated terms match independent coefficients. Start bounds alone are insufficient. Zero starts impose no universal maximum length. Start changes do not create a constant offset.\"}\n"
+      },
+      {
+        "script": "test-mathematik-periodic-audit.py",
+        "exit": 0,
+        "output": "{\"status\": \"passed\", \"exhaustive_frame\": 20, \"ordered_start_and_operand_triples\": 9261, \"finite_prefix_cases\": 64827, \"valid_prefix_cases\": 11776, \"endpoint_only_false_acceptances\": 12132, \"additional_boundary_frames\": [20, 100, 1000], \"limits\": \"Lengths2..8 and zero-test30 are audit samples, not curricular limits. Fixed known phase and operands only; not a proof of a curricular connection.\"}\n"
+      }
+    ],
+    "integrity": "Keine Appänderung: beideHTML-Dateien, Mathematikmodul samt134Karten/304Quellen und sämtlicheDeutschdateien bytegleich zurBasisMA152.220Inventurzeilen und15ganzeNichtanschlüsse unverändert. Genau eine Anschlussfrage187200 geschlossen:27→26; keine neueErstprüfung.",
+    "browser": "Nicht neu ausgeführt, da Audit ohne App-/UI-Änderung. Bestätigte lokale/live gezielte Karten- und Ebenenanzeigeprüfung ausMA152 bleibt gültiger letzter Nachweis.",
+    "limits": "Die inMA152 dokumentierte technische Blockade des vollständigen Mathematik-Funktionslaufs ist durch dieses Audit nicht behoben. Keine erneute vollständige semantische Kartenprüfung, keine neue Live-Datei oder Pages-Auslieferung in diesem Auditlauf geprüft."
+  },
+  "publication": {
+    "status": "pending_audit_publication",
+    "app_version_unchanged": "1.451"
+  },
+  "continuation": "GS3-187201: offene Zahlenmauerfrage zuerst prüfen. Bekannte lokale Summenbeziehung aufMA-126 von mehreren gekoppelten Reihen bei vorgegebener Zielzahl und veränderlichen unteren Werten trennen. FSP1/2-38017/38019 (Anwenden) und38021/38022/38035/38037 (Einblick gewinnen) sowie FSP3/4-35479/35485 (Übertragen) und35571/35577/35578/35580 (Kennen) jeweils in eigener Hierarchie prüfen; beide Bänder, Voraussetzungen, Zahl der Unbekannten und alle Zwischenwerte beachten. Keine allgemeine freie Mauerkonstruktion oder Vollständigkeitsforderung hinzuerfinden. Danach Rechendreiecke und übrige gekoppelte Kettenfragen.187200 nicht erneut als offen zählen: MA-153 bündelt seine begrenzten Anschlüsse und dokumentierten Grenzen.134 Karten,105 stufengleich,29 stufenübergreifend,26 offene Anschlussfragen,15 ganze Nichtanschlüsse,220 Inventurzeilen. App1.451 unverändert; Deutsch abgeschlossen(DE-UZ-052)."
+}

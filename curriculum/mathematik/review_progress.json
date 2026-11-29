@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-152",
+  "last_batch": "MA-153",
   "complete": false,
   "counts": {
     "cards": 134,
@@ -3887,8 +3887,8 @@
       "version": "2019"
     }
   },
-  "next_id": "page912_187200",
-  "next_step": "GS3-187200: systematische Startzahlvariation außerhalb der bereits belegten festen Kettenbegrenzung abschließend prüfen. Konkrete Änderung eines Startglieds bei bekannter additiver Rekursion von bloßem Neuberechnen und vom Beschreiben/Begründen der veränderten Folge unterscheiden;35578/35580 unterKennen35571,35485 unterÜbertragen35470 und beideFSP-Bänder prüfen. MA134 trägt bekannte additive und periodische Fortsetzung,keine Veränderungsregel. MA132 bleibt bei sonst festen zweiten Operanden. Danach verbleibende187200-Frage mit positiven Teilanschlüssen und begründeten Grenzen abschließen;keine weitere Karte allein fürLänge/Startpaar. Mauer-/Dreiecks- und gekoppelteUnbekanntenfragen bleiben eigenständig.134Karten,105stufengleich,29stufenübergreifend,27Fragen,15ganzeNichtanschlüsse,220Inventurzeilen. Keine neueErstzählung;Deutsch abgeschlossen(DE-UZ-052).",
+  "next_id": "page912_187201",
+  "next_step": "GS3-187201: offene Zahlenmauerfrage zuerst prüfen. Bekannte lokale Summenbeziehung aufMA-126 von mehreren gekoppelten Reihen bei vorgegebener Zielzahl und veränderlichen unteren Werten trennen. FSP1/2-38017/38019 (Anwenden) und38021/38022/38035/38037 (Einblick gewinnen) sowie FSP3/4-35479/35485 (Übertragen) und35571/35577/35578/35580 (Kennen) jeweils in eigener Hierarchie prüfen; beide Bänder, Voraussetzungen, Zahl der Unbekannten und alle Zwischenwerte beachten. Keine allgemeine freie Mauerkonstruktion oder Vollständigkeitsforderung hinzuerfinden. Danach Rechendreiecke und übrige gekoppelte Kettenfragen.187200 nicht erneut als offen zählen: MA-153 bündelt seine begrenzten Anschlüsse und dokumentierten Grenzen.134 Karten,105 stufengleich,29 stufenübergreifend,26 offene Anschlussfragen,15 ganze Nichtanschlüsse,220 Inventurzeilen. App1.451 unverändert; Deutsch abgeschlossen(DE-UZ-052).",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4209,7 +4209,7 @@
       "decision": "FSP3/4 belegt Alltagszahlen bis100 mit kardinalem und ordinalem Aspekt; daher fürAnzahl/Position aufMA-109 bevorzugt. Seitenzahlen/Schülerzahlen/Entfernungen/Preise/Kalender/Zeit sind keine gleich eindeutigen Belege für eine beliebige Kennzeichnungsfunktion. Der konkrete Linienbezug der Umweltdatenzeile37959 in FSP1/2 begründet den gesonderten stufenübergreifenden Kennzeichnungsanschluss. Nicht wegen eines kleineren Zahlenraums gewählt; keine allgemeine Unmöglichkeit von Kennzeichnungsarbeit im Band3/4 behauptet."
     }
   },
-  "last_review_file": "review_batch_152.json",
+  "last_review_file": "review_batch_153.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -4732,32 +4732,6 @@
       ],
       "follow_up": "Den Darstellungsbezug gegenüber der Wegwahl gesondert prüfen; beide FSP-Bänder, übergreifende Sprach-/Darstellungsziele und tatsächliche Lernzielebenen berücksichtigen. Keine feste Notation vorschnell normieren.",
       "recorded_by": "MA-128"
-    },
-    {
-      "gs_id": "page912_187200",
-      "related_gs_ids": [
-        "page912_187199"
-      ],
-      "scope": "Systematische Startzahlvariation außerhalb der festen Kettenbegrenzung und allgemeine Regeluntersuchung über die bekannten AusschnitteMA124/MA133/MA134 hinaus.",
-      "status": "offen",
-      "reason": "MA134 deckt nun zwei alternative bekannte Regeln ab: additive Bildung aus zwei Vorgängern und wiederkehrender fester Plus-/Minuswechsel mit bekannter Startphase Addition. Allgemeine Regelentdeckung und systematische Startzahlvariation außerhalb der festen Kettenbegrenzung bleiben offen. MA130/MA132 bleiben unter187201 unverändert; weder Periodenphasen noch Regelrekonstruktion werden dort stillschweigend ergänzt. Keine neue Karte nur für eine andere Länge oder ein anderes Startpaar.",
-      "candidate_ids": [
-        "page139_37950",
-        "page139_37952",
-        "page139_35466",
-        "page139_35442",
-        "page139_35485",
-        "page139_35571",
-        "page139_35577",
-        "page139_35578",
-        "page139_35580",
-        "page139_35415"
-      ],
-      "follow_up": "GS3-187200: systematische Startzahlvariation außerhalb der bereits belegten festen Kettenbegrenzung abschließend prüfen. Konkrete Änderung eines Startglieds bei bekannter additiver Rekursion von bloßem Neuberechnen und vom Beschreiben/Begründen der veränderten Folge unterscheiden;35578/35580 unterKennen35571,35485 unterÜbertragen35470 und beideFSP-Bänder prüfen. MA134 trägt bekannte additive und periodische Fortsetzung,keine Veränderungsregel. MA132 bleibt bei sonst festen zweiten Operanden. Danach verbleibende187200-Frage mit positiven Teilanschlüssen und begründeten Grenzen abschließen;keine weitere Karte allein fürLänge/Startpaar. Mauer-/Dreiecks- und gekoppelteUnbekanntenfragen bleiben eigenständig.134Karten,105stufengleich,29stufenübergreifend,27Fragen,15ganzeNichtanschlüsse,220Inventurzeilen. Keine neueErstzählung;Deutsch abgeschlossen(DE-UZ-052).",
-      "recorded_by": "MA-130",
-      "last_review": "MA-152",
-      "boundary_note": "Keine freie Regelentdeckung, unbekannte Startphase, Änderung der Operanden oder Phase, beliebige Periodenlänge oder systematische Startzahlvariation eingeschlossen. Zahlenwerte müssen nicht periodisch wiederkehren: Bei verschiedenem Zuwachs und Abzug verändert sich der Wert nach jeder vollständigen Periode. Null als Operand ist zulässig; positive Operanden werden nicht als amtliche Untergrenze erfunden. Die vorgegebene Regel und der eigene Weg werden beschrieben; kein allgemeiner Eindeutigkeits- oder Vollständigkeitsbeweis.",
-      "clarified_description": "Die Teilfrage nach eigener Regelbeschreibung ist für die jeweils bekannten ausgewählten Zusammenhänge aufMA133/MA134 bereits begrenzt geklärt:35580 unterKennen35571 nennt eigene Lösungswege, die Karten verlangen den Bezug zwischen Regel und Übergängen beziehungsweise aktuellem Vorgängerpaar. Übergreifende Sprachziele35415 unterstützen eigenes Beschreiben und Begründen;37739 betrifft sprachliches Begleiten und unterstütztes Erklären. Daraus folgt weder freie Entdeckung beliebiger Bildungsregeln noch ein allgemeiner Beweis ihrer Gültigkeit. Selbstständiges Beschreiben im gelernten Kontext ist mitKennen vereinbar; das Wort selbstständig allein begründet wederAnwenden nochProblemlösen. Die weitergehende Frage darf nicht wegen einer vermeintlich fehlenden allgemeinen Sprachhandlung pauschal als Nichtanschluss gelten."
     },
     {
       "gs_id": "page912_187201",
@@ -5746,21 +5720,21 @@
     },
     {
       "gs_id": "page912_187199",
-      "scope": "MA134 deckt nun zwei alternative bekannte Regeln ab: additive Bildung aus zwei Vorgängern und wiederkehrender fester Plus-/Minuswechsel mit bekannter Startphase Addition. Allgemeine Regelentdeckung und systematische Startzahlvariation außerhalb der festen Kettenbegrenzung bleiben offen. MA130/MA132 bleiben unter187201 unverändert; weder Periodenphasen noch Regelrekonstruktion werden dort stillschweigend ergänzt. Keine neue Karte nur für eine andere Länge oder ein anderes Startpaar.",
-      "status": "partially_reviewed",
-      "review": "MA-152"
+      "scope": "GS187200 ist im Abgleich mit den dokumentierten Teilanschlüssen und fachlichen Grenzen abgeschlossen; vollständige GS-Zieldeckung wird nicht behauptet. Ausgenommen bleiben insbesondere der GS-Zahlenraum über100 bis1000 und die nicht hinreichend belegte allgemeine Regel-/Startwertuntersuchung. Keine ganze Zeile neu als Nichtanschluss zählen. Die eigenständigen Fragen zu187201 (Zahlenmauern, Rechendreiecke, weiterführende gekoppelte Unbekannte) bleiben offen.",
+      "status": "reviewed_with_documented_limits",
+      "review": "MA-153"
     },
     {
       "gs_id": "page912_187200",
-      "scope": "MA134 deckt nun zwei alternative bekannte Regeln ab: additive Bildung aus zwei Vorgängern und wiederkehrender fester Plus-/Minuswechsel mit bekannter Startphase Addition. Allgemeine Regelentdeckung und systematische Startzahlvariation außerhalb der festen Kettenbegrenzung bleiben offen. MA130/MA132 bleiben unter187201 unverändert; weder Periodenphasen noch Regelrekonstruktion werden dort stillschweigend ergänzt. Keine neue Karte nur für eine andere Länge oder ein anderes Startpaar.",
-      "status": "partially_reviewed",
-      "review": "MA-152"
+      "scope": "GS187200 ist im Abgleich mit den dokumentierten Teilanschlüssen und fachlichen Grenzen abgeschlossen; vollständige GS-Zieldeckung wird nicht behauptet. Ausgenommen bleiben insbesondere der GS-Zahlenraum über100 bis1000 und die nicht hinreichend belegte allgemeine Regel-/Startwertuntersuchung. Keine ganze Zeile neu als Nichtanschluss zählen. Die eigenständigen Fragen zu187201 (Zahlenmauern, Rechendreiecke, weiterführende gekoppelte Unbekannte) bleiben offen.",
+      "status": "reviewed_with_documented_limits",
+      "review": "MA-153"
     },
     {
       "gs_id": "page912_187201",
-      "scope": "Bei GS3-187200 (mit Bezug187199 und Abgrenzung187201) die Auswahl einer passenden Regel aus einer ausdrücklich vorgegebenen endlichen Menge bekannter Regeln prüfen. FSP3/4-Knobelstrategie35571/35577/35578/35580 und FSP1/2-38021/38022/38035 getrennt bewerten; passende Regel, alle passenden Regeln und Eindeutigkeitsbeweis unterscheiden. Danach bekannte wertabhängige/rekursive Fortsetzung als eigener Ausschnitt. MA-148 bestätigt: MA132 setzt feste zweite Operanden voraus und trägt keine allgemeine wertabhängige Veränderungsregel; freie eindeutige Rekonstruktion ohne Regelklasse ist nicht als Pflichtanforderung hinzuzuerfinden. Die weiterführenden Mauer-/Dreiecks- und gekoppelten Unbekanntenfragen bleiben eigenständig offen.132 Karten,103 stufengleich,29 stufenübergreifend,27 Anschlussfragen,15 ganze Nichtanschlüsse,220 Inventurzeilen. Audit ohne App-Änderung,App1.448 unverändert. Keine neue Erstzählung; Deutsch-Abschluss DE-UZ-052 bewahren.",
+      "scope": "GS3-187201: offene Zahlenmauerfrage zuerst prüfen. Bekannte lokale Summenbeziehung aufMA-126 von mehreren gekoppelten Reihen bei vorgegebener Zielzahl und veränderlichen unteren Werten trennen. FSP1/2-38017/38019 (Anwenden) und38021/38022/38035/38037 (Einblick gewinnen) sowie FSP3/4-35479/35485 (Übertragen) und35571/35577/35578/35580 (Kennen) jeweils in eigener Hierarchie prüfen; beide Bänder, Voraussetzungen, Zahl der Unbekannten und alle Zwischenwerte beachten. Keine allgemeine freie Mauerkonstruktion oder Vollständigkeitsforderung hinzuerfinden. Danach Rechendreiecke und übrige gekoppelte Kettenfragen.187200 nicht erneut als offen zählen: MA-153 bündelt seine begrenzten Anschlüsse und dokumentierten Grenzen.134 Karten,105 stufengleich,29 stufenübergreifend,26 offene Anschlussfragen,15 ganze Nichtanschlüsse,220 Inventurzeilen. App1.451 unverändert; Deutsch abgeschlossen(DE-UZ-052).",
       "status": "offen",
-      "review": "MA-148"
+      "review": "MA-153"
     }
   ],
   "documented_no_direct_connection_ids": [
@@ -7213,16 +7187,9 @@
     }
   },
   "latest_audit_publication": {
-    "batch": "MA-151",
-    "status": "published_audit_verified",
-    "commit": "3b29eb29145de325fbc1d5402344a2808e01c80b",
-    "tree": "7e438965bbb484182d814cf2453d66a2a1603a2d",
-    "app_version_unchanged": "1.450",
-    "app_commit_unchanged": "6cd3290b4e59160302ac2083bfd22f738bbf193b",
-    "verification": "Auditcommit mit genau sechs Auditdateien und einem internen mathematischen Prüfsystem überGitHub bestätigt;keineAppdatei geändert.",
-    "limits": "Kein neuer Browser-/Live- oder Pages-Nachweis in diesem reinen Auditlauf; App-Veröffentlichungsnachweis bleibtMA150.",
-    "checked_at": "2026-11-28T02:38:41.224629+00:00",
-    "proof_note": "Der nachfolgende Nachweiscommit dokumentiert diese geprüfte Auditveröffentlichung;keineAppänderung."
+    "batch": "MA-153",
+    "status": "pending_audit_publication",
+    "app_version_unchanged": "1.451"
   },
   "continuation_correction": {
     "batch": "MA-067",
@@ -7719,6 +7686,47 @@
       "review_file": "review_batch_116.json",
       "previous_question": null,
       "note": "Erstprüfung dieses Aspekts; keine vorherige offene Frage aus open_questions entfernt, keine ganze Zeile als Nichtanschluss gezählt."
+    },
+    {
+      "gs_id": "page912_187200",
+      "opened_in": "MA-130",
+      "resolved_in": "MA-153",
+      "status": "resolved_with_limited_connections_and_documented_limits",
+      "scope": "Systematische Startzahlvariation außerhalb der festen Kettenbegrenzung und allgemeine Regeluntersuchung über die bekannten AusschnitteMA124/MA133/MA134 hinaus.",
+      "decision": "Die seitMA-130 offene Anschlussfrage zu187200 wird mit bestätigten Teilanschlüssen und begründeter Grenze geschlossen. MA-124 trägt bekannte gleichschrittige Folgen, MA-133 die begrenzte Auswahl aus vorgegebenen bekannten festen Plus-/Minusregeln, MA-134 bekannte additive bzw. periodische Fortsetzung samt Wegbeschreibung. Neue zulässige Startwerte sind im jeweils gewählten bekannten Fall möglich, ohne eigene neue Karte. Für darüber hinausgehende freie Regelentdeckung und das selbstständige Ermitteln/Begründen einer allgemeinen rekursiven Startwertabhängigkeit ist aus den geprüften Zielblöcken kein hinreichend bestimmter direkter Anschluss freigegeben. Das ist keine Aussage, dass solche Lernprozesse im FSP unmöglich oder unzulässig wären, und kein Nichtanschluss für die ganze GS-Zeile. Die GS-Bemerkungen anspruchsvolle Bildungsregeln, Startzahlen nach Regeln verändern und Fibonacci sind keine drei zusätzlichen Hauptziele; eine allgemeine Formel oder ein Vollständigkeits-/Eindeutigkeitsbeweis wird nicht zur GS-Pflicht hinzuerfunden. Kleinere Zahlenräume oder fehlende Formatnamen begründen die Grenze nicht.",
+      "remaining_scope": "GS187200 ist im Abgleich mit den dokumentierten Teilanschlüssen und fachlichen Grenzen abgeschlossen; vollständige GS-Zieldeckung wird nicht behauptet. Ausgenommen bleiben insbesondere der GS-Zahlenraum über100 bis1000 und die nicht hinreichend belegte allgemeine Regel-/Startwertuntersuchung. Keine ganze Zeile neu als Nichtanschluss zählen. Die eigenständigen Fragen zu187201 (Zahlenmauern, Rechendreiecke, weiterführende gekoppelte Unbekannte) bleiben offen.",
+      "previous_question": {
+        "gs_id": "page912_187200",
+        "related_gs_ids": [
+          "page912_187199"
+        ],
+        "scope": "Systematische Startzahlvariation außerhalb der festen Kettenbegrenzung und allgemeine Regeluntersuchung über die bekannten AusschnitteMA124/MA133/MA134 hinaus.",
+        "status": "offen",
+        "reason": "MA134 deckt nun zwei alternative bekannte Regeln ab: additive Bildung aus zwei Vorgängern und wiederkehrender fester Plus-/Minuswechsel mit bekannter Startphase Addition. Allgemeine Regelentdeckung und systematische Startzahlvariation außerhalb der festen Kettenbegrenzung bleiben offen. MA130/MA132 bleiben unter187201 unverändert; weder Periodenphasen noch Regelrekonstruktion werden dort stillschweigend ergänzt. Keine neue Karte nur für eine andere Länge oder ein anderes Startpaar.",
+        "candidate_ids": [
+          "page139_37950",
+          "page139_37952",
+          "page139_35466",
+          "page139_35442",
+          "page139_35485",
+          "page139_35571",
+          "page139_35577",
+          "page139_35578",
+          "page139_35580",
+          "page139_35415"
+        ],
+        "follow_up": "GS3-187200: systematische Startzahlvariation außerhalb der bereits belegten festen Kettenbegrenzung abschließend prüfen. Konkrete Änderung eines Startglieds bei bekannter additiver Rekursion von bloßem Neuberechnen und vom Beschreiben/Begründen der veränderten Folge unterscheiden;35578/35580 unterKennen35571,35485 unterÜbertragen35470 und beideFSP-Bänder prüfen. MA134 trägt bekannte additive und periodische Fortsetzung,keine Veränderungsregel. MA132 bleibt bei sonst festen zweiten Operanden. Danach verbleibende187200-Frage mit positiven Teilanschlüssen und begründeten Grenzen abschließen;keine weitere Karte allein fürLänge/Startpaar. Mauer-/Dreiecks- und gekoppelteUnbekanntenfragen bleiben eigenständig.134Karten,105stufengleich,29stufenübergreifend,27Fragen,15ganzeNichtanschlüsse,220Inventurzeilen. Keine neueErstzählung;Deutsch abgeschlossen(DE-UZ-052).",
+        "recorded_by": "MA-130",
+        "last_review": "MA-152",
+        "boundary_note": "Keine freie Regelentdeckung, unbekannte Startphase, Änderung der Operanden oder Phase, beliebige Periodenlänge oder systematische Startzahlvariation eingeschlossen. Zahlenwerte müssen nicht periodisch wiederkehren: Bei verschiedenem Zuwachs und Abzug verändert sich der Wert nach jeder vollständigen Periode. Null als Operand ist zulässig; positive Operanden werden nicht als amtliche Untergrenze erfunden. Die vorgegebene Regel und der eigene Weg werden beschrieben; kein allgemeiner Eindeutigkeits- oder Vollständigkeitsbeweis.",
+        "clarified_description": "Die Teilfrage nach eigener Regelbeschreibung ist für die jeweils bekannten ausgewählten Zusammenhänge aufMA133/MA134 bereits begrenzt geklärt:35580 unterKennen35571 nennt eigene Lösungswege, die Karten verlangen den Bezug zwischen Regel und Übergängen beziehungsweise aktuellem Vorgängerpaar. Übergreifende Sprachziele35415 unterstützen eigenes Beschreiben und Begründen;37739 betrifft sprachliches Begleiten und unterstütztes Erklären. Daraus folgt weder freie Entdeckung beliebiger Bildungsregeln noch ein allgemeiner Beweis ihrer Gültigkeit. Selbstständiges Beschreiben im gelernten Kontext ist mitKennen vereinbar; das Wort selbstständig allein begründet wederAnwenden nochProblemlösen. Die weitergehende Frage darf nicht wegen einer vermeintlich fehlenden allgemeinen Sprachhandlung pauschal als Nichtanschluss gelten."
+      },
+      "existing_cards_preserved": [
+        "MA-124",
+        "MA-133",
+        "MA-134"
+      ],
+      "review_file": "review_batch_153.json"
     }
   ],
   "learning_level_reviews": {
@@ -7959,6 +7967,16 @@
       "card": "MA-120",
       "status": "existing_limited_connection_refined",
       "remaining_scope": "MA-120 deckt nun Strategieeinsatz2065 und aus187197 das Beschreiben des eigenen Teilschrittwegs ab. Keine vollständige GS-Zieldeckung: weitere Strategien, Vergleich und Bewertung mehrerer Wege im Pflichtbereich, Beschreibung/Vergleich/Bewertung von Notationsformen sowie Zahlen oberhalb100 bis1000 bleiben außerhalb dieser Karte. Der gesonderte Tierwelt-ReflexionsanschlussMA-121 bleibt erhalten. Nächste Einzelprüfung innerhalb187197: Variantenabwägung und Darstellungen35509 unter Einblick gewinnen35504, getrennt von bloßer Verwendung einer Notation.37908 und35580 als weitere Kandidaten berücksichtigen.187198–187201 und übriger Rest2065 bleiben offen.2064 nur Kontext;22 Anschlussfragen unverändert."
+    },
+    "page912_187200": {
+      "review": "MA-153",
+      "cards": [
+        "MA-124",
+        "MA-133",
+        "MA-134"
+      ],
+      "status": "existing_connections_confirmed_question_resolved",
+      "remaining_scope": "GS187200 ist im Abgleich mit den dokumentierten Teilanschlüssen und fachlichen Grenzen abgeschlossen; vollständige GS-Zieldeckung wird nicht behauptet. Ausgenommen bleiben insbesondere der GS-Zahlenraum über100 bis1000 und die nicht hinreichend belegte allgemeine Regel-/Startwertuntersuchung. Keine ganze Zeile neu als Nichtanschluss zählen. Die eigenständigen Fragen zu187201 (Zahlenmauern, Rechendreiecke, weiterführende gekoppelte Unbekannte) bleiben offen."
     }
   }
 }
