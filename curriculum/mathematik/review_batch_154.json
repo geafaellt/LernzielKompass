@@ -1,0 +1,357 @@
+{
+  "id": "MA-154",
+  "date": "2026-11-29",
+  "base_commit": "bc28334d053caf7d3352109c4777e419d068ef0f",
+  "scope": "GS3-187201: gekoppelte additive Beziehungen einer bekannten dreireihigen Zahlenmauer bei vorgegebener Zielzahl und zwei äußeren unteren Werten.",
+  "source_verification": {
+    "html": "GS912 undFSP139 frisch online gelesen. Zielanker187201 und38017/38019 sowieKnobelblöcke gegen amtlichesHTML geprüft.",
+    "pdf": "Am29.11. frisch heruntergeladene amtlichePDFs ausMA153 wiederverwendet. Definitionen S.V/PDF5; GS S.22–23/PDF32–33; FSP S.9,12,16,17,19–20,23/PDF21,24,28,29,31–32,35 textuell geprüft. FSP S.16/PDF28 in diesem Lauf gerendert und beide getrennten Hauptziele visuell bestätigt; GS S.23/PDF33 undFSP S.23/PDF35 ausdemselbenTageslauf visuell geprüft.",
+    "sha256": {
+      "gs": "9684d32196fc4e78c72add1597a32db936be7ddfb5c4864f05335dd471052dfe",
+      "fsp": "add2caa630599bb287cb7e6c6f78b2b18ca054d5cb1889d480ef6a74ff9b44a2"
+    }
+  },
+  "source_excerpts": [
+    {
+      "id": "page912_2064",
+      "level": 1,
+      "parent_target_id": "page912_2064",
+      "target": "Übertragen des Wissens über die Addition und Subtraktion auf das Rechnen im Zahlenraum bis 1 000",
+      "remarks": "Operationsverständnis",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2064",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "operator": "Übertragen",
+      "version": "2026"
+    },
+    {
+      "id": "page912_187199",
+      "level": 2,
+      "parent_target_id": "page912_2064",
+      "target": "Erkennen, Beschreiben und Fortsetzen von arithmetischen Mustern",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187199",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "operator": "",
+      "version": "2026"
+    },
+    {
+      "id": "page139_37851",
+      "level": 1,
+      "parent_target_id": "page139_37851",
+      "target": "Einblick gewinnen in das Erschließen der Welt durch Rechenhandlungen",
+      "remarks": "Heftführung und -gestaltung ⇒ Sprachförderung ⇒ Förderung kognitiver Fähigkeiten",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37851",
+      "grade": "1/2",
+      "version": "2019",
+      "operator": "Einblick gewinnen",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_37885",
+      "level": 3,
+      "parent_target_id": "page139_37851",
+      "target": "Probieren verschiedener Rechenwege, und Nutzen von Rechenvorteilen im Zahlenraum bis 20",
+      "remarks": "Möglichkeiten des Zerlegens von Mengen in Teilmengen Nachbaraufgabe: 7 + 3 = 10, so 7 + 4 = 11 Vertauschen: 3 + 8 = 11, weil 8 + 3 = 11 Umkehraufgaben: 7 + 8 = 15, so 15 – 8 = 7 8 + 7 = 15, so 15 – 7 = 8 Übertragen: 4 + 2 = 6, so 14 + 2 = 16 Beziehung zwischen Addition und Subtraktion: 11 – 9 =  ⇒ 9 +  = 11",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37885",
+      "grade": "1/2",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_38021",
+      "level": 1,
+      "parent_target_id": "page139_38021",
+      "target": "Einblick gewinnen in Strategien beim Lösen von Knobel- und Denkaufgaben",
+      "remarks": "Rätselzeitungen, Kinderzeitschriften Einsatz von digitalen Lernspielen Kettenaufgaben",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38021",
+      "grade": "1/2",
+      "version": "2019",
+      "operator": "Einblick gewinnen",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_38022",
+      "level": 2,
+      "parent_target_id": "page139_38021",
+      "target": "Lösen durch Probieren und Probehandeln",
+      "remarks": "Tangram",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38022",
+      "grade": "1/2",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_38035",
+      "level": 2,
+      "parent_target_id": "page139_38021",
+      "target": "Prüfen, ob das Problem rechnerisch lösbar ist",
+      "remarks": "Scherzaufgaben",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38035",
+      "grade": "1/2",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_38037",
+      "level": 2,
+      "parent_target_id": "page139_38021",
+      "target": "Lösen durch Skizze",
+      "remarks": "Strichliste, Bündelung, Schritte an der Geraden, 8 + 3 + 5 – 2 = 14",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38037",
+      "grade": "1/2",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35470",
+      "level": 1,
+      "parent_target_id": "page139_35470",
+      "target": "Übertragen des Wissens über Rechenhandlungen auf das Erschließen der Lebenswelt",
+      "remarks": "⇒ Bildung für nachhaltige Entwicklung",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35470",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "Übertragen",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35479",
+      "level": 2,
+      "parent_target_id": "page139_35470",
+      "target": "Addieren und Subtrahieren im Zahlenraum bis 100",
+      "remarks": "von der bildlichen zur symbolischen Ebene kommen individuelle Rechenstrategien entwickeln mit Umkehroperation und Taschenrechner kontrollieren Differenzierung: unterschiedlicher Abstraktionsgrad bei Darstellung und Lösung von Aufgaben",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35479",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35485",
+      "level": 3,
+      "parent_target_id": "page139_35470",
+      "target": "Entdecken und Nutzen verschiedener Lösungswege",
+      "remarks": "verschiedene Wege unter Nutzung von Material erarbeiten, individuelle Strategien auswählen, über Lösungswege kommunizieren Zahlbildungsprinzip 30 + 8 = 38 57 – 7 = 50 Nacheinanderausführen von Teilschritten 17 + 9 = 17 + 3 + 6 57 – 29 = 57 – 20 – 7 – 2 57 – 29 = 57 – 7 – 20 – 2 Zurückführen auf bekannte Aufgaben, insbesondere Grundaufgaben Nutzen des Vertauschens bei der Addition Nutzen der Beziehung zwischen Aufgabe und Umkehraufgabe Nachbaraufgaben Differenzierung: mündliche oder halbschriftliche Verfahren",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35485",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35571",
+      "level": 1,
+      "parent_target_id": "page139_35571",
+      "target": "Kennen von ausgewählten Lösungsstrategien bei Knobel- und Denkaufgaben",
+      "remarks": "Informationen aus verschiedenen traditionellen und digitalen Medien entnehmen ⇒ Förderung kognitiver Fähigkeiten ⇒ Förderung der Lern- und Leistungsvoraussetzungen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "Kennen",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35577",
+      "level": 2,
+      "parent_target_id": "page139_35571",
+      "target": "Probieren",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35577",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35578",
+      "level": 2,
+      "parent_target_id": "page139_35571",
+      "target": "Zurückführen auf bekannte Aufgaben",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35578",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page139_35580",
+      "level": 2,
+      "parent_target_id": "page139_35571",
+      "target": "Beschreiben eigener Lösungswege",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35580",
+      "grade": "3/4",
+      "version": "2019",
+      "operator": "",
+      "source_note": "Amtliche HTML-Zeile frisch geprüft; Kandidatenbeleg im Audit, keine neue Kartenzuordnung."
+    },
+    {
+      "id": "page912_187201",
+      "level": 3,
+      "parent_target_id": "page912_2064",
+      "target": "strukturierte Aufgabenformate",
+      "remarks": "Zahlenmauern mit vorgegebener Zielzahl, Zahlenketten, Rechendreiecke; Leitidee: Muster, Strukturen, funktionaler Zusammenhang",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187201",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "operator": "",
+      "version": "2026"
+    },
+    {
+      "id": "page139_38017",
+      "grade": "1/2",
+      "level": 1,
+      "parent_target_id": "page139_38017",
+      "operator": "Anwenden",
+      "target": "Anwenden des Rechnens in vielfältigen Aufgabenformen",
+      "remarks": "⇒ informatische Bildung",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38017",
+      "version": "2019"
+    },
+    {
+      "id": "page139_38019",
+      "grade": "1/2",
+      "level": 2,
+      "parent_target_id": "page139_38017",
+      "operator": "",
+      "target": "Entdecken und Lösen von Aufgaben in grafischen Darstellungen",
+      "remarks": "Rechenblumen, -dominos, -mauern, -quadrate Nutzen verschiedener Kontrollverfahren, Lösungsbild, -wort, Taschenrechner",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38019",
+      "version": "2019"
+    }
+  ],
+  "decisions": [
+    {
+      "gs_id": "page912_187201",
+      "first_review": false,
+      "status": "limited_connection_added",
+      "card": "MA-135",
+      "finding": "GS3-187201 wird für eine bekannte additive Zahlenmauer mit genau drei Reihen begrenzt zugeordnet: drei untere Felder, zwei mittlere Felder und eine obere Zielzahl. Die beiden äußeren unteren Werte und die Zielzahl sind gegeben; der untere mittlere Wert und beide Werte der mittleren Reihe fehlen. Jeder obere Wert ist die Summe der beiden unmittelbar darunterliegenden benachbarten Werte. Gesucht ist eine gemeinsame zulässige Belegung. FSP3/4-35577/35578/35580 unterKennen35571 trägt die gelernte ausgewählte Knobelstrategie und die Beschreibung des eigenen Wegs. Die Dreireihenform und Vorgabenverteilung sind didaktische Konkretisierungen, kein ausdrücklich vorgeschriebenes FSP3/4-Mauerformat. Die bereits belegte lokale Umkehrbeziehung aufMA-126 wird nicht als vollständiger Nachweis der gekoppelten Beziehungen ausgegeben.",
+      "learning_levels": "Amtliche Lernzielebenen: GS Übertragen aus2064, bekannte Kenntnisse in vergleichbaren Kontexten verwenden; FSP Kennen aus35571, über gelernte Kenntnisse und Zusammenhänge verfügen (beide Definitionstabellen S.V/PDF5). Finden, Probieren, Zurückführen und Beschreiben sind Zielhandlungen. FSP1/2-Anwenden38017 und Einblick gewinnen38021 sind verschiedene Zielblöcke; kein Übernehmen einer benachbarten Ebene. Das Fehlen eines Wertes macht den Kontext allein noch nicht zu einem unbekannten Kontext im Sinn von Anwenden.",
+      "number_scope": "GS bis 1 000 ausdrücklich aus2064. FSP bis 100 didaktisch aus dem übergreifenden Bandziel35415 abgeleitet;35571/35577/35578/35580 nennen keine eigene Obergrenze. Die100 aus35479 wird nicht als Zielzeilengrenze des Knobel-Wahlbereichs ausgegeben. Keine vollständige GS-Zieldeckung: Der GS-Bereich oberhalb100 bis1000 und weiterführende Mauer-/Strukturbeziehungen sind nicht abgedeckt. Kleinerer FSP-Zahlenraum allein ist kein Ausschlussgrund.",
+      "prerequisites": "Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Additive Regel, räumliche Paarzuordnung und die ausgewählte dreireihige Struktur sind bekannt. Zwei äußere untere Werte und obere Zielzahl sind gegeben; genau die untere Mitte und die beiden mittleren Felder fehlen. Mindestens eine zulässige Belegung existiert; die Lehrkraft prüft die Vorgaben vorab. FSP verwendet eine verfügbare gelernte Strategie, GS bekannte Kenntnisse im vergleichbaren Kontext. Alle Werte sind nichtnegative ganze Zahlen, auch null ist zulässig. Eine passende Belegung genügt. Die Wahl von drei Reihen ist didaktisch, keine amtliche allgemeine Höhenbegrenzung.",
+      "uncertainty_and_limits": "Der fehlende untere Mittelwert geht in beide Summen der mittleren Reihe ein. Er darf nicht als zwei unabhängig wählbare Summanden behandelt werden. Die Zielzahl allein genügt nicht zur Kontrolle: Beide unteren Summenbeziehungen und die obere Summenbeziehung müssen gleichzeitig stimmen. Keine freie Regelentdeckung, freie Konstruktion beliebiger Mauern, mehr als drei Reihen, andere Vorgabenverteilung, systematische Startwert-/Zielzahlvariation oder allgemeine Vollständigkeits-/Eindeutigkeits-/Unlösbarkeitsbegründung eingeschlossen. Eine interne Halbierungs-/Paritätsformel ist kein vorgeschriebener Lernendenweg.",
+      "remaining_scope": "Die Zahlenmauerfrage ist für die bekannte dreireihige additive Struktur mit vorgegebener Zielzahl und zwei äußeren unteren Werten aufMA-135 begrenzt geklärt. Offen bleiben weniger Vorgaben, andere Höhen und systematische Veränderungsbeziehungen. MA-126 bleibt auf lokale Ergänzungen beschränkt; weitere Rechendreiecks- und Kettenfragen bleiben eigenständig. Keine ganze Nichtanschlussentscheidung und keine neue Erstzählung187201."
+    }
+  ],
+  "band_selection": {
+    "1/2": "38019 nennt Rechenmauern ausdrücklich in der Bemerkung unterAnwenden38017; positiver Formatbezug, nicht wegen20 ausgeschlossen. Der Zahlenrahmen20 wäre für diesen Block didaktisch aus37739 abzuleiten.38021/38022/38035/38037 stehen im getrennten Knobelblock unterEinblick gewinnen. Weder die konkrete Dreireihenform noch Vorgabenverteilung ist dort ausdrücklich festgelegt.",
+    "3/4": "Stufenbandpassende gelernte Knobelstrategien35577/35578/35580 unterKennen35571 tragen den ausgewählten Strategieanschluss.100didaktisch aus35415. Der allgemeine Additions-/Umkehrbezug35479/35485 unterÜbertragen35470 ist positive Rechengrundlage, belegt allein aber nicht das gemeinsame unbekannte untere Feld in zwei gekoppelten Beziehungen. MA126 bleibt daher unverändert. Gelernter Kontext undgewählterWahlbereich bleibenBedingungen."
+  },
+  "existing_cards_rechecked": [
+    "MA-125",
+    "MA-126",
+    "MA-131"
+  ],
+  "counts": {
+    "cards_total": 135,
+    "same_band": 106,
+    "cross_band": 29,
+    "new_cards": 1,
+    "updated_cards": 0,
+    "first_reviews_this_batch": 0,
+    "open_questions_total": 26,
+    "new_open_questions": 0,
+    "no_direct_connections_total": 15,
+    "inventory_rows": 220,
+    "new_inventory_rows": 0,
+    "source_links": 304,
+    "target_anchors": 302
+  },
+  "mathematical_check": {
+    "script": "scripts/test-mathematik-number-wall.py",
+    "interpretation": "Interne Beziehung bei unterenWerten a,b,c: Mitte a+b,b+c; Spitze a+2b+c. Bei gegebenerSpitzeT undAußenwerten a,c ist eine nichtnegative ganzzahligeBelegung genau dann möglich,wenn T-a-c nichtnegativ undgerade ist. Das istinterneVorgabenprüfung,keineHalbierungs-/Paritätsforderung anLernende. Alle dreiSummenbeziehungen müssenstimmen;einpassenderSpitzenwert allein genügt nicht. JederzugelasseneProbekandidat mussauchvorVerwerfung innerhalbdesZahlenrahmens bleiben.",
+    "results": {
+      "status": "passed",
+      "frames": [
+        {
+          "maximum": 20,
+          "candidate_triples": 9261,
+          "solvable_given_top_and_outer_values": 946,
+          "candidate_triples_outside_range": 8315
+        },
+        {
+          "maximum": 100,
+          "candidate_triples": 1030301,
+          "solvable_given_top_and_outer_values": 89726,
+          "candidate_triples_outside_range": 940575
+        }
+      ],
+      "boundary_frames": [
+        20,
+        100,
+        1000
+      ],
+      "limits": "Three rows and two given outer values are a didactic selection. Parity, division by two and uniqueness are internal checks, not required learner procedures or additional curricular levels."
+    }
+  },
+  "tests": {
+    "status": "local_data_full_keyboard_browser_and_levels_passed",
+    "scripts": [
+      {
+        "script": "update-mathematik.py",
+        "exit": 0,
+        "output": ""
+      },
+      {
+        "script": "check-deutsch.py",
+        "exit": 0,
+        "output": "PASS: 178 German cards, 117 block decisions, valid source anchors and scripts; Sachunterricht unchanged.\n"
+      },
+      {
+        "script": "prepare-pages.py",
+        "exit": 0,
+        "output": "PASS: teacher information embedded (10 reviewed cases, independent of planning)\nPASS: Pages entry synchronized; updated 2026-11-29\n"
+      },
+      {
+        "script": "check-mathematik.py",
+        "exit": 0,
+        "output": "PASS: 135 mathematics cards, 304 source links (302 target anchors, 2 context sources), synchronized Pages entry.\n"
+      },
+      {
+        "script": "test-mathematik-scope.py",
+        "exit": 0,
+        "output": "PASS: 135 mathematics cards, 304 source links (302 target anchors, 2 context sources), synchronized Pages entry.\nPASS: missing scope, exceeded limits, missing context evidence and invented bound rejected; all valid scopes accepted.\nPASS: reused GS evidence preserves parent/operator/source and separates coverage from context.\nPASS: explicit target-row bounds reject wrong parents, foreign anchors, stage-goal relabelling and inconsistent limits.\nPASS: missing, disabled, hidden or wrongly sourced elective prerequisites rejected.\nPASS: operatorless content requires reviewed evidence; invented, foreign and erased operators rejected.\nPASS: single main targets require matching remark evidence; missing, foreign, invented, child-only, empty and duplicate evidence rejected.\nPASS: evidenced Gestalten accepted; borrowed levels and child actions rejected.\nPASS: nominal single-row evidence rejects invented levels, missing/foreign proof and unrelated child targets.\n"
+      },
+      {
+        "script": "check-learning-objects.py",
+        "exit": 0,
+        "output": "PASS: all 313 reviewed learning objects, 125 isolated copy overrides, source references, counts, selection conditions and synchronized payload.\n"
+      },
+      {
+        "script": "test-mathematik-number-wall.py",
+        "exit": 0,
+        "output": "{\"status\": \"passed\", \"frames\": [{\"maximum\": 20, \"candidate_triples\": 9261, \"solvable_given_top_and_outer_values\": 946, \"candidate_triples_outside_range\": 8315}, {\"maximum\": 100, \"candidate_triples\": 1030301, \"solvable_given_top_and_outer_values\": 89726, \"candidate_triples_outside_range\": 940575}], \"boundary_frames\": [20, 100, 1000], \"limits\": \"Three rows and two given outer values are a didactic selection. Parity, division by two and uniqueness are internal checks, not required learner procedures or additional curricular levels.\"}\n"
+      }
+    ],
+    "local_browser_targeted": "PASS: targeted MA-031/MA-124/MA-132/MA-122/MA-123/MA-125/MA-126/MA-127/MA-128/MA-129/MA-130/MA-131/MA-133/MA-134/MA-135 mathematics cards: shared-object display/adoption/output and preserved teacher learning-object text; visible scope in cards/goals/output, source links, goal adoption, empty task/aid fields, unchanged teacher drafts, subject isolation and mobile layout; MA-084 operatorless content and mobile320/390.",
+    "browser_interaction": "Native Enter activation after explicit visibility/enabled checks and focus. Not a complete keyboard accessibility/tab-order audit. Pointer mode remains default in scripts.",
+    "failed_attempts": [
+      "Local targeted pointer run stopped at #prev on unchanged MA-132 during automatic scrolling. No assertion failure; MA-135 had not yet been reached."
+    ],
+    "integrity": "134 existing mathematics cards,447 existing level records,304 sources and all Deutsch files unchanged. Exactly1newcard MA135 and1newlearning-level record.135cards,448levelrecords,26openquestions,220auditrows. Root/dist byteequal.",
+    "limits": [
+      "No new complete semantic review of all cards.",
+      "Complete local functional regression passed with native keyboard activation. The separate headless pointer-scrolling gap persists; no complete pointer or accessibility audit claimed."
+    ],
+    "local_browser_full_keyboard": "PASS: 135 mathematics cards: shared-object display/adoption/output and preserved teacher learning-object text; visible scope in cards/goals/output, source links, goal adoption, empty task/aid fields, unchanged teacher drafts, subject isolation and mobile layout; MA-084 operatorless content and mobile320/390.",
+    "local_learning_levels": "PASS: 448 Karten, 896 Kartenseiten, amtliche Belege, Ausschluss von Zielhandlungen, Quellenvererbung und Fachwechsel.",
+    "live_browser": "pending"
+  },
+  "publication": {
+    "batch": "MA-154",
+    "status": "pending_publication",
+    "app_version": "1.452"
+  },
+  "continuation": "GS3-187201: Zahlenmauerrest bündeln und abschließend prüfen. MA-135 trägt die bekannte dreireihige additive Mauer mit vorgegebener Zielzahl und zwei äußeren unteren Werten. Weniger Vorgaben bzw. freie untere Werte, weitere Reihen und Veränderungsbeziehungen jeweils von bereits bekannten lokalen Ergänzungen unterscheiden; FSP1/2-38017/38019 unterAnwenden,38021 unterEinblick gewinnen und FSP3/4-35571/35577/35578/35580 unterKennen sowie35485 unterÜbertragen getrennt. Keine neue Karte allein für andere Höhe; keinen Auftrag zum Finden aller Mauern hinzuerfinden. Danach Rechendreiecke und übrige gekoppelte Kettenfragen.135 Karten,106 stufengleich,29 stufenübergreifend,26 offene Anschlussfragen,15 ganze Nichtanschlüsse,220 Inventurzeilen. Deutsch abgeschlossen(DE-UZ-052);187200 geschlossen halten."
+}
