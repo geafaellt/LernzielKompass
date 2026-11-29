@@ -4,7 +4,7 @@ Der LernzielKompass unterstützt Lehrkräfte bei der Planung lernzieldifferenzie
 
 Lernzielebenen wie „Kennen“ oder „Anwenden“ beschreiben die Anforderungen eines Lehrplanziels. Aufgabenoperatoren wie „nenne“ oder „erkläre“ geben die konkrete Tätigkeit in einer Aufgabe vor. Die bestehenden technischen Feldnamen `gs_operator`, `fsp_operator` und `operator_relation` bleiben aus Kompatibilitätsgründen erhalten. Die Felder können auch Zielhandlungen und Hinweise aus der konkreten Zielzeile enthalten. Gespeicherte Bewertungsentwürfe behalten ihre bisherigen Schlüssel.
 
-**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.450** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
+**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.451** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
 
 Diese Übersicht wurde am 08.11.2026 mit den Projektnachweisen abgeglichen. Maßgeblich sind die unten verlinkten Prüfdateien; ältere Prüfpakete dokumentieren historische Stände.
 
@@ -473,3 +473,9 @@ Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Jeweils einen bekannten Fa
 GS3-187200: systematische Startzahlvariation außerhalb der bereits belegten festen Kettenbegrenzung abschließend prüfen. Konkrete Änderung eines Startglieds bei bekannter additiver Rekursion von bloßem Neuberechnen und vom Beschreiben/Begründen der veränderten Folge unterscheiden;35578/35580 unterKennen35571,35485 unterÜbertragen35470 und beideFSP-Bänder prüfen. MA134 trägt bekannte additive und periodische Fortsetzung,keine Veränderungsregel. MA132 bleibt bei sonst festen zweiten Operanden. Danach verbleibende187200-Frage mit positiven Teilanschlüssen und begründeten Grenzen abschließen;keine weitere Karte allein fürLänge/Startpaar. Mauer-/Dreiecks- und gekoppelteUnbekanntenfragen bleiben eigenständig.134Karten,105stufengleich,29stufenübergreifend,27Fragen,15ganzeNichtanschlüsse,220Inventurzeilen. Keine neueErstzählung;Deutsch abgeschlossen(DE-UZ-052).
 
 Prüf- und Veröffentlichungsnachweise: curriculum/mathematik/review_batch_152.json.
+
+### MA-152 · Veröffentlichung und Prüfgrenze
+
+App **1.451** ist auf main veröffentlicht (App-Commit `e37f569c1bc1565df636edc8393a826cad37fde7`, GitHub-Pages-Lauf `46246382416` erfolgreich). Die ausgelieferte App ist bytegleich mit index.html und dist/index.html: 5849341 Bytes, SHA-256 `5c85533d3c007626ae21fcacc7cefd01b93fe7351a5f550d08e5717a67279fff`. Gezielte Karten-/Planungsprüfung einschließlich MA-134 sowie Ebenenanzeige aller 447 Karten / 894 Kartenseiten lokal und live bestanden. Daten-, Deutsch-, Zahlenraum-, Lerngegenstands- sowie beide mathematischen Gegenprüfungen bestanden. Nur MA-134 fachlich geändert;133 andere Mathematikkarten, Quellenbestand und Deutschdateien unverändert.
+
+Prüfgrenze: Ein zusätzlicher vollständiger Mathematik-Funktionslauf brach an einem unveränderten Bedienelement beim automatischen Scrollen ab; ein weiterer Versuch ohne Grafikbeschleunigung scheiterte bereits an der Browserinitialisierung. Der gezielte Test führt nun vor regulären, weiterhin auf Bedienbarkeit geprüften Klicks ein unmittelbares Scrollen aus und bestand lokal/live. Kein vollständiger Funktionsnachweis aller 134 Mathematikkarten für diese Ausgabe; keine Änderung der App-UI-Logik. Kein neuer PDF-Download/Rendernachweis. Details und Fortsetzung in review_batch_152.json; Beginn 28.11., Abschluss der Veröffentlichungsprüfung 29.11.2026. 134 Karten, 27 offene Anschlussfragen; Deutsch bleibt abgeschlossen.

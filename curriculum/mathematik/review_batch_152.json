@@ -414,7 +414,7 @@
     "interpretation": "Bei bekanntemWechsel+p,-q undfesterStartphase lautenWerteanPosition2k:a+k(p-q),an2k+1:a+k(p-q)+p. Das ist eineinterne mathematischeAbleitung,keinamtlicherZieltext. Zwischenmaxima könnenüberdemzulässigenEndwertliegen. StartwertänderungbeiunverändertenfestenOperationenwirktkonstant;Phasen-/Regelwechselnichtgleichsetzen. Testsbis8SchritteundNulltest30sindkeineLehrplangrenzen."
   },
   "tests": {
-    "status": "local_targeted_and_levels_passed_full_browser_environment_blocked",
+    "status": "local_and_live_targeted_and_levels_passed_full_browser_environment_blocked",
     "scripts": [
       {
         "script": "update-mathematik.py",
@@ -482,12 +482,24 @@
       "No fresh PDF download or page rendering.",
       "Full mathematics functional browser regression remains unverified for this release; targeted cards and all learning-level displays passed."
     ],
-    "live_browser": "pending"
+    "live_browser": "PASS: targeted MA-031/MA-124/MA-132/MA-122/MA-123/MA-125/MA-126/MA-127/MA-128/MA-129/MA-130/MA-131/MA-133/MA-134 mathematics cards: shared-object display/adoption/output and preserved teacher learning-object text; visible scope in cards/goals/output, source links, goal adoption, empty task/aid fields, unchanged teacher drafts, subject isolation and mobile layout; MA-084 operatorless content and mobile320/390.",
+    "live_learning_levels": "PASS: 447 Karten, 894 Kartenseiten, amtliche Belege, Ausschluss von Zielhandlungen, Quellenvererbung und Fachwechsel."
   },
   "publication": {
+    "commit": "e37f569c1bc1565df636edc8393a826cad37fde7",
+    "tree": "4125b77f4ae328348d89e56b7ecf04f3545c3e59",
+    "html_blob": "1e16b32e589cab23d070dee3b4d34c8876eb7a65",
+    "pages_run": 46246382416,
+    "bytes": 5849341,
+    "sha256": "5c85533d3c007626ae21fcacc7cefd01b93fe7351a5f550d08e5717a67279fff",
+    "live_byte_equal": true,
     "batch": "MA-152",
-    "status": "pending_publication",
-    "app_version": "1.451"
+    "status": "published_verified",
+    "app_version": "1.451",
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.451-ma152",
+    "browser": "Gezielte Kartenprüfung und Ebenenanzeige447/894 lokal und live bestanden. Vollständiger Mathematik-Funktionslauf in dieser Umgebung durch Scroll-/Grafikinitialisierungsfehler blockiert; keine App-UI-Logik geändert.",
+    "checked_at": "2026-11-29T09:19:39.254570+00:00"
   },
   "continuation": "GS3-187200: systematische Startzahlvariation außerhalb der bereits belegten festen Kettenbegrenzung abschließend prüfen. Konkrete Änderung eines Startglieds bei bekannter additiver Rekursion von bloßem Neuberechnen und vom Beschreiben/Begründen der veränderten Folge unterscheiden;35578/35580 unterKennen35571,35485 unterÜbertragen35470 und beideFSP-Bänder prüfen. MA134 trägt bekannte additive und periodische Fortsetzung,keine Veränderungsregel. MA132 bleibt bei sonst festen zweiten Operanden. Danach verbleibende187200-Frage mit positiven Teilanschlüssen und begründeten Grenzen abschließen;keine weitere Karte allein fürLänge/Startpaar. Mauer-/Dreiecks- und gekoppelteUnbekanntenfragen bleiben eigenständig.134Karten,105stufengleich,29stufenübergreifend,27Fragen,15ganzeNichtanschlüsse,220Inventurzeilen. Keine neueErstzählung;Deutsch abgeschlossen(DE-UZ-052).",
   "started_on": "2026-11-28",
