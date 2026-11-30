@@ -281,7 +281,7 @@
     "target_anchors": 302
   },
   "tests": {
-    "status": "local_data_targeted_browser_and_levels_passed",
+    "status": "data_targeted_local_live_browser_and_levels_passed",
     "scripts": [
       {
         "script": "update-mathematik.py",
@@ -336,12 +336,26 @@
       "Known headless pointer-scrolling limitation persists; native keyboard also had one timeout in the broader run, as recorded.",
       "No new full semantic audit of all448cards."
     ],
-    "live_browser": "pending"
+    "live_browser": "PASS: targeted MA-126/MA-132/MA-135 mathematics cards: shared-object display/adoption/output and preserved teacher learning-object text; visible scope in cards/goals/output, source links, goal adoption, empty task/aid fields, unchanged teacher drafts, subject isolation and mobile layout; MA-084 operatorless content and mobile320/390.",
+    "live_learning_levels": "PASS: 448 Karten, 896 Kartenseiten, amtliche Belege, Ausschluss von Zielhandlungen, Quellenvererbung und Fachwechsel."
   },
   "publication": {
     "batch": "MA-156",
-    "status": "pending_publication",
-    "app_version": "1.453"
+    "status": "published_verified",
+    "app_version": "1.453",
+    "app_commit": "3bf7a178aee6f85f8eece3f4dbdc17e94b9aa484",
+    "app_tree": "1aaa0bffb6c28f2c651a10cdb87fe9ad2b3b6030",
+    "html_blob": "2a6efabd772ce9dd2c89acf734cb8125e93b8953",
+    "pages_run": 46359398080,
+    "pages_conclusion": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.453-ma156",
+    "live_bytes": 5863263,
+    "live_sha256": "93f15a36c5f7d077f4ecc0977bde8a1365926e998f7da4da46eb4a8ee7e67746",
+    "live_byte_identical": true,
+    "live_browser": "PASS: targeted MA-126/MA-132/MA-135 mathematics cards: shared-object display/adoption/output and preserved teacher learning-object text; visible scope in cards/goals/output, source links, goal adoption, empty task/aid fields, unchanged teacher drafts, subject isolation and mobile layout; MA-084 operatorless content and mobile320/390.",
+    "live_learning_levels": "PASS: 448 Karten, 896 Kartenseiten, amtliche Belege, Ausschluss von Zielhandlungen, Quellenvererbung und Fachwechsel.",
+    "verified_at": "2026-11-30T06:33:27.304356+00:00",
+    "limits": "Keine UI-Codeänderung; gezielter Funktionslauf MA-126/132/135 einschließlich Regressionen lokal und live mit nativer Tastaturaktivierung bestanden. Kein neuer vollständiger135-Karten-Funktionslauf; MA154 bleibt dessen letzter lokaler Nachweis. Breiterer erster lokaler Lauf hing bei unveränderterMA-131 am Zurück-Schritt; gezielter Wiederholungslauf bestanden. Separate Maus-Scroll-Prüflücke bleibt dokumentiert. Kein vollständiger Barrierefreiheitsnachweis oder neuer semantischer Gesamtaudit."
   },
   "resolution": "Die Zahlenmauerfrage ausMA-132 ist mit MA-126 (lokaler Umkehrbezug), MA-135 (bekannte dreireihige Mauer, Zielzahl und null/eine/zwei äußere Vorgaben) und den inMA-155 geprüften Höhen-/Variationsgrenzen abgeschlossen. Keine vollständige GS-Zieldeckung: GS-Bereich über100 bis1000, beliebige weitere Höhen/Vorgabenpositionen und allgemeine Variations-/Vollständigkeitsbeweise nicht abgedeckt. Keine ganze Nichtanschlusszeile; nicht gedeckter Umfang ist dokumentierte Grenze, kein erneuter offener Prüfeintrag ohne konkrete zusätzliche Frage.",
   "continuation": "GS3-187201: Rechendreiecke als nächste eigenständige Anschlussfrage prüfen. Bekannte additive Zuordnung der drei äußeren Paarsummen zu drei inneren Werten; lokale ErgänzungMA-126 von mehreren gekoppelten Unbekannten trennen. FSP3/4-35571/35577/35578/35580 unter Kennen und35485 unter Übertragen35470, FSP1/2-38017/38019 unter Anwenden und38021/38022/38035/38037 unter Einblick gewinnen getrennt prüfen. Konkrete Vorgabenverteilung, Existenz und alle Probe-/Zwischen-/Kontrollwerte begrenzen; keine allgemeine Halbierungsformel oder Eindeutigkeitsforderung hinzuerfinden. Zahlenmauerfrage durchMA154–156 mit begrenzten Anschlüssen und Grenzen geschlossen;187200 geschlossen halten. Danach übrige gekoppelte Kettenfragen.135 Karten,106 stufengleich,29 stufenübergreifend,25 offene Anschlussfragen,15 ganze Nichtanschlüsse,220 Inventurzeilen. Deutsch abgeschlossen."
