@@ -244,3 +244,24 @@ Gestalten35521→35524 mit35527 Darstellen von Rechtecken/Quadraten und35529 Dar
 Formenblock GS1/2 fortsetzen: Rechteck186979 undQuadrat186980 hinsichtlich besonderer Merkmale und Darstellen gegen FSP1/2-37832/37836/37844 sowie FSP3/4-35521/35524/35525/35526/35527 einzeln prüfen. Stufengleiche Grundformzuordnung nicht mit besonderen Eigenschaften gleichsetzen; Gestalten35521 nur im eigenen Kontext. Danach Vieleck186981,Radius/Durchmesser186991 (FSP3/4-35529 ausdrücklich mitprüfen) und Fachbegriffe186992; verbleibende Darstellungs-/Zeichenverfahren186984 abgrenzen. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten. Deutsch abgeschlossen halten.
 
 Nachweise: curriculum/mathematik/review_batch_159.json.
+
+
+## MA-160 · Rechteck und Quadrat
+
+MA139 Merkmalsvergleich undMA140 Formdarstellung verbinden GS1/2 mit FSP3/4. Amtliche Lernzielebenen: GS Übertragen aus1803, FSP Gestalten aus35521. Übertragen betrifft bekannte Kenntnisse in vergleichbaren Kontexten. Gestalten bezeichnet selbstständiges Planen, Durchführen und Kontrollieren auf der Grundlage komplexer Kenntnisse (Definitionen beider Pläne S.V/PDF5). Die hier geprüften Unterziele sind nur begrenzte Beiträge zum Hauptziel; sie belegen nicht dessen vollständige Erfüllung. Vergleichen, Benennen, Erkennen, Darstellen und Zeichnen bleiben Zielhandlungen, keine Ersatzebenen.
+
+Stufenübergreifend: GS1/2 → FSP3/4. FSP1/2-37832/37836/37844 belegt Vierecke, Merkmalsvergleich und Darstellung im Grundformkontext; diese positive Basis bleibt aufMA-137/138 erhalten. Rechteck und Quadrat als besondere Vierecke mit rechten Winkeln und spezifischen Seitenbeziehungen sind dort nicht ausdrücklich ausdifferenziert. Dafür werden die konkreten FSP3/4-Zeilen35524/35525/35526/35527 im Gestalten-Kontext gewählt. Kein Ausschluss allein wegen Zahlenraum oder Stufenband.
+
+Vorausgesetzt sind ein gesicherter Vierecksbegriff, die Zuordnung benachbarter und gegenüberliegender Seiten sowie bekannte Vorstellungen von gleicher Länge und rechtem Winkel. FSP bezieht die Figuren auf Gestaltungselemente; eine eigenständige vollständige Fantasieform ist kein Erfolgskriterium dieses Teilanschlusses.
+
+Fachspezifisch: qualitative Seiten- und Winkelbeziehungen von Rechteck und Quadrat. Keine numerische Obergrenze in diesen Zielzeilen; vier Seiten/Ecken ist ein Formmerkmal und kein Zahlenraum. Keine pauschale20/100-Grenze. Keine numerischen Längen, Winkelgrade, Flächen- oder Umfangswerte; keine erfundene Mess- oder Zeichentoleranz.
+
+Rechtecke haben vier gerade Seiten und vier rechte Winkel; gegenüberliegende Seiten sind gleich lang. Beim Quadrat sind zusätzlich alle vier Seiten gleich lang. Ein Quadrat bleibt ein besonderes Rechteck; beide Bezeichnungen dürfen für dieselbe passende Figur zutreffen. Ein nicht quadratisches Rechteck muss nicht vier gleich lange Seiten haben. Farbe, Größe und Lage allein entscheiden nicht über die Figurenart.
+
+Keine vollständige GS-Zieldeckung und kein vollständiger Nachweis von Gestalten35521. Weitere Vielecke, Radius/Durchmesser, systematische Beweise, vollständige Vierecksklassifikation, numerische Maße und bestimmte Konstruktionsverfahren sind nicht eingeschlossen.
+
+140Karten,109stufengleich,31stufenübergreifend;231Inventurzeilen. Zwei neue Erstprüfungen,3Formenzeilen noch ungeprüft;25bekannteAnschlussfragen unverändert. Deutsch abgeschlossen.
+
+GS1/2 Vieleck186981 gegen beide FSP-Bänder prüfen; Grundform-Viereck nicht pauschal auf beliebige Vielecke erweitern. Danach Radius/Durchmesser186991 ausdrücklich gegen FSP3/4-35529 unterGestalten35521 samt passivem Wortschatz prüfen,anschließend Fachbegriffe186992 und restliche Zeichen-/Darstellungsverfahren186984 abgrenzen. MA139/140 klären Rechteck/Quadrat begrenzt stufenübergreifend;keine erneute Erstzählung. Danach Rechendreiecksrest187201 und gekoppelte Ketten. Deutsch abgeschlossen halten.
+
+Nachweise: curriculum/mathematik/review_batch_160.json.

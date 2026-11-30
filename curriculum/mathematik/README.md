@@ -1,10 +1,10 @@
-# Mathematik-Abgleich · MA-159
+# Mathematik-Abgleich · MA-160
 
-**Aktueller Fortsetzungspunkt MA-159:** Formenblock GS1/2 fortsetzen: Rechteck186979 undQuadrat186980 hinsichtlich besonderer Merkmale und Darstellen gegen FSP1/2-37832/37836/37844 sowie FSP3/4-35521/35524/35525/35526/35527 einzeln prüfen. Stufengleiche Grundformzuordnung nicht mit besonderen Eigenschaften gleichsetzen; Gestalten35521 nur im eigenen Kontext. Danach Vieleck186981,Radius/Durchmesser186991 (FSP3/4-35529 ausdrücklich mitprüfen) und Fachbegriffe186992; verbleibende Darstellungs-/Zeichenverfahren186984 abgrenzen. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten. Deutsch abgeschlossen halten.
+**Aktueller Fortsetzungspunkt MA-160:** GS1/2 Vieleck186981 gegen beide FSP-Bänder prüfen; Grundform-Viereck nicht pauschal auf beliebige Vielecke erweitern. Danach Radius/Durchmesser186991 ausdrücklich gegen FSP3/4-35529 unterGestalten35521 samt passivem Wortschatz prüfen,anschließend Fachbegriffe186992 und restliche Zeichen-/Darstellungsverfahren186984 abgrenzen. MA139/140 klären Rechteck/Quadrat begrenzt stufenübergreifend;keine erneute Erstzählung. Danach Rechendreiecksrest187201 und gekoppelte Ketten. Deutsch abgeschlossen halten.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
-Einhundertachtunddreißig Karten dokumentieren begrenzte Anschlüsse. Einhundertneun liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097 und MA-110 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
+Einhundertvierzig Karten dokumentieren begrenzte Anschlüsse. Einhundertneun liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139 und MA-140 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
 
 | Karten | Geprüfte Ausschnitte |
 | --- | --- |
@@ -1995,3 +1995,24 @@ Nachweise: curriculum/mathematik/review_batch_159.json.
 
 
 MA-159 veröffentlicht: App1.456 mit Commit 6127b6eff677511b22ab844b368dd1a7f82f51cc; [Pages-Lauf 46402461709](https://github.com/geafaellt/LernzielKompass/actions/runs/46402461709) erfolgreich. Live-Datei bytegleich zu index.html und dist/index.html (5892335Bytes, SHA256 8aa8283cec52a6e2946babb90209d10ae816de5ad4f372765b7eac90397cfde7). Sechs Datenprüfungen, gezielte Browserprüfungen samt MA-138 bei320/390 und Lernzielebenen451Karten/902Seiten lokal und live bestanden. Kein vollständiger138-Karten-Funktionstest und keine neue fachliche Gesamtprüfung behauptet. Nächster Schritt: Rechteck/Quadrat in GS1/2 gegen beide FSP-Bänder; fünf Formen-Zeilen noch ungeprüft. Deutsch unverändert abgeschlossen.
+
+
+## MA-160 · Rechteck und Quadrat
+
+MA139 Merkmalsvergleich undMA140 Formdarstellung verbinden GS1/2 mit FSP3/4. Amtliche Lernzielebenen: GS Übertragen aus1803, FSP Gestalten aus35521. Übertragen betrifft bekannte Kenntnisse in vergleichbaren Kontexten. Gestalten bezeichnet selbstständiges Planen, Durchführen und Kontrollieren auf der Grundlage komplexer Kenntnisse (Definitionen beider Pläne S.V/PDF5). Die hier geprüften Unterziele sind nur begrenzte Beiträge zum Hauptziel; sie belegen nicht dessen vollständige Erfüllung. Vergleichen, Benennen, Erkennen, Darstellen und Zeichnen bleiben Zielhandlungen, keine Ersatzebenen.
+
+Stufenübergreifend: GS1/2 → FSP3/4. FSP1/2-37832/37836/37844 belegt Vierecke, Merkmalsvergleich und Darstellung im Grundformkontext; diese positive Basis bleibt aufMA-137/138 erhalten. Rechteck und Quadrat als besondere Vierecke mit rechten Winkeln und spezifischen Seitenbeziehungen sind dort nicht ausdrücklich ausdifferenziert. Dafür werden die konkreten FSP3/4-Zeilen35524/35525/35526/35527 im Gestalten-Kontext gewählt. Kein Ausschluss allein wegen Zahlenraum oder Stufenband.
+
+Vorausgesetzt sind ein gesicherter Vierecksbegriff, die Zuordnung benachbarter und gegenüberliegender Seiten sowie bekannte Vorstellungen von gleicher Länge und rechtem Winkel. FSP bezieht die Figuren auf Gestaltungselemente; eine eigenständige vollständige Fantasieform ist kein Erfolgskriterium dieses Teilanschlusses.
+
+Fachspezifisch: qualitative Seiten- und Winkelbeziehungen von Rechteck und Quadrat. Keine numerische Obergrenze in diesen Zielzeilen; vier Seiten/Ecken ist ein Formmerkmal und kein Zahlenraum. Keine pauschale20/100-Grenze. Keine numerischen Längen, Winkelgrade, Flächen- oder Umfangswerte; keine erfundene Mess- oder Zeichentoleranz.
+
+Rechtecke haben vier gerade Seiten und vier rechte Winkel; gegenüberliegende Seiten sind gleich lang. Beim Quadrat sind zusätzlich alle vier Seiten gleich lang. Ein Quadrat bleibt ein besonderes Rechteck; beide Bezeichnungen dürfen für dieselbe passende Figur zutreffen. Ein nicht quadratisches Rechteck muss nicht vier gleich lange Seiten haben. Farbe, Größe und Lage allein entscheiden nicht über die Figurenart.
+
+Keine vollständige GS-Zieldeckung und kein vollständiger Nachweis von Gestalten35521. Weitere Vielecke, Radius/Durchmesser, systematische Beweise, vollständige Vierecksklassifikation, numerische Maße und bestimmte Konstruktionsverfahren sind nicht eingeschlossen.
+
+140Karten,109stufengleich,31stufenübergreifend;231Inventurzeilen. Zwei neue Erstprüfungen,3Formenzeilen noch ungeprüft;25bekannteAnschlussfragen unverändert. Deutsch abgeschlossen.
+
+GS1/2 Vieleck186981 gegen beide FSP-Bänder prüfen; Grundform-Viereck nicht pauschal auf beliebige Vielecke erweitern. Danach Radius/Durchmesser186991 ausdrücklich gegen FSP3/4-35529 unterGestalten35521 samt passivem Wortschatz prüfen,anschließend Fachbegriffe186992 und restliche Zeichen-/Darstellungsverfahren186984 abgrenzen. MA139/140 klären Rechteck/Quadrat begrenzt stufenübergreifend;keine erneute Erstzählung. Danach Rechendreiecksrest187201 und gekoppelte Ketten. Deutsch abgeschlossen halten.
+
+Nachweise: curriculum/mathematik/review_batch_160.json.
