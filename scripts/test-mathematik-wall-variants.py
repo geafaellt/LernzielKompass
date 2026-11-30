@@ -18,6 +18,7 @@ for maximum in (20, 100):
     for a, b, c in product(range(maximum + 1), repeat=3):
         rows = wall((a, b, c))
         top = rows[-1][0]
+        assert wall((c, b, a)) == [tuple(reversed(row)) for row in rows]
         if top <= maximum:
             assert all(0 <= x <= maximum for row in rows for x in row)
             by_top[top] += 1
