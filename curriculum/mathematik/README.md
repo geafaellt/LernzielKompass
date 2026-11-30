@@ -1,10 +1,10 @@
-# Mathematik-Abgleich · MA-156
+# Mathematik-Abgleich · MA-157
 
-**Aktueller Fortsetzungspunkt MA-156:** Rechendreiecke mit gekoppelten Paarsummen prüfen; Zahlenmauerfrage mit begrenzten Anschlüssen und Grenzen abgeschlossen. Maßgeblich ist `review_progress.json`.
+**Aktueller Fortsetzungspunkt MA-157:** Formen GS/FSP1/2 nach Nutzerhinweis inventarisieren und integrieren; danach Rechendreiecksrest. 231 Inventurzeilen einschließlich11 offener Formen-Zeilen sind keine vollständige GS-Gesamtinventur. Maßgeblich ist `review_progress.json`.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
-Einhundertfünfunddreißig Karten dokumentieren begrenzte Anschlüsse. Einhundertsechs liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097 und MA-110 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
+Einhundertsechsunddreißig Karten dokumentieren begrenzte Anschlüsse. Einhundertsieben liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097 und MA-110 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
 
 | Karten | Geprüfte Ausschnitte |
 | --- | --- |
@@ -1929,3 +1929,24 @@ Prüf- und Veröffentlichungsnachweise: curriculum/mathematik/review_batch_156.j
 ### MA-156 · Veröffentlichungsnachweis
 
 App 1.453 mit Commit `3bf7a178aee6f85f8eece3f4dbdc17e94b9aa484` veröffentlicht; Pages-Lauf `46359398080` erfolgreich. Live-App, index.html und dist/index.html bytegleich: 5863263 Bytes, SHA-256 `93f15a36c5f7d077f4ecc0977bde8a1365926e998f7da4da46eb4a8ee7e67746`. Acht Build-/Daten-/Scope-/Mathematikprüfungen bestanden; Lernzielebenen aller448 Karten/896 Seiten lokal und live geprüft. Keine UI-Codeänderung; gezielter Funktionslauf MA-126/132/135 einschließlich Regressionen lokal und live mit nativer Tastaturaktivierung bestanden. Kein neuer vollständiger135-Karten-Funktionslauf; MA154 bleibt dessen letzter lokaler Nachweis. Breiterer erster lokaler Lauf hing bei unveränderterMA-131 am Zurück-Schritt; gezielter Wiederholungslauf bestanden. Separate Maus-Scroll-Prüflücke bleibt dokumentiert. Kein vollständiger Barrierefreiheitsnachweis oder neuer semantischer Gesamtaudit. Zahlenmauerfrage mit begrenzten Anschlüssen und Grenzen geschlossen;25 Anschlussfragen bleiben offen. Nächster Prüfschritt: gekoppelte Paarsummen im Rechendreieck. Deutsch abgeschlossen.
+
+
+## MA-157 · Gekoppelte Paarsummen im Rechendreieck
+
+GS3-187201 wird für eine bekannte additive Rechendreiecksstruktur mit drei gegebenen äußeren Paarsummen und drei unbekannten inneren Werten begrenzt zugeordnet. Jeder innere Wert gehört zu genau zwei der drei Paarsummen; alle Beziehungen müssen gleichzeitig stimmen. FSP3/4-35577/35578/35580 unter Kennen35571 trägt eine gelernte ausgewählte Knobelstrategie und die Beschreibung des eigenen Wegs. Die konkrete Struktur und Vorgabenverteilung sind didaktische Konkretisierungen; kein ausdrücklich vorgeschriebenes FSP3/4-Rechendreiecksformat. Die lokale UmkehrbeziehungMA-126 wird nicht als Nachweis für drei gekoppelte Unbekannte ausgegeben.
+
+Amtliche Lernzielebenen: GS Übertragen aus2064, bekannte Kenntnisse in vergleichbaren Kontexten verwenden; FSP Kennen aus35571, gelernte Kenntnisse und Zusammenhänge. Definitionen jeweils S.V/PDF5. Finden, Probieren, Zurückführen und Beschreiben sind Zielhandlungen. FSP1/2-Anwenden38017 und Einblick gewinnen38021 sind getrennte Hauptziele; ihre Ebenen werden nicht auf35571 übertragen. Unbekannte Zahlen in einer bekannten Struktur bedeuten nicht automatisch Anwenden in unbekanntem Kontext.
+
+GS bis 1 000 ausdrücklich aus2064. FSP bis 100 didaktisch aus übergreifendem35415 abgeleitet;35571/35577/35578/35580 nennen keine eigene Obergrenze. Die100 aus35479 ist keine Zielzeilengrenze des Knobel-Wahlbereichs. Keine vollständige GS-Zieldeckung: Werte oberhalb100 bis1000 und weiterführende Struktur-/Variationsanforderungen sind nicht abgedeckt. Der kleinere FSP-Zahlenraum allein ist kein Ausschlussgrund.
+
+Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Die additive Paarzuordnung ist bekannt: Jede äußere Zahl bezeichnet die Summe der beiden ihr zugeordneten inneren Werte. Alle drei äußeren Paarsummen sind gegeben; alle drei inneren Werte fehlen. Mindestens eine gemeinsame Belegung mit nichtnegativen ganzen Zahlen existiert; die Lehrkraft prüft dies sowie den zugelassenen Suchraum vorab. Null ist zulässig. FSP verfügt über eine im gelernten Kontext verfügbare Strategie; GS verwendet Bekanntes in vergleichbarem Kontext.
+
+Alle drei Paarsummen müssen gleichzeitig und mit denselben inneren Werten erfüllt sein. Jede einzelne richtige Paarbeziehung reicht allein nicht. Eine passende Belegung und die nachvollziehbare Beschreibung des eigenen Wegs genügen; ein Zufallstreffer allein belegt die Strategie nicht. Eine allgemeine Halbierungsformel, Paritätsprüfung, Vollständigkeits-, Eindeutigkeits- oder Unlösbarkeitsbegründung wird nicht gefordert. Andere Vorgabenverteilungen, unbekannte Rechenregeln, mehr als drei innere Werte und allgemeine Veränderungsbeziehungen bleiben außerhalb dieses Feinziels.
+
+MA-136 klärt eine passende gemeinsame Belegung der drei inneren Werte bei drei gegebenen äußeren Paarsummen einer bekannten additiven Struktur. Weitere Vorgabenverteilungen und konkrete Veränderungsbeziehungen über den lokalen UmkehrbezugMA-126 hinaus bleiben gesondert offen. Allgemeine Formel-/Vollständigkeits-/Eindeutigkeitsforderungen werden nicht als zusätzliche GS-Pflicht erfunden. Keine ganze Nichtanschlusszeile und keine neue Erstzählung187201.
+
+Nächste Priorität nach Nutzerhinweis: GS1/2-Formenblock1803/1804 (Übertragen) mit ausdrücklich genannten Dreieck-, allgemeinem Viereck- und Kreiszeilen erstmalig systematisch inventarisieren und gegen FSP1/2-37821/37832/37836/37844 (Kennen) prüfen; FSP3/4-35451/35521 als Gegenkandidaten mit eigenem Kontext prüfen. Belegte stufengleiche Formanschlüsse integrieren. Keine Grenze20 pauschal auf geometrische Ziele übertragen, Rechteck/Quadrat nicht ungeprüft als vollständig durch Viereck abgedeckt erklären. Frühere fehlende Karten sind keine Nichtanschlüsse. Danach zu187201-Rechendreiecksrest (weitere Vorgaben/Veränderungsbezüge) und gekoppelten Ketten zurückkehren.136 Karten,107 stufengleich,29 stufenübergreifend,25 offene Anschlussfragen im bisherigen Inventar;231 inventarisierte GS-Zeilen (einschließlich11 neu erfasster offener Formen-Zeilen) sind keine vollständige GS-Gesamtinventur. Deutsch abgeschlossen;187200 undZahlenmauerfrage geschlossen halten.
+
+Prüf- und Veröffentlichungsnachweise: curriculum/mathematik/review_batch_157.json.
+
+MA-157 inventarisiert zusätzlich alle11 Zielzeilen des GS1/2-Formenblocks1803. Sie bleiben ausdrücklich offen und zählen nicht als fachliche Erstprüfung; insgesamt231Inventurzeilen.

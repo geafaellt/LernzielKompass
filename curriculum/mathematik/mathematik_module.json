@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-11-30.1",
+  "version": "MA-2026-11-30.2",
   "checked_on": "2026-11-30",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -12971,6 +12971,104 @@
           "Q-MA-page139_35415"
         ],
         "planning_rule": "FSP: alle gegebenen und gefundenen Feldwerte, beide mittleren Summen, die Zielsumme sowie sämtliche relevanten Rechenteil-, Probe-, Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100 einschließlich100; GS entsprechend bis1 000. Auch verworfene Kandidaten müssen innerhalb des Rahmens bleiben; zulässige einzelne Ausgangswerte allein genügen nicht. Die Lehrkraft prüft die vollständigen Beziehungen für den zugelassenen Suchraum vorab. Kein nachträglicher Ausgleich einer Überschreitung. Ganze Anzahlen ohne Einheiten, Dezimalzahlen oder Umrechnungen. Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Additive Regel, räumliche Paarzuordnung und dreireihige Struktur sind bekannt. Die ausgewählte Strategie ist im gelernten FSP-Kontext verfügbar; GS verwendet Bekanntes in vergleichbarem Kontext. Mindestens eine zulässige Belegung existiert; die Lehrkraft prüft Vorgaben und zugelassenen Suchraum vorab. Null ist zulässig, eine zusätzliche Positivitätsbedingung wird nicht erfunden. Bekannte additive Zahlenmauer mit genau drei Reihen: drei untere Felder, zwei mittlere Summen und eine obere Zielzahl. Die Zielzahl ist gegeben; zusätzlich sind entweder beide, genau eines oder keines der beiden äußeren unteren Felder vorgegeben. Die untere Mitte und beide mittleren Felder sind nicht vorgegeben. Die Lehrkraft legt die Vorgabenverteilung vorab fest; Vorgaben werden unverändert beibehalten. Eine passende gemeinsame Belegung aller fehlenden Felder genügt. Mehrere zulässige Belegungen sind gleichwertig; eine einzelne Musterlösung ist dann nicht einzig richtig. Der untere Mittelwert ist in beiden mittleren Summen derselbe. Alle drei Summenbeziehungen und sämtliche Vorgaben müssen gleichzeitig stimmen; die Zielzahl allein genügt nicht zur Kontrolle. Keine freie Regelentdeckung, andere Höhe, andere Vorgabenpositionen oder systematische Veränderungsregel eingeschlossen. Keine Forderung nach sämtlichen Lösungen, Eindeutigkeits- oder Unlösbarkeitsbeweis. Allgemeine Halbierungs-, Paritäts- oder Belegungsformeln sind kein vorgeschriebener Lernendenweg. Drei Reihen und die drei Vorgabenvarianten sind didaktisch ausgewählt, keine amtlichen Höhen- oder Formatgrenzen. Aufgaben, Lernhandlungen, Darstellungen und Hilfsmittel bestimmt ausschließlich die Lehrkraft. Eigene Entwürfe bleiben erhalten; Freitext ist nicht automatisch fachlich validiert."
+      },
+      "fsp_elective_requirement": {
+        "required": true,
+        "area_id": "MA-page139_35421",
+        "label": "Wahlbereich 2: Zahlenzauberei",
+        "notice": "Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei."
+      },
+      "context_source_ids": [
+        "Q-MA-page139_35415"
+      ],
+      "source_ids": [
+        "Q-MA-page912_2064",
+        "Q-MA-page912_187199",
+        "Q-MA-page912_187201",
+        "Q-MA-page139_35571",
+        "Q-MA-page139_35577",
+        "Q-MA-page139_35578",
+        "Q-MA-page139_35580",
+        "Q-MA-page139_35415"
+      ]
+    },
+    {
+      "id": "MA-136",
+      "subject": "Mathematik",
+      "theme": "Gekoppelte Paarsummen im Rechendreieck · FSP-Wahlbereich",
+      "app_area": "MA-page912_1999",
+      "status": "Bedingter Teilanschluss · gelernte Knobelstrategie",
+      "gs_anchor": "GS Mathematik Kl.3 · strukturierte Aufgabenformate187201 unter187199/Übertragen2064 bis1 000; Rechendreiecke als Bemerkungsbeispiel",
+      "fsp_anchor": "FSP Lernen Mathematik Stufenband3/4 · Knobelstrategien35577/35578/35580 unterKennen35571. Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei.",
+      "gs_operator": "Übertragen",
+      "fsp_operator": "Kennen",
+      "operator_relation": "Amtliche Lernzielebenen: GS Übertragen aus2064, bekannte Kenntnisse in vergleichbaren Kontexten verwenden; FSP Kennen aus35571, gelernte Kenntnisse und Zusammenhänge. Definitionen jeweils S.V/PDF5. Finden, Probieren, Zurückführen und Beschreiben sind Zielhandlungen. FSP1/2-Anwenden38017 und Einblick gewinnen38021 sind getrennte Hauptziele; ihre Ebenen werden nicht auf35571 übertragen. Unbekannte Zahlen in einer bekannten Struktur bedeuten nicht automatisch Anwenden in unbekanntem Kontext. GS bis 1 000 ausdrücklich aus2064. FSP bis 100 didaktisch aus übergreifendem35415 abgeleitet;35571/35577/35578/35580 nennen keine eigene Obergrenze. Die100 aus35479 ist keine Zielzeilengrenze des Knobel-Wahlbereichs. Keine vollständige GS-Zieldeckung: Werte oberhalb100 bis1000 und weiterführende Struktur-/Variationsanforderungen sind nicht abgedeckt. Der kleinere FSP-Zahlenraum allein ist kein Ausschlussgrund.",
+      "gs_target_ids": [
+        "page912_2064",
+        "page912_187199",
+        "page912_187201"
+      ],
+      "fsp_target_ids": [
+        "page139_35571",
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "3",
+        "gs_curriculum_band": "3/4",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "GS3-187201 wird für eine bekannte additive Rechendreiecksstruktur mit drei gegebenen äußeren Paarsummen und drei unbekannten inneren Werten begrenzt zugeordnet. Jeder innere Wert gehört zu genau zwei der drei Paarsummen; alle Beziehungen müssen gleichzeitig stimmen. FSP3/4-35577/35578/35580 unter Kennen35571 trägt eine gelernte ausgewählte Knobelstrategie und die Beschreibung des eigenen Wegs. Die konkrete Struktur und Vorgabenverteilung sind didaktische Konkretisierungen; kein ausdrücklich vorgeschriebenes FSP3/4-Rechendreiecksformat. Die lokale UmkehrbeziehungMA-126 wird nicht als Nachweis für drei gekoppelte Unbekannte ausgegeben. Amtliche Lernzielebenen: GS Übertragen aus2064, bekannte Kenntnisse in vergleichbaren Kontexten verwenden; FSP Kennen aus35571, gelernte Kenntnisse und Zusammenhänge. Definitionen jeweils S.V/PDF5. Finden, Probieren, Zurückführen und Beschreiben sind Zielhandlungen. FSP1/2-Anwenden38017 und Einblick gewinnen38021 sind getrennte Hauptziele; ihre Ebenen werden nicht auf35571 übertragen. Unbekannte Zahlen in einer bekannten Struktur bedeuten nicht automatisch Anwenden in unbekanntem Kontext. GS bis 1 000 ausdrücklich aus2064. FSP bis 100 didaktisch aus übergreifendem35415 abgeleitet;35571/35577/35578/35580 nennen keine eigene Obergrenze. Die100 aus35479 ist keine Zielzeilengrenze des Knobel-Wahlbereichs. Keine vollständige GS-Zieldeckung: Werte oberhalb100 bis1000 und weiterführende Struktur-/Variationsanforderungen sind nicht abgedeckt. Der kleinere FSP-Zahlenraum allein ist kein Ausschlussgrund. Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Die additive Paarzuordnung ist bekannt: Jede äußere Zahl bezeichnet die Summe der beiden ihr zugeordneten inneren Werte. Alle drei äußeren Paarsummen sind gegeben; alle drei inneren Werte fehlen. Mindestens eine gemeinsame Belegung mit nichtnegativen ganzen Zahlen existiert; die Lehrkraft prüft dies sowie den zugelassenen Suchraum vorab. Null ist zulässig. FSP verfügt über eine im gelernten Kontext verfügbare Strategie; GS verwendet Bekanntes in vergleichbarem Kontext. Alle drei Paarsummen müssen gleichzeitig und mit denselben inneren Werten erfüllt sein. Jede einzelne richtige Paarbeziehung reicht allein nicht. Eine passende Belegung und die nachvollziehbare Beschreibung des eigenen Wegs genügen; ein Zufallstreffer allein belegt die Strategie nicht. Eine allgemeine Halbierungsformel, Paritätsprüfung, Vollständigkeits-, Eindeutigkeits- oder Unlösbarkeitsbegründung wird nicht gefordert. Andere Vorgabenverteilungen, unbekannte Rechenregeln, mehr als drei innere Werte und allgemeine Veränderungsbeziehungen bleiben außerhalb dieses Feinziels.",
+      "shared_object_suggestion": "Drei bekannte Paarsummen beziehen sich auf dieselben drei unbekannten inneren Werte; eine gemeinsame Belegung erfüllt alle Paarbeziehungen zugleich.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind verwendet eine bekannte Lösungsstrategie in einem vergleichbaren additiven Rechendreieck bis 1 000, um eine passende gemeinsame Belegung zu finden. Alle drei äußeren Paarsummen sind gegeben, alle drei inneren Werte fehlen. Es beschreibt den eigenen Weg und die gemeinsame Verwendung der inneren Werte in den Paarbeziehungen.",
+          "criterion": "Alle drei Paarsummen stimmen gleichzeitig; jeder innere Wert ist in beiden zugehörigen Beziehungen derselbe. Die Vorgaben werden unverändert beibehalten. Die Beschreibung macht die bekannte Strategie im vergleichbaren Kontext und den eigenen Weg erkennbar. Ein Zufallstreffer oder nur eine richtige Paarbeziehung genügt nicht. Alle inneren und äußeren Werte sowie sämtliche Rechenteil-, Probe-, Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 1 000; auch verworfene Ansätze bleiben im Rahmen. Eine passende Belegung genügt, ohne allgemeine Formel oder Eindeutigkeitsbeweis. Auch eine gegebenenfalls verwendete Summe äußerer Werte muss innerhalb des Zahlenrahmens bleiben; spätere Halbierung rechtfertigt keine vorangegangene Überschreitung.",
+          "status": "Didaktische Konkretisierung: bekannte additive Struktur mit drei gegebenen äußeren Paarsummen und drei fehlenden inneren Werten. Keine amtlich vorgeschriebene Vorgabenverteilung, Aufgabe oder Lernhandlung."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind verfügt im gelernten Knobelzusammenhang über eine ausgewählte Strategie des Probierens oder Zurückführens auf bekannte Additionsbeziehungen, mit der es eine passende gemeinsame Belegung eines bekannten additiven Rechendreiecks findet. Alle drei äußeren Paarsummen sind gegeben, alle drei inneren Werte fehlen. Es beschreibt den eigenen Weg und die gemeinsame Verwendung der inneren Werte in den Paarbeziehungen. Der Zahlenrahmen bis 100 ist didaktisch aus dem übergreifenden Bandziel abgeleitet.",
+          "criterion": "Alle drei Paarsummen stimmen gleichzeitig; jeder innere Wert ist in beiden zugehörigen Beziehungen derselbe. Die Vorgaben werden unverändert beibehalten. Die Beschreibung macht die gelernte Strategie und den eigenen Weg erkennbar. Ein Zufallstreffer oder nur eine richtige Paarbeziehung genügt nicht. Alle inneren und äußeren Werte sowie sämtliche Rechenteil-, Probe-, Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100; auch verworfene Ansätze bleiben im Rahmen. Eine passende Belegung genügt, ohne allgemeine Formel oder Eindeutigkeitsbeweis. Auch eine gegebenenfalls verwendete Summe äußerer Werte muss innerhalb des Zahlenrahmens bleiben; spätere Halbierung rechtfertigt keine vorangegangene Überschreitung. Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei.",
+          "status": "Didaktische Konkretisierung: bekannte additive Struktur mit drei gegebenen äußeren Paarsummen und drei fehlenden inneren Werten. Keine amtlich vorgeschriebene Vorgabenverteilung, Aufgabe oder Lernhandlung. FSP Kennen im gelernten Kontext;100 aus35415 abgeleitet, keine eigene Obergrenze der Knobelzeile.",
+          "scope_status": "derived",
+          "range_max": 100
+        }
+      ],
+      "number_range_alignment": {
+        "relation": "reduced-fsp",
+        "gs_max": 1000,
+        "fsp_max": 100,
+        "gs_source_id": "page912_2064",
+        "fsp_source_id": "page139_35415",
+        "fsp_basis": "stage_goal_context",
+        "notice": "GS bis 1 000 ausdrücklich aus2064. FSP bis 100 didaktisch aus übergreifendem35415 abgeleitet;35571/35577/35578/35580 nennen keine eigene Obergrenze. Die100 aus35479 ist keine Zielzeilengrenze des Knobel-Wahlbereichs. Keine vollständige GS-Zieldeckung: Werte oberhalb100 bis1000 und weiterführende Struktur-/Variationsanforderungen sind nicht abgedeckt. Der kleinere FSP-Zahlenraum allein ist kein Ausschlussgrund.",
+        "full_gs_goal_covered": false
+      },
+      "evidence_classification": {
+        "gs": "2064 liefert Übertragen und bis1000;187199 Muster-Unterziel;187201 strukturierte Formate. Rechendreiecke sind Bemerkungsbeispiel. Additive Paarzuordnung und alle drei äußeren Vorgaben didaktisch ausgewählt.",
+        "fsp": "35571 amtliches Kennen-Hauptziel im Wahlbereich2;35577/35578/35580 Strategie-Unterziele. Konkrete gekoppelte Paarsummen didaktischer Strategieanschluss, kein ausdrücklich genanntes Rechendreiecksformat. 38019 ausBand1/2 wird nicht als Beleg dieser3/4-Zielzeile ausgegeben.",
+        "context_only_gs_ids": [
+          "page912_2064",
+          "page912_187199"
+        ]
+      },
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 100 · didaktisch aus übergreifendem Bandziel abgeleitet. Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei.",
+        "detail": "35415 nennt Operationsvorstellungen bis100. Die Knobelzeilen35571/35577/35578/35580 nennen keine eigene Obergrenze;100 wird für diesen arithmetischen Ausschnitt didaktisch übernommen. Die100 aus der benachbarten35479 wird nicht als Grenze des Wahlbereichs ausgegeben. GS2064 ausdrücklich bis1 000.",
+        "max_value": 100,
+        "source_ids": [
+          "Q-MA-page139_35571",
+          "Q-MA-page139_35415"
+        ],
+        "planning_rule": "FSP: sämtliche gegebenen äußeren Paarsummen, gefundenen inneren Werte und alle Rechenteil-, Probe-, Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100 einschließlich100; GS entsprechend bis1 000. Auch verworfene Kandidaten bleiben im Rahmen. Zulässige äußere Zahlen allein sichern weder Lösbarkeit noch zulässige Rechenschritte. Insbesondere darf die Summe zweier oder aller drei äußeren Werte den Rahmen nicht überschreiten, wenn sie als Zwischenschritt verwendet wird; ein späteres Subtrahieren oder Halbieren heilt eine Überschreitung nicht. Eine solche Summenformel ist nicht vorgeschrieben. Die Lehrkraft prüft den vollständigen zugelassenen Such- und Rechenbereich vorab. Ganze Anzahlen ohne Einheiten, Dezimalzahlen oder Umrechnungen. Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Die additive Paarzuordnung ist bekannt: Jede äußere Zahl bezeichnet die Summe der beiden ihr zugeordneten inneren Werte. Alle drei äußeren Paarsummen sind gegeben; alle drei inneren Werte fehlen. Mindestens eine gemeinsame Belegung mit nichtnegativen ganzen Zahlen existiert; die Lehrkraft prüft dies sowie den zugelassenen Suchraum vorab. Null ist zulässig. FSP verfügt über eine im gelernten Kontext verfügbare Strategie; GS verwendet Bekanntes in vergleichbarem Kontext. Alle drei Paarsummen müssen gleichzeitig und mit denselben inneren Werten erfüllt sein. Jede einzelne richtige Paarbeziehung reicht allein nicht. Eine passende Belegung und die nachvollziehbare Beschreibung des eigenen Wegs genügen; ein Zufallstreffer allein belegt die Strategie nicht. Eine allgemeine Halbierungsformel, Paritätsprüfung, Vollständigkeits-, Eindeutigkeits- oder Unlösbarkeitsbegründung wird nicht gefordert. Andere Vorgabenverteilungen, unbekannte Rechenregeln, mehr als drei innere Werte und allgemeine Veränderungsbeziehungen bleiben außerhalb dieses Feinziels. Aufgaben, Lernhandlungen, Darstellungen und Hilfsmittel bestimmt ausschließlich die Lehrkraft. Eigene Entwürfe bleiben erhalten; Freitext ist nicht automatisch fachlich validiert."
       },
       "fsp_elective_requirement": {
         "required": true,
