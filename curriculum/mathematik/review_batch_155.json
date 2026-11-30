@@ -361,8 +361,15 @@
   },
   "publication": {
     "batch": "MA-155",
-    "status": "pending_audit_publication",
-    "app_version_unchanged": "1.452"
+    "status": "published_audit_verified",
+    "commit": "e44f7d3f80e719bdbb6b6d83f0aaa575470e94d5",
+    "tree": "b08e217200f8842b20eeafb61aa765aa1bcdd0dd",
+    "app_version_unchanged": "1.452",
+    "app_commit_unchanged": "621a7d258eb2bd715b35359c72db6db19c378b4e",
+    "verification": "Auditcommit über GitHub bestätigt: genau sechs Auditdateien und ein interner mathematischer Test; keine Appdateien geändert.",
+    "limits": "Kein neuer Browser-/Live-/Pages-Nachweis in diesem reinen Auditlauf. MA154-Veröffentlichungsnachweis einschließlich voller lokaler Tastaturprüfung und separater Maus-Scroll-Prüflücke bleibt unverändert.",
+    "checked_at": "2026-11-30T01:18:55.844358+00:00",
+    "proof_note": "Nachfolgender Nachweiscommit dokumentiert bestätigte Auditveröffentlichung; keine Appänderung."
   },
   "continuation": "GS3-187201: den noch offenen Zahlenmauerausschnitt mit weniger Vorgaben konkret bearbeiten: bekannte dreireihige additive Struktur, vorgegebene Zielzahl und nur ein äußerer unterer Wert bzw. ausschließlich Zielzahl; eine zulässige Belegung, keine vollständige Lösungsmenge. MA-135 nicht ohne Prüfung erweitern. Die positive FSP3/4-Strategie35571/35577/35578/35580 unter Kennen mit Wahlbereichvoraussetzung bevorzugt prüfen; FSP1/2-38017/38019 unter Anwenden und38021 unter Einblick gewinnen getrennt mitprüfen. Alle Such-, Zwischen- und Kontrollwerte begrenzen. MA-155 klärt Höhen-/Variationsgrenzen, aber gibt keine neue Kartenvariante frei. Danach Rechendreiecke und weitere gekoppelte Ketten. 135 Karten,106 stufengleich,29 stufenübergreifend,26 offene Anschlussfragen,15 ganze Nichtanschlüsse,220 Inventurzeilen. Deutsch abgeschlossen;187200 geschlossen halten."
 }

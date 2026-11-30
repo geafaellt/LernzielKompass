@@ -7216,16 +7216,16 @@
     }
   },
   "latest_audit_publication": {
-    "batch": "MA-153",
+    "batch": "MA-155",
     "status": "published_audit_verified",
-    "commit": "1c227f42e8f6b56325ee0c85ecf1774dfa0d5178",
-    "tree": "9b0c18c8cf15b895b338f7f045db9bccf29a1134",
-    "app_version_unchanged": "1.451",
-    "app_commit_unchanged": "e37f569c1bc1565df636edc8393a826cad37fde7",
+    "commit": "e44f7d3f80e719bdbb6b6d83f0aaa575470e94d5",
+    "tree": "b08e217200f8842b20eeafb61aa765aa1bcdd0dd",
+    "app_version_unchanged": "1.452",
+    "app_commit_unchanged": "621a7d258eb2bd715b35359c72db6db19c378b4e",
     "verification": "Auditcommit über GitHub bestätigt: genau sechs Auditdateien und ein interner mathematischer Test; keine Appdateien geändert.",
-    "limits": "Kein neuer Browser-/Live-/Pages-Nachweis in diesem reinen Auditlauf. Letzter AppnachweisMA152 einschließlich dokumentierter vollständiger Browser-Prüflücke bleibt unverändert.",
-    "checked_at": "2026-11-29T09:29:57.415664+00:00",
-    "proof_note": "Der nachfolgende Nachweiscommit dokumentiert die bestätigte Auditveröffentlichung; keine Appänderung."
+    "limits": "Kein neuer Browser-/Live-/Pages-Nachweis in diesem reinen Auditlauf. MA154-Veröffentlichungsnachweis einschließlich voller lokaler Tastaturprüfung und separater Maus-Scroll-Prüflücke bleibt unverändert.",
+    "checked_at": "2026-11-30T01:18:55.844358+00:00",
+    "proof_note": "Nachfolgender Nachweiscommit dokumentiert bestätigte Auditveröffentlichung; keine Appänderung."
   },
   "continuation_correction": {
     "batch": "MA-067",
