@@ -1,10 +1,10 @@
-# Mathematik-Abgleich · MA-157
+# Mathematik-Abgleich · MA-158
 
-**Aktueller Fortsetzungspunkt MA-157:** Formen GS/FSP1/2 nach Nutzerhinweis inventarisieren und integrieren; danach Rechendreiecksrest. 231 Inventurzeilen einschließlich11 offener Formen-Zeilen sind keine vollständige GS-Gesamtinventur. Maßgeblich ist `review_progress.json`.
+**Aktueller Fortsetzungspunkt MA-158:** Formenblock GS1/2 fortsetzen: Darstellen1804 und Zeichnen186984 gegen FSP1/2-37844 unterKennen37821 prüfen; Bemerkungsbeispiele von verbindlichem Ziel trennen und keine konkreten Aufgaben/Hilfsmittel automatisch vorgeben. FSP3/4-35521/35524ff im eigenen Gestalten-Kontext als Gegenkandidaten prüfen. Danach Rechteck186979,Quadrat186980,Vieleck186981,Radius/Durchmesser186991 und Fachbegriffe186992 jeweils einzeln. MA-137 deckt ausschließlich Grundformerkennung/-benennung/-vergleich ab. Anschließend zum Rechendreiecksrest187201 und gekoppelten Ketten zurückkehren. Deutsch abgeschlossen halten.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
-Einhundertsechsunddreißig Karten dokumentieren begrenzte Anschlüsse. Einhundertsieben liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097 und MA-110 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
+Einhundertsiebenunddreißig Karten dokumentieren begrenzte Anschlüsse. Einhundertacht liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097 und MA-110 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
 
 | Karten | Geprüfte Ausschnitte |
 | --- | --- |
@@ -1953,3 +1953,20 @@ MA-157 inventarisiert zusätzlich alle11 Zielzeilen des GS1/2-Formenblocks1803. 
 
 
 MA-157 veröffentlicht: App1.454 mit Commit 5a6a7fd500c4ef872dc75b5b86e87215e749c4b5; [Pages-Lauf 46374802160](https://github.com/geafaellt/LernzielKompass/actions/runs/46374802160) erfolgreich. Ausgelieferte HTML-Datei bytegleich zu index.html und dist/index.html (5875882Bytes; SHA256 e0120bd3be65318c0fa1d8109b3dfdd0ba34af1f35319ab7ba0534a4de06bce2). Sieben Daten-/Fachprüfungen sowie zielgerichtete Browserprüfungen lokal und live bestanden; Lernzielebenen449Karten/898Seiten lokal und live geprüft. Kein vollständiger136-Karten-Funktionstest und keine neue fachliche Gesamtprüfung behauptet; dokumentierte Headless-Zeigergrenze bleibt bestehen. Formen1/2 als nächste Priorität:11 neu inventarisierte Zielzeilen bleiben offen, nicht als Erstprüfung gezählt. Deutsch bleibt abgeschlossen.
+
+
+## MA-158 · Grundformen Klasse1/2
+
+MA-137 verbindet stufengleich Dreieck, allgemeines Viereck und Kreis für Erkennen, Benennen und Merkmalsvergleich. Amtliche Lernzielebenen: GS Übertragen aus1803; FSP Kennen aus37821. Übertragen meint bekannte Kenntnisse in vergleichbaren Kontexten verwenden; Kennen meint Kenntnisse und Erfahrungen im gelernten Kontext (Definitionen beider Lehrpläne S.V/PDF5). Erkennen, Benennen, Beschreiben, Vergleichen, Sortieren und Darstellen sind konkrete Zielhandlungen, keine Lernzielebenen. Die untergeordneten Inhaltszeilen haben keine eigenen Ebenen.
+
+Vorausgesetzt sind bekannte Grundformen im vertrauten FSP-Umweltkontext und in GS bekannte Merkmale gerader beziehungsweise gekrümmter Begrenzungen. Betrachtet werden eindeutig erkennbare ebene Figuren oder deren eindeutig abgegrenzte ebene Flächenformen; räumliche Körper werden nicht mit ihren Flächen gleichgesetzt. Die GS verknüpft die bekannten Begrenzungsmerkmale mit den ebenen Figuren; FSP nutzt gelernte Formkenntnisse.
+
+Fachspezifischer qualitativer Formenvergleich. Die Zielzeilen nennen keine numerische Obergrenze. Drei beziehungsweise vier Ecken und Seiten sind Formmerkmale, kein Zahlenraum bis3 oder bis4. Keine pauschale Grenze20 oder100 aus arithmetischen Bandzielen übertragen. Keine Längen, Winkelgrade, Flächeninhalte, Umfangsrechnungen oder Genauigkeitsmaße eingeschlossen.
+
+Keine vollständige GS-Zieldeckung: Darstellen und Zeichnen, besondere Eigenschaften von Rechteck und Quadrat, weitere Vielecke, Radius/Durchmesser und der vollständige Fachwortumfang bleiben gesondert zu prüfen. Der gemeinsame Formerfolg belegt nicht das gesamte Hauptziel Übertragen1803. Die bloße Nennung Viereck im FSP belegt nicht sämtliche besonderen Rechteck- und Quadrateigenschaften.
+
+137Karten,108stufengleich,29stufenübergreifend;231Inventurzeilen unverändert.4Formen-Zeilen erstmals begrenzt geprüft,1803 nur Kontext,6Formen-Zeilen noch ungeprüft.25bekannteAnschlussfragen unverändert; Formenrest zusätzlich offen dokumentiert. Keine neue ganze Nichtanschlussentscheidung. Deutsch abgeschlossen.
+
+Formenblock GS1/2 fortsetzen: Darstellen1804 und Zeichnen186984 gegen FSP1/2-37844 unterKennen37821 prüfen; Bemerkungsbeispiele von verbindlichem Ziel trennen und keine konkreten Aufgaben/Hilfsmittel automatisch vorgeben. FSP3/4-35521/35524ff im eigenen Gestalten-Kontext als Gegenkandidaten prüfen. Danach Rechteck186979,Quadrat186980,Vieleck186981,Radius/Durchmesser186991 und Fachbegriffe186992 jeweils einzeln. MA-137 deckt ausschließlich Grundformerkennung/-benennung/-vergleich ab. Anschließend zum Rechendreiecksrest187201 und gekoppelten Ketten zurückkehren. Deutsch abgeschlossen halten.
+
+Nachweise: curriculum/mathematik/review_batch_158.json.

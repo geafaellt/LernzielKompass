@@ -208,3 +208,20 @@ Nächste Priorität nach Nutzerhinweis: GS1/2-Formenblock1803/1804 (Übertragen)
 Prüf- und Veröffentlichungsnachweise: curriculum/mathematik/review_batch_157.json.
 
 MA-157 inventarisiert zusätzlich alle11 Zielzeilen des GS1/2-Formenblocks1803. Sie bleiben ausdrücklich offen und zählen nicht als fachliche Erstprüfung; insgesamt231Inventurzeilen.
+
+
+## MA-158 · Grundformen Klasse1/2
+
+MA-137 verbindet stufengleich Dreieck, allgemeines Viereck und Kreis für Erkennen, Benennen und Merkmalsvergleich. Amtliche Lernzielebenen: GS Übertragen aus1803; FSP Kennen aus37821. Übertragen meint bekannte Kenntnisse in vergleichbaren Kontexten verwenden; Kennen meint Kenntnisse und Erfahrungen im gelernten Kontext (Definitionen beider Lehrpläne S.V/PDF5). Erkennen, Benennen, Beschreiben, Vergleichen, Sortieren und Darstellen sind konkrete Zielhandlungen, keine Lernzielebenen. Die untergeordneten Inhaltszeilen haben keine eigenen Ebenen.
+
+Vorausgesetzt sind bekannte Grundformen im vertrauten FSP-Umweltkontext und in GS bekannte Merkmale gerader beziehungsweise gekrümmter Begrenzungen. Betrachtet werden eindeutig erkennbare ebene Figuren oder deren eindeutig abgegrenzte ebene Flächenformen; räumliche Körper werden nicht mit ihren Flächen gleichgesetzt. Die GS verknüpft die bekannten Begrenzungsmerkmale mit den ebenen Figuren; FSP nutzt gelernte Formkenntnisse.
+
+Fachspezifischer qualitativer Formenvergleich. Die Zielzeilen nennen keine numerische Obergrenze. Drei beziehungsweise vier Ecken und Seiten sind Formmerkmale, kein Zahlenraum bis3 oder bis4. Keine pauschale Grenze20 oder100 aus arithmetischen Bandzielen übertragen. Keine Längen, Winkelgrade, Flächeninhalte, Umfangsrechnungen oder Genauigkeitsmaße eingeschlossen.
+
+Keine vollständige GS-Zieldeckung: Darstellen und Zeichnen, besondere Eigenschaften von Rechteck und Quadrat, weitere Vielecke, Radius/Durchmesser und der vollständige Fachwortumfang bleiben gesondert zu prüfen. Der gemeinsame Formerfolg belegt nicht das gesamte Hauptziel Übertragen1803. Die bloße Nennung Viereck im FSP belegt nicht sämtliche besonderen Rechteck- und Quadrateigenschaften.
+
+137Karten,108stufengleich,29stufenübergreifend;231Inventurzeilen unverändert.4Formen-Zeilen erstmals begrenzt geprüft,1803 nur Kontext,6Formen-Zeilen noch ungeprüft.25bekannteAnschlussfragen unverändert; Formenrest zusätzlich offen dokumentiert. Keine neue ganze Nichtanschlussentscheidung. Deutsch abgeschlossen.
+
+Formenblock GS1/2 fortsetzen: Darstellen1804 und Zeichnen186984 gegen FSP1/2-37844 unterKennen37821 prüfen; Bemerkungsbeispiele von verbindlichem Ziel trennen und keine konkreten Aufgaben/Hilfsmittel automatisch vorgeben. FSP3/4-35521/35524ff im eigenen Gestalten-Kontext als Gegenkandidaten prüfen. Danach Rechteck186979,Quadrat186980,Vieleck186981,Radius/Durchmesser186991 und Fachbegriffe186992 jeweils einzeln. MA-137 deckt ausschließlich Grundformerkennung/-benennung/-vergleich ab. Anschließend zum Rechendreiecksrest187201 und gekoppelten Ketten zurückkehren. Deutsch abgeschlossen halten.
+
+Nachweise: curriculum/mathematik/review_batch_158.json.
