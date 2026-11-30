@@ -4,7 +4,7 @@ Der LernzielKompass unterstützt Lehrkräfte bei der Planung lernzieldifferenzie
 
 Lernzielebenen wie „Kennen“ oder „Anwenden“ beschreiben die Anforderungen eines Lehrplanziels. Aufgabenoperatoren wie „nenne“ oder „erkläre“ geben die konkrete Tätigkeit in einer Aufgabe vor. Die bestehenden technischen Feldnamen `gs_operator`, `fsp_operator` und `operator_relation` bleiben aus Kompatibilitätsgründen erhalten. Die Felder können auch Zielhandlungen und Hinweise aus der konkreten Zielzeile enthalten. Gespeicherte Bewertungsentwürfe behalten ihre bisherigen Schlüssel.
 
-**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.456** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
+**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.457** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
 
 Diese Übersicht wurde am 08.11.2026 mit den Projektnachweisen abgeglichen. Maßgeblich sind die unten verlinkten Prüfdateien; ältere Prüfpakete dokumentieren historische Stände.
 
@@ -640,3 +640,6 @@ Keine vollständige GS-Zieldeckung und kein vollständiger Nachweis von Gestalte
 GS1/2 Vieleck186981 gegen beide FSP-Bänder prüfen; Grundform-Viereck nicht pauschal auf beliebige Vielecke erweitern. Danach Radius/Durchmesser186991 ausdrücklich gegen FSP3/4-35529 unterGestalten35521 samt passivem Wortschatz prüfen,anschließend Fachbegriffe186992 und restliche Zeichen-/Darstellungsverfahren186984 abgrenzen. MA139/140 klären Rechteck/Quadrat begrenzt stufenübergreifend;keine erneute Erstzählung. Danach Rechendreiecksrest187201 und gekoppelte Ketten. Deutsch abgeschlossen halten.
 
 Nachweise: curriculum/mathematik/review_batch_160.json.
+
+
+MA-160 veröffentlicht und live geprüft: App1.457, Commit 5dba1ab6b91e551efd10bcb2268cf0a8bf2ddc88. [GitHub Pages erfolgreich](https://github.com/geafaellt/LernzielKompass/actions/runs/46423422715). Die ausgelieferte HTML-Datei stimmt bytegenau mit Root und Dist überein (SHA256 04a5ddf02e9533fd2ccccdb877a201d8035ee9c6f202c0511643fcf779e1cd27). Sechs Daten-/Regelprüfungen sowie gezielte Formen-/Regressionskarten und Lernzielebenen453Karten/906Seiten lokal und live bestanden, einschließlich Mobil320/390 und Erhalt eigener Lehrkraftentwürfe. Keine UI-Codeänderung, kein neuer vollständiger140Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; separate Zeiger-/Scroll-Prüflücke bleibt offen. Deutsch bleibt abgeschlossen. Nächster Prüfpunkt: Vieleck186981, danach Radius/Durchmesser und Fachbegriffe; Gesamtprüfung Mathematik weiterhin unvollständig.

@@ -184,7 +184,7 @@
     "target_anchors": 311
   },
   "tests": {
-    "status": "passed_local",
+    "status": "passed_local_and_live",
     "scripts": [
       "update-mathematik.py",
       "check-deutsch.py",
@@ -196,11 +196,29 @@
     "local_browser": "check-mathematik-live-ma-160.cjs: MA095/096/137/139/140 und Regression007/018/084, Bereiche/Klassen, Quellen, Geltungsbereich auf Karte/Zielen/Output, leere Aufgaben/Hilfsmittel, unveränderte Lehrkraftentwürfe; mobil320/390 bestanden.",
     "learning_levels": "check-learning-levels.cjs:453Karten/906Seiten, amtliche Belege, Ausschluss von Zielhandlungen und Fachwechsel bestanden.",
     "integrity": "138Bestandskarten erhalten; nur zwei Verweisfelder vonMA137 aktualisiert.311Bestandsquellen und451Ebenenzuordnungen erhalten. Deutsch unverändert;231eindeutigeAuditzeilen;Root/Dist bytegleich.",
-    "limits": "Gezielter Browserlauf mit nativer Tastaturaktivierung; kein neuer vollständiger140Karten-Funktionsdurchlauf, kein neuer Zeiger-/Scrollnachweis. Letzter vollständiger135Karten-Tastaturlauf MA154 historisch. Keine UI-Codeänderung."
+    "limits": "Gezielter Browserlauf mit nativer Tastaturaktivierung; kein neuer vollständiger140Karten-Funktionsdurchlauf, kein neuer Zeiger-/Scrollnachweis. Letzter vollständiger135Karten-Tastaturlauf MA154 historisch. Keine UI-Codeänderung.",
+    "live_browser": "Gezielte Karten MA095/096/137/139/140 und Regression007/018/084 lokal und live bestanden; native Tastaturaktivierung. Geltungsbereich auf Karte, FSP-Zielen und Ausgabe, Quellen, Zielübernahme, leere Aufgaben-/Hilfsmittelfelder, eigene Entwürfe und Fachwechsel; mobil320/390 bestanden. Lernzielebenenprüfung453Karten/906Seiten lokal und live bestanden."
   },
   "publication": {
-    "status": "pending_publication",
-    "app_version": "1.457"
+    "batch": "MA-160",
+    "status": "published_verified",
+    "app_version": "1.457",
+    "app_commit": "5dba1ab6b91e551efd10bcb2268cf0a8bf2ddc88",
+    "app_tree": "473c9e05e71b153f8637edf606f8be5d3e961c7a",
+    "html_blob": "9aec2a06cb40d3923518c6aa40249188835af9ae",
+    "pages_run": 46423422715,
+    "pages_url": "https://github.com/geafaellt/LernzielKompass/actions/runs/46423422715",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.457-ma160",
+    "live_sha256": "04a5ddf02e9533fd2ccccdb877a201d8035ee9c6f202c0511643fcf779e1cd27",
+    "live_bytes": 5909132,
+    "live_byte_identical": true,
+    "verified_at": "2026-11-30 12:58:06 UTC",
+    "live_browser": "Gezielte Karten MA095/096/137/139/140 und Regression007/018/084 lokal und live bestanden; native Tastaturaktivierung. Geltungsbereich auf Karte, FSP-Zielen und Ausgabe, Quellen, Zielübernahme, leere Aufgaben-/Hilfsmittelfelder, eigene Entwürfe und Fachwechsel; mobil320/390 bestanden. Lernzielebenenprüfung453Karten/906Seiten lokal und live bestanden.",
+    "limits": [
+      "Keine UI-Codeänderung; kein vollständiger140Karten-Funktionslauf.",
+      "Gezielte native Tastaturprüfung; bestehende Headless-Zeiger-/Scroll-Prüflücke bleibt dokumentiert, kein vollständiger Barrierefreiheitsnachweis.",
+      "Keine erneute semantische Vollprüfung aller453Karten, keine neue PDF-Bildprüfung."
+    ]
   },
   "continuation": "GS1/2 Vieleck186981 gegen beide FSP-Bänder prüfen; Grundform-Viereck nicht pauschal auf beliebige Vielecke erweitern. Danach Radius/Durchmesser186991 ausdrücklich gegen FSP3/4-35529 unterGestalten35521 samt passivem Wortschatz prüfen,anschließend Fachbegriffe186992 und restliche Zeichen-/Darstellungsverfahren186984 abgrenzen. MA139/140 klären Rechteck/Quadrat begrenzt stufenübergreifend;keine erneute Erstzählung. Danach Rechendreiecksrest187201 und gekoppelte Ketten. Deutsch abgeschlossen halten."
 }
