@@ -597,3 +597,22 @@ Nachweise: curriculum/mathematik/review_batch_158.json.
 
 
 MA-158 veröffentlicht: App1.455 mit Commit 7175493367cf85898bb55a608f92199069ada2d2; [Pages-Lauf 46384333690](https://github.com/geafaellt/LernzielKompass/actions/runs/46384333690) erfolgreich. Live-Datei bytegleich zu index.html und dist/index.html (5884507Bytes, SHA256 4db7c2a850fe1822900bdad12d4d7dfc6c59f8a768536f36df70780090ee30d5). Sechs Datenprüfungen, gezielte Browserprüfungen einschließlich neuer Formenkarte bei320/390 sowie Lernzielebenen450Karten/900Seiten lokal und live bestanden. Ein anfänglicher mobiler Textüberlauf durch die Quellenkennungsfolge wurde korrigiert und erfolgreich nachgeprüft; Quellenanker erhalten. Kein vollständiger137-Karten-Funktionstest und keine neue fachliche Gesamtprüfung behauptet. Nächster Schritt: Darstellen/Zeichnen im Formenblock1/2; sechs Formen-Zeilen noch ungeprüft. Deutsch unverändert abgeschlossen.
+
+
+## MA-159 · Grundformen zeichnerisch darstellen
+
+MA-138 ergänzt den stufengleichen zeichnerischen Grundformausschnitt GS/FSP1/2. Amtliche Lernzielebenen: GS Übertragen aus1803, FSP Kennen aus37821. Übertragen bezeichnet bekannte Kenntnisse in vergleichbaren Kontexten; Kennen gelernte Kenntnisse und typische Anwendungsmuster (Definitionen beider Lehrpläne S.V/PDF5). Darstellen und Zeichnen sind Zielhandlungen und keine zusätzlichen Lernzielebenen. Zeichnen ist im FSP ein Bemerkungsbeispiel zu37844, keine eigenständige Hauptzielzeile.
+
+Vorausgesetzt sind bekannte Dreieck-, Viereck- und Kreisvorstellungen sowie eine vertraute zeichnerische Darstellungsweise im FSP-Kontext. Die Lehrkraft legt die konkrete Grundform und den zulässigen Unterstützungsrahmen fest. GS verwendet Kenntnisse der Begrenzung durch Linien in einem vergleichbaren Figurenkontext; FSP stellt eine gelernte Grundform dar.
+
+Fachspezifisch: qualitative zeichnerische Formdarstellung. GS186984 und FSP37844 nennen keine numerische Obergrenze. Drei beziehungsweise vier Seiten/Ecken sind Formmerkmale, keine Zahlenraumgrenze. Keine20/100-Grenze aus arithmetischen Zielen übertragen. Keine Längenwerte, Winkelgrade, Radiusmaße, Umfangs- oder Flächenrechnungen und keine erfundene numerische Zeichentoleranz.
+
+Keine vollständige GS-Zieldeckung: Der Anschluss umfasst nur eine als Dreieck, Viereck oder Kreis erkennbare zeichnerische Grundform. Besondere Dreiecks- oder Viereckseigenschaften, weitere Vielecke, maßhaltige Konstruktionen, bestimmte Zeichenverfahren, Radius/Durchmesser, Muster und Ornamente sowie andere Darstellungsformen sind nicht eingeschlossen. Der zeichnerische Teilerfolg belegt nicht das gesamte Hauptziel Übertragen1803.
+
+Gestalten35521→35524 mit35527 Darstellen von Rechtecken/Quadraten und35529 Darstellen von Kreisen mit dem Zirkel ist ein positiver, aber stufenübergreifender Kandidat für speziellere Anforderungen.35529 enthält Radius/Durchmesser als Bemerkung und passiven Wortschatz; bleibt im Folgepaket ausdrücklich offen.35535 betrifft Muster/Fantasiebilder statt einer einzelnen Grundform. Fehlende Stufengleichheit allein ist kein Nichtanschluss.
+
+138Karten,109stufengleich,29stufenübergreifend;231Inventurzeilen. Eine neue Erstprüfung186984, vier bestehende Formen-Zeilen erneut geprüft,1803 nur Kontext.5Formenzeilen ungeprüft;25bisherigeAnschlussfragen unverändert. Deutsch abgeschlossen.
+
+Formenblock GS1/2 fortsetzen: Rechteck186979 undQuadrat186980 hinsichtlich besonderer Merkmale und Darstellen gegen FSP1/2-37832/37836/37844 sowie FSP3/4-35521/35524/35525/35526/35527 einzeln prüfen. Stufengleiche Grundformzuordnung nicht mit besonderen Eigenschaften gleichsetzen; Gestalten35521 nur im eigenen Kontext. Danach Vieleck186981,Radius/Durchmesser186991 (FSP3/4-35529 ausdrücklich mitprüfen) und Fachbegriffe186992; verbleibende Darstellungs-/Zeichenverfahren186984 abgrenzen. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten. Deutsch abgeschlossen halten.
+
+Nachweise: curriculum/mathematik/review_batch_159.json.
