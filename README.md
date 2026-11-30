@@ -658,3 +658,6 @@ GS Vieleck186981 ist eine Inhaltszeile unter1804 und Hauptziel Übertragen1803, 
 GS1/2 Vieleck186981 gezielt für den offenen Darstellungsaspekt fortsetzen: FSP1/2 Gestalten37981 mit Freihandzeichnen37982 sowie37984/38011/38015 gegen FSP3/4 Gestalten35521/35535 prüfen. Konkrete polygonale Fantasieform, allgemeiner Vieleckbegriff und zusammengesetztes Muster getrennt halten; keine Ablehnung nur wegen fehlender ausdrücklicher Figurenbezeichnung. MA161 entscheidet nur die allgemeine Begriffs-/Klassifikationsdeckung ohne hinreichenden direkten Beleg. Danach Radius/Durchmesser186991 gegen35529 samt passivem Wortschatz, dann Fachbegriffe186992 und übrige Zeichenverfahren186984. Keine erneute Erstzählung186981; Deutsch abgeschlossen halten.
 
 Nachweise: curriculum/mathematik/review_batch_161.json.
+
+
+MA-161 Audit auf main gesichert: 6ab1580b92fe9cd9c5d1b8c60dadc776c7c04b6b. Drei Daten-/Regelprüfungen und Integritätsvergleich bestanden. App1.457,140Karten und Deutsch unverändert; keine neue App-Version oder Browser-/Live-Prüfung. Vieleck-Darstellungsfrage bleibt ausdrücklich offen, keine neue Karte und kein vollständiger Zeilenabschluss. Nachweis: review_batch_161.json.
