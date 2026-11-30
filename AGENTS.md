@@ -265,3 +265,18 @@ Keine vollständige GS-Zieldeckung und kein vollständiger Nachweis von Gestalte
 GS1/2 Vieleck186981 gegen beide FSP-Bänder prüfen; Grundform-Viereck nicht pauschal auf beliebige Vielecke erweitern. Danach Radius/Durchmesser186991 ausdrücklich gegen FSP3/4-35529 unterGestalten35521 samt passivem Wortschatz prüfen,anschließend Fachbegriffe186992 und restliche Zeichen-/Darstellungsverfahren186984 abgrenzen. MA139/140 klären Rechteck/Quadrat begrenzt stufenübergreifend;keine erneute Erstzählung. Danach Rechendreiecksrest187201 und gekoppelte Ketten. Deutsch abgeschlossen halten.
 
 Nachweise: curriculum/mathematik/review_batch_160.json.
+
+
+## MA-161 · Vieleck: Begriffsdeckung und Darstellungsfrage
+
+Kein hinreichender direkter Beleg für einen eigenständigen allgemeinen Vieleckbegriff oder die systematische Benennung/Klassifikation weiterer Vielecke in den geprüften FSP-Bändern. Das ist eine auf diesen Inhaltsaspekt begrenzte Entscheidung, kein ganzer Zeilen-Nichtanschluss. Dreiecke und Vierecke sind mathematisch Vielecke; die bereits belegten Teilklassen aufMA137/138 und Rechteck/Quadrat aufMA139/140 bleiben positiv. Diese Einschlussbeziehung allein belegt weder die curriculare Verallgemeinerung noch weitere Vieleckarten; keine zusätzliche Kartenreferenz oder Doppelzählung daraus.
+
+Der stufengleiche FSP1/2-Kandidat Gestalten37981→Freihandzeichnen37982 ist breiter als die ausdrücklich genannten Grundformen. Deshalb nicht allein wegen fehlendem Wort Vieleck ablehnen. Offen bleibt, ob eine konkret begrenzte polygonale Fantasieform als didaktischer Darstellungsanschluss an GS186981/186984 belegbar ist, ohne den allgemeinen Vieleckbegriff, alle Seitenanzahlen oder das vollständige Gestalten-Hauptziel zu behaupten. Auch35521/35535 im Band3/4 und37984/38011/38015 im jeweiligen Musterkontext gegenprüfen. Ein Muster aus Grundformen ist nicht automatisch eine als einheitliches Vieleck erkannte Außenkontur.
+
+GS Vieleck186981 ist eine Inhaltszeile unter1804 und Hauptziel Übertragen1803, keine eigene Lernzielebene. FSP1/2: Kennen37821 für Grundformen37832/37836/37844; Gestalten37981 für Freihandzeichnen37982 und Muster37984; Anwenden38011 für den Wahlbereich Muster38014/38015. FSP3/4: Gestalten35521 für35524–35535. Definitionen beider Lehrpläne S.V: Kennen im gelernten, Übertragen im vergleichbaren, Anwenden durch Abstraktion/Transfer im unbekannten Kontext; Gestalten umfasst selbstständiges Planen, Durchführen, Kontrollieren auf komplexer Wissensgrundlage. Vergleichen, Benennen, Darstellen und Freihandzeichnen sind Zielhandlungen, keine Ersatzebenen.
+
+140Karten unverändert,231Inventurzeilen. Eine erste Teilprüfung, kein vollständiger Zeilenabschluss; zwei weitere Formen-Zeilen ungeprüft.26offeneAnschlussfragen nach expliziter Aufnahme des bereits offenen Vieleck-Darstellungsrests. Keine neue App-Version;Deutsch abgeschlossen.
+
+GS1/2 Vieleck186981 gezielt für den offenen Darstellungsaspekt fortsetzen: FSP1/2 Gestalten37981 mit Freihandzeichnen37982 sowie37984/38011/38015 gegen FSP3/4 Gestalten35521/35535 prüfen. Konkrete polygonale Fantasieform, allgemeiner Vieleckbegriff und zusammengesetztes Muster getrennt halten; keine Ablehnung nur wegen fehlender ausdrücklicher Figurenbezeichnung. MA161 entscheidet nur die allgemeine Begriffs-/Klassifikationsdeckung ohne hinreichenden direkten Beleg. Danach Radius/Durchmesser186991 gegen35529 samt passivem Wortschatz, dann Fachbegriffe186992 und übrige Zeichenverfahren186984. Keine erneute Erstzählung186981; Deutsch abgeschlossen halten.
+
+Nachweise: curriculum/mathematik/review_batch_161.json.
