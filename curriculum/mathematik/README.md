@@ -1950,3 +1950,6 @@ Nächste Priorität nach Nutzerhinweis: GS1/2-Formenblock1803/1804 (Übertragen)
 Prüf- und Veröffentlichungsnachweise: curriculum/mathematik/review_batch_157.json.
 
 MA-157 inventarisiert zusätzlich alle11 Zielzeilen des GS1/2-Formenblocks1803. Sie bleiben ausdrücklich offen und zählen nicht als fachliche Erstprüfung; insgesamt231Inventurzeilen.
+
+
+MA-157 veröffentlicht: App1.454 mit Commit 5a6a7fd500c4ef872dc75b5b86e87215e749c4b5; [Pages-Lauf 46374802160](https://github.com/geafaellt/LernzielKompass/actions/runs/46374802160) erfolgreich. Ausgelieferte HTML-Datei bytegleich zu index.html und dist/index.html (5875882Bytes; SHA256 e0120bd3be65318c0fa1d8109b3dfdd0ba34af1f35319ab7ba0534a4de06bce2). Sieben Daten-/Fachprüfungen sowie zielgerichtete Browserprüfungen lokal und live bestanden; Lernzielebenen449Karten/898Seiten lokal und live geprüft. Kein vollständiger136-Karten-Funktionstest und keine neue fachliche Gesamtprüfung behauptet; dokumentierte Headless-Zeigergrenze bleibt bestehen. Formen1/2 als nächste Priorität:11 neu inventarisierte Zielzeilen bleiben offen, nicht als Erstprüfung gezählt. Deutsch bleibt abgeschlossen.
