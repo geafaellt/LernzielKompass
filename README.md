@@ -4,7 +4,7 @@ Der LernzielKompass unterstützt Lehrkräfte bei der Planung lernzieldifferenzie
 
 Lernzielebenen wie „Kennen“ oder „Anwenden“ beschreiben die Anforderungen eines Lehrplanziels. Aufgabenoperatoren wie „nenne“ oder „erkläre“ geben die konkrete Tätigkeit in einer Aufgabe vor. Die bestehenden technischen Feldnamen `gs_operator`, `fsp_operator` und `operator_relation` bleiben aus Kompatibilitätsgründen erhalten. Die Felder können auch Zielhandlungen und Hinweise aus der konkreten Zielzeile enthalten. Gespeicherte Bewertungsentwürfe behalten ihre bisherigen Schlüssel.
 
-**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.455** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
+**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.456** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
 
 Diese Übersicht wurde am 08.11.2026 mit den Projektnachweisen abgeglichen. Maßgeblich sind die unten verlinkten Prüfdateien; ältere Prüfpakete dokumentieren historische Stände.
 
@@ -616,3 +616,6 @@ Gestalten35521→35524 mit35527 Darstellen von Rechtecken/Quadraten und35529 Dar
 Formenblock GS1/2 fortsetzen: Rechteck186979 undQuadrat186980 hinsichtlich besonderer Merkmale und Darstellen gegen FSP1/2-37832/37836/37844 sowie FSP3/4-35521/35524/35525/35526/35527 einzeln prüfen. Stufengleiche Grundformzuordnung nicht mit besonderen Eigenschaften gleichsetzen; Gestalten35521 nur im eigenen Kontext. Danach Vieleck186981,Radius/Durchmesser186991 (FSP3/4-35529 ausdrücklich mitprüfen) und Fachbegriffe186992; verbleibende Darstellungs-/Zeichenverfahren186984 abgrenzen. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten. Deutsch abgeschlossen halten.
 
 Nachweise: curriculum/mathematik/review_batch_159.json.
+
+
+MA-159 veröffentlicht: App1.456 mit Commit 6127b6eff677511b22ab844b368dd1a7f82f51cc; [Pages-Lauf 46402461709](https://github.com/geafaellt/LernzielKompass/actions/runs/46402461709) erfolgreich. Live-Datei bytegleich zu index.html und dist/index.html (5892335Bytes, SHA256 8aa8283cec52a6e2946babb90209d10ae816de5ad4f372765b7eac90397cfde7). Sechs Datenprüfungen, gezielte Browserprüfungen samt MA-138 bei320/390 und Lernzielebenen451Karten/902Seiten lokal und live bestanden. Kein vollständiger138-Karten-Funktionstest und keine neue fachliche Gesamtprüfung behauptet. Nächster Schritt: Rechteck/Quadrat in GS1/2 gegen beide FSP-Bänder; fünf Formen-Zeilen noch ungeprüft. Deutsch unverändert abgeschlossen.

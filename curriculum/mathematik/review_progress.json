@@ -6534,8 +6534,24 @@
   },
   "latest_publication": {
     "batch": "MA-159",
-    "status": "pending_publication",
+    "status": "published_verified",
     "app_version": "1.456",
+    "app_commit": "6127b6eff677511b22ab844b368dd1a7f82f51cc",
+    "app_tree": "77f72cce454870a1e3a8785574c9192dc36c05d5",
+    "html_blob": "2066d81c3a6e27916971b9d47c751c2c9d488fe9",
+    "pages_run": 46402461709,
+    "pages_url": "https://github.com/geafaellt/LernzielKompass/actions/runs/46402461709",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.456-ma159",
+    "live_sha256": "8aa8283cec52a6e2946babb90209d10ae816de5ad4f372765b7eac90397cfde7",
+    "live_bytes": 5892335,
+    "live_byte_identical": true,
+    "verified_at": "2026-11-30 10:44:18 UTC",
+    "live_browser": "Targeted MA-097/137/138 and regression MA-007/018/084 passed; native keyboard. Scope in card, FSP goals and output, sources, goal adoption, empty task/aid fields, teacher drafts and subject isolation; MA-084/138 mobile320/390 passed. All451cards/902learning-level sides passed.",
+    "limits": [
+      "No UI code change; no complete138-card functional browser run.",
+      "Native keyboard targeted browser interaction; known headless pointer-scrolling limitation remains; no complete accessibility audit.",
+      "No fresh semantic review of all451cards; no new PDF image review."
+    ],
     "previous": {
       "batch": "MA-158",
       "status": "published_verified",
