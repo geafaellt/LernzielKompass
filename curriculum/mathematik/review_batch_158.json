@@ -177,7 +177,7 @@
     "target_anchors": 308
   },
   "tests": {
-    "status": "local_passed",
+    "status": "local_and_live_passed_with_documented_limits",
     "scripts": [
       {
         "script": "update-mathematik.py",
@@ -219,14 +219,32 @@
       "Known headless pointer-scrolling limitation; current targeted keyboard runs passed.",
       "No fresh semantic review of all450cards; no new PDF image review."
     ],
-    "live_browser": "pending",
+    "live_browser": "Targeted MA-001/002/097/137 and regression MA-007/018/084 passed; native keyboard. Scope in card, FSP goals and output; source links, adoption, empty task/aid fields, teacher drafts, subject isolation; MA-084/137 mobile320/390 passed. All450cards/900learning-level sides passed.",
     "failed_checks": [
       "Additional MA-137 mobile320 test found text overflow in unbroken GS anchor ID sequence. Replaced display anchor with readable target description; exact source IDs/links preserved. Native keyboard retest passed at320/390; all mandatory data checks repeated after correction and passed."
-    ]
+    ],
+    "live_learning_levels": "PASS:450cards/900sides; official evidence, exclusion of target actions, source inheritance, subject change."
   },
   "publication": {
-    "status": "pending_publication",
-    "app_version": "1.455"
+    "batch": "MA-158",
+    "status": "published_verified",
+    "app_version": "1.455",
+    "app_commit": "7175493367cf85898bb55a608f92199069ada2d2",
+    "app_tree": "5785339270f09fc15148faee6ede319a46d41b3b",
+    "html_blob": "d634406848501a787493d67366258726c5293747",
+    "pages_run": 46384333690,
+    "pages_url": "https://github.com/geafaellt/LernzielKompass/actions/runs/46384333690",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.455-ma158",
+    "live_sha256": "4db7c2a850fe1822900bdad12d4d7dfc6c59f8a768536f36df70780090ee30d5",
+    "live_bytes": 5884507,
+    "live_byte_identical": true,
+    "verified_at": "2026-11-30T08:46:19Z",
+    "live_browser": "Targeted MA-001/002/097/137 and regression MA-007/018/084 passed; native keyboard. Scope in card, FSP goals and output; source links, adoption, empty task/aid fields, teacher drafts, subject isolation; MA-084/137 mobile320/390 passed. All450cards/900learning-level sides passed.",
+    "limits": [
+      "No UI code change; no complete137-card functional browser run.",
+      "Known headless pointer-scrolling limitation; current targeted keyboard runs passed.",
+      "No fresh semantic review of all450cards; no new PDF image review."
+    ]
   },
   "continuation": "Formenblock GS1/2 fortsetzen: Darstellen1804 und Zeichnen186984 gegen FSP1/2-37844 unterKennen37821 prüfen; Bemerkungsbeispiele von verbindlichem Ziel trennen und keine konkreten Aufgaben/Hilfsmittel automatisch vorgeben. FSP3/4-35521/35524ff im eigenen Gestalten-Kontext als Gegenkandidaten prüfen. Danach Rechteck186979,Quadrat186980,Vieleck186981,Radius/Durchmesser186991 und Fachbegriffe186992 jeweils einzeln. MA-137 deckt ausschließlich Grundformerkennung/-benennung/-vergleich ab. Anschließend zum Rechendreiecksrest187201 und gekoppelten Ketten zurückkehren. Deutsch abgeschlossen halten."
 }

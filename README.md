@@ -4,7 +4,7 @@ Der LernzielKompass unterstützt Lehrkräfte bei der Planung lernzieldifferenzie
 
 Lernzielebenen wie „Kennen“ oder „Anwenden“ beschreiben die Anforderungen eines Lehrplanziels. Aufgabenoperatoren wie „nenne“ oder „erkläre“ geben die konkrete Tätigkeit in einer Aufgabe vor. Die bestehenden technischen Feldnamen `gs_operator`, `fsp_operator` und `operator_relation` bleiben aus Kompatibilitätsgründen erhalten. Die Felder können auch Zielhandlungen und Hinweise aus der konkreten Zielzeile enthalten. Gespeicherte Bewertungsentwürfe behalten ihre bisherigen Schlüssel.
 
-**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.454** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
+**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.455** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
 
 Diese Übersicht wurde am 08.11.2026 mit den Projektnachweisen abgeglichen. Maßgeblich sind die unten verlinkten Prüfdateien; ältere Prüfpakete dokumentieren historische Stände.
 
@@ -594,3 +594,6 @@ Keine vollständige GS-Zieldeckung: Darstellen und Zeichnen, besondere Eigenscha
 Formenblock GS1/2 fortsetzen: Darstellen1804 und Zeichnen186984 gegen FSP1/2-37844 unterKennen37821 prüfen; Bemerkungsbeispiele von verbindlichem Ziel trennen und keine konkreten Aufgaben/Hilfsmittel automatisch vorgeben. FSP3/4-35521/35524ff im eigenen Gestalten-Kontext als Gegenkandidaten prüfen. Danach Rechteck186979,Quadrat186980,Vieleck186981,Radius/Durchmesser186991 und Fachbegriffe186992 jeweils einzeln. MA-137 deckt ausschließlich Grundformerkennung/-benennung/-vergleich ab. Anschließend zum Rechendreiecksrest187201 und gekoppelten Ketten zurückkehren. Deutsch abgeschlossen halten.
 
 Nachweise: curriculum/mathematik/review_batch_158.json.
+
+
+MA-158 veröffentlicht: App1.455 mit Commit 7175493367cf85898bb55a608f92199069ada2d2; [Pages-Lauf 46384333690](https://github.com/geafaellt/LernzielKompass/actions/runs/46384333690) erfolgreich. Live-Datei bytegleich zu index.html und dist/index.html (5884507Bytes, SHA256 4db7c2a850fe1822900bdad12d4d7dfc6c59f8a768536f36df70780090ee30d5). Sechs Datenprüfungen, gezielte Browserprüfungen einschließlich neuer Formenkarte bei320/390 sowie Lernzielebenen450Karten/900Seiten lokal und live bestanden. Ein anfänglicher mobiler Textüberlauf durch die Quellenkennungsfolge wurde korrigiert und erfolgreich nachgeprüft; Quellenanker erhalten. Kein vollständiger137-Karten-Funktionstest und keine neue fachliche Gesamtprüfung behauptet. Nächster Schritt: Darstellen/Zeichnen im Formenblock1/2; sechs Formen-Zeilen noch ungeprüft. Deutsch unverändert abgeschlossen.
