@@ -7696,8 +7696,10 @@
   },
   "latest_audit_publication": {
     "batch": "MA-166",
-    "status": "pending_publication",
-    "app_version_unchanged": "1.461"
+    "status": "published_audit",
+    "audit_commit": "897cdb44fb29d3eb0a0f06219725dd00b8ee023a",
+    "app_version_unchanged": "1.461",
+    "verification": "Drei Daten-/Regelprüfungen und Bytevergleich bestanden. Ausschließlich sechs Auditdateien geändert; keine neue App-Version oder Browserprüfung."
   },
   "continuation_correction": {
     "batch": "MA-067",
