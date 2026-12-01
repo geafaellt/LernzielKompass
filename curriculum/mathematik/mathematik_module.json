@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-11-30.5",
+  "version": "MA-2026-11-30.6",
   "checked_on": "2026-11-30",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -1988,6 +1988,24 @@
       "title": "GS Mathematik1/2 · Raum und Form · Quadrat",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_186980",
       "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_186981",
+      "title": "GS Mathematik 1/2 · Vieleck",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_186981",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page139_37981",
+      "title": "FSP Lernen Mathematik 1/2 · Gestalten von Fantasieformen in der Ebene",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37981",
+      "version": "2019"
+    },
+    {
+      "id": "Q-MA-page139_37982",
+      "title": "FSP Lernen Mathematik 1/2 · Freihandzeichnen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37982",
+      "version": "2019"
     }
   ],
   "connections": [
@@ -13476,6 +13494,80 @@
         "fsp_remark_anchors": [
           "page139_35525",
           "page139_35526"
+        ]
+      }
+    },
+    {
+      "id": "MA-141",
+      "subject": "Mathematik",
+      "theme": "Eine geschlossene eckige Fantasieform zeichnen",
+      "app_area": "MA-page912_1749",
+      "status": "Begrenzter Anschluss · GS und FSP 1/2",
+      "gs_anchor": "GS Mathematik Kl. 1/2 · Raum und Form · Vieleck und Zeichnen ebener Figuren unter Übertragen",
+      "fsp_anchor": "FSP Lernen Mathematik Kl. 1/2 · Wünsche, Träume, Fantasie · Freihandzeichnen unter Gestalten",
+      "gs_operator": "Übertragen",
+      "fsp_operator": "Gestalten",
+      "operator_relation": "Amtliche Lernzielebenen: GS Übertragen aus dem Hauptziel zu linearen und ebenen Figuren; FSP Gestalten aus dem Hauptziel zu Fantasieformen in der Ebene. Übertragen meint bekannte Kenntnisse in vergleichbaren Kontexten verwenden. Gestalten umfasst selbstständiges Planen, Durchführen und Kontrollieren auf der Grundlage komplexer Kenntnisse (Definitionen beider Lehrpläne S. V/PDF 5). Zeichnen und Freihandzeichnen sind Zielhandlungen, keine Lernzielebenen. Die begrenzte Formdarstellung belegt nicht das gesamte Hauptziel Gestalten oder Übertragen. Didaktisch ausgewählt ist eine einzelne geschlossene, aus geraden Seiten bestehende Fantasieform ohne Selbstüberschneidung. Diese polygonale Auswahl konkretisiert den breiteren FSP-Gestaltungs- und Freihandzeichenbezug; der FSP-Lehrplan nennt hier weder Vieleck als eigenen Begriff noch eine feste Seitenzahl. Die konkrete Form und ihr Anspruch werden vor der Planung festgelegt. Eine Zusammensetzung mehrerer Grundformen ist nur dann derselbe Gegenstand, wenn tatsächlich eine einzelne geschlossene polygonale Außenkontur betrachtet wird; ein beliebiges Muster genügt nicht.",
+      "gs_target_ids": [
+        "page912_1803",
+        "page912_1804",
+        "page912_186981",
+        "page912_186984"
+      ],
+      "fsp_target_ids": [
+        "page139_37981",
+        "page139_37982"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1803",
+        "Q-MA-page912_1804",
+        "Q-MA-page912_186981",
+        "Q-MA-page912_186984",
+        "Q-MA-page139_37981",
+        "Q-MA-page139_37982"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "1/2"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Didaktisch ausgewählt ist eine einzelne geschlossene, aus geraden Seiten bestehende Fantasieform ohne Selbstüberschneidung. Diese polygonale Auswahl konkretisiert den breiteren FSP-Gestaltungs- und Freihandzeichenbezug; der FSP-Lehrplan nennt hier weder Vieleck als eigenen Begriff noch eine feste Seitenzahl. Die konkrete Form und ihr Anspruch werden vor der Planung festgelegt. Eine Zusammensetzung mehrerer Grundformen ist nur dann derselbe Gegenstand, wenn tatsächlich eine einzelne geschlossene polygonale Außenkontur betrachtet wird; ein beliebiges Muster genügt nicht. Vorausgesetzt sind bekannte gerade und gekrümmte Begrenzungen, ein Verständnis von geschlossener Kontur sowie eine verfügbare freihändige Darstellungsweise. Der FSP-Bezug bleibt eine eigene Fantasieform innerhalb des vereinbarten Formrahmens; bloßes Nachzeichnen einer fremden Vorlage wird nicht als vollständiges Gestalten ausgegeben. Keine vollständige GS-Zieldeckung: allgemeiner Vieleckbegriff, Benennung oder Klassifikation beliebiger Vieleckarten, vollständiger Fachwortumfang, maßhaltige Konstruktionen, feste Längen/Winkel, Regelmäßigkeit und geometrische Beweise sind nicht eingeschlossen. FSP muss die Form nicht mit einem Vieleck-Fachnamen benennen. Der erkennbare Formenoutput allein beweist weder selbstständige Gesamtplanung noch die vollständige Lernzielebene Gestalten.",
+      "shared_object_suggestion": "Eine einzelne geschlossene eckige Form mit erkennbaren geraden Seiten.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind überträgt bekannte Merkmale gerader Begrenzungen auf die Zeichnung eines vereinbarten Vielecks.",
+          "criterion": "Die Zeichnung zeigt eine einzelne geschlossene Form mit erkennbar geraden Seiten und Ecken ohne Selbstüberschneidung. Die Merkmale passen zum vereinbarten Formrahmen. Keine numerischen Maße oder Genauigkeitstoleranzen zusätzlich verlangt.",
+          "status": "Didaktische Konkretisierung des Vieleck- und Zeichenausschnitts unter Übertragen; kein allgemeiner Vieleck- oder vollständiger Hauptzielnachweis."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind zeichnet eine eigene geschlossene eckige Fantasieform freihändig innerhalb des vereinbarten Formrahmens.",
+          "criterion": "Die Zeichnung besitzt eine zusammenhängende geschlossene Außenkontur mit erkennbar geraden Seiten und Ecken ohne Selbstüberschneidung. Die gewählten Formmerkmale sind im Ergebnis erkennbar. Kein Vieleck-Fachname, keine festen Maße, Winkelgrade oder numerischen Zeichentoleranzen verlangt.",
+          "scope_status": "domain_specific",
+          "status": "Didaktische Konkretisierung von Freihandzeichnen unter Gestalten: polygonale Formauswahl und Kriterien sind didaktisch, keine wörtlichen FSP-Vieleckvorgaben. Der begrenzte Formerfolg belegt nicht das gesamte Gestalten-Hauptziel."
+        }
+      ],
+      "fsp_scope": {
+        "status": "domain_specific",
+        "summary": "Fachspezifisch: eine geschlossene eckige Fantasieform",
+        "detail": "Fachspezifischer qualitativer Geltungsbereich: eine konkret festgelegte polygonale Form. Keine numerische Obergrenze für Seiten- oder Eckenzahl, Längen oder Winkel in den Zielzeilen belegt. Keine arithmetische Grenze bis 20 oder 100 übertragen. Geschlossenheit, erkennbare gerade Seiten und fehlende Selbstüberschneidung sind didaktische Formkriterien; keine erfundene numerische Zeichentoleranz. Größe, Lage und konkrete Seitenzahl sind im ausgewählten Formrahmen festzulegen, keine allgemeine Leistungsforderung für beliebig viele Seiten.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_37981",
+          "Q-MA-page139_37982"
+        ],
+        "planning_rule": "Vorausgesetzt sind bekannte gerade und gekrümmte Begrenzungen, ein Verständnis von geschlossener Kontur sowie eine verfügbare freihändige Darstellungsweise. Der FSP-Bezug bleibt eine eigene Fantasieform innerhalb des vereinbarten Formrahmens; bloßes Nachzeichnen einer fremden Vorlage wird nicht als vollständiges Gestalten ausgegeben. Fachspezifischer qualitativer Geltungsbereich: eine konkret festgelegte polygonale Form. Keine numerische Obergrenze für Seiten- oder Eckenzahl, Längen oder Winkel in den Zielzeilen belegt. Keine arithmetische Grenze bis 20 oder 100 übertragen. Geschlossenheit, erkennbare gerade Seiten und fehlende Selbstüberschneidung sind didaktische Formkriterien; keine erfundene numerische Zeichentoleranz. Größe, Lage und konkrete Seitenzahl sind im ausgewählten Formrahmen festzulegen, keine allgemeine Leistungsforderung für beliebig viele Seiten. Keine vollständige GS-Zieldeckung: allgemeiner Vieleckbegriff, Benennung oder Klassifikation beliebiger Vieleckarten, vollständiger Fachwortumfang, maßhaltige Konstruktionen, feste Längen/Winkel, Regelmäßigkeit und geometrische Beweise sind nicht eingeschlossen. FSP muss die Form nicht mit einem Vieleck-Fachnamen benennen. Der erkennbare Formenoutput allein beweist weder selbstständige Gesamtplanung noch die vollständige Lernzielebene Gestalten. Aufgaben, weitere Lernhandlungen und Hilfsmittel legt ausschließlich die Lehrkraft fest. Eigene Freitexte sind nicht automatisch fachlich validiert."
+      },
+      "evidence_classification": {
+        "gs": "Hauptziel Übertragen1803 nur Kontext;1804 Darstellen,186981 Vieleck,186984 Zeichnen.",
+        "fsp": "37981 eigenes Hauptziel Gestalten;37982 Freihandzeichnen eigenes Unterziel. Keine Ebene aus benachbartem Kennen37980 übernehmen. Polygonale Auswahl didaktisch.",
+        "context_only_gs_ids": [
+          "page912_1803"
         ]
       }
     }

@@ -661,3 +661,20 @@ Nachweise: curriculum/mathematik/review_batch_161.json.
 
 
 MA-161 Audit auf main gesichert: 6ab1580b92fe9cd9c5d1b8c60dadc776c7c04b6b. Drei Daten-/Regelprüfungen und Integritätsvergleich bestanden. App1.457,140Karten und Deutsch unverändert; keine neue App-Version oder Browser-/Live-Prüfung. Vieleck-Darstellungsfrage bleibt ausdrücklich offen, keine neue Karte und kein vollständiger Zeilenabschluss. Nachweis: review_batch_161.json.
+
+
+## MA-162 · Polygonale Fantasieform freihändig darstellen
+
+MA-141 bestätigt eine begrenzte polygonale Freihanddarstellung als didaktische Konkretisierung von FSP1/2 Gestalten37981/Freihandzeichnen37982 gegenüber GS1/2 Vieleck186981/Zeichnen186984. Didaktisch ausgewählt ist eine einzelne geschlossene, aus geraden Seiten bestehende Fantasieform ohne Selbstüberschneidung. Diese polygonale Auswahl konkretisiert den breiteren FSP-Gestaltungs- und Freihandzeichenbezug; der FSP-Lehrplan nennt hier weder Vieleck als eigenen Begriff noch eine feste Seitenzahl. Die konkrete Form und ihr Anspruch werden vor der Planung festgelegt. Eine Zusammensetzung mehrerer Grundformen ist nur dann derselbe Gegenstand, wenn tatsächlich eine einzelne geschlossene polygonale Außenkontur betrachtet wird; ein beliebiges Muster genügt nicht. Keine vollständige GS-Zieldeckung: allgemeiner Vieleckbegriff, Benennung oder Klassifikation beliebiger Vieleckarten, vollständiger Fachwortumfang, maßhaltige Konstruktionen, feste Längen/Winkel, Regelmäßigkeit und geometrische Beweise sind nicht eingeschlossen. FSP muss die Form nicht mit einem Vieleck-Fachnamen benennen. Der erkennbare Formenoutput allein beweist weder selbstständige Gesamtplanung noch die vollständige Lernzielebene Gestalten.
+
+Amtliche Lernzielebenen: GS Übertragen aus dem Hauptziel zu linearen und ebenen Figuren; FSP Gestalten aus dem Hauptziel zu Fantasieformen in der Ebene. Übertragen meint bekannte Kenntnisse in vergleichbaren Kontexten verwenden. Gestalten umfasst selbstständiges Planen, Durchführen und Kontrollieren auf der Grundlage komplexer Kenntnisse (Definitionen beider Lehrpläne S. V/PDF 5). Zeichnen und Freihandzeichnen sind Zielhandlungen, keine Lernzielebenen. Die begrenzte Formdarstellung belegt nicht das gesamte Hauptziel Gestalten oder Übertragen.
+
+Vorausgesetzt sind bekannte gerade und gekrümmte Begrenzungen, ein Verständnis von geschlossener Kontur sowie eine verfügbare freihändige Darstellungsweise. Der FSP-Bezug bleibt eine eigene Fantasieform innerhalb des vereinbarten Formrahmens; bloßes Nachzeichnen einer fremden Vorlage wird nicht als vollständiges Gestalten ausgegeben.
+
+Fachspezifischer qualitativer Geltungsbereich: eine konkret festgelegte polygonale Form. Keine numerische Obergrenze für Seiten- oder Eckenzahl, Längen oder Winkel in den Zielzeilen belegt. Keine arithmetische Grenze bis 20 oder 100 übertragen. Geschlossenheit, erkennbare gerade Seiten und fehlende Selbstüberschneidung sind didaktische Formkriterien; keine erfundene numerische Zeichentoleranz. Größe, Lage und konkrete Seitenzahl sind im ausgewählten Formrahmen festzulegen, keine allgemeine Leistungsforderung für beliebig viele Seiten.
+
+141Karten,110stufengleich/31stufenübergreifend;231Inventurzeilen. Keine neue Erstzählung,25offeneAnschlussfragen. ZweiFormen-Zeilen noch ungeprüft. Deutsch abgeschlossen.
+
+GS1/2 Radius/Durchmesser186991 gegen beide FSP-Bänder prüfen, insbesondere FSP3/4 Gestalten35521→35524→35529 samt Bemerkung Beziehung zwischen Radius und Durchmesser und nur passivem Wortschatz. Inhaltsbeziehung, Fachwortgebrauch und Zirkelverfahren getrennt halten; keine numerischen Längen oder Obergrenzen erfinden. Danach Fachbegriffe186992 und übrige Zeichen-/Darstellungsverfahren186984. MA141 klärt den ausgewählten polygonalen Freihandausschnitt stufengleich; Vieleckfrage ausMA161 geschlossen, allgemeine Begriffsdeckung bleibt dokumentierte Grenze. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten; Deutsch abgeschlossen halten.
+
+Nachweise: curriculum/mathematik/review_batch_162.json.
