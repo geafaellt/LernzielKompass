@@ -1,0 +1,283 @@
+{
+  "id": "MA-164",
+  "date": "2026-12-01",
+  "base_commit": "e858f96f388828bffb3bf2bea5ef847782a52046",
+  "scope": "GS1/2 Fachwortzeile186992,13Begriffe und Zeichen M/r/d einzeln; aktive/passive Verwendung getrennt.",
+  "source_verification": {
+    "html": "Amtliche GS/FSP-Textansichten am01.12.2026 erneut geprüft; Anker/Hierarchien anhand gespeicherten amtlichen GS-HTMLs und am01.12.direkt abgerufenemFSP-HTML.",
+    "limits": "Keine neue PDF-Bildprüfung. Fachliche Wortverwendung teils didaktisch aus dem Benennen der Figuren/Merkmale konkretisiert, keine erfundene FSP-Vokabelliste."
+  },
+  "gs_source": {
+    "id": "page912_186992",
+    "level": 2,
+    "target": "Verwenden der Fachbegriffe: Figur, Dreieck, Viereck, Rechteck, Quadrat, Vieleck, Seite, Fläche, Ecke, Kreis, Mittelpunkt (M), Radius (r), Durchmesser (d)",
+    "remarks": "",
+    "parent_target_id": "page912_1803",
+    "grade": "1/2",
+    "area_id": "MA-page912_1749",
+    "area": "Lernbereich 1: Raum und Form",
+    "operator": null,
+    "version": "2026",
+    "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_186992"
+  },
+  "source_urls": [
+    "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37821",
+    "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37832",
+    "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37836",
+    "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38011",
+    "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38014",
+    "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35451",
+    "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35456",
+    "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35521",
+    "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35524",
+    "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35525",
+    "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35526",
+    "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35529",
+    "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35535",
+    "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35568"
+  ],
+  "learning_levels": "GS-Lernzielebene Übertragen1803 unverändert;186992 ist untergeordnete Fachwort-Zielzeile, Verwenden keine zusätzliche Lernzielebene. FSP1/2 Kennen37821 gilt für37832/37836; FSP3/4 Gestalten35521 für35524/35525/35526/35529. Definitionen: Kennen im gelernten Kontext, Übertragen in vergleichbaren Kontexten, Gestalten selbstständig planen/durchführen/kontrollieren auf komplexer Wissensgrundlage. Benennen/Vergleichen bleiben Zielhandlungen. Passiver Wortschatz ist eine sprachliche Begrenzung, keine Lernzielebene.35456 ist eine nominale eigene Hauptzeile ohne eigenen Operator; kein Anwenden aus benachbartem35451 ausleihen.",
+  "term_decisions": [
+    {
+      "term": "Figur",
+      "decision": "no_sufficient_direct_active_word_connection",
+      "card": null,
+      "candidate_ids": [
+        "page139_37821",
+        "page139_37832",
+        "page139_37836",
+        "page139_35521",
+        "page139_35535"
+      ],
+      "reason": "Figuren benennen richtet sich auf die konkreten Formnamen. Das Vorkommen des Sammelwortes Figur im Lehrplantext allein belegt kein eigenständiges aktives Fachwortziel für diesen Oberbegriff.",
+      "limit": "Alltagssprachliche Verwendung möglich; keine bestätigte allgemeine Definitions-/Klassifikationsleistung.",
+      "both_bands_checked": true
+    },
+    {
+      "term": "Dreieck",
+      "decision": "limited_active_use",
+      "card": "MA-137",
+      "fsp_band": "1/2",
+      "candidate_ids": [
+        "page139_37821",
+        "page139_37832",
+        "page139_37836"
+      ],
+      "reason": "Fachwortausschnitt der GS-Liste: Dreieck, Viereck, Kreis sowie Seite und Ecke im konkreten Grundformvergleich. FSP nennt das Benennen der Figuren und Merkmale; Ecken und Seiten sind in der Bemerkung aufgeführt. Die fachlich passenden Wörter im Merkmalsvergleich sind didaktisch konkretisiert, keine zusätzliche allgemeine Vokabel-, Definitions- oder Rechtschreibprüfung.",
+      "evidence_kind": "target",
+      "limit": "Nur bekannter Grundform-/Merkmalskontext; keine allgemeine Definition oder zusätzliche Schreibanforderung.",
+      "both_bands_checked": true
+    },
+    {
+      "term": "Viereck",
+      "decision": "limited_active_use",
+      "card": "MA-137",
+      "fsp_band": "1/2",
+      "candidate_ids": [
+        "page139_37821",
+        "page139_37832",
+        "page139_37836"
+      ],
+      "reason": "Fachwortausschnitt der GS-Liste: Dreieck, Viereck, Kreis sowie Seite und Ecke im konkreten Grundformvergleich. FSP nennt das Benennen der Figuren und Merkmale; Ecken und Seiten sind in der Bemerkung aufgeführt. Die fachlich passenden Wörter im Merkmalsvergleich sind didaktisch konkretisiert, keine zusätzliche allgemeine Vokabel-, Definitions- oder Rechtschreibprüfung.",
+      "evidence_kind": "target",
+      "limit": "Nur bekannter Grundform-/Merkmalskontext; keine allgemeine Definition oder zusätzliche Schreibanforderung.",
+      "both_bands_checked": true
+    },
+    {
+      "term": "Rechteck",
+      "decision": "limited_didactic_active_use",
+      "card": "MA-139",
+      "fsp_band": "3/4",
+      "candidate_ids": [
+        "page139_37832",
+        "page139_37836",
+        "page139_35521",
+        "page139_35524",
+        "page139_35525",
+        "page139_35526"
+      ],
+      "reason": "Fachwortausschnitt der GS-Liste: Rechteck und Quadrat beim Benennen und Vergleichen ihrer Merkmale. FSP nennt diese Figuren im Gestaltungskontext und verlangt das Benennen ihrer Merkmale. Die passende Verwendung der beiden Formnamen wird dabei didaktisch konkretisiert; es gibt hier keine eigenständige FSP-Fachwortliste und keine zusätzliche Definitions- oder Rechtschreibprüfung. Stufengleicher Viereckbezug belegt die besonderen Namen nicht bereits vollständig.",
+      "limit": "Figurenname im Merkmalsvergleich, keine isolierte FSP-Vokabelliste. Quadrat als besonderes Rechteck beachten.",
+      "both_bands_checked": true
+    },
+    {
+      "term": "Quadrat",
+      "decision": "limited_didactic_active_use",
+      "card": "MA-139",
+      "fsp_band": "3/4",
+      "candidate_ids": [
+        "page139_37832",
+        "page139_37836",
+        "page139_35521",
+        "page139_35524",
+        "page139_35525",
+        "page139_35526"
+      ],
+      "reason": "Fachwortausschnitt der GS-Liste: Rechteck und Quadrat beim Benennen und Vergleichen ihrer Merkmale. FSP nennt diese Figuren im Gestaltungskontext und verlangt das Benennen ihrer Merkmale. Die passende Verwendung der beiden Formnamen wird dabei didaktisch konkretisiert; es gibt hier keine eigenständige FSP-Fachwortliste und keine zusätzliche Definitions- oder Rechtschreibprüfung. Stufengleicher Viereckbezug belegt die besonderen Namen nicht bereits vollständig.",
+      "limit": "Figurenname im Merkmalsvergleich, keine isolierte FSP-Vokabelliste. Quadrat als besonderes Rechteck beachten.",
+      "both_bands_checked": true
+    },
+    {
+      "term": "Vieleck",
+      "decision": "no_sufficient_direct_active_word_connection",
+      "card": null,
+      "candidate_ids": [
+        "page139_37832",
+        "page139_37836",
+        "page139_37981",
+        "page139_37982",
+        "page139_35521",
+        "page139_35535"
+      ],
+      "reason": "MA141 trägt eine didaktisch ausgewählte polygonale Formdarstellung ohne Vieleck-Fachnamen. Die Darstellung allein belegt keine aktive Begriffskategorie Vieleck.",
+      "limit": "Dreieck/Viereck sind mathematische Teilklassen; keine automatische lexikalische Verallgemeinerung.",
+      "both_bands_checked": true
+    },
+    {
+      "term": "Seite",
+      "decision": "limited_active_use",
+      "card": "MA-137",
+      "fsp_band": "1/2",
+      "candidate_ids": [
+        "page139_37821",
+        "page139_37832",
+        "page139_37836"
+      ],
+      "reason": "Fachwortausschnitt der GS-Liste: Dreieck, Viereck, Kreis sowie Seite und Ecke im konkreten Grundformvergleich. FSP nennt das Benennen der Figuren und Merkmale; Ecken und Seiten sind in der Bemerkung aufgeführt. Die fachlich passenden Wörter im Merkmalsvergleich sind didaktisch konkretisiert, keine zusätzliche allgemeine Vokabel-, Definitions- oder Rechtschreibprüfung.",
+      "evidence_kind": "target_and_remark",
+      "limit": "Nur bekannter Grundform-/Merkmalskontext; keine allgemeine Definition oder zusätzliche Schreibanforderung.",
+      "both_bands_checked": true
+    },
+    {
+      "term": "Fläche",
+      "decision": "no_sufficient_direct_active_word_connection",
+      "card": null,
+      "candidate_ids": [
+        "page139_37832",
+        "page139_37836",
+        "page139_38011",
+        "page139_38014",
+        "page139_38015",
+        "page139_35451",
+        "page139_35456",
+        "page139_35568"
+      ],
+      "reason": "Flächen-/Ornamentgestaltung und Seitenflächen von Körpern sind verwandte Inhalte. Die geprüften Ziele belegen keine hinreichend bestimmte aktive Verwendung des allgemeinen Fachworts Fläche bei ebenen Figuren. Körperflächen-/Kantenbezug nicht als vollständigen Fachwortbeleg für diesen GS-Ausschnitt übernehmen.",
+      "limit": "Kein Verbot der Verwendung, kein inhaltlicher Ausschluss aller Flächenbezüge.",
+      "both_bands_checked": true
+    },
+    {
+      "term": "Ecke",
+      "decision": "limited_active_use",
+      "card": "MA-137",
+      "fsp_band": "1/2",
+      "candidate_ids": [
+        "page139_37821",
+        "page139_37832",
+        "page139_37836"
+      ],
+      "reason": "Fachwortausschnitt der GS-Liste: Dreieck, Viereck, Kreis sowie Seite und Ecke im konkreten Grundformvergleich. FSP nennt das Benennen der Figuren und Merkmale; Ecken und Seiten sind in der Bemerkung aufgeführt. Die fachlich passenden Wörter im Merkmalsvergleich sind didaktisch konkretisiert, keine zusätzliche allgemeine Vokabel-, Definitions- oder Rechtschreibprüfung.",
+      "evidence_kind": "target_and_remark",
+      "limit": "Nur bekannter Grundform-/Merkmalskontext; keine allgemeine Definition oder zusätzliche Schreibanforderung.",
+      "both_bands_checked": true
+    },
+    {
+      "term": "Kreis",
+      "decision": "limited_active_use",
+      "card": "MA-137",
+      "fsp_band": "1/2",
+      "candidate_ids": [
+        "page139_37821",
+        "page139_37832",
+        "page139_37836"
+      ],
+      "reason": "Fachwortausschnitt der GS-Liste: Dreieck, Viereck, Kreis sowie Seite und Ecke im konkreten Grundformvergleich. FSP nennt das Benennen der Figuren und Merkmale; Ecken und Seiten sind in der Bemerkung aufgeführt. Die fachlich passenden Wörter im Merkmalsvergleich sind didaktisch konkretisiert, keine zusätzliche allgemeine Vokabel-, Definitions- oder Rechtschreibprüfung.",
+      "evidence_kind": "target",
+      "limit": "Nur bekannter Grundform-/Merkmalskontext; keine allgemeine Definition oder zusätzliche Schreibanforderung.",
+      "both_bands_checked": true
+    },
+    {
+      "term": "Mittelpunkt",
+      "decision": "no_sufficient_direct_active_word_connection",
+      "card": null,
+      "candidate_ids": [
+        "page139_37832",
+        "page139_37844",
+        "page139_37982",
+        "page139_35529"
+      ],
+      "reason": "Mittelpunkt ist Voraussetzung der Radius-Durchmesser-Konkretisierung, nicht als eigener aktiver Wortschatz oder Zeichen M in35529 genannt. Zirkelgebrauch allein belegt nicht das aktive Wort oder Symbol.",
+      "limit": "Inhaltsverständnis aufMA142 bleibt positiv; aktive Benennung/Symbolverwendung nicht bestätigt.",
+      "both_bands_checked": true
+    },
+    {
+      "term": "Radius",
+      "decision": "no_direct_active_word_connection",
+      "card": null,
+      "fsp_band": "3/4",
+      "candidate_ids": [
+        "page139_37832",
+        "page139_37844",
+        "page139_35529"
+      ],
+      "reason": "FSP35529 nennt ausdrücklich nur passiven Wortschatz; Verstehen der Beziehung aufMA142 bleibt positiv, aktives Verwenden der Wörter und r/d nicht als gleichwertiges Ziel ausweisen.",
+      "limit": "Kein ganzer Inhalts-Nichtanschluss; nur aktive Fachwort-/Symbolforderung nicht gedeckt.",
+      "both_bands_checked": true
+    },
+    {
+      "term": "Durchmesser",
+      "decision": "no_direct_active_word_connection",
+      "card": null,
+      "fsp_band": "3/4",
+      "candidate_ids": [
+        "page139_37832",
+        "page139_37844",
+        "page139_35529"
+      ],
+      "reason": "FSP35529 nennt ausdrücklich nur passiven Wortschatz; Verstehen der Beziehung aufMA142 bleibt positiv, aktives Verwenden der Wörter und r/d nicht als gleichwertiges Ziel ausweisen.",
+      "limit": "Kein ganzer Inhalts-Nichtanschluss; nur aktive Fachwort-/Symbolforderung nicht gedeckt.",
+      "both_bands_checked": true
+    }
+  ],
+  "overarching_goals": "Allgemeine sprachliche Ziele und das Verstehen geometrischer Fachbegriffe sind Kontext; sie heben den ausdrücklich passiven Radius-/Durchmesserwortschatz nicht auf und belegen nicht pauschal jede GS-Fachwortanforderung.",
+  "prerequisites": "Bekannte konkrete Grundformen und Formmerkmale beziehungsweise Rechteck/Quadrat als Gestaltungselemente. Wörter werden in diesem Sachbezug verwendet, keine isolierte Vokabel- oder Rechtschreibprüfung.",
+  "number_scope": "Fachspezifischer qualitativer Wort-/Formbezug; keine neue Zahlengrenze. Seiten-/Eckenanzahlen bleiben Formmerkmale;keine Maßeinheiten oder numerischen Längen/Winkel hinzugefügt.",
+  "remaining_scope": "Keine vollständige GS-Fachwortdeckung. Für Figur, Fläche, Vieleck und Mittelpunkt einschließlich M ist in den geprüften FSP-Zeilen kein hinreichend bestimmter eigenständiger aktiver Fachwortanschluss bestätigt. Eine Benennung im Lehrplantext oder ein Gestaltungsinhalt allein ist kein Nachweis eines aktiven Wortschatzziels. Radius und Durchmesser sind in FSP ausdrücklich nur passiver Wortschatz; aktives Benennen und die Zeichen r/d sind dadurch nicht gedeckt. Das verbietet keine didaktische Verwendung dieser Wörter, bestätigt sie aber nicht automatisch als vollständigen curricularen Anschluss.",
+  "counts": {
+    "cards_total": 142,
+    "same_band": 110,
+    "cross_band": 32,
+    "new_cards": 0,
+    "updated_cards": 2,
+    "first_reviews_this_batch": 1,
+    "term_decisions": 13,
+    "limited_active_term_connections": 7,
+    "terms_without_sufficient_active_direct_connection": 6,
+    "open_questions_total": 25,
+    "forms_rows_remaining_unreviewed": 0,
+    "no_direct_connections_total": 15,
+    "inventory_rows": 231,
+    "source_links": 319,
+    "target_anchors": 317
+  },
+  "tests": {
+    "status": "passed_local",
+    "scripts": [
+      "update-mathematik.py",
+      "check-deutsch.py",
+      "prepare-pages.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py"
+    ],
+    "local_browser": "check-mathematik-live-ma-164.cjs: MA137/139/142 und Regression007/018/084 bestanden; Quellen, Ziele, Geltungsbereich auf Karte/Zielen/Output, leere Aufgaben/Hilfsmittel, Lehrkraftentwürfe, Fachwechsel und Mobil320/390. Fachwortquelle186992, begrenzte Wortauswahl, didaktische Kennzeichnung und passiver Radius-/Durchmesserwortschatz explizit geprüft.",
+    "learning_levels": "check-learning-levels.cjs:455Karten/910Seiten, amtliche Belege, Ausschluss von Zielhandlungen, Quellenvererbung und Fachwechsel bestanden.",
+    "integrity": "142Karten erhalten, nurMA137/139 aktualisiert.318Bestandsquellen,455Ebenenzuordnungen und alle Deutschdateien unverändert.231eindeutigeAuditzeilen;25Fragen;13eindeutigeBegriffsentscheidungen als eine Erstprüfung;Root/Dist bytegleich.",
+    "limits": "Gezielter Browserlauf mit nativer Tastaturaktivierung; kein neuer vollständiger142Karten-Funktionslauf, kein neuer Zeiger-/Scrollnachweis. Letzter vollständiger135Karten-Tastaturlauf MA154 historisch. Keine UI-Codeänderung."
+  },
+  "publication": {
+    "status": "pending_publication",
+    "app_version": "1.460"
+  },
+  "continuation": "GS1/2 restliche Zeichen-/Darstellungsverfahren186984 gezielt gegen beide FSP-Bänder prüfen, insbesondere Kreis/Zirkel mit35529 unterGestalten35521. Verfahrensziel von Radius-Durchmesser-Bemerkung und passivem Wortschatz trennen; MA138 belegt nur erkennbare Grundformzeichnung,MA142 nur Beziehung. Danach Formenblock1803 mit11Inventurzeilen und verbleibenden Grenzen zusammenführen; nicht jede Teildeckung als vollständiges Übertragen ausgeben. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten. Fachwortzeile186992 inMA164 einmalig mit13Einzelbegriffen geprüft; keine neue Erstzählung. Deutsch abgeschlossen halten."
+}

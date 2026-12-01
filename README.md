@@ -707,3 +707,20 @@ Nachweise: curriculum/mathematik/review_batch_163.json.
 
 
 MA-163 veröffentlicht und live geprüft: App1.459, Commit b79939004f3ee5d278aa0c33b0e0a29a5c698f53. [GitHub Pages erfolgreich](https://github.com/geafaellt/LernzielKompass/actions/runs/46598933345). Die ausgelieferte HTML-Datei stimmt bytegenau mit Root und Dist überein (SHA256 dc033f7d7781287d6aa40486a25ac42eb0bf31a900d4176abde98d5fd0292099). Sechs Daten-/Regelprüfungen sowie gezielte Formen-/Regressionskarten und Lernzielebenen455Karten/910Seiten lokal und live bestanden, einschließlich Mobil320/390, passivem FSP-Wortschatz und Erhalt eigener Lehrkraftentwürfe. Keine UI-Codeänderung, kein neuer vollständiger142Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; separate Zeiger-/Scroll-Prüflücke bleibt offen. Deutsch bleibt abgeschlossen. Nächster Prüfpunkt: Fachbegriffe186992, danach übrige Zeichenverfahren; Gesamtprüfung Mathematik weiterhin unvollständig.
+
+
+## MA-164 · Fachbegriffe ebener Figuren
+
+Fachwortausschnitt der GS-Liste: Dreieck, Viereck, Kreis sowie Seite und Ecke im konkreten Grundformvergleich. FSP nennt das Benennen der Figuren und Merkmale; Ecken und Seiten sind in der Bemerkung aufgeführt. Die fachlich passenden Wörter im Merkmalsvergleich sind didaktisch konkretisiert, keine zusätzliche allgemeine Vokabel-, Definitions- oder Rechtschreibprüfung.
+
+Fachwortausschnitt der GS-Liste: Rechteck und Quadrat beim Benennen und Vergleichen ihrer Merkmale. FSP nennt diese Figuren im Gestaltungskontext und verlangt das Benennen ihrer Merkmale. Die passende Verwendung der beiden Formnamen wird dabei didaktisch konkretisiert; es gibt hier keine eigenständige FSP-Fachwortliste und keine zusätzliche Definitions- oder Rechtschreibprüfung.
+
+Keine vollständige GS-Fachwortdeckung. Für Figur, Fläche, Vieleck und Mittelpunkt einschließlich M ist in den geprüften FSP-Zeilen kein hinreichend bestimmter eigenständiger aktiver Fachwortanschluss bestätigt. Eine Benennung im Lehrplantext oder ein Gestaltungsinhalt allein ist kein Nachweis eines aktiven Wortschatzziels. Radius und Durchmesser sind in FSP ausdrücklich nur passiver Wortschatz; aktives Benennen und die Zeichen r/d sind dadurch nicht gedeckt. Das verbietet keine didaktische Verwendung dieser Wörter, bestätigt sie aber nicht automatisch als vollständigen curricularen Anschluss.
+
+GS-Lernzielebene Übertragen1803 unverändert;186992 ist untergeordnete Fachwort-Zielzeile, Verwenden keine zusätzliche Lernzielebene. FSP1/2 Kennen37821 gilt für37832/37836; FSP3/4 Gestalten35521 für35524/35525/35526/35529. Definitionen: Kennen im gelernten Kontext, Übertragen in vergleichbaren Kontexten, Gestalten selbstständig planen/durchführen/kontrollieren auf komplexer Wissensgrundlage. Benennen/Vergleichen bleiben Zielhandlungen. Passiver Wortschatz ist eine sprachliche Begrenzung, keine Lernzielebene.35456 ist eine nominale eigene Hauptzeile ohne eigenen Operator; kein Anwenden aus benachbartem35451 ausleihen.
+
+142Karten unverändert;zweiBestandskarten präzisiert.231Inventurzeilen,eine erste Zeilenprüfung mit13Begriffsentscheidungen.7aktive Teilanschlüsse,6Begriffe ohne hinreichenden aktiven Direktanschluss;keine ganze Nichtanschlusszeile.25offeneAnschlussfragen;keine ungeprüfte Formen-Inventurzeile mehr,aber Verfahrens-/Hauptzielrest offen. Deutsch abgeschlossen.
+
+GS1/2 restliche Zeichen-/Darstellungsverfahren186984 gezielt gegen beide FSP-Bänder prüfen, insbesondere Kreis/Zirkel mit35529 unterGestalten35521. Verfahrensziel von Radius-Durchmesser-Bemerkung und passivem Wortschatz trennen; MA138 belegt nur erkennbare Grundformzeichnung,MA142 nur Beziehung. Danach Formenblock1803 mit11Inventurzeilen und verbleibenden Grenzen zusammenführen; nicht jede Teildeckung als vollständiges Übertragen ausgeben. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten. Fachwortzeile186992 inMA164 einmalig mit13Einzelbegriffen geprüft; keine neue Erstzählung. Deutsch abgeschlossen halten.
+
+Nachweise: curriculum/mathematik/review_batch_164.json.
