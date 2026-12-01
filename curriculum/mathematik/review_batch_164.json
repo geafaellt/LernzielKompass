@@ -261,7 +261,7 @@
     "target_anchors": 317
   },
   "tests": {
-    "status": "passed_local",
+    "status": "passed_local_and_live",
     "scripts": [
       "update-mathematik.py",
       "check-deutsch.py",
@@ -273,11 +273,29 @@
     "local_browser": "check-mathematik-live-ma-164.cjs: MA137/139/142 und Regression007/018/084 bestanden; Quellen, Ziele, Geltungsbereich auf Karte/Zielen/Output, leere Aufgaben/Hilfsmittel, Lehrkraftentwürfe, Fachwechsel und Mobil320/390. Fachwortquelle186992, begrenzte Wortauswahl, didaktische Kennzeichnung und passiver Radius-/Durchmesserwortschatz explizit geprüft.",
     "learning_levels": "check-learning-levels.cjs:455Karten/910Seiten, amtliche Belege, Ausschluss von Zielhandlungen, Quellenvererbung und Fachwechsel bestanden.",
     "integrity": "142Karten erhalten, nurMA137/139 aktualisiert.318Bestandsquellen,455Ebenenzuordnungen und alle Deutschdateien unverändert.231eindeutigeAuditzeilen;25Fragen;13eindeutigeBegriffsentscheidungen als eine Erstprüfung;Root/Dist bytegleich.",
-    "limits": "Gezielter Browserlauf mit nativer Tastaturaktivierung; kein neuer vollständiger142Karten-Funktionslauf, kein neuer Zeiger-/Scrollnachweis. Letzter vollständiger135Karten-Tastaturlauf MA154 historisch. Keine UI-Codeänderung."
+    "limits": "Gezielter Browserlauf mit nativer Tastaturaktivierung; kein neuer vollständiger142Karten-Funktionslauf, kein neuer Zeiger-/Scrollnachweis. Letzter vollständiger135Karten-Tastaturlauf MA154 historisch. Keine UI-Codeänderung.",
+    "live_browser": "Gezielte Karten MA137/139/142 und Regression007/018/084 lokal und live bestanden; native Tastaturaktivierung. Geltungsbereich auf Karte, FSP-Zielen und Ausgabe, Quellen, Zielübernahme, leere Aufgaben-/Hilfsmittelfelder, eigene Entwürfe und Fachwechsel; mobil320/390 bestanden. Fachwortquelle186992, didaktische Wortauswahl und passiver Radius-/Durchmesserwortschatz geprüft. Lernzielebenenprüfung455Karten/910Seiten lokal und live bestanden."
   },
   "publication": {
-    "status": "pending_publication",
-    "app_version": "1.460"
+    "batch": "MA-164",
+    "status": "published_verified",
+    "app_version": "1.460",
+    "app_commit": "d441b1c9f0241aebd3b32fe3be8a92c6e66198e2",
+    "app_tree": "f27f86e0f24ad469658594731c8ca24819de5d02",
+    "html_blob": "c99aed028e0994c217c44afbfd7f53a5634c23fc",
+    "pages_run": 46644603098,
+    "pages_url": "https://github.com/geafaellt/LernzielKompass/actions/runs/46644603098",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.460-ma164",
+    "live_sha256": "77fe22c789d3714c70795520ea021b83a50e222c34f5a5ac6d346771bea565f9",
+    "live_bytes": 5935623,
+    "live_byte_identical": true,
+    "verified_at": "2026-12-01 13:58:04 UTC",
+    "live_browser": "Gezielte Karten MA137/139/142 und Regression007/018/084 lokal und live bestanden; native Tastaturaktivierung. Geltungsbereich auf Karte, FSP-Zielen und Ausgabe, Quellen, Zielübernahme, leere Aufgaben-/Hilfsmittelfelder, eigene Entwürfe und Fachwechsel; mobil320/390 bestanden. Fachwortquelle186992, didaktische Wortauswahl und passiver Radius-/Durchmesserwortschatz geprüft. Lernzielebenenprüfung455Karten/910Seiten lokal und live bestanden.",
+    "limits": [
+      "Keine UI-Codeänderung; kein vollständiger142Karten-Funktionslauf.",
+      "Gezielte native Tastaturprüfung; bestehende Headless-Zeiger-/Scroll-Prüflücke bleibt dokumentiert, kein vollständiger Barrierefreiheitsnachweis.",
+      "Keine erneute semantische Vollprüfung aller455Karten, keine neue PDF-Bildprüfung."
+    ]
   },
   "continuation": "GS1/2 restliche Zeichen-/Darstellungsverfahren186984 gezielt gegen beide FSP-Bänder prüfen, insbesondere Kreis/Zirkel mit35529 unterGestalten35521. Verfahrensziel von Radius-Durchmesser-Bemerkung und passivem Wortschatz trennen; MA138 belegt nur erkennbare Grundformzeichnung,MA142 nur Beziehung. Danach Formenblock1803 mit11Inventurzeilen und verbleibenden Grenzen zusammenführen; nicht jede Teildeckung als vollständiges Übertragen ausgeben. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten. Fachwortzeile186992 inMA164 einmalig mit13Einzelbegriffen geprüft; keine neue Erstzählung. Deutsch abgeschlossen halten."
 }

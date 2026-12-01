@@ -4,7 +4,7 @@ Der LernzielKompass unterstützt Lehrkräfte bei der Planung lernzieldifferenzie
 
 Lernzielebenen wie „Kennen“ oder „Anwenden“ beschreiben die Anforderungen eines Lehrplanziels. Aufgabenoperatoren wie „nenne“ oder „erkläre“ geben die konkrete Tätigkeit in einer Aufgabe vor. Die bestehenden technischen Feldnamen `gs_operator`, `fsp_operator` und `operator_relation` bleiben aus Kompatibilitätsgründen erhalten. Die Felder können auch Zielhandlungen und Hinweise aus der konkreten Zielzeile enthalten. Gespeicherte Bewertungsentwürfe behalten ihre bisherigen Schlüssel.
 
-**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.459** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
+**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.460** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
 
 Diese Übersicht wurde am 08.11.2026 mit den Projektnachweisen abgeglichen. Maßgeblich sind die unten verlinkten Prüfdateien; ältere Prüfpakete dokumentieren historische Stände.
 
@@ -724,3 +724,6 @@ GS-Lernzielebene Übertragen1803 unverändert;186992 ist untergeordnete Fachwort
 GS1/2 restliche Zeichen-/Darstellungsverfahren186984 gezielt gegen beide FSP-Bänder prüfen, insbesondere Kreis/Zirkel mit35529 unterGestalten35521. Verfahrensziel von Radius-Durchmesser-Bemerkung und passivem Wortschatz trennen; MA138 belegt nur erkennbare Grundformzeichnung,MA142 nur Beziehung. Danach Formenblock1803 mit11Inventurzeilen und verbleibenden Grenzen zusammenführen; nicht jede Teildeckung als vollständiges Übertragen ausgeben. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten. Fachwortzeile186992 inMA164 einmalig mit13Einzelbegriffen geprüft; keine neue Erstzählung. Deutsch abgeschlossen halten.
 
 Nachweise: curriculum/mathematik/review_batch_164.json.
+
+
+MA-164 veröffentlicht und live geprüft: App1.460, Commit d441b1c9f0241aebd3b32fe3be8a92c6e66198e2. [GitHub Pages erfolgreich](https://github.com/geafaellt/LernzielKompass/actions/runs/46644603098). Ausgelieferte HTML-Datei bytegleich zu Root und Dist (5935623 Bytes; SHA256 77fe22c789d3714c70795520ea021b83a50e222c34f5a5ac6d346771bea565f9). Sechs Daten-/Regelprüfungen, gezielte Karten-/Mobilprüfungen und Lernzielebenen455Karten/910Seiten lokal und live bestanden. 13Begriffsentscheidungen als eine Erstprüfung;7begrenzte aktive Teilanschlüsse,6Begriffe ohne hinreichenden aktiven Direktanschluss. Keine ganze Nichtanschlusszeile.142Karten erhalten, nurMA137/139 präzisiert. Keine UI-Codeänderung, kein neuer vollständiger142Karten-Funktionslauf, keine neue PDF-Bildprüfung; separate Zeiger-/Scroll-Prüflücke bleibt offen. Deutsch bleibt abgeschlossen. Nächster Prüfpunkt: Zeichenverfahren186984, danach Hauptzielrest1803; Gesamtprüfung Mathematik weiterhin unvollständig.
