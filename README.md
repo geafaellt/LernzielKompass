@@ -753,3 +753,22 @@ Nachweise: curriculum/mathematik/review_batch_165.json.
 
 
 MA-165 veröffentlicht und live geprüft: App1.461, Commit d9ba8845ff7ba8361cf287b188ed29184bfe58f6. [GitHub Pages erfolgreich](https://github.com/geafaellt/LernzielKompass/actions/runs/46714388078). Ausgelieferte HTML-Datei bytegleich zu Root/Dist (5943796 Bytes; SHA256 30463903fc5f843eb23b1fe3a9882bdc178097729b3d2172eefd458d3d8bf825). Sechs Daten-/Regelprüfungen, gezielte Karten-/Mobilprüfungen und Lernzielebenen456Karten/912Seiten lokal/live bestanden.143Karten,110stufengleich/33stufenübergreifend;142Bestandskarten undDeutsch unverändert. Keine neue Erstzählung. Keine UI-Codeänderung, kein neuer vollständiger143Karten-Funktionslauf oder PDF-Bildnachweis; separate Zeiger-/Scroll-Prüflücke bleibt offen. Nächster Prüfpunkt: übrige Zeichenverfahren186984, danach Hauptzielbilanz1803. Mathematik weiterhin unvollständig; Deutsch abgeschlossen.
+
+
+## MA-166 · Zeichenverfahren: Gerätenennung und Zielumfang · Audit
+
+Die GS-Nennung Geometriedreieck steht in der Bemerkung zu Zeichnen186984. Sie ist keine eigenständige Zielzeile und begründet allein weder Winkelmessung in Grad noch eine vollständige Beherrschung sämtlicher Gerätefunktionen. Der Zeichenrest darf deshalb nicht in erfundene Einzelpflichten je Gerät zerlegt werden. Eine gemeinsame gerade Begrenzung kann fachlich über die Linealfunktion anschließen; eine abweichende Gerätebezeichnung allein ist kein Nichtanschluss.
+
+Für eine zusätzliche allgemeine Geometriedreieck-Kompetenz einschließlich Skalenablesen, Winkelmessung oder selbstständiger Konstruktion bestimmter Winkel ist in den geprüften FSP1/2- und3/4-Zielblöcken kein hinreichend bestimmter Direktbeleg bestätigt. Rechte Winkel in35526 und Formdarstellung35527 bleiben positive Inhaltsanschlüsse aufMA139/140; sie belegen kein bestimmtes Geräteverfahren. Dies ist keine ganze Nichtanschlussentscheidung für186984 und kein Verbot didaktischer Geräteverwendung.
+
+FSP1/2 nennt Lineal/Schablone in37983 unter Gestalten37981 ausdrücklich;37844 nennt Schablonieren im Bemerkungsteil unter Kennen37821. FSP3/4-35535 nennt Lineal/Schablone im Bemerkungsteil unter Gestalten35521 im Muster-/Fantasiebildkontext. Die stufengleichen Kandidaten sind für einen konkret begrenzten Zeichenausschnitt vorrangig zu prüfen. Aus dem bloßen Namen des Geräts folgt noch keine vollständige Figurendarstellung oder Gesamtgestaltung.
+
+GS Übertragen1803 gilt für186984. FSP Kennen37821 gilt für37844; Gestalten37981 für37983; Gestalten35521 für35526/35527/35535. Kennen meint gelernte, Übertragen vergleichbare Kontexte; Gestalten selbstständiges Planen/Durchführen/Kontrollieren auf komplexer Wissensgrundlage. Zeichnen, Umgang, Darstellen und Erkennen bleiben Zielhandlungen. Kennen37980 gehört zum benachbarten Spielblock und darf nicht37983 zugeordnet werden.
+
+Fachspezifischer qualitativer Zeichenbezug.186984/37983/35535 nennen keine numerische Obergrenze und keine Zeichentoleranz. Keine20/100-Grenze oder Winkelgrad-/Längenskala erfinden. Numerische Größen und Einheiten sind gesondert zu prüfen. Die reine Werkzeugnennung ist kein Zahlenraumbeleg.
+
+143Karten undApp1.461 unverändert;231Inventurzeilen,25bekannteAnschlussfragen;keine neue Erstzählung oder ganze Nichtanschlussentscheidung.
+
+GS1/2 Zeichnen186984: begrenztes Schablonieren einer bekannten ebenen Grundform gegen FSP1/2 Kennen37821→37832/37844 prüfen und gegenüber Gestalten37981→37983 sowie FSP3/4 Gestalten35521→35535 abgrenzen. BestehendeMA138 auf Wiederverwendung prüfen; ein gemeinsames Verfahren benötigt nicht allein wegen eines Geräteworts eine neue Karte. Danach gerade Figurenbegrenzung/Linealfunktion und Formenblockbilanz1803. MA166 hat zusätzliche Geometriedreieck-Skalen-/Winkelpflichten als unbelegt abgegrenzt, keinen ganzen Nichtanschluss und keinen Abschluss186984 erklärt. Anschließend Rechendreiecksrest187201/gekoppelteKetten; Deutsch abgeschlossen halten.
+
+Nachweise: curriculum/mathematik/review_batch_166.json.

@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-165",
+  "last_batch": "MA-166",
   "complete": false,
   "counts": {
     "cards": 143,
@@ -4083,7 +4083,7 @@
     }
   },
   "next_id": "page912_186984",
-  "next_step": "GS1/2 Zeichenrest186984: Lineal, Geometrieschablone und Geometriedreieck gegen FSP1/2 Gestalten37981/37983 und Kennen37821/37844 sowie FSP3/4 Gestalten35521/35527/35535 prüfen. MA143 klärt den begrenzten Zirkel-Verfahrensausschnitt, MA138 die Grundformzeichnung undMA142 die Radius-Durchmesser-Beziehung. Danach Formenblock1803 mit11Inventurzeilen bilanzieren; keine vollständige Hauptzieldeckung aus Teilkarten ableiten. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten; Deutsch abgeschlossen halten.",
+  "next_step": "GS1/2 Zeichnen186984: begrenztes Schablonieren einer bekannten ebenen Grundform gegen FSP1/2 Kennen37821→37832/37844 prüfen und gegenüber Gestalten37981→37983 sowie FSP3/4 Gestalten35521→35535 abgrenzen. BestehendeMA138 auf Wiederverwendung prüfen; ein gemeinsames Verfahren benötigt nicht allein wegen eines Geräteworts eine neue Karte. Danach gerade Figurenbegrenzung/Linealfunktion und Formenblockbilanz1803. MA166 hat zusätzliche Geometriedreieck-Skalen-/Winkelpflichten als unbelegt abgegrenzt, keinen ganzen Nichtanschluss und keinen Abschluss186984 erklärt. Anschließend Rechendreiecksrest187201/gekoppelteKetten; Deutsch abgeschlossen halten.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4446,7 +4446,7 @@
       "decision": "Stufenübergreifender Anschluss GS1/2 → FSP3/4. FSP1/2 nennt Kreisgrundform und zeichnerisches Darstellen unter Kennen37821 sowie Freihandzeichnen und Umgang mit Lineal/Schablone unter Gestalten37981. Diese positiven stufengleichen Bezüge belegen noch kein ausdrücklich ausgewiesenes Zirkelverfahren. FSP3/4 nennt das Verfahren in35529 unmittelbar. Kein Ausschluss wegen unterschiedlicher Zahlenräume."
     }
   },
-  "last_review_file": "review_batch_165.json",
+  "last_review_file": "review_batch_166.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -6024,6 +6024,12 @@
       "scope": "Keine vollständige GS-Zieldeckung: weitere Figuren und Zeichenverfahren, maßhaltiges Zeichnen nach numerischen Vorgaben, Kreisornamente, Umfang/Flächeninhalt, geometrische Beweise und vollständige selbstständige Gestaltung sind nicht eingeschlossen. Die Radius-Durchmesser-Beziehung bleibt aufMA-142 gesondert. Im FSP bleiben Radius und Durchmesser passiver Wortschatz; aktives Benennen, Definitionen und Zeichen M/r/d sind keine Erfolgskriterien dieses Anschlusses. Weitere benannte Zeichenverfahren bleiben zur Einzelprüfung offen.",
       "status": "partially_reviewed",
       "review": "MA-165"
+    },
+    {
+      "gs_id": "page912_186984",
+      "scope": "Die GS-Nennung Geometriedreieck steht in der Bemerkung zu Zeichnen186984. Sie ist keine eigenständige Zielzeile und begründet allein weder Winkelmessung in Grad noch eine vollständige Beherrschung sämtlicher Gerätefunktionen. Der Zeichenrest darf deshalb nicht in erfundene Einzelpflichten je Gerät zerlegt werden. Eine gemeinsame gerade Begrenzung kann fachlich über die Linealfunktion anschließen; eine abweichende Gerätebezeichnung allein ist kein Nichtanschluss. Für eine zusätzliche allgemeine Geometriedreieck-Kompetenz einschließlich Skalenablesen, Winkelmessung oder selbstständiger Konstruktion bestimmter Winkel ist in den geprüften FSP1/2- und3/4-Zielblöcken kein hinreichend bestimmter Direktbeleg bestätigt. Rechte Winkel in35526 und Formdarstellung35527 bleiben positive Inhaltsanschlüsse aufMA139/140; sie belegen kein bestimmtes Geräteverfahren. Dies ist keine ganze Nichtanschlussentscheidung für186984 und kein Verbot didaktischer Geräteverwendung. FSP1/2 nennt Lineal/Schablone in37983 unter Gestalten37981 ausdrücklich;37844 nennt Schablonieren im Bemerkungsteil unter Kennen37821. FSP3/4-35535 nennt Lineal/Schablone im Bemerkungsteil unter Gestalten35521 im Muster-/Fantasiebildkontext. Die stufengleichen Kandidaten sind für einen konkret begrenzten Zeichenausschnitt vorrangig zu prüfen. Aus dem bloßen Namen des Geräts folgt noch keine vollständige Figurendarstellung oder Gesamtgestaltung.",
+      "status": "partially_reviewed",
+      "review": "MA-166"
     }
   ],
   "documented_no_direct_connection_ids": [
@@ -7689,27 +7695,9 @@
     }
   },
   "latest_audit_publication": {
-    "batch": "MA-161",
-    "status": "published_audit_verified",
-    "commit": "6ab1580b92fe9cd9c5d1b8c60dadc776c7c04b6b",
-    "tree": "7f86164f5b8476c686f196d34666107aa0f2fe6c",
-    "app_version_unchanged": "1.457",
-    "app_commit_unchanged": "5dba1ab6b91e551efd10bcb2268cf0a8bf2ddc88",
-    "verification": "Auditcommit auf main bestätigt; genau sechs Auditdateien geändert.140Karten,313Quellen,Appdateien und Deutsch unverändert. Drei Prüfungen und Integritätsvergleich bestanden.",
-    "limits": "Kein neuer Browser-/Pages-/Live-Nachweis im reinen Auditlauf;MA160-Veröffentlichungsnachweis bleibt gültig. Vieleck-Darstellungsfrage weiterhin offen, kein neuer Kartenanschluss behauptet.",
-    "checked_at": "2026-11-30 13:17:48 UTC",
-    "previous": {
-      "batch": "MA-155",
-      "status": "published_audit_verified",
-      "commit": "e44f7d3f80e719bdbb6b6d83f0aaa575470e94d5",
-      "tree": "b08e217200f8842b20eeafb61aa765aa1bcdd0dd",
-      "app_version_unchanged": "1.452",
-      "app_commit_unchanged": "621a7d258eb2bd715b35359c72db6db19c378b4e",
-      "verification": "Auditcommit über GitHub bestätigt: genau sechs Auditdateien und ein interner mathematischer Test; keine Appdateien geändert.",
-      "limits": "Kein neuer Browser-/Live-/Pages-Nachweis in diesem reinen Auditlauf. MA154-Veröffentlichungsnachweis einschließlich voller lokaler Tastaturprüfung und separater Maus-Scroll-Prüflücke bleibt unverändert.",
-      "checked_at": "2026-11-30T01:18:55.844358+00:00",
-      "proof_note": "Nachfolgender Nachweiscommit dokumentiert bestätigte Auditveröffentlichung; keine Appänderung."
-    }
+    "batch": "MA-166",
+    "status": "pending_publication",
+    "app_version_unchanged": "1.461"
   },
   "continuation_correction": {
     "batch": "MA-067",
@@ -8579,8 +8567,8 @@
   "user_requested_priority": {
     "topic": "Ebene Formen GS/FSP1/2",
     "requested_on": "2026-11-30",
-    "status": "continue_remaining_drawing_procedures",
-    "reason": "Kreis/Zirkel begrenzt aufMA143 integriert; weitere Zeichenverfahren und Hauptzielbilanz offen.",
+    "status": "continue_template_and_straight_edge_scope",
+    "reason": "Gerätenennung von eigenständiger Zielanforderung abgegrenzt; positiver Schablonen-/Linealrest bleibt offen.",
     "inventory_rows_added": 11,
     "inventory_ids": [
       "page912_1803",
@@ -8595,6 +8583,6 @@
       "page912_186991",
       "page912_186992"
     ],
-    "last_review": "MA-165"
+    "last_review": "MA-166"
   }
 }
