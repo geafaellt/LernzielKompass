@@ -203,7 +203,7 @@
     "target_anchors": 317
   },
   "tests": {
-    "status": "passed_local",
+    "status": "passed_local_and_live",
     "scripts": [
       "update-mathematik.py",
       "check-deutsch.py",
@@ -215,11 +215,29 @@
     "browser": "MA138/142/143 und Regression007/018/084; Quellen, Ziele, Geltungsbereich, Planungsoutput, leere Aufgaben/Hilfsmittel, eigene Entwürfe und Mobil320/390 bestanden.",
     "learning_levels": "456Karten/912Seiten bestanden.",
     "integrity": "142Bestandskarten,319Quellen,Deutsch unverändert;Root/Dist bytegleich.",
-    "limits": "Keine UI-Codeänderung; gezielte native Tastaturprüfung, kein neuer vollständiger143Karten-Funktionslauf oder Zeiger-/Scrollnachweis; keine neue PDF-Bildprüfung."
+    "limits": "Keine UI-Codeänderung; gezielte native Tastaturprüfung, kein neuer vollständiger143Karten-Funktionslauf oder Zeiger-/Scrollnachweis; keine neue PDF-Bildprüfung.",
+    "live_browser": "Gezielte Karten MA138/142/143 und Regression007/018/084 lokal/live bestanden; Quellen, Ziele, Geltungsbereich in Karte/Zielen/Output, leere Aufgaben/Hilfsmittel, Lehrkraftentwürfe, Fachwechsel und Mobil320/390. Lernzielebenen456Karten/912Seiten lokal/live bestanden."
   },
   "publication": {
-    "status": "pending_publication",
-    "app_version": "1.461"
+    "batch": "MA-165",
+    "status": "published_verified",
+    "app_version": "1.461",
+    "app_commit": "d9ba8845ff7ba8361cf287b188ed29184bfe58f6",
+    "app_tree": "c8c1906dc965c4d6bd1edb089198ccd5849f6869",
+    "html_blob": "6458644de9970cef4f7b26e2e684499c9692bb64",
+    "pages_run": 46714388078,
+    "pages_url": "https://github.com/geafaellt/LernzielKompass/actions/runs/46714388078",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.461-ma165",
+    "live_sha256": "30463903fc5f843eb23b1fe3a9882bdc178097729b3d2172eefd458d3d8bf825",
+    "live_bytes": 5943796,
+    "live_byte_identical": true,
+    "verified_at": "2026-12-01 18:26:23 UTC",
+    "live_browser": "Gezielte Karten MA138/142/143 und Regression007/018/084 lokal/live bestanden; Quellen, Ziele, Geltungsbereich in Karte/Zielen/Output, leere Aufgaben/Hilfsmittel, Lehrkraftentwürfe, Fachwechsel und Mobil320/390. Lernzielebenen456Karten/912Seiten lokal/live bestanden.",
+    "limits": [
+      "Keine UI-Codeänderung; kein neuer vollständiger143Karten-Funktionslauf.",
+      "Native Tastaturprüfung; separate Zeiger-/Scroll-Prüflücke bleibt offen.",
+      "Keine neue PDF-Bildprüfung oder erneute semantische Vollprüfung aller456Karten."
+    ]
   },
   "continuation": "GS1/2 Zeichenrest186984: Lineal, Geometrieschablone und Geometriedreieck gegen FSP1/2 Gestalten37981/37983 und Kennen37821/37844 sowie FSP3/4 Gestalten35521/35527/35535 prüfen. MA143 klärt den begrenzten Zirkel-Verfahrensausschnitt, MA138 die Grundformzeichnung undMA142 die Radius-Durchmesser-Beziehung. Danach Formenblock1803 mit11Inventurzeilen bilanzieren; keine vollständige Hauptzieldeckung aus Teilkarten ableiten. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten; Deutsch abgeschlossen halten."
 }

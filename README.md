@@ -4,7 +4,7 @@ Der LernzielKompass unterstützt Lehrkräfte bei der Planung lernzieldifferenzie
 
 Lernzielebenen wie „Kennen“ oder „Anwenden“ beschreiben die Anforderungen eines Lehrplanziels. Aufgabenoperatoren wie „nenne“ oder „erkläre“ geben die konkrete Tätigkeit in einer Aufgabe vor. Die bestehenden technischen Feldnamen `gs_operator`, `fsp_operator` und `operator_relation` bleiben aus Kompatibilitätsgründen erhalten. Die Felder können auch Zielhandlungen und Hinweise aus der konkreten Zielzeile enthalten. Gespeicherte Bewertungsentwürfe behalten ihre bisherigen Schlüssel.
 
-**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.460** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
+**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.461** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
 
 Diese Übersicht wurde am 08.11.2026 mit den Projektnachweisen abgeglichen. Maßgeblich sind die unten verlinkten Prüfdateien; ältere Prüfpakete dokumentieren historische Stände.
 
@@ -750,3 +750,6 @@ Die Nennung des Zirkels gibt den amtlichen Verfahrensinhalt wieder. Sie ist kein
 GS1/2 Zeichenrest186984: Lineal, Geometrieschablone und Geometriedreieck gegen FSP1/2 Gestalten37981/37983 und Kennen37821/37844 sowie FSP3/4 Gestalten35521/35527/35535 prüfen. MA143 klärt den begrenzten Zirkel-Verfahrensausschnitt, MA138 die Grundformzeichnung undMA142 die Radius-Durchmesser-Beziehung. Danach Formenblock1803 mit11Inventurzeilen bilanzieren; keine vollständige Hauptzieldeckung aus Teilkarten ableiten. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten; Deutsch abgeschlossen halten.
 
 Nachweise: curriculum/mathematik/review_batch_165.json.
+
+
+MA-165 veröffentlicht und live geprüft: App1.461, Commit d9ba8845ff7ba8361cf287b188ed29184bfe58f6. [GitHub Pages erfolgreich](https://github.com/geafaellt/LernzielKompass/actions/runs/46714388078). Ausgelieferte HTML-Datei bytegleich zu Root/Dist (5943796 Bytes; SHA256 30463903fc5f843eb23b1fe3a9882bdc178097729b3d2172eefd458d3d8bf825). Sechs Daten-/Regelprüfungen, gezielte Karten-/Mobilprüfungen und Lernzielebenen456Karten/912Seiten lokal/live bestanden.143Karten,110stufengleich/33stufenübergreifend;142Bestandskarten undDeutsch unverändert. Keine neue Erstzählung. Keine UI-Codeänderung, kein neuer vollständiger143Karten-Funktionslauf oder PDF-Bildnachweis; separate Zeiger-/Scroll-Prüflücke bleibt offen. Nächster Prüfpunkt: übrige Zeichenverfahren186984, danach Hauptzielbilanz1803. Mathematik weiterhin unvollständig; Deutsch abgeschlossen.
