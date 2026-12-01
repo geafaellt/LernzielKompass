@@ -6678,8 +6678,24 @@
   },
   "latest_publication": {
     "batch": "MA-163",
-    "status": "pending_publication",
+    "status": "published_verified",
     "app_version": "1.459",
+    "app_commit": "b79939004f3ee5d278aa0c33b0e0a29a5c698f53",
+    "app_tree": "779fbc6c9438bdbcc7a50d36f2a884442a111e98",
+    "html_blob": "af57073cd14d26b0f95c8f0e21f730f3ef7b813e",
+    "pages_run": 46598933345,
+    "pages_url": "https://github.com/geafaellt/LernzielKompass/actions/runs/46598933345",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.459-ma163",
+    "live_sha256": "dc033f7d7781287d6aa40486a25ac42eb0bf31a900d4176abde98d5fd0292099",
+    "live_bytes": 5926593,
+    "live_byte_identical": true,
+    "verified_at": "2026-12-01 07:58:19 UTC",
+    "live_browser": "Gezielte Formen-Karten MA137/138/140/141/142 und Regression007/018/084 lokal und live bestanden; native Tastaturaktivierung. Geltungsbereich auf Karte, FSP-Zielen und Ausgabe, Quellen, Zielübernahme, leere Aufgaben-/Hilfsmittelfelder, eigene Entwürfe und Fachwechsel; mobil320/390 bestanden. MA142: passiver Wortschatz, Bemerkungsbeleg und fehlende numerische Grenze geprüft. Lernzielebenenprüfung455Karten/910Seiten lokal und live bestanden.",
+    "limits": [
+      "Keine UI-Codeänderung; kein vollständiger142Karten-Funktionslauf.",
+      "Gezielte native Tastaturprüfung; bestehende Headless-Zeiger-/Scroll-Prüflücke bleibt dokumentiert, kein vollständiger Barrierefreiheitsnachweis.",
+      "Keine erneute semantische Vollprüfung aller455Karten, keine neue PDF-Bildprüfung."
+    ],
     "previous": {
       "batch": "MA-162",
       "status": "published_verified",

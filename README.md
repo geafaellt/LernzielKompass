@@ -4,7 +4,7 @@ Der LernzielKompass unterstützt Lehrkräfte bei der Planung lernzieldifferenzie
 
 Lernzielebenen wie „Kennen“ oder „Anwenden“ beschreiben die Anforderungen eines Lehrplanziels. Aufgabenoperatoren wie „nenne“ oder „erkläre“ geben die konkrete Tätigkeit in einer Aufgabe vor. Die bestehenden technischen Feldnamen `gs_operator`, `fsp_operator` und `operator_relation` bleiben aus Kompatibilitätsgründen erhalten. Die Felder können auch Zielhandlungen und Hinweise aus der konkreten Zielzeile enthalten. Gespeicherte Bewertungsentwürfe behalten ihre bisherigen Schlüssel.
 
-**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.458** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
+**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.459** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
 
 Diese Übersicht wurde am 08.11.2026 mit den Projektnachweisen abgeglichen. Maßgeblich sind die unten verlinkten Prüfdateien; ältere Prüfpakete dokumentieren historische Stände.
 
@@ -704,3 +704,6 @@ Keine vollständige GS-Zieldeckung: aktiver Fachwort- und Symbolgebrauch, numeri
 GS1/2 Fachbegriffe186992 einzeln gegen beide FSP-Bänder prüfen: Grundformnamen und Merkmale auf37832/37836, besondere Formen35524/35525/35526, Radius/Durchmesser35529 ausdrücklich nur passiver Wortschatz. Aktiven Fachwortgebrauch, Zeichen M/r/d und bloßes Inhaltsverständnis getrennt entscheiden;MA142 ist kein vollständiger Fachwortanschluss. Danach restliche Zeichenverfahren186984 einschließlich Kreis/Zirkel gezielt prüfen und Formenblock-Rest bilanziert sichern. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten;Deutsch abgeschlossen halten.
 
 Nachweise: curriculum/mathematik/review_batch_163.json.
+
+
+MA-163 veröffentlicht und live geprüft: App1.459, Commit b79939004f3ee5d278aa0c33b0e0a29a5c698f53. [GitHub Pages erfolgreich](https://github.com/geafaellt/LernzielKompass/actions/runs/46598933345). Die ausgelieferte HTML-Datei stimmt bytegenau mit Root und Dist überein (SHA256 dc033f7d7781287d6aa40486a25ac42eb0bf31a900d4176abde98d5fd0292099). Sechs Daten-/Regelprüfungen sowie gezielte Formen-/Regressionskarten und Lernzielebenen455Karten/910Seiten lokal und live bestanden, einschließlich Mobil320/390, passivem FSP-Wortschatz und Erhalt eigener Lehrkraftentwürfe. Keine UI-Codeänderung, kein neuer vollständiger142Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; separate Zeiger-/Scroll-Prüflücke bleibt offen. Deutsch bleibt abgeschlossen. Nächster Prüfpunkt: Fachbegriffe186992, danach übrige Zeichenverfahren; Gesamtprüfung Mathematik weiterhin unvollständig.

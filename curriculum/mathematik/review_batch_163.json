@@ -153,7 +153,7 @@
     "target_anchors": 316
   },
   "tests": {
-    "status": "passed_local",
+    "status": "passed_local_and_live",
     "scripts": [
       "update-mathematik.py",
       "check-deutsch.py",
@@ -165,11 +165,29 @@
     "local_browser": "check-mathematik-live-ma-163.cjs: MA137/138/140/141/142 und Regression007/018/084 bestanden; Quellen, Ziele, Geltungsbereich auf Karte/Zielen/Output, leere Aufgaben/Hilfsmittel, Lehrkraftentwürfe, Fachwechsel und Mobil320/390. MA142: Bemerkungsbeleg,passiver Wortschatz,keine numerische Obergrenze und EbenenÜbertragen/Gestalten explizit geprüft.",
     "learning_levels": "check-learning-levels.cjs:455Karten/910Seiten, amtliche Belege, Ausschluss von Zielhandlungen, Quellenvererbung und Fachwechsel bestanden.",
     "integrity": "141Bestandskarten,316Quellen,454Ebenenzuordnungen und alle Deutschdateien unverändert.231eindeutigeAuditzeilen;25Fragen;Root/Dist bytegleich;MA142 nurGS186991 zugeordnet.",
-    "limits": "Gezielter Browserlauf mit nativer Tastaturaktivierung; kein neuer vollständiger142Karten-Funktionslauf, kein neuer Zeiger-/Scrollnachweis. Letzter vollständiger135Karten-Tastaturlauf MA154 historisch. Keine UI-Codeänderung."
+    "limits": "Gezielter Browserlauf mit nativer Tastaturaktivierung; kein neuer vollständiger142Karten-Funktionslauf, kein neuer Zeiger-/Scrollnachweis. Letzter vollständiger135Karten-Tastaturlauf MA154 historisch. Keine UI-Codeänderung.",
+    "live_browser": "Gezielte Formen-Karten MA137/138/140/141/142 und Regression007/018/084 lokal und live bestanden; native Tastaturaktivierung. Geltungsbereich auf Karte, FSP-Zielen und Ausgabe, Quellen, Zielübernahme, leere Aufgaben-/Hilfsmittelfelder, eigene Entwürfe und Fachwechsel; mobil320/390 bestanden. MA142: passiver Wortschatz, Bemerkungsbeleg und fehlende numerische Grenze geprüft. Lernzielebenenprüfung455Karten/910Seiten lokal und live bestanden."
   },
   "publication": {
-    "status": "pending_publication",
-    "app_version": "1.459"
+    "batch": "MA-163",
+    "status": "published_verified",
+    "app_version": "1.459",
+    "app_commit": "b79939004f3ee5d278aa0c33b0e0a29a5c698f53",
+    "app_tree": "779fbc6c9438bdbcc7a50d36f2a884442a111e98",
+    "html_blob": "af57073cd14d26b0f95c8f0e21f730f3ef7b813e",
+    "pages_run": 46598933345,
+    "pages_url": "https://github.com/geafaellt/LernzielKompass/actions/runs/46598933345",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.459-ma163",
+    "live_sha256": "dc033f7d7781287d6aa40486a25ac42eb0bf31a900d4176abde98d5fd0292099",
+    "live_bytes": 5926593,
+    "live_byte_identical": true,
+    "verified_at": "2026-12-01 07:58:19 UTC",
+    "live_browser": "Gezielte Formen-Karten MA137/138/140/141/142 und Regression007/018/084 lokal und live bestanden; native Tastaturaktivierung. Geltungsbereich auf Karte, FSP-Zielen und Ausgabe, Quellen, Zielübernahme, leere Aufgaben-/Hilfsmittelfelder, eigene Entwürfe und Fachwechsel; mobil320/390 bestanden. MA142: passiver Wortschatz, Bemerkungsbeleg und fehlende numerische Grenze geprüft. Lernzielebenenprüfung455Karten/910Seiten lokal und live bestanden.",
+    "limits": [
+      "Keine UI-Codeänderung; kein vollständiger142Karten-Funktionslauf.",
+      "Gezielte native Tastaturprüfung; bestehende Headless-Zeiger-/Scroll-Prüflücke bleibt dokumentiert, kein vollständiger Barrierefreiheitsnachweis.",
+      "Keine erneute semantische Vollprüfung aller455Karten, keine neue PDF-Bildprüfung."
+    ]
   },
   "continuation": "GS1/2 Fachbegriffe186992 einzeln gegen beide FSP-Bänder prüfen: Grundformnamen und Merkmale auf37832/37836, besondere Formen35524/35525/35526, Radius/Durchmesser35529 ausdrücklich nur passiver Wortschatz. Aktiven Fachwortgebrauch, Zeichen M/r/d und bloßes Inhaltsverständnis getrennt entscheiden;MA142 ist kein vollständiger Fachwortanschluss. Danach restliche Zeichenverfahren186984 einschließlich Kreis/Zirkel gezielt prüfen und Formenblock-Rest bilanziert sichern. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten;Deutsch abgeschlossen halten."
 }
