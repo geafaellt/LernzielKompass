@@ -681,3 +681,26 @@ Nachweise: curriculum/mathematik/review_batch_162.json.
 
 
 MA-162 veröffentlicht und live geprüft: App1.458, Commit 9f24dd33f74b8c5c72e55026c07c0a79f27983e7. [GitHub Pages erfolgreich](https://github.com/geafaellt/LernzielKompass/actions/runs/46596121483). Die ausgelieferte HTML-Datei stimmt bytegenau mit Root und Dist überein (SHA256 0422db75f4d6477ea8ab2268304f7c7b1268c3af5f48219bfaf5825266d3b436). Sechs Daten-/Regelprüfungen sowie gezielte Formen-/Regressionskarten und Lernzielebenen454Karten/908Seiten lokal und live bestanden, einschließlich Mobil320/390 und Erhalt eigener Lehrkraftentwürfe. Keine UI-Codeänderung, kein neuer vollständiger141Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; separate Zeiger-/Scroll-Prüflücke bleibt offen. Deutsch bleibt abgeschlossen. Nächster Prüfpunkt: Radius/Durchmesser186991, danach Fachbegriffe und übrige Zeichenverfahren; Gesamtprüfung Mathematik weiterhin unvollständig.
+
+
+## MA-163 · Radius und Durchmesser
+
+Stufenübergreifend: GS 1/2 → FSP 3/4. FSP 1/2 nennt Kreis als Grundform und dessen Darstellung sowie Freihandzeichnen von Fantasieformen, aber keine ausdrückliche Radius-Durchmesser-Beziehung. Diese positive Grundformbasis bleibt auf MA-137/138 erhalten; die engere Beziehung ist in der FSP-Bemerkung zu Kreisgestaltung im Band 3/4 belegt. Kein Ausschluss wegen unterschiedlicher Zahlenräume.
+
+Amtliche Lernzielebenen: GS Übertragen aus dem Hauptziel zu linearen und ebenen Figuren; FSP Gestalten aus dem Hauptziel zu Fantasieformen. Übertragen betrifft bekannte Kenntnisse in vergleichbaren Kontexten. Gestalten umfasst selbstständiges Planen, Durchführen und Kontrollieren auf komplexer Wissensgrundlage (Definitionen beider Lehrpläne S. V/PDF 5). Die Beziehung zwischen Radius und Durchmesser ist keine eigene FSP-Hauptzielzeile: Sie steht in der Bemerkung zum Darstellen von Kreisen mit dem Zirkel. Zeigen, Zuordnen, Darstellen, Verdoppeln und Halbieren sind keine Ersatzangaben für Lernzielebenen. Dieser Ausschnitt belegt nicht das gesamte Übertragen- oder Gestalten-Hauptziel.
+
+Didaktisch konkretisiert wird die Beziehung an einem einzelnen Kreis: Ein Durchmesser verläuft durch den Mittelpunkt und verbindet zwei gegenüberliegende Punkte der Kreislinie. Der Mittelpunkt teilt ihn in zwei gleich lange Radien; seine Länge ist doppelt so groß wie die eines Radius desselben Kreises. Ein Radius verbindet Mittelpunkt und Kreislinie. Eine beliebige Sehne ohne Mittelpunktdurchgang ist kein Durchmesser; eine Strecke zu einem inneren Punkt ist nicht der vollständige Radius. Verglichen werden Strecken desselben Kreises, nicht verschiedener Kreisgrößen.
+
+FSP verwendet Radius und Durchmesser nur als passiven Wortschatz. Das Verstehen genannter Begriffe und der Beziehung darf durch passende Zuordnung erkennbar werden; selbstständiges Aussprechen, schriftliches Benennen, Definitionen und die Zeichen r/d/M werden hier nicht verlangt. Die GS-Fachwortzeile wird gesondert geprüft und nicht über diesen begrenzten Inhaltsanschluss als vollständig abgedeckt ausgegeben.
+
+Vorausgesetzt sind eine bekannte Kreisvorstellung, ein erkennbarer Mittelpunkt, gerade Strecken und die anschauliche Beziehung ganz/halb beziehungsweise doppelt. Der FSP-Bezug bleibt im Kontext der Kreisgestaltung; die Teilkarte prüft die in der Bemerkung genannte Beziehung, nicht die Beherrschung des gesamten Zeichenverfahrens.
+
+Fachspezifisch: geometrische Längenbeziehung innerhalb desselben Kreises ohne numerische Längenangaben. Keine Obergrenze für Radius oder Durchmesser und keine bestimmte Maßeinheit in diesen Zielzeilen belegt. Der Faktor zwei beschreibt das Verhältnis, keinen Zahlenraum. Keine arithmetischen Grenzen bis 20 oder 100, keine Zentimeter-, Dezimal- oder Umrechnungsanforderungen und keine Mess-/Zeichentoleranz erfinden. Konkrete Kreisgröße und Darstellung sind didaktisch festzulegen. Ein entarteter Kreis mit Radius null ist nicht der ausgewählte Formgegenstand.
+
+Keine vollständige GS-Zieldeckung: aktiver Fachwort- und Symbolgebrauch, numerische Radius-/Durchmesserberechnungen, Maßeinheiten, maßhaltige Konstruktionen, Umfang oder Flächeninhalt, allgemeine Beweise und selbstständige vollständige Gestaltung sind nicht eingeschlossen. Das FSP-Zeichenverfahren bleibt als Quellenkontext sichtbar, wird durch diese Beziehungskarte aber nicht vollständig geprüft.
+
+142Karten,110stufengleich/32stufenübergreifend;231Inventurzeilen,eine erste begrenzte Zeilenprüfung;25offeneAnschlussfragen. EineFormen-Zeile ungeprüft. Deutsch abgeschlossen.
+
+GS1/2 Fachbegriffe186992 einzeln gegen beide FSP-Bänder prüfen: Grundformnamen und Merkmale auf37832/37836, besondere Formen35524/35525/35526, Radius/Durchmesser35529 ausdrücklich nur passiver Wortschatz. Aktiven Fachwortgebrauch, Zeichen M/r/d und bloßes Inhaltsverständnis getrennt entscheiden;MA142 ist kein vollständiger Fachwortanschluss. Danach restliche Zeichenverfahren186984 einschließlich Kreis/Zirkel gezielt prüfen und Formenblock-Rest bilanziert sichern. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten;Deutsch abgeschlossen halten.
+
+Nachweise: curriculum/mathematik/review_batch_163.json.

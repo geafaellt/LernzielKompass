@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-11-30.6",
+  "version": "MA-2026-12-01.1",
   "checked_on": "2026-11-30",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2005,6 +2005,18 @@
       "id": "Q-MA-page139_37982",
       "title": "FSP Lernen Mathematik 1/2 · Freihandzeichnen",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37982",
+      "version": "2019"
+    },
+    {
+      "id": "Q-MA-page912_186991",
+      "title": "GS Mathematik 1/2 · Beziehung Durchmesser und Radius",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_186991",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page139_35529",
+      "title": "FSP Lernen Mathematik 3/4 · Darstellen von Kreisen mit dem Zirkel",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35529",
       "version": "2019"
     }
   ],
@@ -13568,6 +13580,80 @@
         "fsp": "37981 eigenes Hauptziel Gestalten;37982 Freihandzeichnen eigenes Unterziel. Keine Ebene aus benachbartem Kennen37980 übernehmen. Polygonale Auswahl didaktisch.",
         "context_only_gs_ids": [
           "page912_1803"
+        ]
+      }
+    },
+    {
+      "id": "MA-142",
+      "subject": "Mathematik",
+      "theme": "Radius und Durchmesser am Kreis in Beziehung setzen",
+      "app_area": "MA-page912_1749",
+      "status": "Begrenzter Anschluss · GS 1/2 → FSP 3/4",
+      "gs_anchor": "GS Mathematik Kl. 1/2 · Raum und Form · Beziehung Durchmesser und Radius unter Übertragen",
+      "fsp_anchor": "FSP Lernen Mathematik Kl. 3/4 · Wünsche, Träume, Fantasie · Radius und Durchmesser als Bemerkung zur Kreisgestaltung unter Gestalten",
+      "gs_operator": "Übertragen",
+      "fsp_operator": "Gestalten",
+      "operator_relation": "Amtliche Lernzielebenen: GS Übertragen aus dem Hauptziel zu linearen und ebenen Figuren; FSP Gestalten aus dem Hauptziel zu Fantasieformen. Übertragen betrifft bekannte Kenntnisse in vergleichbaren Kontexten. Gestalten umfasst selbstständiges Planen, Durchführen und Kontrollieren auf komplexer Wissensgrundlage (Definitionen beider Lehrpläne S. V/PDF 5). Die Beziehung zwischen Radius und Durchmesser ist keine eigene FSP-Hauptzielzeile: Sie steht in der Bemerkung zum Darstellen von Kreisen mit dem Zirkel. Zeigen, Zuordnen, Darstellen, Verdoppeln und Halbieren sind keine Ersatzangaben für Lernzielebenen. Dieser Ausschnitt belegt nicht das gesamte Übertragen- oder Gestalten-Hauptziel. Stufenübergreifend: GS 1/2 → FSP 3/4. FSP 1/2 nennt Kreis als Grundform und dessen Darstellung sowie Freihandzeichnen von Fantasieformen, aber keine ausdrückliche Radius-Durchmesser-Beziehung. Diese positive Grundformbasis bleibt auf MA-137/138 erhalten; die engere Beziehung ist in der FSP-Bemerkung zu Kreisgestaltung im Band 3/4 belegt. Kein Ausschluss wegen unterschiedlicher Zahlenräume.",
+      "gs_target_ids": [
+        "page912_1803",
+        "page912_186991"
+      ],
+      "fsp_target_ids": [
+        "page139_35521",
+        "page139_35524",
+        "page139_35529"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1803",
+        "Q-MA-page912_186991",
+        "Q-MA-page139_35521",
+        "Q-MA-page139_35524",
+        "Q-MA-page139_35529"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Didaktisch konkretisiert wird die Beziehung an einem einzelnen Kreis: Ein Durchmesser verläuft durch den Mittelpunkt und verbindet zwei gegenüberliegende Punkte der Kreislinie. Der Mittelpunkt teilt ihn in zwei gleich lange Radien; seine Länge ist doppelt so groß wie die eines Radius desselben Kreises. Ein Radius verbindet Mittelpunkt und Kreislinie. Eine beliebige Sehne ohne Mittelpunktdurchgang ist kein Durchmesser; eine Strecke zu einem inneren Punkt ist nicht der vollständige Radius. Verglichen werden Strecken desselben Kreises, nicht verschiedener Kreisgrößen. FSP verwendet Radius und Durchmesser nur als passiven Wortschatz. Das Verstehen genannter Begriffe und der Beziehung darf durch passende Zuordnung erkennbar werden; selbstständiges Aussprechen, schriftliches Benennen, Definitionen und die Zeichen r/d/M werden hier nicht verlangt. Die GS-Fachwortzeile wird gesondert geprüft und nicht über diesen begrenzten Inhaltsanschluss als vollständig abgedeckt ausgegeben. Vorausgesetzt sind eine bekannte Kreisvorstellung, ein erkennbarer Mittelpunkt, gerade Strecken und die anschauliche Beziehung ganz/halb beziehungsweise doppelt. Der FSP-Bezug bleibt im Kontext der Kreisgestaltung; die Teilkarte prüft die in der Bemerkung genannte Beziehung, nicht die Beherrschung des gesamten Zeichenverfahrens. Keine vollständige GS-Zieldeckung: aktiver Fachwort- und Symbolgebrauch, numerische Radius-/Durchmesserberechnungen, Maßeinheiten, maßhaltige Konstruktionen, Umfang oder Flächeninhalt, allgemeine Beweise und selbstständige vollständige Gestaltung sind nicht eingeschlossen. Das FSP-Zeichenverfahren bleibt als Quellenkontext sichtbar, wird durch diese Beziehungskarte aber nicht vollständig geprüft.",
+      "shared_object_suggestion": "Der Durchmesser eines Kreises und seine beiden gleich langen Radiusabschnitte.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind setzt Radius und Durchmesser desselben Kreises über die anschauliche Doppel-Hälfte-Beziehung in Verbindung.",
+          "criterion": "Der Durchmesser wird als Strecke durch den Mittelpunkt zwischen zwei gegenüberliegenden Punkten der Kreislinie zugeordnet. Seine beiden Abschnitte vom Mittelpunkt zur Kreislinie werden als gleich lang erkannt. Der ganze Durchmesser entspricht zwei solchen Radiuslängen. Keine numerischen Längen oder symbolische Formel verlangt.",
+          "status": "Didaktische Konkretisierung der Zielzeile Beziehung Durchmesser und Radius und der Bemerkung Verdoppeln/Halbieren unter Übertragen; kein vollständiger Fachwortnachweis."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind versteht im Kreisgestaltungskontext die genannten Begriffe Radius und Durchmesser und deren anschauliche Längenbeziehung.",
+          "criterion": "Bei genannten Begriffen ist die Zuordnung zum Mittelpunkt–Kreislinie-Abschnitt beziehungsweise zur ganzen Strecke durch den Mittelpunkt zwischen gegenüberliegenden Punkten der Kreislinie zutreffend. Die beiden Radiusabschnitte desselben Durchmessers werden als gleich lang und zusammen als ganzer Durchmesser zugeordnet. Selbstständiges Benennen, Schreiben der Begriffe oder r/d/M, Zahlenrechnungen und ein eigenständiges Zeichenverfahren werden hier nicht verlangt.",
+          "scope_status": "domain_specific",
+          "status": "Didaktische Konkretisierung der Bemerkung Beziehung zwischen Radius und Durchmesser unter Gestalten. Passiver Wortschatz ausdrücklich gewahrt; geometrische Doppel-Hälfte-Konkretisierung, keine zusätzliche amtliche Rechenpflicht."
+        }
+      ],
+      "fsp_scope": {
+        "status": "domain_specific",
+        "summary": "Fachspezifisch: Radius-Durchmesser-Beziehung ohne Längenwerte",
+        "detail": "Fachspezifisch: geometrische Längenbeziehung innerhalb desselben Kreises ohne numerische Längenangaben. Keine Obergrenze für Radius oder Durchmesser und keine bestimmte Maßeinheit in diesen Zielzeilen belegt. Der Faktor zwei beschreibt das Verhältnis, keinen Zahlenraum. Keine arithmetischen Grenzen bis 20 oder 100, keine Zentimeter-, Dezimal- oder Umrechnungsanforderungen und keine Mess-/Zeichentoleranz erfinden. Konkrete Kreisgröße und Darstellung sind didaktisch festzulegen. Ein entarteter Kreis mit Radius null ist nicht der ausgewählte Formgegenstand.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_35529"
+        ],
+        "planning_rule": "Vorausgesetzt sind eine bekannte Kreisvorstellung, ein erkennbarer Mittelpunkt, gerade Strecken und die anschauliche Beziehung ganz/halb beziehungsweise doppelt. Der FSP-Bezug bleibt im Kontext der Kreisgestaltung; die Teilkarte prüft die in der Bemerkung genannte Beziehung, nicht die Beherrschung des gesamten Zeichenverfahrens. Fachspezifisch: geometrische Längenbeziehung innerhalb desselben Kreises ohne numerische Längenangaben. Keine Obergrenze für Radius oder Durchmesser und keine bestimmte Maßeinheit in diesen Zielzeilen belegt. Der Faktor zwei beschreibt das Verhältnis, keinen Zahlenraum. Keine arithmetischen Grenzen bis 20 oder 100, keine Zentimeter-, Dezimal- oder Umrechnungsanforderungen und keine Mess-/Zeichentoleranz erfinden. Konkrete Kreisgröße und Darstellung sind didaktisch festzulegen. Ein entarteter Kreis mit Radius null ist nicht der ausgewählte Formgegenstand. FSP verwendet Radius und Durchmesser nur als passiven Wortschatz. Das Verstehen genannter Begriffe und der Beziehung darf durch passende Zuordnung erkennbar werden; selbstständiges Aussprechen, schriftliches Benennen, Definitionen und die Zeichen r/d/M werden hier nicht verlangt. Die GS-Fachwortzeile wird gesondert geprüft und nicht über diesen begrenzten Inhaltsanschluss als vollständig abgedeckt ausgegeben. Aufgaben, weitere Lernhandlungen und Hilfsmittel legt ausschließlich die Lehrkraft fest. Freitexte sind nicht automatisch fachlich validiert."
+      },
+      "evidence_classification": {
+        "gs": "1803 Hauptziel nur Kontext;186991 Zielzeile Beziehung, Verdoppeln/Halbieren in der Bemerkung.",
+        "fsp": "35521 Hauptziel Gestalten;35524 Kreisgestaltungskontext;35529 Ziel Darstellen von Kreisen mit dem Zirkel. Radius-Durchmesser-Beziehung und passiver Wortschatz ausschließlich in der Bemerkung; begrenzter Bemerkungsanschluss, keine neue Hauptzielebene.",
+        "context_only_gs_ids": [
+          "page912_1803"
+        ],
+        "fsp_remark_anchors": [
+          "page139_35529"
         ]
       }
     }
