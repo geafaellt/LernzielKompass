@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-01.2",
+  "version": "MA-2026-12-01.3",
   "checked_on": "2026-11-30",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -13661,6 +13661,87 @@
         "fsp": "35521 Hauptziel Gestalten;35524 Kreisgestaltungskontext;35529 Ziel Darstellen von Kreisen mit dem Zirkel. Radius-Durchmesser-Beziehung und passiver Wortschatz ausschließlich in der Bemerkung; begrenzter Bemerkungsanschluss, keine neue Hauptzielebene.",
         "context_only_gs_ids": [
           "page912_1803"
+        ],
+        "fsp_remark_anchors": [
+          "page139_35529"
+        ]
+      }
+    },
+    {
+      "id": "MA-143",
+      "subject": "Mathematik",
+      "theme": "Kreis nach dem amtlichen Zirkelverfahren darstellen",
+      "app_area": "MA-page912_1749",
+      "status": "Begrenzter Anschluss · GS 1/2 → FSP 3/4",
+      "gs_anchor": "GS Mathematik Kl.1/2 · Zeichnen ebener Figuren; Umgang mit dem Zirkel in der Bemerkung",
+      "fsp_anchor": "FSP Lernen Mathematik Kl.3/4 · Darstellen von Kreisen mit dem Zirkel unter Gestalten",
+      "gs_operator": "Übertragen",
+      "fsp_operator": "Gestalten",
+      "operator_relation": "Amtliche Lernzielebenen: GS Übertragen aus1803; FSP Gestalten aus35521. Übertragen bedeutet bekannte Kenntnisse und Verfahren in vergleichbaren Kontexten verwenden. Gestalten umfasst selbstständiges Planen, Durchführen und Kontrollieren auf komplexer Wissensgrundlage sowie neue Folgerungen (Definitionstabellen beider Lehrpläne). Zeichnen und Darstellen sind Zielhandlungen, keine zusätzlichen Lernzielebenen. Das begrenzte Verfahrensziel belegt nicht das gesamte Hauptziel Übertragen oder Gestalten. Stufenübergreifender Anschluss GS1/2 → FSP3/4. FSP1/2 nennt Kreisgrundform und zeichnerisches Darstellen unter Kennen37821 sowie Freihandzeichnen und Umgang mit Lineal/Schablone unter Gestalten37981. Diese positiven stufengleichen Bezüge belegen noch kein ausdrücklich ausgewiesenes Zirkelverfahren. FSP3/4 nennt das Verfahren in35529 unmittelbar. Kein Ausschluss wegen unterschiedlicher Zahlenräume.",
+      "gs_target_ids": [
+        "page912_1803",
+        "page912_1804",
+        "page912_186983",
+        "page912_186984"
+      ],
+      "fsp_target_ids": [
+        "page139_35521",
+        "page139_35524",
+        "page139_35529"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1803",
+        "Q-MA-page912_1804",
+        "Q-MA-page912_186983",
+        "Q-MA-page912_186984",
+        "Q-MA-page139_35521",
+        "Q-MA-page139_35524",
+        "Q-MA-page139_35529"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Ein einzelner Kreis als Bestandteil des FSP-Gestaltungskontexts wird entsprechend dem ausdrücklich genannten Zirkelverfahren dargestellt. Festbleibender Mittelpunkt und gleichbleibende Öffnung sowie eine geschlossene Kreislinie konkretisieren den Verfahrenserfolg didaktisch. Eine nur rund aussehende Freihandzeichnung belegt diesen Verfahrensausschnitt noch nicht. Die Kreislinie allein belegt auch keine vollständige selbstständige Fantasiegestaltung. Vorausgesetzt sind eine bekannte Kreisvorstellung und individuell verfügbare motorische Voraussetzungen für das ausgewählte Verfahren. Die Lehrkraft legt Größe, Lage und Unterstützungsrahmen fest. Unterstützte Ausführung ist transparent zu dokumentieren; eine durch fremde Führung entstandene Kreislinie belegt nicht automatisch eigene Verfahrenskompetenz. Der Gestaltungskontext bleibt erhalten; ein vollständiges Ornament ist kein Erfolgskriterium dieser Teilkarte. Keine vollständige GS-Zieldeckung: weitere Figuren und Zeichenverfahren, maßhaltiges Zeichnen nach numerischen Vorgaben, Kreisornamente, Umfang/Flächeninhalt, geometrische Beweise und vollständige selbstständige Gestaltung sind nicht eingeschlossen. Die Radius-Durchmesser-Beziehung bleibt aufMA-142 gesondert. Im FSP bleiben Radius und Durchmesser passiver Wortschatz; aktives Benennen, Definitionen und Zeichen M/r/d sind keine Erfolgskriterien dieses Anschlusses. Die Nennung des Zirkels gibt den amtlichen Verfahrensinhalt wieder. Sie ist keine automatisch befüllte Hilfsmittel- oder Aufgabenempfehlung. Aufgaben, weitere Lernhandlungen und Hilfsmittel bleiben Lehrkraftentscheidung. Eigene Freitexte sind nicht automatisch fachlich validiert.",
+      "shared_object_suggestion": "Eine geschlossene Kreislinie um einen festbleibenden Mittelpunkt.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind stellt einen Kreis unter Verwendung des in der GS-Bemerkung genannten Zirkelverfahrens dar.",
+          "criterion": "Der Mittelpunkt und die Öffnung bleiben während der Darstellung gleich; die entstehende Kreislinie ist geschlossen. Der Verfahrensbezug muss erkennbar sein. Numerische Längen, Maßeinheiten und eine erfundene Genauigkeitstoleranz werden nicht vorausgesetzt.",
+          "status": "Didaktische Konkretisierung von Zeichnen186984 samt Bemerkung Umgang mit dem Zirkel unter Übertragen1803."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind stellt im Gestaltungskontext einen Kreis entsprechend dem amtlich genannten Zirkelverfahren dar.",
+          "criterion": "Bei der Ausführung bleiben Mittelpunkt und Öffnung gleich; es entsteht eine geschlossene Kreislinie. Ein beliebiger runder Umriss allein genügt nicht zum Nachweis des Verfahrens. Der vereinbarte Unterstützungsrahmen wird berücksichtigt und dokumentiert. Keine numerischen Längen, aktive Verwendung von Radius/Durchmesser oder Zeichen M/r/d verlangt.",
+          "scope_status": "domain_specific",
+          "status": "Didaktische Konkretisierung des Unterziels35529 unter Gestalten35521; kein Nachweis vollständiger selbstständiger Gesamtgestaltung."
+        }
+      ],
+      "fsp_scope": {
+        "status": "domain_specific",
+        "summary": "Fachspezifisch: Kreiszeichnung ohne numerische Längenvorgaben",
+        "detail": "Fachspezifisch: qualitative Kreiszeichnung mit festbleibendem Mittelpunkt und gleichbleibendem Abstand zur Kreislinie. Keine Obergrenze für Radius, Durchmesser oder Zeichnungsgröße und keine Maßeinheit in diesen Zielzeilen belegt. Keine arithmetischen Grenzen bis20 oder100, keine numerischen Längen oder Mess-/Zeichentoleranzen ergänzen. Größe und Lage werden didaktisch festgelegt; ein entarteter Kreis mit Radius null ist nicht der ausgewählte Gegenstand.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_35529"
+        ],
+        "planning_rule": "Vorausgesetzt sind eine bekannte Kreisvorstellung und individuell verfügbare motorische Voraussetzungen für das ausgewählte Verfahren. Die Lehrkraft legt Größe, Lage und Unterstützungsrahmen fest. Unterstützte Ausführung ist transparent zu dokumentieren; eine durch fremde Führung entstandene Kreislinie belegt nicht automatisch eigene Verfahrenskompetenz. Der Gestaltungskontext bleibt erhalten; ein vollständiges Ornament ist kein Erfolgskriterium dieser Teilkarte. Fachspezifisch: qualitative Kreiszeichnung mit festbleibendem Mittelpunkt und gleichbleibendem Abstand zur Kreislinie. Keine Obergrenze für Radius, Durchmesser oder Zeichnungsgröße und keine Maßeinheit in diesen Zielzeilen belegt. Keine arithmetischen Grenzen bis20 oder100, keine numerischen Längen oder Mess-/Zeichentoleranzen ergänzen. Größe und Lage werden didaktisch festgelegt; ein entarteter Kreis mit Radius null ist nicht der ausgewählte Gegenstand. Keine vollständige GS-Zieldeckung: weitere Figuren und Zeichenverfahren, maßhaltiges Zeichnen nach numerischen Vorgaben, Kreisornamente, Umfang/Flächeninhalt, geometrische Beweise und vollständige selbstständige Gestaltung sind nicht eingeschlossen. Die Radius-Durchmesser-Beziehung bleibt aufMA-142 gesondert. Im FSP bleiben Radius und Durchmesser passiver Wortschatz; aktives Benennen, Definitionen und Zeichen M/r/d sind keine Erfolgskriterien dieses Anschlusses. Die Nennung des Zirkels gibt den amtlichen Verfahrensinhalt wieder. Sie ist keine automatisch befüllte Hilfsmittel- oder Aufgabenempfehlung. Aufgaben, weitere Lernhandlungen und Hilfsmittel bleiben Lehrkraftentscheidung. Eigene Freitexte sind nicht automatisch fachlich validiert."
+      },
+      "evidence_classification": {
+        "gs": "1803 Hauptziel nur Kontext;1804 Darstellen mit Kreis186983 als Inhalt;186984 Zeichnen. Zirkelverfahren in der GS-Bemerkung, keine eigene Hauptzielzeile.",
+        "fsp": "35521 Hauptziel Gestalten;35524 Gestaltungskontext;35529 ausdrückliches Verfahrensunterziel. Radius/Durchmesser und passiver Wortschatz stehen in dessen Bemerkung.",
+        "context_only_gs_ids": [
+          "page912_1803"
+        ],
+        "gs_remark_anchors": [
+          "page912_186984"
         ],
         "fsp_remark_anchors": [
           "page139_35529"

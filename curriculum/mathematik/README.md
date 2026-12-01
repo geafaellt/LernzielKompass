@@ -1,10 +1,10 @@
-# Mathematik-Abgleich · MA-164
+# Mathematik-Abgleich · MA-165
 
-**Aktueller Fortsetzungspunkt MA-164:** GS1/2 restliche Zeichen-/Darstellungsverfahren186984 gezielt gegen beide FSP-Bänder prüfen, insbesondere Kreis/Zirkel mit35529 unterGestalten35521. Verfahrensziel von Radius-Durchmesser-Bemerkung und passivem Wortschatz trennen; MA138 belegt nur erkennbare Grundformzeichnung,MA142 nur Beziehung. Danach Formenblock1803 mit11Inventurzeilen und verbleibenden Grenzen zusammenführen; nicht jede Teildeckung als vollständiges Übertragen ausgeben. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten. Fachwortzeile186992 inMA164 einmalig mit13Einzelbegriffen geprüft; keine neue Erstzählung. Deutsch abgeschlossen halten.
+**Aktueller Fortsetzungspunkt MA-165:** GS1/2 Zeichenrest186984: Lineal, Geometrieschablone und Geometriedreieck gegen FSP1/2 Gestalten37981/37983 und Kennen37821/37844 sowie FSP3/4 Gestalten35521/35527/35535 prüfen. MA143 klärt den begrenzten Zirkel-Verfahrensausschnitt, MA138 die Grundformzeichnung undMA142 die Radius-Durchmesser-Beziehung. Danach Formenblock1803 mit11Inventurzeilen bilanzieren; keine vollständige Hauptzieldeckung aus Teilkarten ableiten. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten; Deutsch abgeschlossen halten.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
-Einhundertzweiundvierzig Karten dokumentieren begrenzte Anschlüsse. Einhundertzehn liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140 und MA-142 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
+Einhundertdreiundvierzig Karten dokumentieren begrenzte Anschlüsse. Einhundertzehn liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140 und MA-142 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
 
 | Karten | Geprüfte Ausschnitte |
 | --- | --- |
@@ -2103,3 +2103,26 @@ Nachweise: curriculum/mathematik/review_batch_164.json.
 
 
 MA-164 veröffentlicht und live geprüft: App1.460, Commit d441b1c9f0241aebd3b32fe3be8a92c6e66198e2. [GitHub Pages erfolgreich](https://github.com/geafaellt/LernzielKompass/actions/runs/46644603098). Ausgelieferte HTML-Datei bytegleich zu Root und Dist (5935623 Bytes; SHA256 77fe22c789d3714c70795520ea021b83a50e222c34f5a5ac6d346771bea565f9). Sechs Daten-/Regelprüfungen, gezielte Karten-/Mobilprüfungen und Lernzielebenen455Karten/910Seiten lokal und live bestanden. 13Begriffsentscheidungen als eine Erstprüfung;7begrenzte aktive Teilanschlüsse,6Begriffe ohne hinreichenden aktiven Direktanschluss. Keine ganze Nichtanschlusszeile.142Karten erhalten, nurMA137/139 präzisiert. Keine UI-Codeänderung, kein neuer vollständiger142Karten-Funktionslauf, keine neue PDF-Bildprüfung; separate Zeiger-/Scroll-Prüflücke bleibt offen. Deutsch bleibt abgeschlossen. Nächster Prüfpunkt: Zeichenverfahren186984, danach Hauptzielrest1803; Gesamtprüfung Mathematik weiterhin unvollständig.
+
+
+## MA-165 · Kreiszeichnen als Verfahrensanschluss
+
+Stufenübergreifender Anschluss GS1/2 → FSP3/4. FSP1/2 nennt Kreisgrundform und zeichnerisches Darstellen unter Kennen37821 sowie Freihandzeichnen und Umgang mit Lineal/Schablone unter Gestalten37981. Diese positiven stufengleichen Bezüge belegen noch kein ausdrücklich ausgewiesenes Zirkelverfahren. FSP3/4 nennt das Verfahren in35529 unmittelbar. Kein Ausschluss wegen unterschiedlicher Zahlenräume.
+
+Amtliche Lernzielebenen: GS Übertragen aus1803; FSP Gestalten aus35521. Übertragen bedeutet bekannte Kenntnisse und Verfahren in vergleichbaren Kontexten verwenden. Gestalten umfasst selbstständiges Planen, Durchführen und Kontrollieren auf komplexer Wissensgrundlage sowie neue Folgerungen (Definitionstabellen beider Lehrpläne). Zeichnen und Darstellen sind Zielhandlungen, keine zusätzlichen Lernzielebenen. Das begrenzte Verfahrensziel belegt nicht das gesamte Hauptziel Übertragen oder Gestalten.
+
+Ein einzelner Kreis als Bestandteil des FSP-Gestaltungskontexts wird entsprechend dem ausdrücklich genannten Zirkelverfahren dargestellt. Festbleibender Mittelpunkt und gleichbleibende Öffnung sowie eine geschlossene Kreislinie konkretisieren den Verfahrenserfolg didaktisch. Eine nur rund aussehende Freihandzeichnung belegt diesen Verfahrensausschnitt noch nicht. Die Kreislinie allein belegt auch keine vollständige selbstständige Fantasiegestaltung.
+
+Vorausgesetzt sind eine bekannte Kreisvorstellung und individuell verfügbare motorische Voraussetzungen für das ausgewählte Verfahren. Die Lehrkraft legt Größe, Lage und Unterstützungsrahmen fest. Unterstützte Ausführung ist transparent zu dokumentieren; eine durch fremde Führung entstandene Kreislinie belegt nicht automatisch eigene Verfahrenskompetenz. Der Gestaltungskontext bleibt erhalten; ein vollständiges Ornament ist kein Erfolgskriterium dieser Teilkarte.
+
+Fachspezifisch: qualitative Kreiszeichnung mit festbleibendem Mittelpunkt und gleichbleibendem Abstand zur Kreislinie. Keine Obergrenze für Radius, Durchmesser oder Zeichnungsgröße und keine Maßeinheit in diesen Zielzeilen belegt. Keine arithmetischen Grenzen bis20 oder100, keine numerischen Längen oder Mess-/Zeichentoleranzen ergänzen. Größe und Lage werden didaktisch festgelegt; ein entarteter Kreis mit Radius null ist nicht der ausgewählte Gegenstand.
+
+Keine vollständige GS-Zieldeckung: weitere Figuren und Zeichenverfahren, maßhaltiges Zeichnen nach numerischen Vorgaben, Kreisornamente, Umfang/Flächeninhalt, geometrische Beweise und vollständige selbstständige Gestaltung sind nicht eingeschlossen. Die Radius-Durchmesser-Beziehung bleibt aufMA-142 gesondert. Im FSP bleiben Radius und Durchmesser passiver Wortschatz; aktives Benennen, Definitionen und Zeichen M/r/d sind keine Erfolgskriterien dieses Anschlusses.
+
+Die Nennung des Zirkels gibt den amtlichen Verfahrensinhalt wieder. Sie ist keine automatisch befüllte Hilfsmittel- oder Aufgabenempfehlung. Aufgaben, weitere Lernhandlungen und Hilfsmittel bleiben Lehrkraftentscheidung. Eigene Freitexte sind nicht automatisch fachlich validiert.
+
+143Karten,110stufengleich/33stufenübergreifend;231Inventurzeilen,keine neue Erstzählung;25Anschlussfragen. Deutsch abgeschlossen.
+
+GS1/2 Zeichenrest186984: Lineal, Geometrieschablone und Geometriedreieck gegen FSP1/2 Gestalten37981/37983 und Kennen37821/37844 sowie FSP3/4 Gestalten35521/35527/35535 prüfen. MA143 klärt den begrenzten Zirkel-Verfahrensausschnitt, MA138 die Grundformzeichnung undMA142 die Radius-Durchmesser-Beziehung. Danach Formenblock1803 mit11Inventurzeilen bilanzieren; keine vollständige Hauptzieldeckung aus Teilkarten ableiten. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten; Deutsch abgeschlossen halten.
+
+Nachweise: curriculum/mathematik/review_batch_165.json.
