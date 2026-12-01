@@ -4,7 +4,7 @@ Der LernzielKompass unterstützt Lehrkräfte bei der Planung lernzieldifferenzie
 
 Lernzielebenen wie „Kennen“ oder „Anwenden“ beschreiben die Anforderungen eines Lehrplanziels. Aufgabenoperatoren wie „nenne“ oder „erkläre“ geben die konkrete Tätigkeit in einer Aufgabe vor. Die bestehenden technischen Feldnamen `gs_operator`, `fsp_operator` und `operator_relation` bleiben aus Kompatibilitätsgründen erhalten. Die Felder können auch Zielhandlungen und Hinweise aus der konkreten Zielzeile enthalten. Gespeicherte Bewertungsentwürfe behalten ihre bisherigen Schlüssel.
 
-**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.457** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
+**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.458** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
 
 Diese Übersicht wurde am 08.11.2026 mit den Projektnachweisen abgeglichen. Maßgeblich sind die unten verlinkten Prüfdateien; ältere Prüfpakete dokumentieren historische Stände.
 
@@ -678,3 +678,6 @@ Fachspezifischer qualitativer Geltungsbereich: eine konkret festgelegte polygona
 GS1/2 Radius/Durchmesser186991 gegen beide FSP-Bänder prüfen, insbesondere FSP3/4 Gestalten35521→35524→35529 samt Bemerkung Beziehung zwischen Radius und Durchmesser und nur passivem Wortschatz. Inhaltsbeziehung, Fachwortgebrauch und Zirkelverfahren getrennt halten; keine numerischen Längen oder Obergrenzen erfinden. Danach Fachbegriffe186992 und übrige Zeichen-/Darstellungsverfahren186984. MA141 klärt den ausgewählten polygonalen Freihandausschnitt stufengleich; Vieleckfrage ausMA161 geschlossen, allgemeine Begriffsdeckung bleibt dokumentierte Grenze. Anschließend Rechendreiecksrest187201 und gekoppelte Ketten; Deutsch abgeschlossen halten.
 
 Nachweise: curriculum/mathematik/review_batch_162.json.
+
+
+MA-162 veröffentlicht und live geprüft: App1.458, Commit 9f24dd33f74b8c5c72e55026c07c0a79f27983e7. [GitHub Pages erfolgreich](https://github.com/geafaellt/LernzielKompass/actions/runs/46596121483). Die ausgelieferte HTML-Datei stimmt bytegenau mit Root und Dist überein (SHA256 0422db75f4d6477ea8ab2268304f7c7b1268c3af5f48219bfaf5825266d3b436). Sechs Daten-/Regelprüfungen sowie gezielte Formen-/Regressionskarten und Lernzielebenen454Karten/908Seiten lokal und live bestanden, einschließlich Mobil320/390 und Erhalt eigener Lehrkraftentwürfe. Keine UI-Codeänderung, kein neuer vollständiger141Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; separate Zeiger-/Scroll-Prüflücke bleibt offen. Deutsch bleibt abgeschlossen. Nächster Prüfpunkt: Radius/Durchmesser186991, danach Fachbegriffe und übrige Zeichenverfahren; Gesamtprüfung Mathematik weiterhin unvollständig.
