@@ -6728,8 +6728,24 @@
   },
   "latest_publication": {
     "batch": "MA-167",
-    "status": "pending_publication",
+    "status": "published_verified",
     "app_version": "1.462",
+    "app_commit": "71887b76d23b4762d37789c2f2c2cddebcab9ff0",
+    "app_tree": "77fe92d076b072b64a6d246871f6494b8291d5b4",
+    "html_blob": "600ac4362f002fbdb8e62457467406662c0f2528",
+    "pages_run": 46833605884,
+    "pages_url": "https://github.com/geafaellt/LernzielKompass/actions/runs/46833605884",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.462-ma167",
+    "live_sha256": "7cd0f5e1c87f2f1b66b862e614987d606dbe8ac18c87e1e33de54d61a3886cdc",
+    "live_bytes": 5948081,
+    "live_byte_identical": true,
+    "verified_at": "2026-12-02 07:34:48 UTC",
+    "live_browser": "Gezielte Karten MA138/142/143 und Regression007/018/084 lokal/live bestanden; Quellen, Ziele, Geltungsbereich in Karte/Zielen/Output, leere Aufgaben/Hilfsmittel, Lehrkraftentwürfe, Fachwechsel und Mobil320/390. Lernzielebenen456Karten/912Seiten lokal/live bestanden.",
+    "limits": [
+      "Keine UI-Codeänderung; kein neuer vollständiger143Karten-Funktionslauf.",
+      "Native Tastaturprüfung; separate Zeiger-/Scroll-Prüflücke bleibt offen.",
+      "Keine neue PDF-Bildprüfung oder erneute semantische Vollprüfung aller456Karten."
+    ],
     "previous": {
       "batch": "MA-165",
       "status": "published_verified",

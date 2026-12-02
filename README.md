@@ -4,7 +4,7 @@ Der LernzielKompass unterstützt Lehrkräfte bei der Planung lernzieldifferenzie
 
 Lernzielebenen wie „Kennen“ oder „Anwenden“ beschreiben die Anforderungen eines Lehrplanziels. Aufgabenoperatoren wie „nenne“ oder „erkläre“ geben die konkrete Tätigkeit in einer Aufgabe vor. Die bestehenden technischen Feldnamen `gs_operator`, `fsp_operator` und `operator_relation` bleiben aus Kompatibilitätsgründen erhalten. Die Felder können auch Zielhandlungen und Hinweise aus der konkreten Zielzeile enthalten. Gespeicherte Bewertungsentwürfe behalten ihre bisherigen Schlüssel.
 
-**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.461** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
+**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.462** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
 
 Diese Übersicht wurde am 08.11.2026 mit den Projektnachweisen abgeglichen. Maßgeblich sind die unten verlinkten Prüfdateien; ältere Prüfpakete dokumentieren historische Stände.
 
@@ -791,3 +791,6 @@ Fachspezifischer qualitativer Umrissbezug. Die ausgewählte Kontur muss als dies
 GS1/2 Zeichenrest186984: gerade Figurenbegrenzung/Linealfunktion gegen FSP1/2 Gestalten37981→37983 und FSP3/4 Gestalten35521→35535 konkret prüfen; bestehenden Grundform-/Vieleckkartenumfang beachten. Schablonieren einer bekannten Grundform ist aufMA138 unterKennen37821 begrenzt geklärt, keine neue Karte oder Erstzählung. Danach Formenblock1803 mit11Inventurzeilen und verbleibenden Grenzen bilanzieren; keine vollständige Hauptzieldeckung aus Teilkarten ableiten. Anschließend Rechendreiecksrest187201/gekoppelteKetten; Deutsch abgeschlossen halten.
 
 Nachweise: curriculum/mathematik/review_batch_167.json.
+
+
+MA-167 vorbereitet am01.12., veröffentlicht und live geprüft am02.12.2026: App1.462, Commit 71887b76d23b4762d37789c2f2c2cddebcab9ff0. [GitHub Pages erfolgreich](https://github.com/geafaellt/LernzielKompass/actions/runs/46833605884). Ausgelieferte HTML-Datei bytegleich zu Root/Dist (5948081 Bytes; SHA256 7cd0f5e1c87f2f1b66b862e614987d606dbe8ac18c87e1e33de54d61a3886cdc). Sechs Daten-/Regelprüfungen, gezielte Karten-/Mobilprüfungen und Lernzielebenen456Karten/912Seiten lokal/live bestanden.143Karten erhalten,nurMA138 präzisiert;319Quellen,Ebenen undDeutsch unverändert. Keine neue Erstzählung. Keine UI-Codeänderung, kein neuer vollständiger143Karten-Funktionslauf oder PDF-Bildnachweis; separate Zeiger-/Scroll-Prüflücke bleibt offen. Nächster Prüfpunkt: gerade Figurenbegrenzung/Linealfunktion186984, danach Hauptzielbilanz1803. Mathematik weiterhin unvollständig; Deutsch abgeschlossen.
