@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-168",
+  "last_batch": "MA-169",
   "complete": false,
   "counts": {
     "cards": 143,
@@ -4095,8 +4095,8 @@
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37983"
     }
   },
-  "next_id": "page912_1803",
-  "next_step": "FormenblockGS1/2 Hauptziel1803 mit11Inventurzeilen bilanziert abschließen: positive TeilanschlüsseMA137–MA143, aktive/passive Fachwortgrenzen, freie Form-/Gestaltungsansprüche und Zeichenverfahren zusammenführen. MA168 ergänzt die begrenzte Linealfunktion aufMA141; Schablonieren aufMA138 und Zirkelverfahren aufMA143 sind getrennt geklärt. Keine vollständige Übertragen-/Gestalten-Deckung aus der Summe einzelner Teilerfolge ableiten; Restfragen ausdrücklich entscheiden. Danach Rechendreiecksrest187201/gekoppelteKetten fortsetzen; Deutsch abgeschlossen halten.",
+  "next_id": "page912_1804",
+  "next_step": "GS1/2 Darstellen1804: den positiven, noch nicht integrierten nichtzeichnerischen Grundformanschluss gegen FSP1/2 Kennen37821→37832/37844 konkretisieren. MA-138 einschließlich ihrer bisherigen Zeichen- und Schablonierkriterien auf erhaltende Wiederverwendung prüfen; keine neue Karte nur je Methode. FSP3/4 Gestalten35521→35527/35535 und FSP1/2 Gestalten37981→37984 als anders gerahmte Kandidaten gegenprüfen. Keine Aufgaben, Lernhandlungen oder Hilfsmittel vorschlagen; die konkrete Darstellungswahl bleibt Lehrkraftentscheidung. Danach Formenbilanz1803 mit dieser letzten Integrationsfrage aktualisieren und zu Rechendreiecksrest187201/gekoppelten Ketten zurückkehren. Deutsch abgeschlossen halten.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4459,7 +4459,7 @@
       "decision": "Stufenübergreifender Anschluss GS1/2 → FSP3/4. FSP1/2 nennt Kreisgrundform und zeichnerisches Darstellen unter Kennen37821 sowie Freihandzeichnen und Umgang mit Lineal/Schablone unter Gestalten37981. Diese positiven stufengleichen Bezüge belegen noch kein ausdrücklich ausgewiesenes Zirkelverfahren. FSP3/4 nennt das Verfahren in35529 unmittelbar. Kein Ausschluss wegen unterschiedlicher Zahlenräume."
     }
   },
-  "last_review_file": "review_batch_168.json",
+  "last_review_file": "review_batch_169.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -5033,6 +5033,26 @@
       "last_review": "MA-148",
       "limited_connection": "MA-131",
       "boundary_note": "Unbekannter Operand bei bekannten benachbarten Werten ist nicht gleich unbekannte Bildungsregel. Unbeschränkte eindeutige Regelrekonstruktion ohne festgelegte Regelklasse ist kein bestätigter direkter Anschluss und keine neu erfundene GS-Pflicht."
+    },
+    {
+      "gs_id": "page912_1804",
+      "scope": "Nichtzeichnerische Darstellung einer bekannten Grundform: positiver Anschluss noch nicht in MA138 integriert.",
+      "status": "offen",
+      "reason": "GS1804 und FSP1/2-37844 enthalten Darstellen als Zielhandlung; ihre Bemerkungen belegen auch nichtzeichnerische Darstellungsformen. MA-138 verlangt dagegen in beiden Feinzielen ausdrücklich eine Zeichnung und schließt andere Darstellungsformen aus. Das ist eine positive, bisher nicht integrierte Anschlussmöglichkeit, kein begründeter Nichtanschluss. Eine gemeinsame bekannte Grundform mit erhaltenen Begrenzungsmerkmalen ist unabhängig von einer fest vorgeschriebenen Ausführungsweise zu prüfen. Die Bemerkungsbeispiele werden nicht zu einer kumulativen Methodenpflicht und nicht zu automatisch vorgeschlagenen Lernhandlungen oder Hilfsmitteln.",
+      "candidate_ids": [
+        "page139_37821",
+        "page139_37832",
+        "page139_37844",
+        "page139_37981",
+        "page139_37984",
+        "page139_35521",
+        "page139_35527",
+        "page139_35535"
+      ],
+      "follow_up": "GS1/2 Darstellen1804: den positiven, noch nicht integrierten nichtzeichnerischen Grundformanschluss gegen FSP1/2 Kennen37821→37832/37844 konkretisieren. MA-138 einschließlich ihrer bisherigen Zeichen- und Schablonierkriterien auf erhaltende Wiederverwendung prüfen; keine neue Karte nur je Methode. FSP3/4 Gestalten35521→35527/35535 und FSP1/2 Gestalten37981→37984 als anders gerahmte Kandidaten gegenprüfen. Keine Aufgaben, Lernhandlungen oder Hilfsmittel vorschlagen; die konkrete Darstellungswahl bleibt Lehrkraftentscheidung. Danach Formenbilanz1803 mit dieser letzten Integrationsfrage aktualisieren und zu Rechendreiecksrest187201/gekoppelten Ketten zurückkehren. Deutsch abgeschlossen halten.",
+      "recorded_by": "MA-169",
+      "last_review": "MA-169",
+      "limited_connection": "MA-138"
     }
   ],
   "remaining_scopes": [
@@ -5968,93 +5988,69 @@
     },
     {
       "gs_id": "page912_1803",
-      "scope": "Keine vollständige GS-Zieldeckung und kein vollständiger Nachweis von Gestalten35521. Weitere Vielecke, Radius/Durchmesser, systematische Beweise, vollständige Vierecksklassifikation, numerische Maße und bestimmte Konstruktionsverfahren sind nicht eingeschlossen. MA139/140 bestätigen den Rechteck-/Quadratausschnitt; andere Darstellungs-/Zeichenverfahren bleiben offen.",
-      "status": "context_only",
-      "review": "MA-160"
+      "scope": "Ein positiver Darstellungsrest unter1804 bleibt zur Integration offen; die Hauptzielbilanz ist deshalb noch nicht endgültig abgeschlossen.",
+      "status": "context_only_balance_with_open_child",
+      "review": "MA-169"
     },
     {
       "gs_id": "page912_1804",
-      "scope": "Keine vollständige GS-Zieldeckung und kein vollständiger Nachweis von Gestalten35521. Weitere Vielecke, Radius/Durchmesser, systematische Beweise, vollständige Vierecksklassifikation, numerische Maße und bestimmte Konstruktionsverfahren sind nicht eingeschlossen. MA139/140 bestätigen den Rechteck-/Quadratausschnitt; andere Darstellungs-/Zeichenverfahren bleiben offen.",
+      "scope": "GS1804 und FSP1/2-37844 enthalten Darstellen als Zielhandlung; ihre Bemerkungen belegen auch nichtzeichnerische Darstellungsformen. MA-138 verlangt dagegen in beiden Feinzielen ausdrücklich eine Zeichnung und schließt andere Darstellungsformen aus. Das ist eine positive, bisher nicht integrierte Anschlussmöglichkeit, kein begründeter Nichtanschluss. Eine gemeinsame bekannte Grundform mit erhaltenen Begrenzungsmerkmalen ist unabhängig von einer fest vorgeschriebenen Ausführungsweise zu prüfen. Die Bemerkungsbeispiele werden nicht zu einer kumulativen Methodenpflicht und nicht zu automatisch vorgeschlagenen Lernhandlungen oder Hilfsmitteln.",
       "status": "partially_reviewed",
-      "review": "MA-160"
+      "review": "MA-169"
     },
     {
       "gs_id": "page912_186976",
-      "scope": "Keine vollständige GS-Zieldeckung: Der Anschluss umfasst nur eine als Dreieck, Viereck oder Kreis erkennbare zeichnerische Grundform. Besondere Dreiecks- oder Viereckseigenschaften, weitere Vielecke, maßhaltige Konstruktionen, bestimmte Zeichenverfahren, Radius/Durchmesser, Muster und Ornamente sowie andere Darstellungsformen sind nicht eingeschlossen. Der zeichnerische Teilerfolg belegt nicht das gesamte Hauptziel Übertragen1803.",
+      "scope": "Nichtzeichnerisches Darstellen bleibt gemeinsam unter1804 offen. Besondere Dreiecksarten, numerische Maße oder Konstruktionsverfahren werden aus dem bloßen Formnamen nicht als zusätzliche Pflicht abgeleitet.",
       "status": "partially_reviewed",
-      "review": "MA-159"
+      "review": "MA-169"
     },
     {
       "gs_id": "page912_186977",
-      "scope": "Keine vollständige GS-Zieldeckung: Der Anschluss umfasst nur eine als Dreieck, Viereck oder Kreis erkennbare zeichnerische Grundform. Besondere Dreiecks- oder Viereckseigenschaften, weitere Vielecke, maßhaltige Konstruktionen, bestimmte Zeichenverfahren, Radius/Durchmesser, Muster und Ornamente sowie andere Darstellungsformen sind nicht eingeschlossen. Der zeichnerische Teilerfolg belegt nicht das gesamte Hauptziel Übertragen1803.",
+      "scope": "Nichtzeichnerisches Darstellen bleibt gemeinsam unter1804 offen. Rechteck-/Quadratmerkmale dürfen nicht allen Vierecken zugeschrieben werden; systematische vollständige Vierecksklassifikation ist hier nicht zusätzlich belegt.",
       "status": "partially_reviewed",
-      "review": "MA-159"
-    },
-    {
-      "gs_id": "page912_186983",
-      "scope": "Keine vollständige GS-Zieldeckung: Der Anschluss umfasst nur eine als Dreieck, Viereck oder Kreis erkennbare zeichnerische Grundform. Besondere Dreiecks- oder Viereckseigenschaften, weitere Vielecke, maßhaltige Konstruktionen, bestimmte Zeichenverfahren, Radius/Durchmesser, Muster und Ornamente sowie andere Darstellungsformen sind nicht eingeschlossen. Der zeichnerische Teilerfolg belegt nicht das gesamte Hauptziel Übertragen1803.",
-      "status": "partially_reviewed",
-      "review": "MA-159"
-    },
-    {
-      "gs_id": "page912_186984",
-      "scope": "Keine vollständige GS-Zieldeckung und kein vollständiger Nachweis von Gestalten35521. Weitere Vielecke, Radius/Durchmesser, systematische Beweise, vollständige Vierecksklassifikation, numerische Maße und bestimmte Konstruktionsverfahren sind nicht eingeschlossen. MA139/140 bestätigen den Rechteck-/Quadratausschnitt; andere Darstellungs-/Zeichenverfahren bleiben offen.",
-      "status": "partially_reviewed",
-      "review": "MA-160"
+      "review": "MA-169"
     },
     {
       "gs_id": "page912_186979",
-      "scope": "Keine vollständige GS-Zieldeckung und kein vollständiger Nachweis von Gestalten35521. Weitere Vielecke, Radius/Durchmesser, systematische Beweise, vollständige Vierecksklassifikation, numerische Maße und bestimmte Konstruktionsverfahren sind nicht eingeschlossen.",
+      "scope": "MA140 verlangt GS-seitig Zeichnen, FSP-seitig Darstellung ohne bestimmte Methode. Ein gleiches Ergebnis ist kein identisches Verfahren. Seiten-/Winkelmerkmale qualitativ; keine numerischen Vorgaben oder vollständige Gestalten-Deckung.",
       "status": "reviewed_with_documented_limits",
-      "review": "MA-160"
+      "review": "MA-169"
     },
     {
       "gs_id": "page912_186980",
-      "scope": "Keine vollständige GS-Zieldeckung und kein vollständiger Nachweis von Gestalten35521. Weitere Vielecke, Radius/Durchmesser, systematische Beweise, vollständige Vierecksklassifikation, numerische Maße und bestimmte Konstruktionsverfahren sind nicht eingeschlossen.",
+      "scope": "Gleiche Seiten und rechte Winkel bleiben qualitative Merkmale. Keine Trennung in disjunkte Klassen Quadrat versus Rechteck; keine numerische Toleranz, bestimmte Zeichenmethode oder volle Gestaltungsleistung ableiten.",
       "status": "reviewed_with_documented_limits",
-      "review": "MA-160"
+      "review": "MA-169"
     },
     {
       "gs_id": "page912_186981",
-      "scope": "MA-141 bestätigt eine begrenzte polygonale Freihanddarstellung als didaktische Konkretisierung von FSP1/2 Gestalten37981/Freihandzeichnen37982 gegenüber GS1/2 Vieleck186981/Zeichnen186984. Didaktisch ausgewählt ist eine einzelne geschlossene, aus geraden Seiten bestehende Fantasieform ohne Selbstüberschneidung. Diese polygonale Auswahl konkretisiert den breiteren FSP-Gestaltungs- und Freihandzeichenbezug; der FSP-Lehrplan nennt hier weder Vieleck als eigenen Begriff noch eine feste Seitenzahl. Die konkrete Form und ihr Anspruch werden vor der Planung festgelegt. Eine Zusammensetzung mehrerer Grundformen ist nur dann derselbe Gegenstand, wenn tatsächlich eine einzelne geschlossene polygonale Außenkontur betrachtet wird; ein beliebiges Muster genügt nicht. Keine vollständige GS-Zieldeckung: allgemeiner Vieleckbegriff, Benennung oder Klassifikation beliebiger Vieleckarten, vollständiger Fachwortumfang, maßhaltige Konstruktionen, feste Längen/Winkel, Regelmäßigkeit und geometrische Beweise sind nicht eingeschlossen. FSP muss die Form nicht mit einem Vieleck-Fachnamen benennen. Der erkennbare Formenoutput allein beweist weder selbstständige Gesamtplanung noch die vollständige Lernzielebene Gestalten.",
+      "scope": "Allgemeiner Vieleckbegriff und systematische Benennung/Klassifikation weiterer Vielecke sind in beiden geprüften Bändern nicht hinreichend direkt belegt. Keine ganze Zeile als Nichtanschluss; positive Darstellung bleibt. Keine feste Seitenzahl oder Größenobergrenze erfinden.",
       "status": "reviewed_with_documented_limits",
-      "review": "MA-162"
+      "review": "MA-169"
+    },
+    {
+      "gs_id": "page912_186983",
+      "scope": "Nichtzeichnerisches Darstellen bleibt gemeinsam unter1804 offen, ohne jede runde Kontur als Kreis anzuerkennen. Radius-Durchmesser-Beziehung und aktiver Fachwortgebrauch bleiben getrennte Entscheidungen186991/186992.",
+      "status": "partially_reviewed",
+      "review": "MA-169"
+    },
+    {
+      "gs_id": "page912_186984",
+      "scope": "Der frühere offene Schablonen-/Lineal-/Zirkelvermerk ist durchMA165/167/168 überholt. Die Geometriedreieck-Nennung ist eine Bemerkung, keine eigenständige umfassende Geräteprüfung; zusätzliche Skalen-/Winkelmesspflicht bleibt unbelegt. Keine ganze Zeile negativ und keine numerischen Maße oder vollständige Gestalten-Deckung behaupten.",
+      "status": "reviewed_with_documented_limits",
+      "review": "MA-169"
     },
     {
       "gs_id": "page912_186991",
-      "scope": "Keine vollständige GS-Zieldeckung: aktiver Fachwort- und Symbolgebrauch, numerische Radius-/Durchmesserberechnungen, Maßeinheiten, maßhaltige Konstruktionen, Umfang oder Flächeninhalt, allgemeine Beweise und selbstständige vollständige Gestaltung sind nicht eingeschlossen. Das FSP-Zeichenverfahren bleibt als Quellenkontext sichtbar, wird durch diese Beziehungskarte aber nicht vollständig geprüft.",
+      "scope": "Passiver FSP-Wortschatz; kein aktives r/d, keine numerische Berechnung oder Einheit daraus ableiten. Kein beliebiger Sehnenvergleich. MA143 deckt das Verfahren separat; aus der Beziehung folgt kein voller Gestaltungsnachweis.",
       "status": "reviewed_with_documented_limits",
-      "review": "MA-163"
+      "review": "MA-169"
     },
     {
       "gs_id": "page912_186992",
-      "scope": "Keine vollständige GS-Fachwortdeckung. Für Figur, Fläche, Vieleck und Mittelpunkt einschließlich M ist in den geprüften FSP-Zeilen kein hinreichend bestimmter eigenständiger aktiver Fachwortanschluss bestätigt. Eine Benennung im Lehrplantext oder ein Gestaltungsinhalt allein ist kein Nachweis eines aktiven Wortschatzziels. Radius und Durchmesser sind in FSP ausdrücklich nur passiver Wortschatz; aktives Benennen und die Zeichen r/d sind dadurch nicht gedeckt. Das verbietet keine didaktische Verwendung dieser Wörter, bestätigt sie aber nicht automatisch als vollständigen curricularen Anschluss.",
+      "scope": "Sieben begrenzte aktive Fachwortanschlüsse, sechs ohne hinreichenden aktiven Beleg: Figur, Fläche, Vieleck, Mittelpunkt/M, Radius/r, Durchmesser/d. Lehrplanwort oder Gegenstandsnennung allein ist kein aktives Wortschatzziel. Keine zusätzliche Rechtschreib-/Definitionsprüfung; keine ganze Zeile als Nichtanschluss.",
       "status": "reviewed_with_documented_limits",
-      "review": "MA-164"
-    },
-    {
-      "gs_id": "page912_186984",
-      "scope": "Keine vollständige GS-Zieldeckung: weitere Figuren und Zeichenverfahren, maßhaltiges Zeichnen nach numerischen Vorgaben, Kreisornamente, Umfang/Flächeninhalt, geometrische Beweise und vollständige selbstständige Gestaltung sind nicht eingeschlossen. Die Radius-Durchmesser-Beziehung bleibt aufMA-142 gesondert. Im FSP bleiben Radius und Durchmesser passiver Wortschatz; aktives Benennen, Definitionen und Zeichen M/r/d sind keine Erfolgskriterien dieses Anschlusses. Weitere benannte Zeichenverfahren bleiben zur Einzelprüfung offen.",
-      "status": "partially_reviewed",
-      "review": "MA-165"
-    },
-    {
-      "gs_id": "page912_186984",
-      "scope": "Die GS-Nennung Geometriedreieck steht in der Bemerkung zu Zeichnen186984. Sie ist keine eigenständige Zielzeile und begründet allein weder Winkelmessung in Grad noch eine vollständige Beherrschung sämtlicher Gerätefunktionen. Der Zeichenrest darf deshalb nicht in erfundene Einzelpflichten je Gerät zerlegt werden. Eine gemeinsame gerade Begrenzung kann fachlich über die Linealfunktion anschließen; eine abweichende Gerätebezeichnung allein ist kein Nichtanschluss. Für eine zusätzliche allgemeine Geometriedreieck-Kompetenz einschließlich Skalenablesen, Winkelmessung oder selbstständiger Konstruktion bestimmter Winkel ist in den geprüften FSP1/2- und3/4-Zielblöcken kein hinreichend bestimmter Direktbeleg bestätigt. Rechte Winkel in35526 und Formdarstellung35527 bleiben positive Inhaltsanschlüsse aufMA139/140; sie belegen kein bestimmtes Geräteverfahren. Dies ist keine ganze Nichtanschlussentscheidung für186984 und kein Verbot didaktischer Geräteverwendung. FSP1/2 nennt Lineal/Schablone in37983 unter Gestalten37981 ausdrücklich;37844 nennt Schablonieren im Bemerkungsteil unter Kennen37821. FSP3/4-35535 nennt Lineal/Schablone im Bemerkungsteil unter Gestalten35521 im Muster-/Fantasiebildkontext. Die stufengleichen Kandidaten sind für einen konkret begrenzten Zeichenausschnitt vorrangig zu prüfen. Aus dem bloßen Namen des Geräts folgt noch keine vollständige Figurendarstellung oder Gesamtgestaltung.",
-      "status": "partially_reviewed",
-      "review": "MA-166"
-    },
-    {
-      "gs_id": "page912_186984",
-      "scope": "Zusätzlich geprüfter Ausschnitt aufMA-138: Schablonieren einer einzelnen bekannten Grundform. GS186984 nennt die Geometrieschablone in der Bemerkung; FSP37844 nennt Schablonieren ausdrücklich als Bemerkungsbeispiel zur Darstellung ebener Figuren. Die Auswahl eines geschlossenen Dreieck-, Viereck- oder Kreisumrisses konkretisiert diese Belege didaktisch. Sie erweitert weder die Formauswahl noch die vollständige GS-Zieldeckung. Fachspezifischer qualitativer Umrissbezug. Die ausgewählte Kontur muss als dieselbe Grundform erkennbar bleiben. Keine numerische Obergrenze für Größe, Seitenlängen oder Genauigkeit in den Zielzeilen belegt; keine20/100-Grenze oder numerische Zeichentoleranz. Rechteck-/Quadratmerkmale, Maßübertragung und aktive Fachwortprüfung werden daraus nicht abgeleitet. Linealfunktion und Hauptzielbilanz bleiben offen.",
-      "status": "partially_reviewed",
-      "review": "MA-167"
-    },
-    {
-      "gs_id": "page912_186984",
-      "scope": "MA168 ergänzt aufMA141 einen alternativen Verfahrensausschnitt: gerade Seiten der vereinbarten eigenen polygonalen Fantasieform unter Nutzung der in37983 genannten Linealfunktion. Der bisherige freihändige Ausschnitt37982 bleibt erhalten. Die Lehrkraft legt ausdrücklich fest, welcher Verfahrensausschnitt geprüft wird; beide sind keine kumulative Pflicht. Die polygonale Formauswahl bleibt eine didaktische Konkretisierung des breiteren FSP-Gestaltungsziels. Fachspezifisch bleibt die qualitative polygonale Form.37983 nennt weder numerische Längen noch eine Obergrenze für Seitenzahl oder Zeichnungsgröße. Die Linealfunktion begründet keine Messpflicht, Skalenablesung, Zentimeter-/Millimeterangabe oder Übertragung arithmetischer Grenzen20/100. Rechteck-/Quadratsondermerkmale, Winkelgradkonstruktionen, allgemeiner Vieleckbegriff und vollständige GS-Zieldeckung bleiben ausgeschlossen. Gesamtbilanz1803 folgt.",
-      "status": "reviewed_with_documented_limits",
-      "review": "MA-168"
+      "review": "MA-169"
     }
   ],
   "documented_no_direct_connection_ids": [
@@ -6102,7 +6098,7 @@
       "page912_1803"
     ],
     "rows": 231,
-    "note": "MA165:143Karten,110stufengleich/33stufenübergreifend,231Inventurzeilen;keine neue Erstprüfung.25offeneAnschlussfragen unverändert; weitere Zeichenverfahren/Hauptzielrest gesondert offen; Gesamtinventur unvollständig.",
+    "note": "MA169: elf Formen-Inventurzeilen erneut bilanziert, keine Erstzählung.143Karten,110stufengleich/33stufenübergreifend,231Inventurzeilen.26 dokumentierte offene Anschlussfragen; eine neu explizierte Darstellungsfrage war zuvor nur als Rest vermerkt. Gesamtinventur und Mathematikabgleich weiterhin unvollständig.",
     "sampled_gs_blocks": [
       "page912_2267"
     ]
@@ -7762,11 +7758,9 @@
     }
   },
   "latest_audit_publication": {
-    "batch": "MA-166",
-    "status": "published_audit",
-    "audit_commit": "897cdb44fb29d3eb0a0f06219725dd00b8ee023a",
-    "app_version_unchanged": "1.461",
-    "verification": "Drei Daten-/Regelprüfungen und Bytevergleich bestanden. Ausschließlich sechs Auditdateien geändert; keine neue App-Version oder Browserprüfung."
+    "batch": "MA-169",
+    "status": "pending_publication",
+    "app_version_unchanged": "1.463"
   },
   "continuation_correction": {
     "batch": "MA-067",
@@ -8631,13 +8625,114 @@
       ],
       "status": "triangle_three_given_pair_sums_limited_connection",
       "remaining_scope": "MA-136 klärt eine passende gemeinsame Belegung der drei inneren Werte bei drei gegebenen äußeren Paarsummen einer bekannten additiven Struktur. Weitere Vorgabenverteilungen und konkrete Veränderungsbeziehungen über den lokalen UmkehrbezugMA-126 hinaus bleiben gesondert offen. Allgemeine Formel-/Vollständigkeits-/Eindeutigkeitsforderungen werden nicht als zusätzliche GS-Pflicht erfunden. Keine ganze Nichtanschlusszeile und keine neue Erstzählung187201."
+    },
+    "page912_1803": {
+      "review": "MA-169",
+      "cards": [],
+      "status": "context_only_balance_with_open_child",
+      "remaining_scope": "Ein positiver Darstellungsrest unter1804 bleibt zur Integration offen; die Hauptzielbilanz ist deshalb noch nicht endgültig abgeschlossen."
+    },
+    "page912_1804": {
+      "review": "MA-169",
+      "cards": [
+        "MA-137",
+        "MA-138",
+        "MA-139",
+        "MA-140",
+        "MA-141",
+        "MA-143"
+      ],
+      "status": "partially_reviewed",
+      "remaining_scope": "GS1804 und FSP1/2-37844 enthalten Darstellen als Zielhandlung; ihre Bemerkungen belegen auch nichtzeichnerische Darstellungsformen. MA-138 verlangt dagegen in beiden Feinzielen ausdrücklich eine Zeichnung und schließt andere Darstellungsformen aus. Das ist eine positive, bisher nicht integrierte Anschlussmöglichkeit, kein begründeter Nichtanschluss. Eine gemeinsame bekannte Grundform mit erhaltenen Begrenzungsmerkmalen ist unabhängig von einer fest vorgeschriebenen Ausführungsweise zu prüfen. Die Bemerkungsbeispiele werden nicht zu einer kumulativen Methodenpflicht und nicht zu automatisch vorgeschlagenen Lernhandlungen oder Hilfsmitteln."
+    },
+    "page912_186976": {
+      "review": "MA-169",
+      "cards": [
+        "MA-137",
+        "MA-138"
+      ],
+      "status": "partially_reviewed",
+      "remaining_scope": "Nichtzeichnerisches Darstellen bleibt gemeinsam unter1804 offen. Besondere Dreiecksarten, numerische Maße oder Konstruktionsverfahren werden aus dem bloßen Formnamen nicht als zusätzliche Pflicht abgeleitet."
+    },
+    "page912_186977": {
+      "review": "MA-169",
+      "cards": [
+        "MA-137",
+        "MA-138"
+      ],
+      "status": "partially_reviewed",
+      "remaining_scope": "Nichtzeichnerisches Darstellen bleibt gemeinsam unter1804 offen. Rechteck-/Quadratmerkmale dürfen nicht allen Vierecken zugeschrieben werden; systematische vollständige Vierecksklassifikation ist hier nicht zusätzlich belegt."
+    },
+    "page912_186979": {
+      "review": "MA-169",
+      "cards": [
+        "MA-139",
+        "MA-140"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "MA140 verlangt GS-seitig Zeichnen, FSP-seitig Darstellung ohne bestimmte Methode. Ein gleiches Ergebnis ist kein identisches Verfahren. Seiten-/Winkelmerkmale qualitativ; keine numerischen Vorgaben oder vollständige Gestalten-Deckung."
+    },
+    "page912_186980": {
+      "review": "MA-169",
+      "cards": [
+        "MA-139",
+        "MA-140"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Gleiche Seiten und rechte Winkel bleiben qualitative Merkmale. Keine Trennung in disjunkte Klassen Quadrat versus Rechteck; keine numerische Toleranz, bestimmte Zeichenmethode oder volle Gestaltungsleistung ableiten."
+    },
+    "page912_186981": {
+      "review": "MA-169",
+      "cards": [
+        "MA-141"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Allgemeiner Vieleckbegriff und systematische Benennung/Klassifikation weiterer Vielecke sind in beiden geprüften Bändern nicht hinreichend direkt belegt. Keine ganze Zeile als Nichtanschluss; positive Darstellung bleibt. Keine feste Seitenzahl oder Größenobergrenze erfinden."
+    },
+    "page912_186983": {
+      "review": "MA-169",
+      "cards": [
+        "MA-137",
+        "MA-138",
+        "MA-143"
+      ],
+      "status": "partially_reviewed",
+      "remaining_scope": "Nichtzeichnerisches Darstellen bleibt gemeinsam unter1804 offen, ohne jede runde Kontur als Kreis anzuerkennen. Radius-Durchmesser-Beziehung und aktiver Fachwortgebrauch bleiben getrennte Entscheidungen186991/186992."
+    },
+    "page912_186984": {
+      "review": "MA-169",
+      "cards": [
+        "MA-138",
+        "MA-140",
+        "MA-141",
+        "MA-143"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Der frühere offene Schablonen-/Lineal-/Zirkelvermerk ist durchMA165/167/168 überholt. Die Geometriedreieck-Nennung ist eine Bemerkung, keine eigenständige umfassende Geräteprüfung; zusätzliche Skalen-/Winkelmesspflicht bleibt unbelegt. Keine ganze Zeile negativ und keine numerischen Maße oder vollständige Gestalten-Deckung behaupten."
+    },
+    "page912_186991": {
+      "review": "MA-169",
+      "cards": [
+        "MA-142"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Passiver FSP-Wortschatz; kein aktives r/d, keine numerische Berechnung oder Einheit daraus ableiten. Kein beliebiger Sehnenvergleich. MA143 deckt das Verfahren separat; aus der Beziehung folgt kein voller Gestaltungsnachweis."
+    },
+    "page912_186992": {
+      "review": "MA-169",
+      "cards": [
+        "MA-137",
+        "MA-139"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Sieben begrenzte aktive Fachwortanschlüsse, sechs ohne hinreichenden aktiven Beleg: Figur, Fläche, Vieleck, Mittelpunkt/M, Radius/r, Durchmesser/d. Lehrplanwort oder Gegenstandsnennung allein ist kein aktives Wortschatzziel. Keine zusätzliche Rechtschreib-/Definitionsprüfung; keine ganze Zeile als Nichtanschluss."
     }
   },
   "user_requested_priority": {
     "topic": "Ebene Formen GS/FSP1/2",
     "requested_on": "2026-11-30",
-    "status": "forms_block_balance_pending",
-    "reason": "Linealfunktion aufMA141 begrenzt geklärt; Hauptzielbilanz mit Grenzen folgt.",
+    "status": "forms_balance_with_one_open_representation_scope",
+    "reason": "GS1804 und FSP1/2-37844 enthalten Darstellen als Zielhandlung; ihre Bemerkungen belegen auch nichtzeichnerische Darstellungsformen. MA-138 verlangt dagegen in beiden Feinzielen ausdrücklich eine Zeichnung und schließt andere Darstellungsformen aus. Das ist eine positive, bisher nicht integrierte Anschlussmöglichkeit, kein begründeter Nichtanschluss. Eine gemeinsame bekannte Grundform mit erhaltenen Begrenzungsmerkmalen ist unabhängig von einer fest vorgeschriebenen Ausführungsweise zu prüfen. Die Bemerkungsbeispiele werden nicht zu einer kumulativen Methodenpflicht und nicht zu automatisch vorgeschlagenen Lernhandlungen oder Hilfsmitteln.",
     "inventory_rows_added": 11,
     "inventory_ids": [
       "page912_1803",
@@ -8652,6 +8747,6 @@
       "page912_186991",
       "page912_186992"
     ],
-    "last_review": "MA-168"
+    "last_review": "MA-169"
   }
 }

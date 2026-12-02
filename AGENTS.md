@@ -417,3 +417,22 @@ Fachspezifisch bleibt die qualitative polygonale Form.37983 nennt weder numerisc
 FormenblockGS1/2 Hauptziel1803 mit11Inventurzeilen bilanziert abschließen: positive TeilanschlüsseMA137–MA143, aktive/passive Fachwortgrenzen, freie Form-/Gestaltungsansprüche und Zeichenverfahren zusammenführen. MA168 ergänzt die begrenzte Linealfunktion aufMA141; Schablonieren aufMA138 und Zirkelverfahren aufMA143 sind getrennt geklärt. Keine vollständige Übertragen-/Gestalten-Deckung aus der Summe einzelner Teilerfolge ableiten; Restfragen ausdrücklich entscheiden. Danach Rechendreiecksrest187201/gekoppelteKetten fortsetzen; Deutsch abgeschlossen halten.
 
 Nachweise: curriculum/mathematik/review_batch_168.json.
+
+
+## MA-169 · Formenblockbilanz mit offenem Darstellungsrest · Audit
+
+Sieben vorhandene Karten bestätigen gemeinsame Formenanschlüsse; die elf Zeilen sind bilanziert, aber der Block bleibt wegen eines positiven nicht integrierten Darstellungsrests offen.
+
+GS1804 und FSP1/2-37844 enthalten Darstellen als Zielhandlung; ihre Bemerkungen belegen auch nichtzeichnerische Darstellungsformen. MA-138 verlangt dagegen in beiden Feinzielen ausdrücklich eine Zeichnung und schließt andere Darstellungsformen aus. Das ist eine positive, bisher nicht integrierte Anschlussmöglichkeit, kein begründeter Nichtanschluss. Eine gemeinsame bekannte Grundform mit erhaltenen Begrenzungsmerkmalen ist unabhängig von einer fest vorgeschriebenen Ausführungsweise zu prüfen. Die Bemerkungsbeispiele werden nicht zu einer kumulativen Methodenpflicht und nicht zu automatisch vorgeschlagenen Lernhandlungen oder Hilfsmitteln.
+
+GS: Übertragen aus Hauptziel1803 gilt für die zehn untergeordneten Zeilen. FSP1/2: Kennen aus37821 gilt für37832/37836/37844; Gestalten aus37981 gilt für37982/37983. FSP3/4: Gestalten aus35521 gilt für35524/35525/35526/35527/35529/35535. Definitionen beider Lehrpläne, Beschreibung der Lernziele: Kennen betrifft den gelernten Kontext, Übertragen vergleichbare Kontexte; Gestalten/Problemlösen umfasst selbstständiges Planen, Durchführen, Kontrollieren und neue Deutungen/Folgerungen auf komplexer Wissensgrundlage. Erkennen, Benennen, Vergleichen, Darstellen und Zeichnen sind Zielhandlungen, keine zusätzlichen Lernzielebenen. Kennen37980 bleibt ausschließlich dem benachbarten Spielblock zugeordnet. Die Summe begrenzter Formenerfolge beweist keine vollständige Erfüllung eines Hauptziels.
+
+Fachspezifische qualitative Formenbezüge; alle sieben geprüften Karten führen domain_specific und max_value:null. Keine arithmetischen Bandgrenzen20/100 auf Figuren übertragen. Seiten-/Eckenanzahlen sind Formmerkmale; das Verhältnis Durchmesser zu Radius ist kein maximaler Zahlenwert. Keine amtliche Obergrenze für Zeichnungsgröße, Seitenlängen, Seitenanzahl allgemeiner Vielecke oder Genauigkeit erfinden. Zahlenwerte, Einheiten, Winkelgrade und Skalenablesen sind gesonderte Inhalte. Qualitative Endergebnisse und bei ausgewähltem Verfahren dessen Ausführungsmerkmale bleiben maßgeblich.
+
+Elf Inventurzeilen erneut geprüft, keine neue Erstzählung. Sieben KartenMA137–143 bestätigt (drei stufengleich, vier stufenübergreifend). Insgesamt143Karten,231Inventurzeilen,15ganze Nichtanschlüsse unverändert.26bekannte offene Fragen statt25: Der bereits allgemein vermerkte Darstellungsrest wird jetzt als eine konkrete Integrationsfrage geführt; keine neue Zielzeile und keine doppelte Frage je Form oder Methode. Alte Reststände sind im Prüfpaket erhalten und in review_progress.json durch elf aktuelle Zeilenbilanzen ersetzt.
+
+App1.463 unverändert. Deutsch bleibt mitDE-UZ-052 abgeschlossen. Kein Abschluss des gesamten Mathematikabgleichs.
+
+GS1/2 Darstellen1804: den positiven, noch nicht integrierten nichtzeichnerischen Grundformanschluss gegen FSP1/2 Kennen37821→37832/37844 konkretisieren. MA-138 einschließlich ihrer bisherigen Zeichen- und Schablonierkriterien auf erhaltende Wiederverwendung prüfen; keine neue Karte nur je Methode. FSP3/4 Gestalten35521→35527/35535 und FSP1/2 Gestalten37981→37984 als anders gerahmte Kandidaten gegenprüfen. Keine Aufgaben, Lernhandlungen oder Hilfsmittel vorschlagen; die konkrete Darstellungswahl bleibt Lehrkraftentscheidung. Danach Formenbilanz1803 mit dieser letzten Integrationsfrage aktualisieren und zu Rechendreiecksrest187201/gekoppelten Ketten zurückkehren. Deutsch abgeschlossen halten.
+
+[Zeilenbilanz und Nachweise](curriculum/mathematik/review_batch_169.json).
