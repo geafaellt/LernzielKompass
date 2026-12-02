@@ -1,7 +1,7 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-01.4",
-  "checked_on": "2026-11-30",
+  "version": "MA-2026-12-02.1",
+  "checked_on": "2026-12-02",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
   "areas": [
@@ -2024,6 +2024,12 @@
       "title": "GS Mathematik 1/2 · Fachbegriffe ebener Figuren",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_186992",
       "version": "2026"
+    },
+    {
+      "id": "Q-MA-page139_37983",
+      "title": "FSP Lernen Mathematik1/2 · Umgang mit Lineal und Schablone",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37983",
+      "version": "2019"
     }
   ],
   "connections": [
@@ -13526,10 +13532,10 @@
       "app_area": "MA-page912_1749",
       "status": "Begrenzter Anschluss · GS und FSP 1/2",
       "gs_anchor": "GS Mathematik Kl. 1/2 · Raum und Form · Vieleck und Zeichnen ebener Figuren unter Übertragen",
-      "fsp_anchor": "FSP Lernen Mathematik Kl. 1/2 · Wünsche, Träume, Fantasie · Freihandzeichnen unter Gestalten",
+      "fsp_anchor": "FSP Lernen Mathematik Kl.1/2 · Wünsche, Träume, Fantasie · Freihandzeichnen und ausgewählte Linealfunktion unter Gestalten",
       "gs_operator": "Übertragen",
       "fsp_operator": "Gestalten",
-      "operator_relation": "Amtliche Lernzielebenen: GS Übertragen aus dem Hauptziel zu linearen und ebenen Figuren; FSP Gestalten aus dem Hauptziel zu Fantasieformen in der Ebene. Übertragen meint bekannte Kenntnisse in vergleichbaren Kontexten verwenden. Gestalten umfasst selbstständiges Planen, Durchführen und Kontrollieren auf der Grundlage komplexer Kenntnisse (Definitionen beider Lehrpläne S. V/PDF 5). Zeichnen und Freihandzeichnen sind Zielhandlungen, keine Lernzielebenen. Die begrenzte Formdarstellung belegt nicht das gesamte Hauptziel Gestalten oder Übertragen. Didaktisch ausgewählt ist eine einzelne geschlossene, aus geraden Seiten bestehende Fantasieform ohne Selbstüberschneidung. Diese polygonale Auswahl konkretisiert den breiteren FSP-Gestaltungs- und Freihandzeichenbezug; der FSP-Lehrplan nennt hier weder Vieleck als eigenen Begriff noch eine feste Seitenzahl. Die konkrete Form und ihr Anspruch werden vor der Planung festgelegt. Eine Zusammensetzung mehrerer Grundformen ist nur dann derselbe Gegenstand, wenn tatsächlich eine einzelne geschlossene polygonale Außenkontur betrachtet wird; ein beliebiges Muster genügt nicht.",
+      "operator_relation": "Amtliche Lernzielebenen: GS Übertragen aus dem Hauptziel zu linearen und ebenen Figuren; FSP Gestalten aus dem Hauptziel zu Fantasieformen in der Ebene. Übertragen meint bekannte Kenntnisse in vergleichbaren Kontexten verwenden. Gestalten umfasst selbstständiges Planen, Durchführen und Kontrollieren auf der Grundlage komplexer Kenntnisse (Definitionen beider Lehrpläne S. V/PDF 5). Zeichnen und Freihandzeichnen sind Zielhandlungen, keine Lernzielebenen. Die begrenzte Formdarstellung belegt nicht das gesamte Hauptziel Gestalten oder Übertragen. Didaktisch ausgewählt ist eine einzelne geschlossene, aus geraden Seiten bestehende Fantasieform ohne Selbstüberschneidung. Diese polygonale Auswahl konkretisiert den breiteren FSP-Gestaltungs- und Freihandzeichenbezug; der FSP-Lehrplan nennt hier weder Vieleck als eigenen Begriff noch eine feste Seitenzahl. Die konkrete Form und ihr Anspruch werden vor der Planung festgelegt. Eine Zusammensetzung mehrerer Grundformen ist nur dann derselbe Gegenstand, wenn tatsächlich eine einzelne geschlossene polygonale Außenkontur betrachtet wird; ein beliebiges Muster genügt nicht. Stufengleich GS/FSP1/2. GS186984 nennt Lineal in der Bemerkung unterÜbertragen1803. FSP37983 nennt den Umgang mit Lineal und Schablone als Unterziel unterGestalten37981. Umgang und Zeichnen sind keine Lernzielebenen; Kennen37980 gehört zum benachbarten Spielblock. FSP3/4-35535 nennt Lineal im Bemerkungsteil unterGestalten35521, jedoch im Muster-/Fantasiebildkontext. Die engere stufengleiche eigene Fantasieform wird bevorzugt. Kennen37821/37844 bleibt positiver Grundformbezug, belegt aber keine vollständige eigene Gestaltung.",
       "gs_target_ids": [
         "page912_1803",
         "page912_1804",
@@ -13538,7 +13544,8 @@
       ],
       "fsp_target_ids": [
         "page139_37981",
-        "page139_37982"
+        "page139_37982",
+        "page139_37983"
       ],
       "source_ids": [
         "Q-MA-page912_1803",
@@ -13546,7 +13553,8 @@
         "Q-MA-page912_186981",
         "Q-MA-page912_186984",
         "Q-MA-page139_37981",
-        "Q-MA-page139_37982"
+        "Q-MA-page139_37982",
+        "Q-MA-page139_37983"
       ],
       "stage_alignment": {
         "gs_anchor_grade": "1/2",
@@ -13557,37 +13565,38 @@
         "relation": "same-band"
       },
       "content_review_required": true,
-      "app_review_message": "Didaktisch ausgewählt ist eine einzelne geschlossene, aus geraden Seiten bestehende Fantasieform ohne Selbstüberschneidung. Diese polygonale Auswahl konkretisiert den breiteren FSP-Gestaltungs- und Freihandzeichenbezug; der FSP-Lehrplan nennt hier weder Vieleck als eigenen Begriff noch eine feste Seitenzahl. Die konkrete Form und ihr Anspruch werden vor der Planung festgelegt. Eine Zusammensetzung mehrerer Grundformen ist nur dann derselbe Gegenstand, wenn tatsächlich eine einzelne geschlossene polygonale Außenkontur betrachtet wird; ein beliebiges Muster genügt nicht. Vorausgesetzt sind bekannte gerade und gekrümmte Begrenzungen, ein Verständnis von geschlossener Kontur sowie eine verfügbare freihändige Darstellungsweise. Der FSP-Bezug bleibt eine eigene Fantasieform innerhalb des vereinbarten Formrahmens; bloßes Nachzeichnen einer fremden Vorlage wird nicht als vollständiges Gestalten ausgegeben. Keine vollständige GS-Zieldeckung: allgemeiner Vieleckbegriff, Benennung oder Klassifikation beliebiger Vieleckarten, vollständiger Fachwortumfang, maßhaltige Konstruktionen, feste Längen/Winkel, Regelmäßigkeit und geometrische Beweise sind nicht eingeschlossen. FSP muss die Form nicht mit einem Vieleck-Fachnamen benennen. Der erkennbare Formenoutput allein beweist weder selbstständige Gesamtplanung noch die vollständige Lernzielebene Gestalten.",
+      "app_review_message": "Didaktisch ausgewählt ist eine einzelne geschlossene, aus geraden Seiten bestehende Fantasieform ohne Selbstüberschneidung. Diese polygonale Auswahl konkretisiert den breiteren FSP-Gestaltungs- und Freihandzeichenbezug; der FSP-Lehrplan nennt hier weder Vieleck als eigenen Begriff noch eine feste Seitenzahl. Die konkrete Form und ihr Anspruch werden vor der Planung festgelegt. Eine Zusammensetzung mehrerer Grundformen ist nur dann derselbe Gegenstand, wenn tatsächlich eine einzelne geschlossene polygonale Außenkontur betrachtet wird; ein beliebiges Muster genügt nicht. Vorausgesetzt sind bekannte gerade und gekrümmte Begrenzungen, ein Verständnis von geschlossener Kontur sowie die individuell verfügbare Ausführung des ausgewählten Zeichenverfahrens. Die Form bleibt eine eigene Fantasieform innerhalb des vereinbarten Rahmens. Eine vollständig fremd geführte Zeichnung oder bloßes Kopieren belegt kein vollständiges Gestalten. Aufgaben und Hilfsmittelfelder werden nicht automatisch befüllt; die amtliche Verfahrensnennung ist keine zusätzliche Planungsempfehlung. Der FSP-Bezug bleibt eine eigene Fantasieform innerhalb des vereinbarten Formrahmens; bloßes Nachzeichnen einer fremden Vorlage wird nicht als vollständiges Gestalten ausgegeben. Keine vollständige GS-Zieldeckung: allgemeiner Vieleckbegriff, Benennung oder Klassifikation beliebiger Vieleckarten, vollständiger Fachwortumfang, maßhaltige Konstruktionen, feste Längen/Winkel, Regelmäßigkeit und geometrische Beweise sind nicht eingeschlossen. FSP muss die Form nicht mit einem Vieleck-Fachnamen benennen. Der erkennbare Formenoutput allein beweist weder selbstständige Gesamtplanung noch die vollständige Lernzielebene Gestalten. MA168 ergänzt aufMA141 einen alternativen Verfahrensausschnitt: gerade Seiten der vereinbarten eigenen polygonalen Fantasieform unter Nutzung der in37983 genannten Linealfunktion. Der bisherige freihändige Ausschnitt37982 bleibt erhalten. Die Lehrkraft legt ausdrücklich fest, welcher Verfahrensausschnitt geprüft wird; beide sind keine kumulative Pflicht. Die polygonale Formauswahl bleibt eine didaktische Konkretisierung des breiteren FSP-Gestaltungsziels. Fachspezifisch bleibt die qualitative polygonale Form.37983 nennt weder numerische Längen noch eine Obergrenze für Seitenzahl oder Zeichnungsgröße. Die Linealfunktion begründet keine Messpflicht, Skalenablesung, Zentimeter-/Millimeterangabe oder Übertragung arithmetischer Grenzen20/100. Rechteck-/Quadratsondermerkmale, Winkelgradkonstruktionen, allgemeiner Vieleckbegriff und vollständige GS-Zieldeckung bleiben ausgeschlossen.",
       "shared_object_suggestion": "Eine einzelne geschlossene eckige Form mit erkennbaren geraden Seiten.",
       "fine_goals": [
         {
           "track": "Grundschule",
           "goal": "Das Kind überträgt bekannte Merkmale gerader Begrenzungen auf die Zeichnung eines vereinbarten Vielecks.",
-          "criterion": "Die Zeichnung zeigt eine einzelne geschlossene Form mit erkennbar geraden Seiten und Ecken ohne Selbstüberschneidung. Die Merkmale passen zum vereinbarten Formrahmen. Keine numerischen Maße oder Genauigkeitstoleranzen zusätzlich verlangt.",
-          "status": "Didaktische Konkretisierung des Vieleck- und Zeichenausschnitts unter Übertragen; kein allgemeiner Vieleck- oder vollständiger Hauptzielnachweis."
+          "criterion": "Die Zeichnung zeigt eine einzelne geschlossene Form mit erkennbar geraden Seiten und Ecken ohne Selbstüberschneidung. Die Merkmale passen zum vereinbarten Formrahmen. Keine numerischen Maße oder Genauigkeitstoleranzen zusätzlich verlangt. Beim ausdrücklich gewählten Lineal-Ausschnitt sind die geraden Seiten miteinander zu einer geschlossenen Kontur verbunden; benachbarte Seiten treffen sich an den zugehörigen Ecken, ohne unbeabsichtigte Lücken, Überstände oder Selbstüberschneidungen. Die Beurteilung bleibt qualitativ, ohne erfundene numerische Zeichentoleranz. Ein allein fertig vorliegender Umriss belegt den Umgang mit dem Verfahren nicht; eigener Ausführungsanteil und vereinbarte Unterstützung müssen erkennbar sein.",
+          "status": "Didaktische Konkretisierung des Vieleck- und Zeichenausschnitts unter Übertragen; kein allgemeiner Vieleck- oder vollständiger Hauptzielnachweis. MA168: Linealfunktion aus37983 als alternativer didaktisch begrenzter Verfahrensausschnitt ergänzt."
         },
         {
           "track": "FSP Lernen",
-          "goal": "Das Kind zeichnet eine eigene geschlossene eckige Fantasieform freihändig innerhalb des vereinbarten Formrahmens.",
-          "criterion": "Die Zeichnung besitzt eine zusammenhängende geschlossene Außenkontur mit erkennbar geraden Seiten und Ecken ohne Selbstüberschneidung. Die gewählten Formmerkmale sind im Ergebnis erkennbar. Kein Vieleck-Fachname, keine festen Maße, Winkelgrade oder numerischen Zeichentoleranzen verlangt.",
+          "goal": "Das Kind zeichnet eine eigene geschlossene eckige Fantasieform innerhalb des vereinbarten Formrahmens; je nach ausdrücklich festgelegtem Ausschnitt freihändig oder mit der amtlich genannten Linealfunktion.",
+          "criterion": "Die Zeichnung besitzt eine zusammenhängende geschlossene Außenkontur mit erkennbar geraden Seiten und Ecken ohne Selbstüberschneidung. Die gewählten Formmerkmale sind im Ergebnis erkennbar. Kein Vieleck-Fachname, keine festen Maße, Winkelgrade oder numerischen Zeichentoleranzen verlangt. Beim ausdrücklich gewählten Lineal-Ausschnitt sind die geraden Seiten miteinander zu einer geschlossenen Kontur verbunden; benachbarte Seiten treffen sich an den zugehörigen Ecken, ohne unbeabsichtigte Lücken, Überstände oder Selbstüberschneidungen. Die Beurteilung bleibt qualitativ, ohne erfundene numerische Zeichentoleranz. Ein allein fertig vorliegender Umriss belegt den Umgang mit dem Verfahren nicht; eigener Ausführungsanteil und vereinbarte Unterstützung müssen erkennbar sein.",
           "scope_status": "domain_specific",
-          "status": "Didaktische Konkretisierung von Freihandzeichnen unter Gestalten: polygonale Formauswahl und Kriterien sind didaktisch, keine wörtlichen FSP-Vieleckvorgaben. Der begrenzte Formerfolg belegt nicht das gesamte Gestalten-Hauptziel."
+          "status": "Didaktische Konkretisierung von Freihandzeichnen unter Gestalten: polygonale Formauswahl und Kriterien sind didaktisch, keine wörtlichen FSP-Vieleckvorgaben. Der begrenzte Formerfolg belegt nicht das gesamte Gestalten-Hauptziel. MA168: Linealfunktion aus37983 als alternativer didaktisch begrenzter Verfahrensausschnitt ergänzt."
         }
       ],
       "fsp_scope": {
         "status": "domain_specific",
         "summary": "Fachspezifisch: eine geschlossene eckige Fantasieform",
-        "detail": "Fachspezifischer qualitativer Geltungsbereich: eine konkret festgelegte polygonale Form. Keine numerische Obergrenze für Seiten- oder Eckenzahl, Längen oder Winkel in den Zielzeilen belegt. Keine arithmetische Grenze bis 20 oder 100 übertragen. Geschlossenheit, erkennbare gerade Seiten und fehlende Selbstüberschneidung sind didaktische Formkriterien; keine erfundene numerische Zeichentoleranz. Größe, Lage und konkrete Seitenzahl sind im ausgewählten Formrahmen festzulegen, keine allgemeine Leistungsforderung für beliebig viele Seiten.",
+        "detail": "Fachspezifischer qualitativer Geltungsbereich: eine konkret festgelegte polygonale Form. Keine numerische Obergrenze für Seiten- oder Eckenzahl, Längen oder Winkel in den Zielzeilen belegt. Keine arithmetische Grenze bis 20 oder 100 übertragen. Geschlossenheit, erkennbare gerade Seiten und fehlende Selbstüberschneidung sind didaktische Formkriterien; keine erfundene numerische Zeichentoleranz. Größe, Lage und konkrete Seitenzahl sind im ausgewählten Formrahmen festzulegen, keine allgemeine Leistungsforderung für beliebig viele Seiten. Fachspezifisch bleibt die qualitative polygonale Form.37983 nennt weder numerische Längen noch eine Obergrenze für Seitenzahl oder Zeichnungsgröße. Die Linealfunktion begründet keine Messpflicht, Skalenablesung, Zentimeter-/Millimeterangabe oder Übertragung arithmetischer Grenzen20/100. Rechteck-/Quadratsondermerkmale, Winkelgradkonstruktionen, allgemeiner Vieleckbegriff und vollständige GS-Zieldeckung bleiben ausgeschlossen.",
         "max_value": null,
         "source_ids": [
           "Q-MA-page139_37981",
-          "Q-MA-page139_37982"
+          "Q-MA-page139_37982",
+          "Q-MA-page139_37983"
         ],
-        "planning_rule": "Vorausgesetzt sind bekannte gerade und gekrümmte Begrenzungen, ein Verständnis von geschlossener Kontur sowie eine verfügbare freihändige Darstellungsweise. Der FSP-Bezug bleibt eine eigene Fantasieform innerhalb des vereinbarten Formrahmens; bloßes Nachzeichnen einer fremden Vorlage wird nicht als vollständiges Gestalten ausgegeben. Fachspezifischer qualitativer Geltungsbereich: eine konkret festgelegte polygonale Form. Keine numerische Obergrenze für Seiten- oder Eckenzahl, Längen oder Winkel in den Zielzeilen belegt. Keine arithmetische Grenze bis 20 oder 100 übertragen. Geschlossenheit, erkennbare gerade Seiten und fehlende Selbstüberschneidung sind didaktische Formkriterien; keine erfundene numerische Zeichentoleranz. Größe, Lage und konkrete Seitenzahl sind im ausgewählten Formrahmen festzulegen, keine allgemeine Leistungsforderung für beliebig viele Seiten. Keine vollständige GS-Zieldeckung: allgemeiner Vieleckbegriff, Benennung oder Klassifikation beliebiger Vieleckarten, vollständiger Fachwortumfang, maßhaltige Konstruktionen, feste Längen/Winkel, Regelmäßigkeit und geometrische Beweise sind nicht eingeschlossen. FSP muss die Form nicht mit einem Vieleck-Fachnamen benennen. Der erkennbare Formenoutput allein beweist weder selbstständige Gesamtplanung noch die vollständige Lernzielebene Gestalten. Aufgaben, weitere Lernhandlungen und Hilfsmittel legt ausschließlich die Lehrkraft fest. Eigene Freitexte sind nicht automatisch fachlich validiert."
+        "planning_rule": "Vorausgesetzt sind bekannte gerade und gekrümmte Begrenzungen, ein Verständnis von geschlossener Kontur sowie die individuell verfügbare Ausführung des ausgewählten Zeichenverfahrens. Die Form bleibt eine eigene Fantasieform innerhalb des vereinbarten Rahmens. Eine vollständig fremd geführte Zeichnung oder bloßes Kopieren belegt kein vollständiges Gestalten. Aufgaben und Hilfsmittelfelder werden nicht automatisch befüllt; die amtliche Verfahrensnennung ist keine zusätzliche Planungsempfehlung. Der FSP-Bezug bleibt eine eigene Fantasieform innerhalb des vereinbarten Formrahmens; bloßes Nachzeichnen einer fremden Vorlage wird nicht als vollständiges Gestalten ausgegeben. Fachspezifischer qualitativer Geltungsbereich: eine konkret festgelegte polygonale Form. Keine numerische Obergrenze für Seiten- oder Eckenzahl, Längen oder Winkel in den Zielzeilen belegt. Keine arithmetische Grenze bis 20 oder 100 übertragen. Geschlossenheit, erkennbare gerade Seiten und fehlende Selbstüberschneidung sind didaktische Formkriterien; keine erfundene numerische Zeichentoleranz. Größe, Lage und konkrete Seitenzahl sind im ausgewählten Formrahmen festzulegen, keine allgemeine Leistungsforderung für beliebig viele Seiten. Keine vollständige GS-Zieldeckung: allgemeiner Vieleckbegriff, Benennung oder Klassifikation beliebiger Vieleckarten, vollständiger Fachwortumfang, maßhaltige Konstruktionen, feste Längen/Winkel, Regelmäßigkeit und geometrische Beweise sind nicht eingeschlossen. FSP muss die Form nicht mit einem Vieleck-Fachnamen benennen. Der erkennbare Formenoutput allein beweist weder selbstständige Gesamtplanung noch die vollständige Lernzielebene Gestalten. Aufgaben, weitere Lernhandlungen und Hilfsmittel legt ausschließlich die Lehrkraft fest. Eigene Freitexte sind nicht automatisch fachlich validiert. MA168 ergänzt aufMA141 einen alternativen Verfahrensausschnitt: gerade Seiten der vereinbarten eigenen polygonalen Fantasieform unter Nutzung der in37983 genannten Linealfunktion. Der bisherige freihändige Ausschnitt37982 bleibt erhalten. Die Lehrkraft legt ausdrücklich fest, welcher Verfahrensausschnitt geprüft wird; beide sind keine kumulative Pflicht. Die polygonale Formauswahl bleibt eine didaktische Konkretisierung des breiteren FSP-Gestaltungsziels. Fachspezifisch bleibt die qualitative polygonale Form.37983 nennt weder numerische Längen noch eine Obergrenze für Seitenzahl oder Zeichnungsgröße. Die Linealfunktion begründet keine Messpflicht, Skalenablesung, Zentimeter-/Millimeterangabe oder Übertragung arithmetischer Grenzen20/100. Rechteck-/Quadratsondermerkmale, Winkelgradkonstruktionen, allgemeiner Vieleckbegriff und vollständige GS-Zieldeckung bleiben ausgeschlossen."
       },
       "evidence_classification": {
-        "gs": "Hauptziel Übertragen1803 nur Kontext;1804 Darstellen,186981 Vieleck,186984 Zeichnen.",
-        "fsp": "37981 eigenes Hauptziel Gestalten;37982 Freihandzeichnen eigenes Unterziel. Keine Ebene aus benachbartem Kennen37980 übernehmen. Polygonale Auswahl didaktisch.",
+        "gs": "Hauptziel Übertragen1803 nur Kontext;1804 Darstellen,186981 Vieleck,186984 Zeichnen. Lineal in der Bemerkung186984; keine eigene Zielzeile oder Zahlenraumgrenze.",
+        "fsp": "37981 eigenes Hauptziel Gestalten;37982 Freihandzeichnen eigenes Unterziel. Keine Ebene aus benachbartem Kennen37980 übernehmen. Polygonale Auswahl didaktisch. MA168:37983 eigenes Unterziel unterGestalten37981; polygonale Linealdarstellung didaktisch konkretisiert, keine allgemeine Messkompetenz.",
         "context_only_gs_ids": [
           "page912_1803"
         ]

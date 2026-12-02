@@ -398,3 +398,22 @@ Fachspezifischer qualitativer Umrissbezug. Die ausgewählte Kontur muss als dies
 GS1/2 Zeichenrest186984: gerade Figurenbegrenzung/Linealfunktion gegen FSP1/2 Gestalten37981→37983 und FSP3/4 Gestalten35521→35535 konkret prüfen; bestehenden Grundform-/Vieleckkartenumfang beachten. Schablonieren einer bekannten Grundform ist aufMA138 unterKennen37821 begrenzt geklärt, keine neue Karte oder Erstzählung. Danach Formenblock1803 mit11Inventurzeilen und verbleibenden Grenzen bilanzieren; keine vollständige Hauptzieldeckung aus Teilkarten ableiten. Anschließend Rechendreiecksrest187201/gekoppelteKetten; Deutsch abgeschlossen halten.
 
 Nachweise: curriculum/mathematik/review_batch_167.json.
+
+
+## MA-168 · Gerade Seiten der Fantasieform
+
+MA168 ergänzt aufMA141 einen alternativen Verfahrensausschnitt: gerade Seiten der vereinbarten eigenen polygonalen Fantasieform unter Nutzung der in37983 genannten Linealfunktion. Der bisherige freihändige Ausschnitt37982 bleibt erhalten. Die Lehrkraft legt ausdrücklich fest, welcher Verfahrensausschnitt geprüft wird; beide sind keine kumulative Pflicht. Die polygonale Formauswahl bleibt eine didaktische Konkretisierung des breiteren FSP-Gestaltungsziels.
+
+Stufengleich GS/FSP1/2. GS186984 nennt Lineal in der Bemerkung unterÜbertragen1803. FSP37983 nennt den Umgang mit Lineal und Schablone als Unterziel unterGestalten37981. Umgang und Zeichnen sind keine Lernzielebenen; Kennen37980 gehört zum benachbarten Spielblock. FSP3/4-35535 nennt Lineal im Bemerkungsteil unterGestalten35521, jedoch im Muster-/Fantasiebildkontext. Die engere stufengleiche eigene Fantasieform wird bevorzugt. Kennen37821/37844 bleibt positiver Grundformbezug, belegt aber keine vollständige eigene Gestaltung.
+
+Vorausgesetzt sind bekannte gerade und gekrümmte Begrenzungen, ein Verständnis von geschlossener Kontur sowie die individuell verfügbare Ausführung des ausgewählten Zeichenverfahrens. Die Form bleibt eine eigene Fantasieform innerhalb des vereinbarten Rahmens. Eine vollständig fremd geführte Zeichnung oder bloßes Kopieren belegt kein vollständiges Gestalten. Aufgaben und Hilfsmittelfelder werden nicht automatisch befüllt; die amtliche Verfahrensnennung ist keine zusätzliche Planungsempfehlung.
+
+Beim ausdrücklich gewählten Lineal-Ausschnitt sind die geraden Seiten miteinander zu einer geschlossenen Kontur verbunden; benachbarte Seiten treffen sich an den zugehörigen Ecken, ohne unbeabsichtigte Lücken, Überstände oder Selbstüberschneidungen. Die Beurteilung bleibt qualitativ, ohne erfundene numerische Zeichentoleranz. Ein allein fertig vorliegender Umriss belegt den Umgang mit dem Verfahren nicht; eigener Ausführungsanteil und vereinbarte Unterstützung müssen erkennbar sein.
+
+Fachspezifisch bleibt die qualitative polygonale Form.37983 nennt weder numerische Längen noch eine Obergrenze für Seitenzahl oder Zeichnungsgröße. Die Linealfunktion begründet keine Messpflicht, Skalenablesung, Zentimeter-/Millimeterangabe oder Übertragung arithmetischer Grenzen20/100. Rechteck-/Quadratsondermerkmale, Winkelgradkonstruktionen, allgemeiner Vieleckbegriff und vollständige GS-Zieldeckung bleiben ausgeschlossen.
+
+143Karten erhalten;nurMA141 präzisiert.231Inventurzeilen,25bekannteAnschlussfragen;keine neue Erstzählung.
+
+FormenblockGS1/2 Hauptziel1803 mit11Inventurzeilen bilanziert abschließen: positive TeilanschlüsseMA137–MA143, aktive/passive Fachwortgrenzen, freie Form-/Gestaltungsansprüche und Zeichenverfahren zusammenführen. MA168 ergänzt die begrenzte Linealfunktion aufMA141; Schablonieren aufMA138 und Zirkelverfahren aufMA143 sind getrennt geklärt. Keine vollständige Übertragen-/Gestalten-Deckung aus der Summe einzelner Teilerfolge ableiten; Restfragen ausdrücklich entscheiden. Danach Rechendreiecksrest187201/gekoppelteKetten fortsetzen; Deutsch abgeschlossen halten.
+
+Nachweise: curriculum/mathematik/review_batch_168.json.

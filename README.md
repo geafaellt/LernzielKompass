@@ -794,3 +794,22 @@ Nachweise: curriculum/mathematik/review_batch_167.json.
 
 
 MA-167 vorbereitet am01.12., veröffentlicht und live geprüft am02.12.2026: App1.462, Commit 71887b76d23b4762d37789c2f2c2cddebcab9ff0. [GitHub Pages erfolgreich](https://github.com/geafaellt/LernzielKompass/actions/runs/46833605884). Ausgelieferte HTML-Datei bytegleich zu Root/Dist (5948081 Bytes; SHA256 7cd0f5e1c87f2f1b66b862e614987d606dbe8ac18c87e1e33de54d61a3886cdc). Sechs Daten-/Regelprüfungen, gezielte Karten-/Mobilprüfungen und Lernzielebenen456Karten/912Seiten lokal/live bestanden.143Karten erhalten,nurMA138 präzisiert;319Quellen,Ebenen undDeutsch unverändert. Keine neue Erstzählung. Keine UI-Codeänderung, kein neuer vollständiger143Karten-Funktionslauf oder PDF-Bildnachweis; separate Zeiger-/Scroll-Prüflücke bleibt offen. Nächster Prüfpunkt: gerade Figurenbegrenzung/Linealfunktion186984, danach Hauptzielbilanz1803. Mathematik weiterhin unvollständig; Deutsch abgeschlossen.
+
+
+## MA-168 · Gerade Seiten der Fantasieform
+
+MA168 ergänzt aufMA141 einen alternativen Verfahrensausschnitt: gerade Seiten der vereinbarten eigenen polygonalen Fantasieform unter Nutzung der in37983 genannten Linealfunktion. Der bisherige freihändige Ausschnitt37982 bleibt erhalten. Die Lehrkraft legt ausdrücklich fest, welcher Verfahrensausschnitt geprüft wird; beide sind keine kumulative Pflicht. Die polygonale Formauswahl bleibt eine didaktische Konkretisierung des breiteren FSP-Gestaltungsziels.
+
+Stufengleich GS/FSP1/2. GS186984 nennt Lineal in der Bemerkung unterÜbertragen1803. FSP37983 nennt den Umgang mit Lineal und Schablone als Unterziel unterGestalten37981. Umgang und Zeichnen sind keine Lernzielebenen; Kennen37980 gehört zum benachbarten Spielblock. FSP3/4-35535 nennt Lineal im Bemerkungsteil unterGestalten35521, jedoch im Muster-/Fantasiebildkontext. Die engere stufengleiche eigene Fantasieform wird bevorzugt. Kennen37821/37844 bleibt positiver Grundformbezug, belegt aber keine vollständige eigene Gestaltung.
+
+Vorausgesetzt sind bekannte gerade und gekrümmte Begrenzungen, ein Verständnis von geschlossener Kontur sowie die individuell verfügbare Ausführung des ausgewählten Zeichenverfahrens. Die Form bleibt eine eigene Fantasieform innerhalb des vereinbarten Rahmens. Eine vollständig fremd geführte Zeichnung oder bloßes Kopieren belegt kein vollständiges Gestalten. Aufgaben und Hilfsmittelfelder werden nicht automatisch befüllt; die amtliche Verfahrensnennung ist keine zusätzliche Planungsempfehlung.
+
+Beim ausdrücklich gewählten Lineal-Ausschnitt sind die geraden Seiten miteinander zu einer geschlossenen Kontur verbunden; benachbarte Seiten treffen sich an den zugehörigen Ecken, ohne unbeabsichtigte Lücken, Überstände oder Selbstüberschneidungen. Die Beurteilung bleibt qualitativ, ohne erfundene numerische Zeichentoleranz. Ein allein fertig vorliegender Umriss belegt den Umgang mit dem Verfahren nicht; eigener Ausführungsanteil und vereinbarte Unterstützung müssen erkennbar sein.
+
+Fachspezifisch bleibt die qualitative polygonale Form.37983 nennt weder numerische Längen noch eine Obergrenze für Seitenzahl oder Zeichnungsgröße. Die Linealfunktion begründet keine Messpflicht, Skalenablesung, Zentimeter-/Millimeterangabe oder Übertragung arithmetischer Grenzen20/100. Rechteck-/Quadratsondermerkmale, Winkelgradkonstruktionen, allgemeiner Vieleckbegriff und vollständige GS-Zieldeckung bleiben ausgeschlossen.
+
+143Karten erhalten;nurMA141 präzisiert.231Inventurzeilen,25bekannteAnschlussfragen;keine neue Erstzählung.
+
+FormenblockGS1/2 Hauptziel1803 mit11Inventurzeilen bilanziert abschließen: positive TeilanschlüsseMA137–MA143, aktive/passive Fachwortgrenzen, freie Form-/Gestaltungsansprüche und Zeichenverfahren zusammenführen. MA168 ergänzt die begrenzte Linealfunktion aufMA141; Schablonieren aufMA138 und Zirkelverfahren aufMA143 sind getrennt geklärt. Keine vollständige Übertragen-/Gestalten-Deckung aus der Summe einzelner Teilerfolge ableiten; Restfragen ausdrücklich entscheiden. Danach Rechendreiecksrest187201/gekoppelteKetten fortsetzen; Deutsch abgeschlossen halten.
+
+Nachweise: curriculum/mathematik/review_batch_168.json.
