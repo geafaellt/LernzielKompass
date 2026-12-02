@@ -1,10 +1,10 @@
-# Mathematik-Abgleich · MA-166
+# Mathematik-Abgleich · MA-167
 
-**Aktueller Fortsetzungspunkt MA-166:** GS1/2 Zeichnen186984: begrenztes Schablonieren einer bekannten ebenen Grundform gegen FSP1/2 Kennen37821→37832/37844 prüfen und gegenüber Gestalten37981→37983 sowie FSP3/4 Gestalten35521→35535 abgrenzen. BestehendeMA138 auf Wiederverwendung prüfen; ein gemeinsames Verfahren benötigt nicht allein wegen eines Geräteworts eine neue Karte. Danach gerade Figurenbegrenzung/Linealfunktion und Formenblockbilanz1803. MA166 hat zusätzliche Geometriedreieck-Skalen-/Winkelpflichten als unbelegt abgegrenzt, keinen ganzen Nichtanschluss und keinen Abschluss186984 erklärt. Anschließend Rechendreiecksrest187201/gekoppelteKetten; Deutsch abgeschlossen halten.
+**Aktueller Fortsetzungspunkt MA-167:** GS1/2 Zeichenrest186984: gerade Figurenbegrenzung/Linealfunktion gegen FSP1/2 Gestalten37981→37983 und FSP3/4 Gestalten35521→35535 konkret prüfen; bestehenden Grundform-/Vieleckkartenumfang beachten. Schablonieren einer bekannten Grundform ist aufMA138 unterKennen37821 begrenzt geklärt, keine neue Karte oder Erstzählung. Danach Formenblock1803 mit11Inventurzeilen und verbleibenden Grenzen bilanzieren; keine vollständige Hauptzieldeckung aus Teilkarten ableiten. Anschließend Rechendreiecksrest187201/gekoppelteKetten; Deutsch abgeschlossen halten.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
-Einhundertdreiundvierzig Karten dokumentieren begrenzte Anschlüsse. Einhundertzehn liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140 und MA-142 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
+Einhundertdreiundvierzig Karten dokumentieren begrenzte Anschlüsse. Einhundertzehn liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 und MA-143 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
 
 | Karten | Geprüfte Ausschnitte |
 | --- | --- |
@@ -2148,3 +2148,22 @@ Fachspezifischer qualitativer Zeichenbezug.186984/37983/35535 nennen keine numer
 GS1/2 Zeichnen186984: begrenztes Schablonieren einer bekannten ebenen Grundform gegen FSP1/2 Kennen37821→37832/37844 prüfen und gegenüber Gestalten37981→37983 sowie FSP3/4 Gestalten35521→35535 abgrenzen. BestehendeMA138 auf Wiederverwendung prüfen; ein gemeinsames Verfahren benötigt nicht allein wegen eines Geräteworts eine neue Karte. Danach gerade Figurenbegrenzung/Linealfunktion und Formenblockbilanz1803. MA166 hat zusätzliche Geometriedreieck-Skalen-/Winkelpflichten als unbelegt abgegrenzt, keinen ganzen Nichtanschluss und keinen Abschluss186984 erklärt. Anschließend Rechendreiecksrest187201/gekoppelteKetten; Deutsch abgeschlossen halten.
 
 Nachweise: curriculum/mathematik/review_batch_166.json.
+
+
+## MA-167 · Schablonieren bekannter Grundformen
+
+Zusätzlich geprüfter Ausschnitt aufMA-138: Schablonieren einer einzelnen bekannten Grundform. GS186984 nennt die Geometrieschablone in der Bemerkung; FSP37844 nennt Schablonieren ausdrücklich als Bemerkungsbeispiel zur Darstellung ebener Figuren. Die Auswahl eines geschlossenen Dreieck-, Viereck- oder Kreisumrisses konkretisiert diese Belege didaktisch. Sie erweitert weder die Formauswahl noch die vollständige GS-Zieldeckung.
+
+FSP1/2 Kennen37821→37832/37844 passt für die Darstellung einer bekannten Grundform im gelernten Kontext. Gestalten37981→37983 ist ein positiver stufengleicher Gegenkandidat im Fantasieformkontext, verlangt aber einen anderen Hauptzielzusammenhang; dessen Ebene wird dieser Karte nicht zusätzlich zugeordnet. FSP3/4 Gestalten35521→35535 belegt Schablone im Muster-/Fantasiebildkontext. Die engere stufengleiche Grundformdarstellung wird bevorzugt; ein einzelner Umriss belegt weder vollständige Fantasiegestaltung noch Musterentwicklung.
+
+Der Schablonier-Ausschnitt setzt die bekannte Grundform und ein verfügbares Verständnis der zugehörigen Begrenzung voraus. Eine Formkopie allein belegt noch keine eigenständige Erkennung oder Benennung; dafür bleibt MA-137 gesondert. Der bisherige allgemeine Zeichenausschnitt bleibt erhalten. Die Lehrkraft entscheidet, ob der ergänzend geprüfte Verfahrensausschnitt Gegenstand der Planung ist. Die Quellenangabe ist keine automatisch befüllte Aufgaben- oder Hilfsmittelliste.
+
+Für den ausdrücklich ausgewählten Schablonier-Ausschnitt gilt zusätzlich: Der geschlossene Umriss entspricht der festgelegten Grundform; beim Darstellen bleibt die gewählte Kontur erhalten. Eine durch Verschieben verzerrte Kontur oder ein bloß ausgemalter fertiger Umriss belegt diesen zeichnerischen Verfahrensausschnitt nicht. Größe und Lage sind keine numerischen Erfolgskriterien. Der vereinbarte Unterstützungsrahmen ist zu dokumentieren; fremd geführte Ausführung beweist keine eigenständige Verfahrenskompetenz.
+
+Fachspezifischer qualitativer Umrissbezug. Die ausgewählte Kontur muss als dieselbe Grundform erkennbar bleiben. Keine numerische Obergrenze für Größe, Seitenlängen oder Genauigkeit in den Zielzeilen belegt; keine20/100-Grenze oder numerische Zeichentoleranz. Rechteck-/Quadratmerkmale, Maßübertragung und aktive Fachwortprüfung werden daraus nicht abgeleitet.
+
+143Karten erhalten;nurMA138 präzisiert.231Inventurzeilen,25bekannteAnschlussfragen;keine neue Erstzählung.
+
+GS1/2 Zeichenrest186984: gerade Figurenbegrenzung/Linealfunktion gegen FSP1/2 Gestalten37981→37983 und FSP3/4 Gestalten35521→35535 konkret prüfen; bestehenden Grundform-/Vieleckkartenumfang beachten. Schablonieren einer bekannten Grundform ist aufMA138 unterKennen37821 begrenzt geklärt, keine neue Karte oder Erstzählung. Danach Formenblock1803 mit11Inventurzeilen und verbleibenden Grenzen bilanzieren; keine vollständige Hauptzieldeckung aus Teilkarten ableiten. Anschließend Rechendreiecksrest187201/gekoppelteKetten; Deutsch abgeschlossen halten.
+
+Nachweise: curriculum/mathematik/review_batch_167.json.
