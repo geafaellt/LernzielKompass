@@ -4,7 +4,7 @@ Der LernzielKompass unterstützt Lehrkräfte bei der Planung lernzieldifferenzie
 
 Lernzielebenen wie „Kennen“ oder „Anwenden“ beschreiben die Anforderungen eines Lehrplanziels. Aufgabenoperatoren wie „nenne“ oder „erkläre“ geben die konkrete Tätigkeit in einer Aufgabe vor. Die bestehenden technischen Feldnamen `gs_operator`, `fsp_operator` und `operator_relation` bleiben aus Kompatibilitätsgründen erhalten. Die Felder können auch Zielhandlungen und Hinweise aus der konkreten Zielzeile enthalten. Gespeicherte Bewertungsentwürfe behalten ihre bisherigen Schlüssel.
 
-**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.462** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
+**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.463** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
 
 Diese Übersicht wurde am 08.11.2026 mit den Projektnachweisen abgeglichen. Maßgeblich sind die unten verlinkten Prüfdateien; ältere Prüfpakete dokumentieren historische Stände.
 
@@ -813,3 +813,6 @@ Fachspezifisch bleibt die qualitative polygonale Form.37983 nennt weder numerisc
 FormenblockGS1/2 Hauptziel1803 mit11Inventurzeilen bilanziert abschließen: positive TeilanschlüsseMA137–MA143, aktive/passive Fachwortgrenzen, freie Form-/Gestaltungsansprüche und Zeichenverfahren zusammenführen. MA168 ergänzt die begrenzte Linealfunktion aufMA141; Schablonieren aufMA138 und Zirkelverfahren aufMA143 sind getrennt geklärt. Keine vollständige Übertragen-/Gestalten-Deckung aus der Summe einzelner Teilerfolge ableiten; Restfragen ausdrücklich entscheiden. Danach Rechendreiecksrest187201/gekoppelteKetten fortsetzen; Deutsch abgeschlossen halten.
 
 Nachweise: curriculum/mathematik/review_batch_168.json.
+
+
+MA-168 veröffentlicht und live geprüft am02.12.2026: App1.463, Commit 31a492a4c80736e88fbf372ce57646ddb80bf1cf. [GitHub Pages erfolgreich](https://github.com/geafaellt/LernzielKompass/actions/runs/46834481442). Ausgelieferte HTML-Datei bytegleich zu Root/Dist (5953340 Bytes; SHA256 c8b005e464d0436e9510d8b663051377daa73f650c7d02f8b96bd35e2a2bb748). Sechs Daten-/Regelprüfungen, gezielte Karten-/Mobilprüfungen und Lernzielebenen456Karten/912Seiten lokal/live bestanden.143Karten erhalten,nurMA141 präzisiert;319Bestandsquellen,Ebenen undDeutsch unverändert;320Quellen insgesamt. Keine neue Erstzählung. Keine UI-Codeänderung, kein neuer vollständiger143Karten-Funktionslauf oder PDF-Bildnachweis; separate Zeiger-/Scroll-Prüflücke bleibt offen. Nächster Prüfpunkt: GesamtbilanzFormenblock1803 mit11Inventurzeilen. Mathematik weiterhin unvollständig; Deutsch abgeschlossen.
