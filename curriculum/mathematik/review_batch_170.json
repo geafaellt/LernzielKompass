@@ -291,7 +291,7 @@
     "target_anchors": 318
   },
   "tests": {
-    "status": "passed_local",
+    "status": "passed_local_and_live",
     "scripts": [
       "update-mathematik.py",
       "check-deutsch.py",
@@ -301,13 +301,32 @@
       "check-learning-objects.py"
     ],
     "browser": "MA138/141/143 plus Regression007/018/084 lokal bestanden: Quellen, Ziele, Geltungsbereich in Karte/Zielen/Output, leere Aufgaben/Hilfsmittel, Lehrkraftentwürfe, Fachwechsel und Mobil320/390.",
-    "learning_levels": "456Karten/912Seiten lokal bestanden.",
+    "learning_levels": "456Karten/912Seiten lokal/live bestanden.",
     "integrity": "143Karten erhalten,nurMA138 geändert;320Quellen,Ebenen undDeutsch unverändert;alte Zeichen-/Schablonierziele und Kriterien erhalten;Root/Dist bytegleich.",
-    "limits": "Keine UI-Codeänderung; gezielte native Tastaturprüfung, kein neuer vollständiger143Karten-Funktionslauf oder separater Zeiger-/Scrollnachweis; keine neue PDF-Bildprüfung."
+    "limits": "Keine UI-Codeänderung; gezielte native Tastaturprüfung, kein neuer vollständiger143Karten-Funktionslauf oder separater Zeiger-/Scrollnachweis; keine neue PDF-Bildprüfung.",
+    "live_browser": "Gezielte KartenMA138/141/143 plus Regression007/018/084 lokal/live bestanden: Quellen, Ziele, Geltungsbereich in Karte/Zielen/Output, leere Aufgaben/Hilfsmittel, Lehrkraftentwürfe, Fachwechsel und Mobil320/390. Lernzielebenen456Karten/912Seiten lokal/live bestanden."
   },
   "publication": {
-    "status": "pending_publication",
-    "app_version": "1.464"
+    "batch": "MA-170",
+    "status": "published_verified",
+    "app_version": "1.464",
+    "app_commit": "5d9975ee1aaf20d2f24505a452ec1c54fa03683c",
+    "app_tree": "01dfff31d4ff6c8d51853fa991fa671be4a308b6",
+    "html_blob": "2fdd369fcba0bd87a076b7d159be6de8022d4a37",
+    "pages_run": 47101832392,
+    "pages_url": "https://github.com/geafaellt/LernzielKompass/actions/runs/47101832392",
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.464-ma170",
+    "live_sha256": "bb6812042e15adcc64efc9839d595cbb6a3e1809f6b0a94babf531c7d5e0407e",
+    "live_bytes": 5955407,
+    "live_byte_identical": true,
+    "verified_at": "2026-12-03 12:48:02 UTC",
+    "live_browser": "Gezielte KartenMA138/141/143 plus Regression007/018/084 lokal/live bestanden: Quellen, Ziele, Geltungsbereich in Karte/Zielen/Output, leere Aufgaben/Hilfsmittel, Lehrkraftentwürfe, Fachwechsel und Mobil320/390. Lernzielebenen456Karten/912Seiten lokal/live bestanden.",
+    "limits": [
+      "Keine UI-Codeänderung; kein neuer vollständiger143Karten-Funktionslauf.",
+      "Native Tastaturprüfung; separate Zeiger-/Scroll-Prüflücke bleibt offen.",
+      "Keine neue PDF-Bildprüfung oder erneute semantische Vollprüfung aller456Karten."
+    ]
   },
   "continuation": "GS3 strukturierte Aufgabenformate187201 fortsetzen: weitere Vorgabenverteilungen im bekannten additiven Rechendreieck und konkrete Veränderungsbeziehungen bündeln, bestehendeMA126/136 auf Wiederverwendung prüfen. Beide FSP-Bänder einschließlich Umkehrbezug35485 und Knobelzielen35571/35577/35578/35580 beziehungsweise38021/38022 prüfen; Zahlenräume und alle relevanten Zwischen-/Kontrollergebnisse abgrenzen. Anschließend gekoppelte Zahlenketten-Unbekannte. Formenblock1803 mit elf Zeilen ist mit begrenzten Anschlüssen und dokumentierten Grenzen abgeglichen; keine vollständige GS-Zieldeckung. Deutsch abgeschlossen halten."
 }

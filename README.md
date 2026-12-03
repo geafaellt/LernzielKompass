@@ -4,7 +4,7 @@ Der LernzielKompass unterstützt Lehrkräfte bei der Planung lernzieldifferenzie
 
 Lernzielebenen wie „Kennen“ oder „Anwenden“ beschreiben die Anforderungen eines Lehrplanziels. Aufgabenoperatoren wie „nenne“ oder „erkläre“ geben die konkrete Tätigkeit in einer Aufgabe vor. Die bestehenden technischen Feldnamen `gs_operator`, `fsp_operator` und `operator_relation` bleiben aus Kompatibilitätsgründen erhalten. Die Felder können auch Zielhandlungen und Hinweise aus der konkreten Zielzeile enthalten. Gespeicherte Bewertungsentwürfe behalten ihre bisherigen Schlüssel.
 
-**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.463** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
+**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.464** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
 
 Diese Übersicht wurde am 08.11.2026 mit den Projektnachweisen abgeglichen. Maßgeblich sind die unten verlinkten Prüfdateien; ältere Prüfpakete dokumentieren historische Stände.
 
@@ -856,3 +856,6 @@ Keine vollständige GS-Zieldeckung: Der Anschluss umfasst nur eine als Dreieck, 
 GS3 strukturierte Aufgabenformate187201 fortsetzen: weitere Vorgabenverteilungen im bekannten additiven Rechendreieck und konkrete Veränderungsbeziehungen bündeln, bestehendeMA126/136 auf Wiederverwendung prüfen. Beide FSP-Bänder einschließlich Umkehrbezug35485 und Knobelzielen35571/35577/35578/35580 beziehungsweise38021/38022 prüfen; Zahlenräume und alle relevanten Zwischen-/Kontrollergebnisse abgrenzen. Anschließend gekoppelte Zahlenketten-Unbekannte. Formenblock1803 mit elf Zeilen ist mit begrenzten Anschlüssen und dokumentierten Grenzen abgeglichen; keine vollständige GS-Zieldeckung. Deutsch abgeschlossen halten.
 
 Nachweise: curriculum/mathematik/review_batch_170.json.
+
+
+Veröffentlichungsnachweis MA-170: App1.464 aufmain (5d9975ee1aaf20d2f24505a452ec1c54fa03683c). [Pages-Lauf 47101832392](https://github.com/geafaellt/LernzielKompass/actions/runs/47101832392) erfolgreich; tatsächliche Auslieferung bytegleich (SHA256 bb6812042e15adcc64efc9839d595cbb6a3e1809f6b0a94babf531c7d5e0407e). Sechs lokale Aktualisierungs-/Datenprüfungen, gezielte Browserprüfungen lokal/live und Lernzielebenen456Karten/912Seiten bestanden.143Karten erhalten, nurMA138 erweitert; Formenblock mit dokumentierten Grenzen abgeschlossen,25bekannte Anschlussfragen verbleiben. Keine UI-Codeänderung, kein neuer vollständiger143Karten-Funktionslauf und keine neue PDF-Bildprüfung; gesonderter Zeiger-/Scrollnachweis weiterhin offen. Fortsetzung187201; Deutsch abgeschlossen.
