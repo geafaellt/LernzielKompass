@@ -593,8 +593,22 @@
     "limits": "Keine neue PDF-Bildprüfung oder erneuter vollständiger Browserlauf; Formenblock wegen positiver Darstellungs-Integration weiter offen."
   },
   "publication": {
-    "status": "pending_publication",
-    "app_version_unchanged": "1.463"
+    "batch": "MA-169",
+    "status": "published_audit",
+    "audit_commit": "022c7062a00c3cae725c0e80d6d5058601eb138b",
+    "pages_run": 46960715091,
+    "pages_url": "https://github.com/geafaellt/LernzielKompass/actions/runs/46960715091",
+    "pages_status": "success",
+    "app_version_unchanged": "1.463",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?audit=MA169",
+    "live_sha256": "c8b005e464d0436e9510d8b663051377daa73f650c7d02f8b96bd35e2a2bb748",
+    "live_byte_identical": true,
+    "verified_at": "2026-12-03 09:27:13 UTC",
+    "verification": "Drei Daten-/Regelprüfungen, Zeilen-/Restintegrität und Bytevergleich bestanden. Ausschließlich sechs Auditdateien geändert; keine neue App-Version. Pages erfolgreich und tatsächliche Auslieferung bytegleich zuApp1.463.",
+    "limits": [
+      "Keine neue Browser- oder PDF-Bildprüfung bei reiner Auditänderung; vorhandene MA168-Nachweise und dort genannte Grenzen bleiben erhalten."
+    ],
+    "access_note": "Erster Live-Leseversuch wegen Verbindungsfehler der automatischen Freigabeprüfung nicht ausgeführt; identische Wiederholung genehmigt und erfolgreich."
   },
   "continuation": "GS1/2 Darstellen1804: den positiven, noch nicht integrierten nichtzeichnerischen Grundformanschluss gegen FSP1/2 Kennen37821→37832/37844 konkretisieren. MA-138 einschließlich ihrer bisherigen Zeichen- und Schablonierkriterien auf erhaltende Wiederverwendung prüfen; keine neue Karte nur je Methode. FSP3/4 Gestalten35521→35527/35535 und FSP1/2 Gestalten37981→37984 als anders gerahmte Kandidaten gegenprüfen. Keine Aufgaben, Lernhandlungen oder Hilfsmittel vorschlagen; die konkrete Darstellungswahl bleibt Lehrkraftentscheidung. Danach Formenbilanz1803 mit dieser letzten Integrationsfrage aktualisieren und zu Rechendreiecksrest187201/gekoppelten Ketten zurückkehren. Deutsch abgeschlossen halten."
 }
