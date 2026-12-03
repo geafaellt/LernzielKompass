@@ -308,7 +308,7 @@
     "target_anchors": 318
   },
   "tests": {
-    "status": "local_passed",
+    "status": "passed_local_and_live",
     "commands": [
       "scripts/update-mathematik.py",
       "scripts/check-deutsch.py",
@@ -322,14 +322,28 @@
       "full_mathematics": "scripts/check-mathematik-browser.cjs:143Karten bestanden",
       "targeted": "scripts/check-mathematik-live-ma-171.cjs:MA126/136/138 und Regression007/018/084;scope aufKarte,Zielen,Output;Entwurferhalt;320/390Pixel bestanden",
       "learning_levels": "scripts/check-learning-levels.cjs:456Karten/912Seiten bestanden",
-      "interaction": "Mathematikprüfungen mitnativerTastaturaktivierung; gesonderter durchgängigerZeiger-/Scrollnachweis weiterhin offen."
+      "interaction": "Mathematikprüfungen mitnativerTastaturaktivierung; gesonderter durchgängigerZeiger-/Scrollnachweis weiterhin offen.",
+      "live": "GezielteMA126/136/138,Regression007/018/084,320/390Pixel und456Karten/912Lernzielebenen-Seiten bestanden; ausgelieferteDatei bytegleich zuRoot/Dist."
     },
     "integrity": "143Karten-IDs erhalten;nurMA136 fachlich geändert;320Quellen undLernzielebenen unverändert;Deutschdateien bytegleich;Root/Dist identisch.",
-    "limits": "Liveprüfung nach Veröffentlichung ausstehend; keine neuePDF-Bildprüfung."
+    "limits": "Keine neuePDF-Bildprüfung; gesonderter durchgängigerZeiger-/Scrollnachweis offen. Mathematik-Funktionsprüfungen nutzen nativeTastaturaktivierung."
   },
   "publication": {
-    "status": "pending_publication",
-    "app_version": "1.465"
+    "batch": "MA-171",
+    "status": "published_and_live_verified",
+    "app_version": "1.465",
+    "module_version": "MA-2026-12-03.2",
+    "commit": "aebacc28c0c883945ac128f16e3d3b5ad068158b",
+    "pages_run": 47137166153,
+    "pages_url": "https://github.com/geafaellt/LernzielKompass/actions/runs/47137166153",
+    "pages_status": "success",
+    "checked_on": "2026-12-03",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.465-ma171",
+    "live_bytes": 5957294,
+    "live_sha256": "b016616801b354fd5b12c582521500b3a14f938f2063bd5576f492110604059a",
+    "byte_identical": true,
+    "tests": "Sieben lokale Aktualisierungs-/Datenprüfungen; vollständiger Mathematik-Browsertest143Karten lokal; gezielteKarten-/Mobilprüfung lokal/live; Lernzielebenen456Karten/912Seiten lokal/live bestanden.",
+    "limits": "Mathematikbrowserprüfungen mitnativerTastaturaktivierung; kein neuer durchgängigerZeiger-/Scrollnachweis; keine neuePDF-Bildprüfung. Gesamtmathematik nicht abgeschlossen."
   },
   "continuation": "GS3-187201: konkrete Veränderungen der bekannten additiven Rechendreiecksstruktur prüfen, insbesondere die Wirkung einer einzelnen inneren Wertänderung auf die beiden angrenzenden Paarsummen und die unveränderte dritte Summe. MA126/132/136 auf Wiederverwendung und die Grenzen gegenüber allgemeiner Variations- oder Beweisforderung prüfen; beide FSP-Bänder berücksichtigen. Danach weitere gekoppelte Ketten-Unbekannte. Formenblock1/2 mit dokumentierten Grenzen abgeglichen; Deutsch abgeschlossen halten.",
   "mathematical_check": {
