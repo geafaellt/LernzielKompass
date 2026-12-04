@@ -1,0 +1,52 @@
+{
+  "id": "MA-172",
+  "date": "2026-12-04",
+  "status": "partial_audit_integration_pending",
+  "base_commit": "8456eeeb43a4526bd1c50821c250e3ae006d15bf",
+  "scope": "Vorprüfung: Änderung genau eines inneren Rechendreieckswerts um eins.",
+  "findings": [
+    "Bei a+b, b+c, c+a und alleiniger Änderung von a um ±1 ändern sich genau die erste und dritte Summe gleichsinnig; b+c bleibt unverändert. Die konstante Änderung einer linearen Kette aufMA132 darf nicht ungeprüft auf alle drei Summen übertragen werden.",
+    "Für eine gültige Ausgangsbelegung bisM erfordert Erhöhung beide betroffenen alten Summen höchstensM−1; Verminderung erfordert a mindestens1. Die unveränderte Summe darf weiterhinM sein. Alle Ausgangs-, Zwischen-, End- und Kontrollwerte müssen im Rahmen bleiben. Diese Bedingungen sind didaktisch abgeleitet, keine amtlichen neuen Zahlenräume.",
+    "Eine feste Vorgabe an einer betroffenen äußeren Summe kann nicht zugleich unverändert bleiben. Veränderungsvergleich und Ergänzen bei festgehaltenen Vorgaben sind verschiedene Zielausschnitte; keine widersprüchliche Belegung verlangen."
+  ],
+  "candidates": [
+    {
+      "anchor": "page912_2064",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2064",
+      "finding": "GS Übertragen bis1000;187199/187201 untergeordnet, Rechendreieck Bemerkungsbeispiel."
+    },
+    {
+      "anchor": "page139_35485",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35485",
+      "finding": "Nachbaraufgaben als Bemerkung unter35479 bis100/Übertragen35470. Positiver stufengleicher Kandidat für bekannten lokalen Änderungsbezug; konkrete Verzweigung noch aufMA132 zu integrieren und abzugrenzen."
+    },
+    {
+      "anchor": "page139_37885",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37885",
+      "finding": "Nachbaraufgabe bis20 unterEinblick gewinnen37851: positiver vorbereitender Kandidat, nicht wegen20 ausgeschlossen; keinÜbertragen aus Bemerkung ableiten."
+    },
+    {
+      "anchor": "page139_35571",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "finding": "Kennen ausgewählter Knobelstrategien mit35577/35578/35580; MA136 belegt eine passende Gesamtbelegung, nicht automatisch die Erklärung von Veränderungsbeziehungen.100 dort nurdidaktisch aus35415."
+    }
+  ],
+  "tests": {
+    "arithmetic": "PASS:517060zulässige Änderungen in vollständigen endlichen Prüfungen fürM20/M100. Zulässigkeitsbedingungen und unveränderte dritteSumme geprüft; interne Prüfung, keine Lernaufgaben.",
+    "app": "Keine Appänderung; bisherige1.465 bleibt bestehen. Neue App-/Browserprüfung in diesem Teilpaket nicht ausgeführt.",
+    "source": "AmtlicheHTML-Ansichten gelesen; keine neuePDF-Bildprüfung."
+  },
+  "counts": {
+    "cards": 143,
+    "inventory_rows": 231,
+    "known_open_questions": 25,
+    "new_first_reviews": 0,
+    "closed_questions": 0
+  },
+  "continuation": "MA172-Vorprüfung in die konkrete Integrationsentscheidung fürMA132 einbeziehen: bekannter einzelner innerer Wert±1, genau zwei betroffene Paarsummen, dritte unverändert, Vorgaben dürfen nicht widersprüchlich fixiert sein. BeideFSP-Bänder und Lernzielebenen vor Freigabe bestätigen; danach weitere Variationsgrenzen und gekoppelteKetten. Der Fortsetzungspunkt ausMA171 bleibt offen.",
+  "publication": {
+    "type": "audit_only",
+    "app_version": "1.465",
+    "note": "Teilresultat; keine neue Kartenfreigabe oder abgeschlossene Anschlussfrage behauptet."
+  }
+}
