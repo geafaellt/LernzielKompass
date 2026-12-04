@@ -4096,7 +4096,7 @@
     }
   },
   "next_id": "page912_187201",
-  "next_step": "GS3-187201: konkrete Veränderungen der bekannten additiven Rechendreiecksstruktur prüfen, insbesondere die Wirkung einer einzelnen inneren Wertänderung auf die beiden angrenzenden Paarsummen und die unveränderte dritte Summe. MA126/132/136 auf Wiederverwendung und die Grenzen gegenüber allgemeiner Variations- oder Beweisforderung prüfen; beide FSP-Bänder berücksichtigen. Danach weitere gekoppelte Ketten-Unbekannte. Formenblock1/2 mit dokumentierten Grenzen abgeglichen; Deutsch abgeschlossen halten.",
+  "next_step": "Teilprüfung review_batch_172.json zuerst lesen und ihre Integrationsentscheidung abschließen. GS3-187201: konkrete Veränderungen der bekannten additiven Rechendreiecksstruktur prüfen, insbesondere die Wirkung einer einzelnen inneren Wertänderung auf die beiden angrenzenden Paarsummen und die unveränderte dritte Summe. MA126/132/136 auf Wiederverwendung und die Grenzen gegenüber allgemeiner Variations- oder Beweisforderung prüfen; beide FSP-Bänder berücksichtigen. Danach weitere gekoppelte Ketten-Unbekannte. Formenblock1/2 mit dokumentierten Grenzen abgeglichen; Deutsch abgeschlossen halten.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -8804,5 +8804,11 @@
     ],
     "last_review": "MA-170",
     "completed_on": "2026-12-03"
+  },
+  "pending_review_package": {
+    "id": "MA-172",
+    "file": "review_batch_172.json",
+    "status": "partial_audit_integration_pending",
+    "continuation": "MA172-Vorprüfung in die konkrete Integrationsentscheidung fürMA132 einbeziehen: bekannter einzelner innerer Wert±1, genau zwei betroffene Paarsummen, dritte unverändert, Vorgaben dürfen nicht widersprüchlich fixiert sein. BeideFSP-Bänder und Lernzielebenen vor Freigabe bestätigen; danach weitere Variationsgrenzen und gekoppelteKetten. Der Fortsetzungspunkt ausMA171 bleibt offen."
   }
 }

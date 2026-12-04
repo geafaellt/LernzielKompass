@@ -478,3 +478,8 @@ Keine vollständige GS-Zieldeckung: Der Anschluss umfasst die ausgewählte bekan
 GS3-187201: konkrete Veränderungen der bekannten additiven Rechendreiecksstruktur prüfen, insbesondere die Wirkung einer einzelnen inneren Wertänderung auf die beiden angrenzenden Paarsummen und die unveränderte dritte Summe. MA126/132/136 auf Wiederverwendung und die Grenzen gegenüber allgemeiner Variations- oder Beweisforderung prüfen; beide FSP-Bänder berücksichtigen. Danach weitere gekoppelte Ketten-Unbekannte. Formenblock1/2 mit dokumentierten Grenzen abgeglichen; Deutsch abgeschlossen halten.
 
 Nachweise: curriculum/mathematik/review_batch_171.json.
+
+
+## Gesicherte Teilprüfung MA-172
+
+Die Vorprüfung vom04.12.2026 liegt in curriculum/mathematik/review_batch_172.json. Sie prüft die Änderung eines inneren Rechendreieckswerts um eins und die Grenzen der beiden betroffenen Summen. Die dritte Summe bleibt unverändert. Kartenintegration und abschließende Quellen-/Ebenenentscheidung bleiben offen. MA-171 bleibt der letzte vollständig integrierte Prüfstand; keine neue Erstzählung, keine geschlossene Anschlussfrage, App1.465 unverändert. Bei der Fortsetzung zuerstMA172 berücksichtigen.

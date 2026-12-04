@@ -2262,3 +2262,8 @@ MA-171 ergänzt einen Textumbruch für lange Quellen-/Zielangaben in Anschlussde
 
 
 Veröffentlichungsnachweis MA-171: App1.465 aufmain (aebacc28c0c883945ac128f16e3d3b5ad068158b). [Pages-Lauf 47137166153](https://github.com/geafaellt/LernzielKompass/actions/runs/47137166153) erfolgreich; tatsächliche Auslieferung bytegleich (5957294Bytes;SHA256 b016616801b354fd5b12c582521500b3a14f938f2063bd5576f492110604059a). Sieben lokale Aktualisierungs-/Datenprüfungen; vollständiger Mathematik-Browsertest143Karten lokal; gezielteKarten-/Mobilprüfung lokal/live; Lernzielebenen456Karten/912Seiten lokal/live bestanden.143Karten erhalten,nurMA136 fachlich erweitert;Zahlenraum-,Quellen- undLernzielebenengrenzen erhalten. Textumbruch inAnschlussdetails/Geltungsbereich für320/390Pixel korrigiert.25bekannteAnschlussfragen; nächsterPrüfpunkt konkreteVeränderungsbeziehungen imRechendreieck,danach gekoppelteKetten. Mathematikbrowserprüfungen mitnativerTastaturaktivierung; kein neuer durchgängigerZeiger-/Scrollnachweis; keine neuePDF-Bildprüfung. Gesamtmathematik nicht abgeschlossen. Deutsch abgeschlossen.
+
+
+## Gesicherte Teilprüfung MA-172
+
+Die Vorprüfung vom04.12.2026 liegt in curriculum/mathematik/review_batch_172.json. Sie prüft die Änderung eines inneren Rechendreieckswerts um eins und die Grenzen der beiden betroffenen Summen. Die dritte Summe bleibt unverändert. Kartenintegration und abschließende Quellen-/Ebenenentscheidung bleiben offen. MA-171 bleibt der letzte vollständig integrierte Prüfstand; keine neue Erstzählung, keine geschlossene Anschlussfrage, App1.465 unverändert. Bei der Fortsetzung zuerstMA172 berücksichtigen.
