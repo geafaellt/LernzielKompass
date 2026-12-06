@@ -4,7 +4,7 @@ Der LernzielKompass unterstützt Lehrkräfte bei der Planung lernzieldifferenzie
 
 Lernzielebenen wie „Kennen“ oder „Anwenden“ beschreiben die Anforderungen eines Lehrplanziels. Aufgabenoperatoren wie „nenne“ oder „erkläre“ geben die konkrete Tätigkeit in einer Aufgabe vor. Die bestehenden technischen Feldnamen `gs_operator`, `fsp_operator` und `operator_relation` bleiben aus Kompatibilitätsgründen erhalten. Die Felder können auch Zielhandlungen und Hinweise aus der konkreten Zielzeile enthalten. Gespeicherte Bewertungsentwürfe behalten ihre bisherigen Schlüssel.
 
-**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.465** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
+**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.466** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
 
 Diese Übersicht wurde am 08.11.2026 mit den Projektnachweisen abgeglichen. Maßgeblich sind die unten verlinkten Prüfdateien; ältere Prüfpakete dokumentieren historische Stände.
 
@@ -886,3 +886,22 @@ MA-171 ergänzt einen Textumbruch für lange Quellen-/Zielangaben in Anschlussde
 
 
 Veröffentlichungsnachweis MA-171: App1.465 aufmain (aebacc28c0c883945ac128f16e3d3b5ad068158b). [Pages-Lauf 47137166153](https://github.com/geafaellt/LernzielKompass/actions/runs/47137166153) erfolgreich; tatsächliche Auslieferung bytegleich (5957294Bytes;SHA256 b016616801b354fd5b12c582521500b3a14f938f2063bd5576f492110604059a). Sieben lokale Aktualisierungs-/Datenprüfungen; vollständiger Mathematik-Browsertest143Karten lokal; gezielteKarten-/Mobilprüfung lokal/live; Lernzielebenen456Karten/912Seiten lokal/live bestanden.143Karten erhalten,nurMA136 fachlich erweitert;Zahlenraum-,Quellen- undLernzielebenengrenzen erhalten. Textumbruch inAnschlussdetails/Geltungsbereich für320/390Pixel korrigiert.25bekannteAnschlussfragen; nächsterPrüfpunkt konkreteVeränderungsbeziehungen imRechendreieck,danach gekoppelteKetten. Mathematikbrowserprüfungen mitnativerTastaturaktivierung; kein neuer durchgängigerZeiger-/Scrollnachweis; keine neuePDF-Bildprüfung. Gesamtmathematik nicht abgeschlossen. Deutsch abgeschlossen.
+
+
+## MA-172 · Eine innere Änderung im Rechendreieck
+
+MA-172 ergänzt auf bestehender MA-132 einen getrennten Fall C: In einer bekannten additiven Rechendreiecksstruktur wird genau ein bekannter innerer Wert um eins erhöht oder vermindert. Die beiden angrenzenden Paarsummen ändern sich gleichsinnig um eins, die dritte Paarsumme bleibt unverändert. Die bisherigen linearen Kettenfälle A und B bleiben erhalten; ihre Aussage über alle nachfolgenden Kettenwerte gilt nicht für alle Dreieckssummen.
+
+FSP3/4-35485 unter35479/Übertragen35470 ist der stufengleiche Anschluss für bekannte Nachbarbeziehungen bis100. Das Rechendreiecksformat ist eine didaktische Verknüpfung zweier lokaler Nachbarbeziehungen, kein ausdrücklich genanntes FSP-Format. FSP1/2-37885 unterEinblick gewinnen37851 bis20 bleibt ein positiver stufenübergreifender vorbereitender Kandidat; die kleinere Grenze ist kein Ausschlussgrund. Die Ebene und Orientierungstiefe unterscheiden sich vonÜbertragen. FSP3/4-Kennen35571 mit35577/35578/35580 trägt die ausgewählte gelernte Knobelstrategie aufMA136, nicht automatisch eine allgemeine Variationsbegründung. Deshalb MA132 erhalten und erweitern; keine neue Karte und keine Übertragung der Kennen-Ebene oder der aus35415 abgeleiteten Grenze vonMA136.
+
+Für Fall C sind alle drei inneren Ausgangswerte, die drei äußeren Ausgangssummen, die Paarzuordnung, Änderungsposition und Richtung bekannt. Genau ein innerer Wert ändert sich, die beiden anderen bleiben fest. Bekannte Nachbarbeziehungen werden im vergleichbaren Kontext verwendet; auf FSP-Seite ist der Lebensweltbezug aus35470 Voraussetzung. Eine nachvollziehbare Ableitung der beiden Änderungen und der unveränderten dritten Summe ist erforderlich; bloßes unabhängiges Neuberechnen genügt nicht. Die betroffenen äußeren Summen dürfen nicht zugleich als unveränderliche Vorgaben festgehalten werden. Ergänzen bei festen Vorgaben aufMA136 und Veränderungsvergleich aufMA132 bleiben unterschiedliche Ausschnitte.
+
+Fall C – ein innerer Dreieckswert: Alle ursprünglichen und neuen inneren Werte und äußeren Paarsummen sowie verwendete Rechenteil-, Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100, GS bis 1 000. Bei Erhöhung um eins sind beide betroffenen ursprünglichen Summen höchstens99, GS999. Bei Verminderung ist der veränderte ursprüngliche innere Wert mindestens1. Die unveränderte dritte Summe darf weiterhin100, GS1000, betragen. Keine pauschale99-Grenze für unveränderte Werte. Diese Zulässigkeitsbedingungen sind didaktische Folgerungen, keine neuen amtlichen Grenzen. Kein Überschreiten mit späterem Ausgleich; keine Einheiten, Dezimalzahlen oder Umrechnungen.
+
+Der neue Fall C deckt ausschließlich den bekannten Nachbarbezug bei einer inneren Änderung um eins. Keine mehreren gleichzeitigen Änderungen, beliebigen Änderungsbeträge, unbekannten Regeln oder allgemeinen Formel-, Vollständigkeits-, Eindeutigkeits- und Beweisforderungen. Allgemeine Dreiecksvariation und andere gekoppelte Strukturen sind dadurch nicht pauschal abgedeckt. Keine vollständige GS-Zieldeckung: Der GS-Zahlenraum oberhalb100 bis1000 bleibt außerhalb des FSP-Teilanschlusses.
+
+MA-172: Bekannte Änderung genau eines inneren Rechendreieckswerts um eins aufMA132 begrenzt integriert; zwei angrenzende Summen ändern sich, dritte bleibt gleich. Weitere konkrete Variationsfälle und gekoppelte Ketten-Unbekannte bleiben offen. Keine vollständige GS-Zieldeckung, keine erneute Erstzählung187201.
+
+GS3-187201: übrige konkrete Rechendreiecksvariationen als zusammenhängenden Rest prüfen und gegenüber dem aufMA132 integrierten inneren ±1-Fall abgrenzen; keine allgemeine Beweisforderung erfinden. Danach weitere gekoppelte Ketten-Unbekannte. Beide FSP-Bänder, amtliche Lernzielebenen und jeweilige Zahlenraumgrundlagen getrennt prüfen. Formenblock1/2 mit dokumentierten Grenzen abgeglichen; Deutsch abgeschlossen halten.
+
+Prüf- und Veröffentlichungsnachweise: curriculum/mathematik/review_batch_172.json.
