@@ -4,7 +4,7 @@ Der LernzielKompass unterstützt Lehrkräfte bei der Planung lernzieldifferenzie
 
 Lernzielebenen wie „Kennen“ oder „Anwenden“ beschreiben die Anforderungen eines Lehrplanziels. Aufgabenoperatoren wie „nenne“ oder „erkläre“ geben die konkrete Tätigkeit in einer Aufgabe vor. Die bestehenden technischen Feldnamen `gs_operator`, `fsp_operator` und `operator_relation` bleiben aus Kompatibilitätsgründen erhalten. Die Felder können auch Zielhandlungen und Hinweise aus der konkreten Zielzeile enthalten. Gespeicherte Bewertungsentwürfe behalten ihre bisherigen Schlüssel.
 
-**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.466** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
+**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.467** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
 
 Diese Übersicht wurde am 08.11.2026 mit den Projektnachweisen abgeglichen. Maßgeblich sind die unten verlinkten Prüfdateien; ältere Prüfpakete dokumentieren historische Stände.
 
@@ -908,3 +908,14 @@ Prüf- und Veröffentlichungsnachweise: curriculum/mathematik/review_batch_172.j
 
 
 Veröffentlichungsnachweis MA-172: App1.466 aufmain (6a16f07acac1be2828f0c7d5c213c52b4ab43221). [Pages-Lauf47620459982](https://github.com/geafaellt/LernzielKompass/actions/runs/47620459982) erfolgreich; tatsächliche Auslieferung bytegleich (5958745Bytes; SHA256 8fb9bb3c9d2b70418a7db30a8f3d31122a1478c9eb1a90559dceb47928064c2f). Acht lokale Aktualisierungs-/Datenprüfungen bestanden; gezielte Browserprüfung126/132/136 plus Regression007/018/084 lokal/live; Mobil132/136 bei320/390; Lernzielebenen456Karten/912Seiten lokal/live bestanden. Keine UI-Codeänderung, kein neuer vollständiger143-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; kein neuer durchgängiger Zeiger-/Scrollnachweis. NurMA132 erweitert;143Karten,231Inventurzeilen,25bekannte Anschlussfragen erhalten. Keine neue Erstzählung; nächste Prüfung übrige konkrete Dreiecksvariationen, danach gekoppelte Ketten. Mathematik unvollständig; Deutsch abgeschlossen.
+
+
+## MA-175 · Begrenzte Lösbarkeitsprüfung integriert
+
+MA-175 integriert MA-144: begrenzte Lösbarkeitsprüfung einer bekannten additiven Rechendreiecksstruktur bei genau zwei bekannten inneren Werten und drei äußeren Summenvorgaben. GS3 Übertragen2064, FSP1/2 Einblick gewinnen38021 mit38035; ausdrücklich stufenübergreifend und nur bei gewähltem Wahlbereich4 Zahlenzauberei. Alle bisherigen Karten bleiben unverändert.
+
+GS bis 1 000 ausdrücklich aus2064; FSP bis 20 didaktisch aus dem übergreifenden Bandziel37739 abgeleitet.38021/38035 nennen keine eigene Obergrenze. Keine vollständige GS-Zieldeckung: Bereich oberhalb20 bis1000 und allgemeine Lösbarkeitsbeweise bleiben außerhalb dieses Teilanschlusses.
+
+GS3-187201: äußere±2-Veränderung als Vergleich zweier gültiger Belegungen sowie übrige bekannte innere Veränderungen zusammenhängend prüfen; von MA132 undMA144 abgrenzen. Danach gekoppelte Ketten-Unbekannte. Beide FSP-Bänder und alle Zwischenwerte beachten. MA144 klärt nur die Lösbarkeitsprüfung mit zwei bekannten inneren Werten und drei äußeren Summenvorgaben. Deutsch abgeschlossen halten.
+
+144Karten,25bekannte Anschlussfragen,keine neue Erstzählung. Nachweise: review_batch_175.json.

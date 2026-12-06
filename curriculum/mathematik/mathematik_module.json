@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-06.1",
+  "version": "MA-2026-12-06.2",
   "checked_on": "2026-12-06",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2029,6 +2029,12 @@
       "id": "Q-MA-page139_37983",
       "title": "FSP Lernen Mathematik1/2 · Umgang mit Lineal und Schablone",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37983",
+      "version": "2019"
+    },
+    {
+      "id": "Q-MA-page139_38035",
+      "title": "FSP Mathematik1/2 · Prüfen der rechnerischen Lösbarkeit unterEinblick gewinnen38021",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38035",
       "version": "2019"
     }
   ],
@@ -13756,6 +13762,100 @@
           "page139_35529"
         ]
       }
+    },
+    {
+      "id": "MA-144",
+      "subject": "Mathematik",
+      "theme": "Lösbarkeit im Rechendreieck bei zwei bekannten inneren Werten",
+      "app_area": "MA-page912_1999",
+      "status": "Bedingter stufenübergreifender Teilanschluss · begrenzte Lösbarkeitsprüfung",
+      "gs_anchor": "GS Mathematik Kl.3 · strukturierte Aufgabenformate187201 unter187199/Übertragen2064 bis1 000; Rechendreiecke als Bemerkungsbeispiel",
+      "fsp_anchor": "FSP Lernen Stufenband1/2 · Lösbarkeit38035 unterEinblick gewinnen38021. Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei.",
+      "gs_operator": "Übertragen",
+      "fsp_operator": "Einblick gewinnen",
+      "operator_relation": "GS Übertragen aus2064 über187199, FSP Einblick gewinnen aus38021. Amtliche Definition: vergleichbarer Kontext gegenüber grundlegender Orientierung. Prüfen und Ergänzen sind Zielhandlungen, keine Lernzielebenen. Anwenden38017 wird nicht auf38035 übertragen. GS bis 1 000 ausdrücklich aus2064; FSP bis 20 didaktisch aus dem übergreifenden Bandziel37739 abgeleitet.38021/38035 nennen keine eigene Obergrenze. Keine vollständige GS-Zieldeckung: Bereich oberhalb20 bis1000 und allgemeine Lösbarkeitsbeweise bleiben außerhalb dieses Teilanschlusses.",
+      "gs_target_ids": [
+        "page912_2064",
+        "page912_187199",
+        "page912_187201"
+      ],
+      "fsp_target_ids": [
+        "page139_38021",
+        "page139_38035"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "3",
+        "gs_curriculum_band": "3/4",
+        "fsp_curriculum_bands": [
+          "1/2"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "MA-175 integriert MA-144: begrenzte Lösbarkeitsprüfung einer bekannten additiven Rechendreiecksstruktur bei genau zwei bekannten inneren Werten und drei äußeren Summenvorgaben. GS3 Übertragen2064, FSP1/2 Einblick gewinnen38021 mit38035; ausdrücklich stufenübergreifend und nur bei gewähltem Wahlbereich4 Zahlenzauberei. Alle bisherigen Karten bleiben unverändert. GS Übertragen aus2064 über187199, FSP Einblick gewinnen aus38021. Amtliche Definition: vergleichbarer Kontext gegenüber grundlegender Orientierung. Prüfen und Ergänzen sind Zielhandlungen, keine Lernzielebenen. Anwenden38017 wird nicht auf38035 übertragen. GS bis 1 000 ausdrücklich aus2064; FSP bis 20 didaktisch aus dem übergreifenden Bandziel37739 abgeleitet.38021/38035 nennen keine eigene Obergrenze. Keine vollständige GS-Zieldeckung: Bereich oberhalb20 bis1000 und allgemeine Lösbarkeitsbeweise bleiben außerhalb dieses Teilanschlusses. Paarzuordnung und additive Beziehungen sind bekannt. Genau zwei innere Werte und drei äußere Summen sind fest vorgegeben. Lösbare und widersprüchliche Vorgaben sind zulässig; die Lehrkraft prüft den Einzelfall und einen im Zahlenraum bleibenden Zugang vorab. FSP1/2-Wahlbereich4 Zahlenzauberei muss gewählt sein. Einblick gewinnen erfordert keine selbstständige allgemeine Beweisführung. Die Entscheidung betrifft die gemeinsame Erfüllbarkeit aller Vorgaben, nicht nur einen erfolglosen Versuch oder die Kontrolle eines beliebig gewählten Kandidaten. Nicht enthalten sind die allgemeine Lösbarkeit bei drei unbekannten inneren Werten, beliebige Vorgabenverteilungen, ein Paritätskriterium für isolierte äußere ±1-Änderungen, sämtliche Lösungen oder unbekannte Strukturregeln. MA136 setzt mindestens eine gültige Belegung voraus und hat FSP-Kennen3/4; sie darf nicht stillschweigend in eine1/2-Lösbarkeitskarte umgewandelt werden. MA126 bleibt lokaler Umkehrbezug; MA132 bleibt Veränderungsbezug. Für die spätere Integration ist eine getrennte Karte sachlich begründet, kein Duplikat nur wegen anderer Zahlen. Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei.",
+      "shared_object_suggestion": "Zwei feste innere Werte und drei äußere Summenvorgaben lassen eine gemeinsame Ergänzung zu oder widersprechen einander.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "status": "Didaktische Konkretisierung: genau zwei bekannte innere Werte und drei äußere Summenvorgaben; keine vorgeschriebene Aufgabe, Lernhandlung oder allgemeine Beweismethode.",
+          "goal": "Das Kind verwendet bekannte additive Beziehungen im vergleichbaren Rechendreieckskontext bis 1 000, um bei zwei bekannten inneren Werten und drei äußeren Summenvorgaben die Möglichkeit einer passenden Ergänzung zu prüfen.",
+          "criterion": "Die Entscheidung bezieht alle festen Vorgaben ein. Bei Lösbarkeit passt der ergänzte innere Wert zu allen drei Paarsummen; bei Unlösbarkeit ist ein Widerspruch der festen Vorgaben nachvollziehbar. Kein bloß erfolgloser Einzelversuch. Alle tatsächlich verwendeten Werte und Zwischenergebnisse bleiben nichtnegative ganze Zahlen bis 1 000."
+        },
+        {
+          "track": "FSP Lernen",
+          "status": "Didaktische Konkretisierung: genau zwei bekannte innere Werte und drei äußere Summenvorgaben; keine vorgeschriebene Aufgabe, Lernhandlung oder allgemeine Beweismethode. Zahlenraum20 didaktisch aus37739 abgeleitet.",
+          "scope_status": "derived",
+          "range_max": 20,
+          "goal": "Das Kind gewinnt Orientierung darin, ob in einer bekannten additiven Rechendreiecksstruktur bis 20 bei zwei bekannten inneren Werten und drei äußeren Summenvorgaben eine passende Ergänzung möglich ist.",
+          "criterion": "Mit dem festgelegten Unterstützungsrahmen ist die Entscheidung an den festen Vorgaben nachvollziehbar. Eine passende Ergänzung erfüllt alle drei Paarsummen; für eine negative Entscheidung genügt ein erkennbarer Widerspruch, kein allgemeiner Beweis. Alle tatsächlich verwendeten Werte und Zwischen-/Kontrollergebnisse bleiben nichtnegative ganze Zahlen bis 20; kein Rechnen außerhalb des Rahmens mit späterem Verwerfen. Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei."
+        }
+      ],
+      "number_range_alignment": {
+        "relation": "reduced-fsp",
+        "gs_max": 1000,
+        "fsp_max": 20,
+        "gs_source_id": "page912_2064",
+        "fsp_source_id": "page139_37739",
+        "fsp_basis": "stage_goal_context",
+        "notice": "GS bis 1 000 ausdrücklich aus2064; FSP bis 20 didaktisch aus dem übergreifenden Bandziel37739 abgeleitet.38021/38035 nennen keine eigene Obergrenze. Keine vollständige GS-Zieldeckung: Bereich oberhalb20 bis1000 und allgemeine Lösbarkeitsbeweise bleiben außerhalb dieses Teilanschlusses.",
+        "full_gs_goal_covered": false
+      },
+      "evidence_classification": {
+        "gs": "2064 liefert Übertragen und bis1000;187199 Muster-Unterziel;187201 strukturierte Formate. Rechendreiecke sind Bemerkungsbeispiel. Additive Paarzuordnung und die jeweilige Verteilung innerer/äußerer Vorgaben sind didaktisch ausgewählt; keine amtliche Pflicht zur vollständigen Untersuchung aller Verteilungen.",
+        "fsp": "38035 ist verbindliches Unterziel unterEinblick gewinnen38021. Scherzaufgaben ist Bemerkung, keine verpflichtende Aufgabenform. Konkrete Rechendreiecksstruktur und Vorgabenverteilung sind didaktisch. Anwenden38017 wird nicht übernommen.",
+        "context_only_gs_ids": [
+          "page912_2064",
+          "page912_187199"
+        ]
+      },
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 20 · didaktisch aus übergreifendem Bandziel abgeleitet. Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei.",
+        "detail": "37739 nennt Zahlaufbau und Operationsvorstellungen bis20.38021/38035 nennen keine eigene Obergrenze.20 ist keine fremde Zielzeilengrenze aus37885; die Übernahme in diesen arithmetischen Ausschnitt ist didaktisch. GS2064 ausdrücklich bis1 000.",
+        "max_value": 20,
+        "source_ids": [
+          "Q-MA-page139_38035",
+          "Q-MA-page139_37739"
+        ],
+        "planning_rule": "FSP-Zahlenraum / Geltungsbereich: didaktisch aus übergreifendem Ziel abgeleitet, bis20 auspage139_37739. Die Zielzeile38035 und ihr Hauptziel38021 enthalten keine eigene Obergrenze. Nicht die20 aus37885 als fremde Zeilengrenze übernehmen. GS bis1000 ausdrücklich aus2064. Alle Vorgaben, ergänzten Werte und verwendeten Rechenteil-, Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen im jeweiligen Rahmen. Eine unzulässige Ergänzung oder Summe darf nicht erst außerhalb des Rahmens berechnet und später verworfen werden. Widerspruch darf durch passende begrenzte Beziehungen festgestellt werden; das interne Prüfverfahren wird nicht als Lernendenmethode vorgeschrieben. Keine Einheiten oder Dezimalwerte. Keine vollständige GS-Zieldeckung oberhalb20 bis1000. Paarzuordnung und additive Beziehungen sind bekannt. Genau zwei innere Werte und drei äußere Summen sind fest vorgegeben. Lösbare und widersprüchliche Vorgaben sind zulässig; die Lehrkraft prüft den Einzelfall und einen im Zahlenraum bleibenden Zugang vorab. FSP1/2-Wahlbereich4 Zahlenzauberei muss gewählt sein. Einblick gewinnen erfordert keine selbstständige allgemeine Beweisführung. Die Entscheidung betrifft die gemeinsame Erfüllbarkeit aller Vorgaben, nicht nur einen erfolglosen Versuch oder die Kontrolle eines beliebig gewählten Kandidaten. Nicht enthalten sind die allgemeine Lösbarkeit bei drei unbekannten inneren Werten, beliebige Vorgabenverteilungen, ein Paritätskriterium für isolierte äußere ±1-Änderungen, sämtliche Lösungen oder unbekannte Strukturregeln. MA136 setzt mindestens eine gültige Belegung voraus und hat FSP-Kennen3/4; sie darf nicht stillschweigend in eine1/2-Lösbarkeitskarte umgewandelt werden. MA126 bleibt lokaler Umkehrbezug; MA132 bleibt Veränderungsbezug. Für die spätere Integration ist eine getrennte Karte sachlich begründet, kein Duplikat nur wegen anderer Zahlen. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt ausschließlich die Lehrkraft. Eigene Entwürfe bleiben erhalten; Freitext ist nicht automatisch fachlich validiert. Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei."
+      },
+      "fsp_elective_requirement": {
+        "required": true,
+        "area_id": "MA-page139_37750",
+        "label": "Wahlbereich 4: Zahlenzauberei",
+        "notice": "Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei."
+      },
+      "context_source_ids": [
+        "Q-MA-page139_37739"
+      ],
+      "source_ids": [
+        "Q-MA-page912_2064",
+        "Q-MA-page912_187199",
+        "Q-MA-page912_187201",
+        "Q-MA-page139_38021",
+        "Q-MA-page139_38035",
+        "Q-MA-page139_37739"
+      ]
     }
   ]
 }

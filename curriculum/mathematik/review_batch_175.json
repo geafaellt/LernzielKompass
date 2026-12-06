@@ -1,0 +1,88 @@
+{
+  "id": "MA-175",
+  "date": "2026-12-06",
+  "status": "integrated_validated_pending_publication",
+  "base_commit": "6bcdd9c4b1130e971db726c59e02adaae71742e3",
+  "decision": "MA-175 integriert MA-144: begrenzte Lösbarkeitsprüfung einer bekannten additiven Rechendreiecksstruktur bei genau zwei bekannten inneren Werten und drei äußeren Summenvorgaben. GS3 Übertragen2064, FSP1/2 Einblick gewinnen38021 mit38035; ausdrücklich stufenübergreifend und nur bei gewähltem Wahlbereich4 Zahlenzauberei. Alle bisherigen Karten bleiben unverändert.",
+  "prerequisites": "Paarzuordnung und additive Beziehungen sind bekannt. Genau zwei innere Werte und drei äußere Summen sind fest vorgegeben. Lösbare und widersprüchliche Vorgaben sind zulässig; die Lehrkraft prüft den Einzelfall und einen im Zahlenraum bleibenden Zugang vorab. FSP1/2-Wahlbereich4 Zahlenzauberei muss gewählt sein. Einblick gewinnen erfordert keine selbstständige allgemeine Beweisführung. Die Entscheidung betrifft die gemeinsame Erfüllbarkeit aller Vorgaben, nicht nur einen erfolglosen Versuch oder die Kontrolle eines beliebig gewählten Kandidaten.",
+  "number_scope": "FSP-Zahlenraum / Geltungsbereich: didaktisch aus übergreifendem Ziel abgeleitet, bis20 auspage139_37739. Die Zielzeile38035 und ihr Hauptziel38021 enthalten keine eigene Obergrenze. Nicht die20 aus37885 als fremde Zeilengrenze übernehmen. GS bis1000 ausdrücklich aus2064. Alle Vorgaben, ergänzten Werte und verwendeten Rechenteil-, Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen im jeweiligen Rahmen. Eine unzulässige Ergänzung oder Summe darf nicht erst außerhalb des Rahmens berechnet und später verworfen werden. Widerspruch darf durch passende begrenzte Beziehungen festgestellt werden; das interne Prüfverfahren wird nicht als Lernendenmethode vorgeschrieben. Keine Einheiten oder Dezimalwerte. Keine vollständige GS-Zieldeckung oberhalb20 bis1000.",
+  "limits": "Nicht enthalten sind die allgemeine Lösbarkeit bei drei unbekannten inneren Werten, beliebige Vorgabenverteilungen, ein Paritätskriterium für isolierte äußere ±1-Änderungen, sämtliche Lösungen oder unbekannte Strukturregeln. MA136 setzt mindestens eine gültige Belegung voraus und hat FSP-Kennen3/4; sie darf nicht stillschweigend in eine1/2-Lösbarkeitskarte umgewandelt werden. MA126 bleibt lokaler Umkehrbezug; MA132 bleibt Veränderungsbezug. Für die spätere Integration ist eine getrennte Karte sachlich begründet, kein Duplikat nur wegen anderer Zahlen.",
+  "candidates": [
+    {
+      "band": "1/2",
+      "anchor": "page139_38035",
+      "main": "page139_38021",
+      "level": "Einblick gewinnen",
+      "result": "Bevorzugt für die ausdrücklich benannte Lösbarkeitsprüfung, trotz stufenübergreifender Lage. Scherzaufgaben sind Bemerkung, keine verpflichtende Aufgabenform."
+    },
+    {
+      "band": "3/4",
+      "anchor": "page139_35571",
+      "children": [
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "level": "Kennen",
+      "result": "Positiv für gelernte Strategie; bestehendeMA136 trägt passende Belegung, aber nicht automatisch die Entscheidung auch unlösbarer Vorgaben. Kein pauschaler Nichtanschluss."
+    },
+    {
+      "band": "3/4",
+      "anchor": "page139_35485",
+      "main": "page139_35470",
+      "level": "Übertragen",
+      "result": "Positiver lokaler Umkehr- und Kontrollbezug bis100 aus35479; allein keine gemeinsame Lösbarkeitsentscheidung."
+    },
+    {
+      "band": "1/2",
+      "anchor": "page139_37885",
+      "main": "page139_37851",
+      "level": "Einblick gewinnen",
+      "result": "Lokale Rechenvorteile bis20 positiv; nicht Zahlenraumquelle von38035."
+    }
+  ],
+  "learning_levels": "GS Übertragen aus2064 über187199, FSP Einblick gewinnen aus38021. Amtliche Definition: vergleichbarer Kontext gegenüber grundlegender Orientierung. Prüfen und Ergänzen sind Zielhandlungen, keine Lernzielebenen. Anwenden38017 wird nicht auf38035 übertragen.",
+  "source_verification": {
+    "method": "Amtliche HTML-Ansichten beider Pläne am06.12.2026 gelesen; frisches FSP-HTML für Anker und Hierarchie37739/38021/38035 geprüft.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2064",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187201",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37739",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38035",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35485"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung."
+  },
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "update-mathematik.py",
+      "check-deutsch.py",
+      "prepare-pages.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "test-mathematik-triangle-solvability.py",
+      "check-mathematik-live-ma-175.cjs (local)",
+      "check-learning-levels.cjs (457 cards/914 sides, local)"
+    ],
+    "corrections": "MA-144 in gesonderte amtliche Lernzielebenen-Belegtabelle aufgenommen: GS2064, FSP38021. Zielhandlungen bleiben ausgeschlossen. Zahlenraumschreibweise und Wahlbereichshinweis korrigiert.",
+    "limits": "Keine UI-Logikänderung; gezielte Browserprüfung einschließlich Mobilansicht320/390. Keine neue PDF-Bildprüfung."
+  },
+  "counts": {
+    "cards": 144,
+    "inventory_rows": 231,
+    "known_open_questions": 25,
+    "new_first_reviews": 0,
+    "closed_questions": 0,
+    "new_cards": [
+      "MA-144"
+    ]
+  },
+  "continuation": "GS3-187201: äußere±2-Veränderung als Vergleich zweier gültiger Belegungen sowie übrige bekannte innere Veränderungen zusammenhängend prüfen; von MA132 undMA144 abgrenzen. Danach gekoppelte Ketten-Unbekannte. Beide FSP-Bänder und alle Zwischenwerte beachten. MA144 klärt nur die Lösbarkeitsprüfung mit zwei bekannten inneren Werten und drei äußeren Summenvorgaben. Deutsch abgeschlossen halten.",
+  "publication": {
+    "status": "pending_publication",
+    "app_version": "1.467"
+  }
+}

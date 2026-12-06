@@ -530,3 +530,14 @@ Nicht enthalten sind die allgemeine Lösbarkeit bei drei unbekannten inneren Wer
 Zuerst den inMA174 fachlich bestätigten Lösbarkeits-Teilanschluss in die App integrieren: GS3-187201, FSP1/2-38035 unter38021, gewählterWahlbereich4, genau zwei bekannte innere Werte und drei äußere Summenvorgaben. FSP20 ausdrücklich didaktisch aus37739, GS1000 aus2064; keine unzulässigen Zwischenwerte. BestehendeIDs erhalten; separate Karte nach Prüfung der aktuellenID-Vergabe. Quelle37739/38035 und neue Karte in Prüfregeln/Anzeige/Planungsoutput aufnehmen und alle vorgeschriebenen App-/Browserprüfungen durchführen. Danach äußere±2- und übrige innere Variationen, anschließend gekoppelte Ketten. Deutsch abgeschlossen halten.
 
 Prüfungen und Feinzielentwurf in review_batch_174.json. App1.466 und143Karten unverändert;25bekannte Anschlussfragen,keine neue Erstzählung.
+
+
+## MA-175 · Begrenzte Lösbarkeitsprüfung integriert
+
+MA-175 integriert MA-144: begrenzte Lösbarkeitsprüfung einer bekannten additiven Rechendreiecksstruktur bei genau zwei bekannten inneren Werten und drei äußeren Summenvorgaben. GS3 Übertragen2064, FSP1/2 Einblick gewinnen38021 mit38035; ausdrücklich stufenübergreifend und nur bei gewähltem Wahlbereich4 Zahlenzauberei. Alle bisherigen Karten bleiben unverändert.
+
+GS bis 1 000 ausdrücklich aus2064; FSP bis 20 didaktisch aus dem übergreifenden Bandziel37739 abgeleitet.38021/38035 nennen keine eigene Obergrenze. Keine vollständige GS-Zieldeckung: Bereich oberhalb20 bis1000 und allgemeine Lösbarkeitsbeweise bleiben außerhalb dieses Teilanschlusses.
+
+GS3-187201: äußere±2-Veränderung als Vergleich zweier gültiger Belegungen sowie übrige bekannte innere Veränderungen zusammenhängend prüfen; von MA132 undMA144 abgrenzen. Danach gekoppelte Ketten-Unbekannte. Beide FSP-Bänder und alle Zwischenwerte beachten. MA144 klärt nur die Lösbarkeitsprüfung mit zwei bekannten inneren Werten und drei äußeren Summenvorgaben. Deutsch abgeschlossen halten.
+
+144Karten,25bekannte Anschlussfragen,keine neue Erstzählung. Nachweise: review_batch_175.json.
