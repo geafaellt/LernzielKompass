@@ -1,0 +1,62 @@
+{
+  "id": "MA-176",
+  "date": "2026-12-06",
+  "status": "audit_complete_positive_connection_integration_open",
+  "base_commit": "ba07203bd13b85520c3c602c7d71225fe28e8e43",
+  "scope": "GS3-187201: isolierte äußere ±2-Änderung als Vergleich gültiger Belegungen, insbesondere zulässige Zwischenzustände.",
+  "decision": "Positiver enger Anschluss über bekannte Nachbarbeziehungen: Bei vorab bekannter Kompensation verändern sich die beiden an einer äußeren Summe beteiligten inneren Werte um eins gleichsinnig und der dritte um eins gegensinnig. Genau diese äußere Summe ändert sich um zwei; die beiden anderen bleiben im Endzustand gleich. Dies ist ein eigener, noch nicht integrierter Fall D von MA132, kein bereits freigegebener Fall C und keine allgemeine Entdeckung einer Kompensationsregel.",
+  "internal_boundary_review": "Interne Bezeichnungen: x=a+b, y=b+c, z=c+a, alle Ausgangswerte gültig in0..M. Bei x+2: c mindestens1, x höchstensM−2; bei x−2: a und b mindestens1. Zyklisch für andere Positionen. Sämtliche verwendeten inneren Werte, Paarsummen sowie Rechenteil-, Zwischen-, End- und Kontrollwerte müssen in0..M bleiben. Gültige Anfangs- und Endzustände allein reichen nicht. Interner Existenznachweis eines begrenzten Übergangs: Verminderungen vor Erhöhungen halten alle Zustände im Rahmen. Dies ist keine vorgeschriebene Lernendenhandlung; Auswahl des Zugangs bleibt Lehrkraftentscheidung. Gegenbeispiel zur beliebigen Reihenfolge: M100, innen(49,49,51), außen(98,100,100), gültiges Ende(50,50,50); vorzeitige Erhöhung eines49 erzeugt101. Keine Überschreitung mit späterem Ausgleich. Kein allgemeiner Paritätsbeweis und keine Halbsummenformel im Lernendenweg.",
+  "source_decision": {
+    "gs": "187201 unter187199 undÜbertragen2064, bis1000 ausdrücklich. Rechendreieck ist Bemerkungsbeispiel.",
+    "fsp_same_band": "35485 unter35479/Übertragen35470: bekannte Nachbarbeziehungen in vergleichbarem lebensweltlichem Kontext, bis100 ausdrücklich aus35479. Drei lokale Beziehungen didaktisch verbunden.",
+    "fsp_cross_band": "37885 unterEinblick gewinnen37851, bis20 ausdrücklich: positiver vorbereitender Kandidat, geringere Orientierungstiefe; nicht allein wegen20 ausgeschlossen.",
+    "other_candidates": "35571 mit35577/35578/35580: Kennen3/4, gelernte Knobelstrategie aufMA136; kein automatischer Änderungsvergleich.38035 unterEinblick gewinnen38021: konkrete Lösbarkeit aufMA144, kein allgemeines Kompensationsziel.",
+    "definitions": "Amtliche Definitionstabellen beider Pläne erneut gelesen: Übertragen vergleichbarer Kontext; Kennen gelernter Kontext; Einblick gewinnen Orientierung. Vergleichen, Verändern, Ableiten bleiben Zielhandlungen."
+  },
+  "planning_scope": {
+    "status": "ausdrücklich belegt",
+    "fsp_maximum": 100,
+    "fsp_source": "page139_35479",
+    "gs_maximum": 1000,
+    "gs_source": "page912_2064",
+    "didactic_boundary": "Die Bedingungen x≤M−2 bzw. positive zu vermindernde Werte sind didaktische Folgerungen, keine neuen amtlichen Grenzen. Ganze Anzahlen; keine Einheiten/Dezimalzahlen. Keine vollständige GS-Zieldeckung oberhalb100.",
+    "prerequisites": "Additive Paarzuordnung, Ausgangsbelegung, Position, Richtung und kompensierte innere Änderung sind bekannt. FSP-Lebensweltbezug aus35470; Verwendung bekannter Beziehungen im vergleichbaren Kontext. Lehrkraft prüft alle tatsächlich verwendeten Zwischenwerte."
+  },
+  "limits": "Nicht freigegeben: unbekannte Kompensation allein aus äußerer Vorgabe erschließen, beliebige Beträge, allgemeine Formel-/Eindeutigkeits-/Vollständigkeitsbeweise. Übrige innere Variationen und gekoppelte Ketten bleiben offen. Keine neue Karte nur für neue gültige Zahlen. Keine Zielzeile insgesamt als Nichtanschluss behandelt.",
+  "draft_fine_goal": "Didaktische Konkretisierung, noch nicht in App: bekannte kompensierte innere Nachbaränderungen im vergleichbaren Kontext verwenden und daraus die um zwei veränderte äußere Paarsumme sowie die zwei im Endzustand unveränderten Summen ableiten; GS bis1000, FSP bis100.",
+  "draft_success_criterion": "Didaktische Konkretisierung: drei vorab bekannte innere Änderungen und deren Auswirkungen auf alle drei Paarsummen sind zutreffend verknüpft; keine bloße unabhängige Neuberechnung. Alle tatsächlich verwendeten Zwischenzustände und Kontrollwerte bleiben im jeweiligen Zahlenraum. Keine allgemeine Beweispflicht; Aufgaben, Lernhandlungen und Hilfsmittel werden nicht vorgegeben.",
+  "source_verification": {
+    "method": "Amtliche HTML-Ansichten und Definitionen am06.12.2026 erneut gelesen; Ankerhierarchie mit bisherigem dokumentiertem Bestand abgeglichen.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187201",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2064",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35485",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35479",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37885",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38035"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung."
+  },
+  "tests": {
+    "arithmetic": "PASS: alle12270 gültigen äußeren±2-Änderungen im20er-Rahmen und1507350 im100er-Rahmen; zusätzlich2367 Randfälle im1000er-Rahmen. Interner begrenzter Übergang durchgehend zulässig. Umgekehrte Reihenfolge verletzt den Rahmen in1140/29700/306 Fällen.1000 nur Randstichprobe, kein vollständiger endlicher Test.",
+    "script": "scripts/test-mathematik-triangle-transition.py",
+    "regression": "PASS: check-mathematik.py, test-mathematik-scope.py, check-deutsch.py; Mathematikmodul, Lernzielebenentabelle, index.html und dist/index.html bytegleich zuMA175.",
+    "browser": "Keine App-/UI-Änderung; MA175-Nachweise bleiben maßgeblich."
+  },
+  "counts": {
+    "cards": 144,
+    "inventory_rows": 231,
+    "known_open_questions": 25,
+    "new_first_reviews": 0,
+    "closed_questions": 0,
+    "new_cards": 0
+  },
+  "continuation": "Zuerst MA176 in MA132 als getrennten Fall D integrieren: bekannte kompensierte innere ±1-Änderungen für genau eine äußere ±2-Änderung, zwei andere äußere Summen am Ende unverändert. Kein Entdecken der Kompensation aus bloßer äußerer Vorgabe verlangen. Grenzen sämtlicher verwendeter Zwischenzustände beachten. Danach übrige innere Veränderungen bündeln und gekoppelte Ketten-Unbekannte fortsetzen. MA136/144 unverändert, Deutsch abgeschlossen halten.",
+  "publication": {
+    "type": "audit_only",
+    "status": "pending",
+    "app_version": "1.467",
+    "app_unchanged": true
+  }
+}

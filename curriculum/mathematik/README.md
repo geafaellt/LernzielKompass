@@ -2328,3 +2328,14 @@ GS bis 1 000 ausdrücklich aus2064; FSP bis 20 didaktisch aus dem übergreifende
 GS3-187201: äußere±2-Veränderung als Vergleich zweier gültiger Belegungen sowie übrige bekannte innere Veränderungen zusammenhängend prüfen; von MA132 undMA144 abgrenzen. Danach gekoppelte Ketten-Unbekannte. Beide FSP-Bänder und alle Zwischenwerte beachten. MA144 klärt nur die Lösbarkeitsprüfung mit zwei bekannten inneren Werten und drei äußeren Summenvorgaben. Deutsch abgeschlossen halten.
 
 144Karten,25bekannte Anschlussfragen,keine neue Erstzählung. Nachweise: review_batch_175.json.
+
+
+## MA-176 · Kompensierte Änderungen: Zwischenwerte geprüft
+
+Positiver enger Anschluss über bekannte Nachbarbeziehungen: Bei vorab bekannter Kompensation verändern sich die beiden an einer äußeren Summe beteiligten inneren Werte um eins gleichsinnig und der dritte um eins gegensinnig. Genau diese äußere Summe ändert sich um zwei; die beiden anderen bleiben im Endzustand gleich. Dies ist ein eigener, noch nicht integrierter Fall D von MA132, kein bereits freigegebener Fall C und keine allgemeine Entdeckung einer Kompensationsregel.
+
+Interne Bezeichnungen: x=a+b, y=b+c, z=c+a, alle Ausgangswerte gültig in0..M. Bei x+2: c mindestens1, x höchstensM−2; bei x−2: a und b mindestens1. Zyklisch für andere Positionen. Sämtliche verwendeten inneren Werte, Paarsummen sowie Rechenteil-, Zwischen-, End- und Kontrollwerte müssen in0..M bleiben. Gültige Anfangs- und Endzustände allein reichen nicht. Interner Existenznachweis eines begrenzten Übergangs: Verminderungen vor Erhöhungen halten alle Zustände im Rahmen. Dies ist keine vorgeschriebene Lernendenhandlung; Auswahl des Zugangs bleibt Lehrkraftentscheidung. Gegenbeispiel zur beliebigen Reihenfolge: M100, innen(49,49,51), außen(98,100,100), gültiges Ende(50,50,50); vorzeitige Erhöhung eines49 erzeugt101. Keine Überschreitung mit späterem Ausgleich. Kein allgemeiner Paritätsbeweis und keine Halbsummenformel im Lernendenweg.
+
+144 Karten,25 Anschlussfragen; keine App-Änderung, keine neue Erstzählung. App1.467. Prüfbelege in review_batch_176.json.
+
+Zuerst MA176 in MA132 als getrennten Fall D integrieren: bekannte kompensierte innere ±1-Änderungen für genau eine äußere ±2-Änderung, zwei andere äußere Summen am Ende unverändert. Kein Entdecken der Kompensation aus bloßer äußerer Vorgabe verlangen. Grenzen sämtlicher verwendeter Zwischenzustände beachten. Danach übrige innere Veränderungen bündeln und gekoppelte Ketten-Unbekannte fortsetzen. MA136/144 unverändert, Deutsch abgeschlossen halten.

@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-175",
+  "last_batch": "MA-176",
   "complete": false,
   "counts": {
     "cards": 144,
@@ -4109,7 +4109,7 @@
     }
   },
   "next_id": "page912_187201",
-  "next_step": "GS3-187201: äußere±2-Veränderung als Vergleich zweier gültiger Belegungen sowie übrige bekannte innere Veränderungen zusammenhängend prüfen; von MA132 undMA144 abgrenzen. Danach gekoppelte Ketten-Unbekannte. Beide FSP-Bänder und alle Zwischenwerte beachten. MA144 klärt nur die Lösbarkeitsprüfung mit zwei bekannten inneren Werten und drei äußeren Summenvorgaben. Deutsch abgeschlossen halten.",
+  "next_step": "Zuerst MA176 in MA132 als getrennten Fall D integrieren: bekannte kompensierte innere ±1-Änderungen für genau eine äußere ±2-Änderung, zwei andere äußere Summen am Ende unverändert. Kein Entdecken der Kompensation aus bloßer äußerer Vorgabe verlangen. Grenzen sämtlicher verwendeter Zwischenzustände beachten. Danach übrige innere Veränderungen bündeln und gekoppelte Ketten-Unbekannte fortsetzen. MA136/144 unverändert, Deutsch abgeschlossen halten.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4484,7 +4484,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_175.json",
+  "last_review_file": "curriculum/mathematik/review_batch_176.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -8856,5 +8856,12 @@
     ],
     "last_review": "MA-170",
     "completed_on": "2026-12-03"
+  },
+  "pending_review_package": {
+    "batch": "MA-176",
+    "status": "positive_connection_integration_open",
+    "card": "MA-132",
+    "scope": "Bekannte kompensierte innere Änderungen; äußerer±2-Fall",
+    "boundary": "Alle verwendeten Zwischenzustände prüfen; siehe Prüfpaket."
   }
 }
