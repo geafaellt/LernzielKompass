@@ -1,0 +1,89 @@
+{
+  "id": "MA-173",
+  "date": "2026-12-06",
+  "status": "audit_complete_follow_up_open",
+  "base_commit": "8b8492de82873564370323bfb54c202192a22332",
+  "scope": "GS3-187201: isolierte äußere Summenänderungen um eins und zwei; Erfüllbarkeit und Anschlussabgrenzung.",
+  "decision": "MA-173 prüft isolierte Änderungen einer äußeren Paarsumme bei zwei festgehaltenen anderen äußeren Summen. Aus einer gültigen ganzzahligen Ausgangsbelegung ist eine Änderung um ±1 nicht ganzzahlig erfüllbar. Dies ist eine mathematische Vorgabengrenze, kein pauschaler Nichtanschluss der GS-Zeile187201 und kein Ausschluss des FSP-Ziels zur Lösbarkeitsprüfung.",
+  "internal_mathematical_reasoning": "Interner Nachweis: Für x=a+b, y=b+c, z=c+a gilt x+y+z=2(a+b+c). Eine einzelne äußere Änderung um eins macht die Summe ungerade. Bei x±2 verändern sich dagegen a und b um ±1 und c um ∓1. Für +2 sind c≥1 und x≤M−2 notwendig und hinreichend; für −2 sind a≥1 und b≥1 notwendig und hinreichend, jeweils ausgehend von einer gültigen Belegung innerhalb0..M. Zyklisch gilt dasselbe für y und z. Diese Formeln sind interne Prüfmittel, keine vorgeschriebenen Lernendenverfahren oder neuen amtlichen Grenzen.",
+  "existing_cards_rechecked": {
+    "MA-126": "Lokaler Umkehrbezug, keine Garantie einer gekoppelten Gesamtbelegung.",
+    "MA-132": "Innerer ±1-Fall und Ketten bleiben unverändert.",
+    "MA-136": "MA132 bleibt beim inneren ±1-Fall: dort ändern sich zwei äußere Summen. Eine isolierte äußere ±2-Änderung ist kein bereits freigegebener Fall C. MA136 umfasst das Finden einer passenden Gesamtbelegung bei gültigen festgelegten Vorgaben; eine erneut gültige äußere Vorgabenkombination fällt bereits darunter. Der Vergleich zweier Belegungen, die Ableitung einer Änderungsregel und der Nachweis der Unlösbarkeit sind damit nicht automatisch abgedeckt. Keine neue Karte nur für neue gültige Zahlenwerte."
+  },
+  "number_scope": "GS2064: bis1000 ausdrücklich. FSP35479/35485: bis100 ausdrücklich;37885: bis20 ausdrücklich. FSP-Knobelziel35571 nennt keine eigene Obergrenze; für MA136 ist100 didaktisch aus35415 abgeleitet. FSP38035 nennt keine eigene Obergrenze; für eine mögliche neue Konkretisierung muss die Planungsgrenze noch belegt und festgelegt werden, keine Übernahme der20 aus37885 als angebliche Zeilengrenze. Auch zulässige äußere Vorgaben allein sichern keine zulässige Gesamtbelegung. Sämtliche verwendeten Zwischen- und Kontrollwerte müssen im jeweils belegten oder ausdrücklich abgeleiteten Rahmen bleiben; interne Summenformeln erlauben keine Überschreitung im Lernendenweg. Ganze Anzahlen, keine Einheiten oder Dezimalwerte.",
+  "candidates": [
+    {
+      "band": "3/4",
+      "anchor": "page139_35485",
+      "level": "Übertragen",
+      "level_source": "page139_35470",
+      "range_source": "page139_35479",
+      "finding": "Bekannte lokale Nachbar- und Umkehrbezüge positiv; keine automatische Deckung des gekoppelten Änderungs- oder Unlösbarkeitsnachweises."
+    },
+    {
+      "band": "3/4",
+      "anchor": "page139_35571",
+      "level": "Kennen",
+      "children": [
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "finding": "Gelernte Strategie im gewählten Wahlbereich2 positiv für passende Belegung; allgemeine Variationsbegründung nicht ohne eigene Konkretisierung."
+    },
+    {
+      "band": "1/2",
+      "anchor": "page139_37885",
+      "level": "Einblick gewinnen",
+      "level_source": "page139_37851",
+      "finding": "Lokale Rechenvorteile bis20 positiv vorbereitend; kleinerer Zahlenraum allein kein Ausschluss."
+    },
+    {
+      "band": "1/2",
+      "anchor": "page139_38035",
+      "level": "Einblick gewinnen",
+      "level_source": "page139_38021",
+      "finding": "Ausdrücklicher positiver Kandidat für Prüfen der rechnerischen Lösbarkeit. Kein allgemeiner Paritätsbeweis aus dem Ziel ableiten. Konkrete Integration und Zahlenraumbegründung bleiben offen."
+    },
+    {
+      "band": "1/2",
+      "anchor": "page139_38019",
+      "level": "Anwenden",
+      "level_source": "page139_38017",
+      "finding": "Grafische Aufgabenformen positiv; kein fremdes Anwenden auf38035 übertragen."
+    }
+  ],
+  "learning_levels": "Amtliche Definitionen beider Pläne erneut gelesen: Übertragen betrifft vergleichbare Kontexte, Kennen den gelernten Kontext, Einblick gewinnen grundlegende Orientierung. Prüfen, Beschreiben und Vergleichen sind Zielhandlungen. GS187201 erbtÜbertragen2064 über187199; Rechendreieck ist Bemerkungsbeispiel, keine eigene Lernzielebene.",
+  "source_verification": {
+    "method": "Amtliche HTML-Ansichten am06.12.2026 gelesen; Anker38035/38021 zusätzlich mit archiviertem amtlichem HTML abgeglichen. Definitionen unterBeschreibung der Lernziele beider Pläne gelesen.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187201",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35485",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37885",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38035"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung."
+  },
+  "tests": {
+    "arithmetic": "PASS: M20 2486 und M100 261426 gültige Ausgangsbelegungen;1574940 isolierte äußere ±1-Änderungen innerhalb des äußeren Zahlenrahmens sämtlich ohne ganzzahlige Belegung.1519620 gültige und63852 ungültige ±2-Fälle mit exakten Bedingungen abgeglichen. Alle drei Positionen und beide Richtungen.",
+    "script": "scripts/test-mathematik-triangle-outer-change.py",
+    "app": "Keine App-/UI-/Kartenänderung; keine neue Browserprüfung inMA173.",
+    "regression": "PASS: check-deutsch.py, prepare-pages.py, check-mathematik.py, test-mathematik-scope.py. Root/dist und Mathematikmodul bytegleich zum freigegebenenMA172-Stand."
+  },
+  "counts": {
+    "cards": 143,
+    "inventory_rows": 231,
+    "known_open_questions": 25,
+    "new_first_reviews": 0,
+    "closed_questions": 0,
+    "whole_row_non_connections": 15
+  },
+  "continuation": "GS3-187201: positiven stufenübergreifenden Kandidaten FSP1/2-38035 unterEinblick gewinnen38021 für eine konkret begrenzte Lösbarkeitsprüfung im bekannten Rechendreieck entscheiden; dabei keinen allgemeinen Paritätsbeweis verlangen. FSP3/4-Kennen35571/35577/35578/35580 undÜbertragen35470/35479/35485 gegenprüfen; Zahlenraum für38035 gesondert belegen. Danach isolierte äußere ±2-Veränderung als Vergleich zweier gültiger Belegungen sowie übrige bekannte innere Änderungen bündeln, anschließend gekoppelte Ketten. MA136 deckt passende Belegungen gültiger Vorgaben bereits, MA132 nur die freigegebenen Änderungen. Deutsch abgeschlossen halten.",
+  "publication": {
+    "type": "audit_only",
+    "status": "pending_publication",
+    "app_version": "1.466"
+  }
+}
