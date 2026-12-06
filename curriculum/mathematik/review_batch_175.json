@@ -1,7 +1,7 @@
 {
   "id": "MA-175",
   "date": "2026-12-06",
-  "status": "integrated_validated_pending_publication",
+  "status": "integrated_published_verified",
   "base_commit": "6bcdd9c4b1130e971db726c59e02adaae71742e3",
   "decision": "MA-175 integriert MA-144: begrenzte Lösbarkeitsprüfung einer bekannten additiven Rechendreiecksstruktur bei genau zwei bekannten inneren Werten und drei äußeren Summenvorgaben. GS3 Übertragen2064, FSP1/2 Einblick gewinnen38021 mit38035; ausdrücklich stufenübergreifend und nur bei gewähltem Wahlbereich4 Zahlenzauberei. Alle bisherigen Karten bleiben unverändert.",
   "prerequisites": "Paarzuordnung und additive Beziehungen sind bekannt. Genau zwei innere Werte und drei äußere Summen sind fest vorgegeben. Lösbare und widersprüchliche Vorgaben sind zulässig; die Lehrkraft prüft den Einzelfall und einen im Zahlenraum bleibenden Zugang vorab. FSP1/2-Wahlbereich4 Zahlenzauberei muss gewählt sein. Einblick gewinnen erfordert keine selbstständige allgemeine Beweisführung. Die Entscheidung betrifft die gemeinsame Erfüllbarkeit aller Vorgaben, nicht nur einen erfolglosen Versuch oder die Kontrolle eines beliebig gewählten Kandidaten.",
@@ -65,7 +65,10 @@
       "check-learning-objects.py",
       "test-mathematik-triangle-solvability.py",
       "check-mathematik-live-ma-175.cjs (local)",
-      "check-learning-levels.cjs (457 cards/914 sides, local)"
+      "check-learning-levels.cjs (457 cards/914 sides, local)",
+      "check-mathematik-live-ma-175.cjs (live)",
+      "check-learning-levels.cjs (457 cards/914 sides, live)",
+      "Live HTML byte-identical"
     ],
     "corrections": "MA-144 in gesonderte amtliche Lernzielebenen-Belegtabelle aufgenommen: GS2064, FSP38021. Zielhandlungen bleiben ausgeschlossen. Zahlenraumschreibweise und Wahlbereichshinweis korrigiert.",
     "limits": "Keine UI-Logikänderung; gezielte Browserprüfung einschließlich Mobilansicht320/390. Keine neue PDF-Bildprüfung."
@@ -82,7 +85,18 @@
   },
   "continuation": "GS3-187201: äußere±2-Veränderung als Vergleich zweier gültiger Belegungen sowie übrige bekannte innere Veränderungen zusammenhängend prüfen; von MA132 undMA144 abgrenzen. Danach gekoppelte Ketten-Unbekannte. Beide FSP-Bänder und alle Zwischenwerte beachten. MA144 klärt nur die Lösbarkeitsprüfung mit zwei bekannten inneren Werten und drei äußeren Summenvorgaben. Deutsch abgeschlossen halten.",
   "publication": {
-    "status": "pending_publication",
-    "app_version": "1.467"
+    "batch": "MA-175",
+    "status": "published_verified",
+    "date": "2026-12-06",
+    "app_version": "1.467",
+    "app_commit": "1f0e9cc5eeff4201d4fe0d0403a702a0b678604b",
+    "pages_run": 47682818651,
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.467-ma175",
+    "live_bytes": 5969208,
+    "live_sha256": "4f7f642d55d4ea53b94fb4a874f53003312cce9c47ce91996b9a5bef470f64cc",
+    "live_byte_equal": true,
+    "tests": "Aktualisierungs-, Deutsch-, Mathematik-, Zahlenraum- und Lerngegenstandsprüfungen bestanden; interne Lösbarkeitsprüfung bestanden. Gezielte Browserprüfung MA132/136/144 plus Regression007/018/084 lokal/live; Mobil144 bei320/390; Lernzielebenen457Karten/914Seiten lokal/live bestanden.",
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; kein neuer durchgängiger Zeiger-/Scrollnachweis."
   }
 }
