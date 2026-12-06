@@ -1,0 +1,76 @@
+{
+  "id": "MA-177",
+  "date": "2026-12-06",
+  "status": "integrated_validated_pending_publication",
+  "base_commit": "f728a7039813252b699474256455be9cdfb97e64",
+  "scope": "GS3-187201: isolierte äußere ±2-Änderung als Vergleich gültiger Belegungen, insbesondere zulässige Zwischenzustände.",
+  "decision": "MA176 als getrennten Fall D auf bestehenderMA132 integriert. Fall D – bekannte Kompensation im Rechendreieck: Die beiden inneren Werte einer ausgewählten äußeren Paarsumme ändern sich jeweils um eins gleichsinnig; der dritte innere Wert ändert sich um eins gegensinnig. Diese drei Änderungen sind vorab bekannt. Daraus wird die Änderung genau einer äußeren Summe um zwei abgeleitet; die beiden anderen äußeren Summen bleiben im Endzustand unverändert. Kein Erschließen einer unbekannten Kompensation allein aus einer äußeren Vorgabe.",
+  "internal_boundary_review": "Interne Bezeichnungen: x=a+b, y=b+c, z=c+a, alle Ausgangswerte gültig in0..M. Bei x+2: c mindestens1, x höchstensM−2; bei x−2: a und b mindestens1. Zyklisch für andere Positionen. Sämtliche verwendeten inneren Werte, Paarsummen sowie Rechenteil-, Zwischen-, End- und Kontrollwerte müssen in0..M bleiben. Gültige Anfangs- und Endzustände allein reichen nicht. Interner Existenznachweis eines begrenzten Übergangs: Verminderungen vor Erhöhungen halten alle Zustände im Rahmen. Dies ist keine vorgeschriebene Lernendenhandlung; Auswahl des Zugangs bleibt Lehrkraftentscheidung. Gegenbeispiel zur beliebigen Reihenfolge: M100, innen(49,49,51), außen(98,100,100), gültiges Ende(50,50,50); vorzeitige Erhöhung eines49 erzeugt101. Keine Überschreitung mit späterem Ausgleich. Kein allgemeiner Paritätsbeweis und keine Halbsummenformel im Lernendenweg.",
+  "source_decision": {
+    "gs": "187201 unter187199 undÜbertragen2064, bis1000 ausdrücklich. Rechendreieck ist Bemerkungsbeispiel.",
+    "fsp_same_band": "35485 unter35479/Übertragen35470: bekannte Nachbarbeziehungen in vergleichbarem lebensweltlichem Kontext, bis100 ausdrücklich aus35479. Drei lokale Beziehungen didaktisch verbunden.",
+    "fsp_cross_band": "37885 unterEinblick gewinnen37851, bis20 ausdrücklich: positiver vorbereitender Kandidat, geringere Orientierungstiefe; nicht allein wegen20 ausgeschlossen.",
+    "other_candidates": "35571 mit35577/35578/35580: Kennen3/4, gelernte Knobelstrategie aufMA136; kein automatischer Änderungsvergleich.38035 unterEinblick gewinnen38021: konkrete Lösbarkeit aufMA144, kein allgemeines Kompensationsziel.",
+    "definitions": "Amtliche Definitionstabellen beider Pläne erneut gelesen: Übertragen vergleichbarer Kontext; Kennen gelernter Kontext; Einblick gewinnen Orientierung. Vergleichen, Verändern, Ableiten bleiben Zielhandlungen."
+  },
+  "planning_scope": {
+    "status": "ausdrücklich belegt",
+    "fsp_maximum": 100,
+    "fsp_source": "page139_35479",
+    "gs_maximum": 1000,
+    "gs_source": "page912_2064",
+    "didactic_boundary": "Die Bedingungen x≤M−2 bzw. positive zu vermindernde Werte sind didaktische Folgerungen, keine neuen amtlichen Grenzen. Ganze Anzahlen; keine Einheiten/Dezimalzahlen. Keine vollständige GS-Zieldeckung oberhalb100.",
+    "prerequisites": "Additive Paarzuordnung, Ausgangsbelegung, Position, Richtung und kompensierte innere Änderung sind bekannt. FSP-Lebensweltbezug aus35470; Verwendung bekannter Beziehungen im vergleichbaren Kontext. Lehrkraft prüft alle tatsächlich verwendeten Zwischenwerte."
+  },
+  "limits": "Nicht freigegeben: unbekannte Kompensation allein aus äußerer Vorgabe erschließen, beliebige Beträge, allgemeine Formel-/Eindeutigkeits-/Vollständigkeitsbeweise. Übrige innere Variationen und gekoppelte Ketten bleiben offen. Keine neue Karte nur für neue gültige Zahlen. Keine Zielzeile insgesamt als Nichtanschluss behandelt.",
+  "source_verification": {
+    "method": "Amtliche HTML-Ansichten und Definitionen am06.12.2026 erneut gelesen; Ankerhierarchie mit bisherigem dokumentiertem Bestand abgeglichen.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187201",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2064",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35485",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35479",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37885",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38035"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung."
+  },
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "update-mathematik.py",
+      "check-deutsch.py",
+      "prepare-pages.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "test-mathematik-triangle-transition.py",
+      "check-mathematik-live-ma-177.cjs (local)",
+      "check-learning-levels.cjs (457 cards/914 sides, local)"
+    ],
+    "preservation": "Alle143anderen Mathematikkarten unverändert; FälleA/B/C erhalten. Lehrkraftentwürfe und leere Aufgaben-/Hilfsmittelfelder im Browser geprüft.",
+    "limits": "Keine UI-Codeänderung; gezielter Browserlauf einschließlich Mobil320/390, kein neuer vollständiger144-Karten-Funktionslauf. Keine neue PDF-Bildprüfung."
+  },
+  "counts": {
+    "cards": 144,
+    "inventory_rows": 231,
+    "known_open_questions": 25,
+    "new_first_reviews": 0,
+    "closed_questions": 0,
+    "new_cards": 0
+  },
+  "continuation": "GS3-187201: übrige bekannte innere Dreiecksveränderungen als zusammenhängenden Rest bündeln, von MA132-Fällen C/D abgrenzen; danach gekoppelte Ketten-Unbekannte. Keine neue Karte nur für neue gültige Zahlen, keine allgemeine Beweisforderung. Beide FSP-Bänder und sämtliche Zwischenwerte prüfen. Deutsch abgeschlossen halten.",
+  "publication": {
+    "status": "pending_publication",
+    "app_version": "1.468"
+  },
+  "integration": {
+    "card": "MA-132",
+    "existing_cases": "A/B/C erhalten",
+    "scope": "Fall D: Alle ursprünglichen, veränderten und tatsächlich verwendeten zwischenzeitlichen inneren Werte und äußeren Paarsummen sowie Rechenteil-, Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100. Bei Erhöhung der ausgewählten äußeren Summe um zwei ist deren Ausgangswert höchstens98; der gegenüberliegende zu vermindernde innere Wert ist mindestens1. Bei Verminderung dieser Summe um zwei sind beide beteiligten zu vermindernden inneren Werte mindestens1. Die beiden anderen äußeren Summen bleiben nur im Endzustand unverändert: Gültige Anfangs- und Endzustände allein sichern keine zulässigen Zwischenwerte. Kein vorübergehendes Überschreiten mit späterem Ausgleich. Die Lehrkraft prüft den konkreten Zugang einschließlich aller verwendeten Zwischenwerte. Die Bedingungen sind didaktische Folgerungen aus dem belegten Zahlenraum, keine neuen amtlichen Grenzen. Ganze Anzahlen, keine Einheiten oder Dezimalwerte.",
+    "learning_levels": "Amtlich GS2064/FSP35470, beideÜbertragen; Belegtabelle unverändert.",
+    "candidates": "MA176: FSP3/4 stufengleich bevorzugt, FSP1/2-37885 positiver vorbereitender Kandidat, kein Ausschluss allein wegen20.35571 und38035 getrennt.",
+    "limits": "Fall D ist eine didaktische Verbindung bekannter Nachbarbeziehungen, kein ausdrücklich genanntes FSP-Format. Alle Ausgangswerte, Paarzuordnungen und Änderungsrichtungen sind bekannt; der FSP-Lebensweltbezug aus35470 bleibt Voraussetzung. GS Übertragen aus2064, FSP Übertragen aus35470; Vergleichen und Ableiten sind Zielhandlungen. Keine allgemeinen Kompensations-, Formel-, Eindeutigkeits- oder Vollständigkeitsbeweise. Keine beliebigen Änderungsbeträge oder unbekannten Regeln. MA136 betrifft passende Belegungen, MA144 die gesondert begrenzte Lösbarkeit. Diese Anschlüsse werden nicht durch Fall D ersetzt."
+  }
+}

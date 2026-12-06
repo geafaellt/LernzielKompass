@@ -919,3 +919,12 @@ GS bis 1 000 ausdrücklich aus2064; FSP bis 20 didaktisch aus dem übergreifende
 GS3-187201: äußere±2-Veränderung als Vergleich zweier gültiger Belegungen sowie übrige bekannte innere Veränderungen zusammenhängend prüfen; von MA132 undMA144 abgrenzen. Danach gekoppelte Ketten-Unbekannte. Beide FSP-Bänder und alle Zwischenwerte beachten. MA144 klärt nur die Lösbarkeitsprüfung mit zwei bekannten inneren Werten und drei äußeren Summenvorgaben. Deutsch abgeschlossen halten.
 
 144Karten,25bekannte Anschlussfragen,keine neue Erstzählung. Nachweise: review_batch_175.json.
+
+
+## MA-177 · Kompensierter Änderungsfall integriert
+
+Fall D – bekannte Kompensation im Rechendreieck: Die beiden inneren Werte einer ausgewählten äußeren Paarsumme ändern sich jeweils um eins gleichsinnig; der dritte innere Wert ändert sich um eins gegensinnig. Diese drei Änderungen sind vorab bekannt. Daraus wird die Änderung genau einer äußeren Summe um zwei abgeleitet; die beiden anderen äußeren Summen bleiben im Endzustand unverändert. Kein Erschließen einer unbekannten Kompensation allein aus einer äußeren Vorgabe.
+
+Fall D: Alle ursprünglichen, veränderten und tatsächlich verwendeten zwischenzeitlichen inneren Werte und äußeren Paarsummen sowie Rechenteil-, Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100. Bei Erhöhung der ausgewählten äußeren Summe um zwei ist deren Ausgangswert höchstens98; der gegenüberliegende zu vermindernde innere Wert ist mindestens1. Bei Verminderung dieser Summe um zwei sind beide beteiligten zu vermindernden inneren Werte mindestens1. Die beiden anderen äußeren Summen bleiben nur im Endzustand unverändert: Gültige Anfangs- und Endzustände allein sichern keine zulässigen Zwischenwerte. Kein vorübergehendes Überschreiten mit späterem Ausgleich. Die Lehrkraft prüft den konkreten Zugang einschließlich aller verwendeten Zwischenwerte. Die Bedingungen sind didaktische Folgerungen aus dem belegten Zahlenraum, keine neuen amtlichen Grenzen. Ganze Anzahlen, keine Einheiten oder Dezimalwerte. GS entsprechend1000, obere Bedingung998. BeideÜbertragen; alle bisherigenKarten undFälle erhalten.144Karten,25offeneAnschlussfragen; keine neueErstzählung. App1.468. Nachweise in review_batch_177.json.
+
+GS3-187201: übrige bekannte innere Dreiecksveränderungen als zusammenhängenden Rest bündeln, von MA132-Fällen C/D abgrenzen; danach gekoppelte Ketten-Unbekannte. Keine neue Karte nur für neue gültige Zahlen, keine allgemeine Beweisforderung. Beide FSP-Bänder und sämtliche Zwischenwerte prüfen. Deutsch abgeschlossen halten.
