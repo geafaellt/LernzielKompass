@@ -55,8 +55,14 @@
   "continuation": "Zuerst MA176 in MA132 als getrennten Fall D integrieren: bekannte kompensierte innere ±1-Änderungen für genau eine äußere ±2-Änderung, zwei andere äußere Summen am Ende unverändert. Kein Entdecken der Kompensation aus bloßer äußerer Vorgabe verlangen. Grenzen sämtlicher verwendeter Zwischenzustände beachten. Danach übrige innere Veränderungen bündeln und gekoppelte Ketten-Unbekannte fortsetzen. MA136/144 unverändert, Deutsch abgeschlossen halten.",
   "publication": {
     "type": "audit_only",
-    "status": "pending",
+    "status": "published_verified",
     "app_version": "1.467",
-    "app_unchanged": true
+    "app_unchanged": true,
+    "audit_commit": "99153349e9edd6271a82364474a4453958f3a072",
+    "pages_run": 47691205107,
+    "pages_status": "success",
+    "live_byte_equal": true,
+    "live_sha256": "4f7f642d55d4ea53b94fb4a874f53003312cce9c47ce91996b9a5bef470f64cc",
+    "limits": "Keine neue Browserprüfung; App bytegleich zu MA175."
   }
 }
