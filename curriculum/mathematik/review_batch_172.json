@@ -1,7 +1,7 @@
 {
   "id": "MA-172",
   "date": "2026-12-06",
-  "status": "integrated_validated_pending_publication",
+  "status": "integrated_published_verified",
   "base_commit": "a1335845b1d350d9be36ea99eafe23800f820058",
   "scope": "Vorprüfung: Änderung genau eines inneren Rechendreieckswerts um eins.",
   "findings": [
@@ -34,8 +34,9 @@
   "tests": {
     "local_scripts": "PASS: update-mathematik.py, check-deutsch.py, prepare-pages.py, check-mathematik.py, test-mathematik-scope.py, check-learning-objects.py, test-mathematik-pair-sums.py, test-mathematik-triangle-change.py",
     "arithmetic": "PASS: 1551180 zulässige Änderungen in M20/M100, alle drei Positionen und beide Richtungen; unveränderte dritte Summe und exakte Zulässigkeitsbedingungen geprüft.",
-    "browser_local": "PASS: gezielte Karten126/132/136, Regression007/018/084; Geltungsbereich in Karte/Zielen/Output, leere Aufgaben/Hilfsmittel, Lehrkrafttexte erhalten; Lernzielebenen456Karten/912Seiten.",
-    "limits": "Keine UI-Codeänderung; kein neuer vollständiger143-Karten-Funktionslauf. Native Tastaturaktivierung; kein neuer durchgängiger Zeiger-/Scrollnachweis. Keine neue PDF-Bildprüfung. Liveprüfung folgt nach Veröffentlichung."
+    "browser_local": "PASS: gezielte Karten126/132/136, Regression007/018/084; Geltungsbereich in Karte/Zielen/Output, leere Aufgaben/Hilfsmittel, Lehrkrafttexte erhalten; Lernzielebenen456Karten/912Seiten. Mobil132/136 bei320/390 bestanden.",
+    "limits": "Keine UI-Codeänderung, kein neuer vollständiger143-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; kein neuer durchgängiger Zeiger-/Scrollnachweis.",
+    "browser_live": "Acht lokale Aktualisierungs-/Datenprüfungen bestanden; gezielte Browserprüfung126/132/136 plus Regression007/018/084 lokal/live; Mobil132/136 bei320/390; Lernzielebenen456Karten/912Seiten lokal/live bestanden."
   },
   "counts": {
     "cards": 143,
@@ -50,8 +51,19 @@
   },
   "continuation": "GS3-187201: übrige konkrete Rechendreiecksvariationen als zusammenhängenden Rest prüfen und gegenüber dem aufMA132 integrierten inneren ±1-Fall abgrenzen; keine allgemeine Beweisforderung erfinden. Danach weitere gekoppelte Ketten-Unbekannte. Beide FSP-Bänder, amtliche Lernzielebenen und jeweilige Zahlenraumgrundlagen getrennt prüfen. Formenblock1/2 mit dokumentierten Grenzen abgeglichen; Deutsch abgeschlossen halten.",
   "publication": {
-    "status": "pending_publication",
-    "app_version": "1.466"
+    "batch": "MA-172",
+    "status": "published_verified",
+    "date": "2026-12-06",
+    "app_version": "1.466",
+    "app_commit": "6a16f07acac1be2828f0c7d5c213c52b4ab43221",
+    "pages_run": 47620459982,
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.466-ma172",
+    "live_bytes": 5958745,
+    "live_sha256": "8fb9bb3c9d2b70418a7db30a8f3d31122a1478c9eb1a90559dceb47928064c2f",
+    "live_byte_equal": true,
+    "tests": "Acht lokale Aktualisierungs-/Datenprüfungen bestanden; gezielte Browserprüfung126/132/136 plus Regression007/018/084 lokal/live; Mobil132/136 bei320/390; Lernzielebenen456Karten/912Seiten lokal/live bestanden.",
+    "limits": "Keine UI-Codeänderung, kein neuer vollständiger143-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; kein neuer durchgängiger Zeiger-/Scrollnachweis."
   },
   "preliminary_audit": {
     "id": "MA-172",
