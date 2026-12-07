@@ -1,0 +1,90 @@
+{
+  "id": "MA-178",
+  "date": "2026-12-07",
+  "status": "audit_complete_positive_connection_integration_open",
+  "base_commit": "2787fb5318b9802ded8a9a0485180ebdc862404b",
+  "scope": "GS3-187201: übrige bekannte innere Dreiecksveränderungen bündeln.",
+  "decision": "Bekannte innere Veränderungen werden als eine Familie zusammengefasst, statt für jeden Betrag oder jede Position neue Karten anzulegen. Positiver didaktischer Teilanschluss: eine konkret festgelegte endliche Kombination vorab bekannter Zu-/Abnahmen im bekannten additiven Rechendreieck; daraus Auswirkungen auf die drei Paarsummen ableiten. FälleC/D sind enge Spezialfälle. Noch nicht in die App integriert; MA132 bleibt bis zur Integration unverändert.",
+  "internal_reasoning": "Interner Nachweis: Für zwei gültige Belegungen u und v mit nichtnegativen inneren Werten und Paarsummen höchstensM ist w_i=min(u_i,v_i) ebenfalls gültig. Von u zu w sind alle Koordinaten und Paarsummen nicht zunehmend; von w zu v bleiben sie komponentenweise höchstensv. Jede Koordinatenstrecke und ihre ganzzahligen Unterteilungen bleiben daher im Rahmen. Dies beweist die Existenz eines begrenzten Übergangs, nicht die Zulässigkeit jeder Reihenfolge. Tatsächlich gewählte Zwischenwerte sind weiter zu prüfen. Die Paarsummenänderung ist intern die Summe der beiden beteiligten Änderungen. Negative Differenznotation und Summen von Änderungsbeträgen werden nicht als Lernendenverfahren vorgeschrieben; auch Hilfsrechnungen müssen im Rahmen bleiben. Der interne Nachweis ist keine neue Lernzielebene und keine allgemeine Beweispflicht.",
+  "candidates": [
+    {
+      "band": "3/4",
+      "target": "page139_35485",
+      "parent": "page139_35479",
+      "main": "page139_35470",
+      "level": "Übertragen",
+      "result": "Bevorzugter stufengleicher Teilanschluss; bekannte additive Beziehungen und Teilschritte didaktisch verknüpft, Lebensweltbezug Voraussetzung."
+    },
+    {
+      "band": "1/2",
+      "target": "page139_37885",
+      "main": "page139_37851",
+      "level": "Einblick gewinnen",
+      "result": "Positiver vorbereitender Kandidat bis20; geringere Orientierungstiefe, kein Ausschluss allein wegen Zahlenraum."
+    },
+    {
+      "band": "3/4",
+      "target": "page139_35571",
+      "children": [
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "level": "Kennen",
+      "result": "Gelernte Knobelstrategie aufMA136 getrennt; kein pauschaler Ersatz für Änderungsableitung."
+    },
+    {
+      "band": "1/2",
+      "target": "page139_38035",
+      "main": "page139_38021",
+      "level": "Einblick gewinnen",
+      "result": "MA144 trägt nur konkret begrenzte Lösbarkeit, keine allgemeine Variationsregel."
+    }
+  ],
+  "learning_levels": "Amtliche Definitionstabellen erneut gelesen: GSÜbertragen2064 über187199/187201; FSPÜbertragen35470. Vergleichbarer Kontext. Ableiten/Verändern/Vergleichen sind Zielhandlungen, keine Ebenen. Rechendreieck in GS-Bemerkung; Formatverknüpfung imFSP didaktisch.",
+  "planning_scope": {
+    "status": "ausdrücklich belegt",
+    "fsp_maximum": 100,
+    "fsp_source": "page139_35479",
+    "gs_maximum": 1000,
+    "gs_source": "page912_2064",
+    "planning_rule": "Alle Ausgangswerte, Änderungsbeträge, inneren und äußeren Zwischen-/Endwerte sowie verwendeten Rechenteil- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis100,FSP; GSbis1000. Gültige Anfangs-/Endzustände allein genügen nicht für einen konkreten Zugang. Keine Überschreitung mit späterem Ausgleich; keine Einheiten oder Dezimalwerte. Keine Summierung von Änderungen verlangen, wenn sie den Rahmen überschreitet.",
+    "prerequisites": "Paarstruktur, Ausgangsbelegung, Positionen, Richtungen und Beträge sämtlicher Änderungen bekannt; Grundbeziehungen vertraut, vergleichbarer FSP-Lebensweltkontext. Lehrkraft legt einen konkreten Ausschnitt fest. Aufgaben, Lernhandlungen und Hilfsmittel bleiben ausschließlich Lehrkraftentscheidung."
+  },
+  "limits": "Ausgeschlossen aus diesem positiven Ausschnitt: unbekannte innere Änderungen allein aus äußeren Vorgaben erschließen, unbekannte Paarregeln, systematische Vollständigkeits-/Eindeutigkeitsbeweise. Keine beliebig große oder unbegrenzt lange Leistungsforderung. Konkrete überschaubare Kombination wird didaktisch festgelegt, ohne erfundene amtliche Höchstzahl. Keine vollständige GS-Zieldeckung oberhalb100. Keine ganze Zeile als Nichtanschluss behandelt.",
+  "draft_fine_goal": "Didaktische Konkretisierung, Integration offen: Das Kind verwendet bekannte additive Beziehungen, um die Auswirkungen einer konkret festgelegten endlichen Kombination bekannter innerer Zu-/Abnahmen auf die drei Paarsummen abzuleiten; GSbis1000/FSPbis100.",
+  "draft_success_criterion": "Didaktisch: betroffene und unveränderte Paarsummen sind aus den bekannten Beziehungen nachvollziehbar bestimmt; unabhängiges Neuberechnen allein genügt nicht. Alle tatsächlich verwendeten Zwischen-/Kontrollwerte liegen im belegten Rahmen. Keine allgemeine Formel oder Beweisführung verlangt.",
+  "source_verification": {
+    "method": "Amtliche HTML-Ansichten beider Pläne einschließlich Definitionen am07.12.2026 erneut gelesen; vorhandene Ankerhierarchie geprüft.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2064",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187201",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35479",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35485",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37885",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung."
+  },
+  "tests": {
+    "arithmetic": "PASS: M6 vollständig11130verschiedene gültige Anfangs-/Endpaare; M20/100/1000 jeweils46010Randpaare. Für größere Rahmen ausdrücklich Stichprobe, ergänzt durch internen Monotonienachweis.",
+    "script": "scripts/test-mathematik-triangle-known-changes.py",
+    "regression": "PASS: check-mathematik.py, test-mathematik-scope.py, check-deutsch.py. Appdateien, Modul und Lernzielebenentabelle unverändert zuMA177.",
+    "browser": "Keine App-/UI-Änderung; MA177-Nachweise maßgeblich."
+  },
+  "counts": {
+    "cards": 144,
+    "inventory_rows": 231,
+    "known_open_questions": 25,
+    "new_first_reviews": 0,
+    "closed_questions": 0,
+    "new_cards": 0
+  },
+  "continuation": "Zuerst den inMA178 gebündelten bekannten inneren Änderungsfall als abgegrenzten Fall E aufMA132 integrieren: eine konkret festgelegte endliche Kombination bekannter innerer Zu-/Abnahmen, bekannte additive Paarstruktur; alle verwendeten Zwischenwerte begrenzen. FälleC/D als Spezialfälle bewahren, keine unbegrenzte Leistungsforderung. Danach gekoppelte Ketten-Unbekannte. Unbekannte Kompensation/Strukturregeln und allgemeine Beweise bleiben gesonderter Rest. Deutsch abgeschlossen halten.",
+  "publication": {
+    "type": "audit_only",
+    "status": "pending",
+    "app_version": "1.468",
+    "app_unchanged": true
+  }
+}

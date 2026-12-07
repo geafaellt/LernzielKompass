@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-177",
+  "last_batch": "MA-178",
   "complete": false,
   "counts": {
     "cards": 144,
@@ -4109,7 +4109,7 @@
     }
   },
   "next_id": "page912_187201",
-  "next_step": "GS3-187201: übrige bekannte innere Dreiecksveränderungen als zusammenhängenden Rest bündeln, von MA132-Fällen C/D abgrenzen; danach gekoppelte Ketten-Unbekannte. Keine neue Karte nur für neue gültige Zahlen, keine allgemeine Beweisforderung. Beide FSP-Bänder und sämtliche Zwischenwerte prüfen. Deutsch abgeschlossen halten.",
+  "next_step": "Zuerst den inMA178 gebündelten bekannten inneren Änderungsfall als abgegrenzten Fall E aufMA132 integrieren: eine konkret festgelegte endliche Kombination bekannter innerer Zu-/Abnahmen, bekannte additive Paarstruktur; alle verwendeten Zwischenwerte begrenzen. FälleC/D als Spezialfälle bewahren, keine unbegrenzte Leistungsforderung. Danach gekoppelte Ketten-Unbekannte. Unbekannte Kompensation/Strukturregeln und allgemeine Beweise bleiben gesonderter Rest. Deutsch abgeschlossen halten.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4484,7 +4484,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "curriculum/mathematik/review_batch_177.json",
+  "last_review_file": "curriculum/mathematik/review_batch_178.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -8870,5 +8870,11 @@
     ],
     "last_review": "MA-170",
     "completed_on": "2026-12-03"
+  },
+  "pending_review_package": {
+    "batch": "MA-178",
+    "card": "MA-132",
+    "status": "positive_connection_integration_open",
+    "scope": "Gebündelte bekannte innere Änderungen, FallE"
   }
 }
