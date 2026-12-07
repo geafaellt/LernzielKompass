@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-180",
+  "last_batch": "MA-181",
   "complete": false,
   "counts": {
     "cards": 144,
@@ -4109,7 +4109,7 @@
     }
   },
   "next_id": "page912_187201",
-  "next_step": "GS3-187201: zusätzliche Bindungen gekoppelter Ketten prüfen, insbesondere derselbe fehlende Operand an mehreren Stellen, bekannte innere Werte und unbekannte Zeichen; von MA131 mit freien Operanden/inneren Werten abgrenzen. Dreiecksrest nur noch unbekannte Änderungen/Strukturregeln und allgemeine Beweise, bekannte Änderungen aufMA132 integriert. Danach übrigen Rest187201 zusammenführen. Deutsch abgeschlossen halten.",
+  "next_step": "GS3-187201: den in MA181 positiv geprüften Zweischrittfall mit demselben fehlenden Operanden an beiden Stellen als ausdrücklich gebundenen Fall in MA131 integrieren; keine neue Karte nur wegen Gleichheitsbindung. Danach bekannte innere Werte, längere/mehrere Gleichheitsbindungen und unbekannte Zeichen getrennt prüfen. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4484,7 +4484,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "curriculum/mathematik/review_batch_180.json",
+  "last_review_file": "review_batch_181.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -7874,17 +7874,22 @@
     }
   },
   "latest_audit_publication": {
-    "batch": "MA-178",
-    "type": "audit_only",
-    "status": "published_verified",
-    "app_version": "1.468",
-    "app_unchanged": true,
-    "audit_commit": "5c86b30c4de90851da7c0be9d8faffb7ee248242",
-    "pages_run": 47809220826,
-    "pages_status": "success",
-    "live_byte_equal": true,
-    "live_sha256": "f13e3f0dc4a7f38eec72814266caddfb9d0774f3f9de118cecae7ac7dd803beb",
-    "limits": "Keine neue Browserprüfung; App bytegleich zu MA177."
+    "batch": "MA-181",
+    "status": "pending",
+    "app_changed": false,
+    "previous": {
+      "batch": "MA-178",
+      "type": "audit_only",
+      "status": "published_verified",
+      "app_version": "1.468",
+      "app_unchanged": true,
+      "audit_commit": "5c86b30c4de90851da7c0be9d8faffb7ee248242",
+      "pages_run": 47809220826,
+      "pages_status": "success",
+      "live_byte_equal": true,
+      "live_sha256": "f13e3f0dc4a7f38eec72814266caddfb9d0774f3f9de118cecae7ac7dd803beb",
+      "limits": "Keine neue Browserprüfung; App bytegleich zu MA177."
+    }
   },
   "continuation_correction": {
     "batch": "MA-067",

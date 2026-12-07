@@ -1,6 +1,6 @@
-# Mathematik-Abgleich · MA-175
+# Mathematik-Abgleich · MA-181
 
-**Aktueller Fortsetzungspunkt MA-175:** GS3-187201: äußere±2-Veränderung als Vergleich zweier gültiger Belegungen sowie übrige bekannte innere Veränderungen zusammenhängend prüfen; von MA132 undMA144 abgrenzen. Danach gekoppelte Ketten-Unbekannte. Beide FSP-Bänder und alle Zwischenwerte beachten. MA144 klärt nur die Lösbarkeitsprüfung mit zwei bekannten inneren Werten und drei äußeren Summenvorgaben. Deutsch abgeschlossen halten.
+**Aktueller Fortsetzungspunkt MA-181:** GS3-187201: den in MA181 positiv geprüften Zweischrittfall mit demselben fehlenden Operanden an beiden Stellen als ausdrücklich gebundenen Fall in MA131 integrieren; keine neue Karte nur wegen Gleichheitsbindung. Danach bekannte innere Werte, längere/mehrere Gleichheitsbindungen und unbekannte Zeichen getrennt prüfen. Deutsch bleibt abgeschlossen.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
@@ -2385,3 +2385,16 @@ Dieser Ausschnitt umfasst nur bekannte Zeichen und vorgegebene Endpunkte bei son
 GSÜbertragen bis1000 ausdrücklich; FSPKennen bis100 didaktisch aus35415, nur gewählterWahlbereich2.144Karten,25offeneFragen; keine neueErstzählung. App1.470; Nachweise in review_batch_180.json.
 
 GS3-187201: zusätzliche Bindungen gekoppelter Ketten prüfen, insbesondere derselbe fehlende Operand an mehreren Stellen, bekannte innere Werte und unbekannte Zeichen; von MA131 mit freien Operanden/inneren Werten abgrenzen. Dreiecksrest nur noch unbekannte Änderungen/Strukturregeln und allgemeine Beweise, bekannte Änderungen aufMA132 integriert. Danach übrigen Rest187201 zusammenführen. Deutsch abgeschlossen halten.
+
+
+## MA-181 · Gleicher unbekannter Operand
+
+Positiver didaktischer Teilanschluss: bekannte lineare Kette mit genau zwei Additions-/Subtraktionsübergängen, bekannten Zeichen sowie Start- und Endwert; derselbe fehlende nichtnegative ganze Operand gilt an beiden Stellen, der Zwischenwert fehlt. Eine passende gemeinsame Belegung genügt. Die Lehrkraft sichert vorab mindestens eine zulässige Belegung und die Verfügbarkeit einer gelernten Strategie. Noch nicht in MA131 integriert: deren bisherige freien Operanden bleiben ausdrücklich von der neuen Gleichheitsbindung getrennt.
+
+GS bis1000 ausdrücklich aus page912_2064; FSP3/4 bis100 didaktisch aus übergreifendem Ziel page139_35415, nicht als eigene Grenze von35571. Sämtliche Vorgaben, Operanden, Zwischen-, Probe-, Rechenteil-, End- und Kontrollwerte einschließlich verworfener Versuche bleiben im jeweiligen nichtnegativen ganzzahligen Rahmen. Keine Überschreitung mit späterem Ausgleich; keine negativen Differenzen verlangen. Einheiten/Dezimalwerte ausgeschlossen. Keine vollständige GS-Deckung oberhalb100. Null bleibt erlaubt.
+
+Keine Anforderung, sämtliche Lösungen zu finden, Eindeutigkeit oder Unlösbarkeit zu beweisen, algebraische Formeln herzuleiten oder beliebige Gleichungssysteme zu lösen. Interne Formeln sind Prüfmittel, keine vorgeschlagenen Aufgaben, Lernhandlungen oder Hilfsmittel. Weitere Gleichheitsbindungen, längere Ketten, bekannte innere Werte und unbekannte Zeichen bleiben gesondert offen. Zielhandlungen Finden/Beschreiben/Probieren sind keine Lernzielebenen.
+
+GS3-187201: den in MA181 positiv geprüften Zweischrittfall mit demselben fehlenden Operanden an beiden Stellen als ausdrücklich gebundenen Fall in MA131 integrieren; keine neue Karte nur wegen Gleichheitsbindung. Danach bekannte innere Werte, längere/mehrere Gleichheitsbindungen und unbekannte Zeichen getrennt prüfen. Deutsch bleibt abgeschlossen.
+
+Audit ohne Appänderung; 144 Karten, 25 offene Fragen. Nachweise in review_batch_181.json.
