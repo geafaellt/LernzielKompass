@@ -1,7 +1,7 @@
 {
   "id": "MA-180",
   "date": "2026-12-07",
-  "status": "integrated_locally_validated",
+  "status": "integrated_published_verified",
   "base_commit": "8b1daaf0ab262dcbc89c0834b0521f7169a82d89",
   "scope": "GS3-187201: längere bekannte lineare Ketten mit freien fehlenden Operanden/inneren Werten.",
   "decision": "MA180 erweitert bestehendeMA131 auf eine konkret festgelegte endliche lineare Additions-/Subtraktionskette mit mindestens zwei Übergängen. Startwert, Endwert, alle Operationszeichen und ihre Reihenfolge sind bekannt; sämtliche Operanden und inneren Zwischenwerte fehlen. Eine passende gemeinsame Belegung genügt. Die bisherige Zweischrittkette bleibt eingeschlossen; keine neue Karte nur wegen anderer Länge.",
@@ -76,7 +76,7 @@
     "limits": "Keine neuePDF-Bildprüfung."
   },
   "tests": {
-    "status": "passed_local",
+    "status": "passed_local_and_live",
     "checks": [
       "update-mathematik.py",
       "check-deutsch.py",
@@ -89,7 +89,7 @@
       "check-learning-levels.cjs"
     ],
     "details": "750 interne Endpunktfälle; gezielte Karten129/130/131 und Regression007/018/084, Mobil131 bei320/390; 457Karten/914Seiten Ebenenbelege.",
-    "limits": "Keine neue Vollfunktionsprüfung aller144Mathematikkarten; keine UI-Logikänderung. Live-Prüfung ausstehend."
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; kein neuer durchgängigerZeiger-/Scrollnachweis."
   },
   "counts": {
     "cards": 144,
@@ -101,7 +101,17 @@
   },
   "continuation": "GS3-187201: zusätzliche Bindungen gekoppelter Ketten prüfen, insbesondere derselbe fehlende Operand an mehreren Stellen, bekannte innere Werte und unbekannte Zeichen; von MA131 mit freien Operanden/inneren Werten abgrenzen. Dreiecksrest nur noch unbekannte Änderungen/Strukturregeln und allgemeine Beweise, bekannte Änderungen aufMA132 integriert. Danach übrigen Rest187201 zusammenführen. Deutsch abgeschlossen halten.",
   "publication": {
-    "status": "pending_publication",
-    "app_version": "1.470"
+    "batch": "MA-180",
+    "status": "published_verified",
+    "date": "2026-12-07",
+    "app_version": "1.470",
+    "app_commit": "e74cc2e7b3979f937917b971d0b9b4d5c27bd4b2",
+    "pages_run": 47891039752,
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/",
+    "live_sha256": "ec5d917d6b2a81f5720f42f41fb2b4c7c8b71ec7f52983b882c6e7f4e34e027f",
+    "live_byte_equal": true,
+    "tests": "Daten-, Deutsch-, Mathematik-, Zahlenraum- und Lerngegenstandsprüfungen bestanden; 750 interne Endpunktfälle. GezielteBrowserprüfung129/130/131 und Regression007/018/084 lokal/live; Mobil131 bei320/390. Lernzielebenen457Karten/914Seiten lokal/live bestanden.",
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; kein neuer durchgängigerZeiger-/Scrollnachweis."
   }
 }
