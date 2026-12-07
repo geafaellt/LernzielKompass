@@ -83,8 +83,14 @@
   "continuation": "Zuerst den inMA178 gebündelten bekannten inneren Änderungsfall als abgegrenzten Fall E aufMA132 integrieren: eine konkret festgelegte endliche Kombination bekannter innerer Zu-/Abnahmen, bekannte additive Paarstruktur; alle verwendeten Zwischenwerte begrenzen. FälleC/D als Spezialfälle bewahren, keine unbegrenzte Leistungsforderung. Danach gekoppelte Ketten-Unbekannte. Unbekannte Kompensation/Strukturregeln und allgemeine Beweise bleiben gesonderter Rest. Deutsch abgeschlossen halten.",
   "publication": {
     "type": "audit_only",
-    "status": "pending",
+    "status": "published_verified",
     "app_version": "1.468",
-    "app_unchanged": true
+    "app_unchanged": true,
+    "audit_commit": "5c86b30c4de90851da7c0be9d8faffb7ee248242",
+    "pages_run": 47809220826,
+    "pages_status": "success",
+    "live_byte_equal": true,
+    "live_sha256": "f13e3f0dc4a7f38eec72814266caddfb9d0774f3f9de118cecae7ac7dd803beb",
+    "limits": "Keine neue Browserprüfung; App bytegleich zu MA177."
   }
 }
