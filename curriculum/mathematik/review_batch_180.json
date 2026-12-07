@@ -1,0 +1,107 @@
+{
+  "id": "MA-180",
+  "date": "2026-12-07",
+  "status": "integrated_locally_validated",
+  "base_commit": "8b1daaf0ab262dcbc89c0834b0521f7169a82d89",
+  "scope": "GS3-187201: längere bekannte lineare Ketten mit freien fehlenden Operanden/inneren Werten.",
+  "decision": "MA180 erweitert bestehendeMA131 auf eine konkret festgelegte endliche lineare Additions-/Subtraktionskette mit mindestens zwei Übergängen. Startwert, Endwert, alle Operationszeichen und ihre Reihenfolge sind bekannt; sämtliche Operanden und inneren Zwischenwerte fehlen. Eine passende gemeinsame Belegung genügt. Die bisherige Zweischrittkette bleibt eingeschlossen; keine neue Karte nur wegen anderer Länge.",
+  "prerequisites": "Mindestens eine zulässige Belegung muss vorhanden sein; die Lehrkraft prüft dies vorab. Null bleibt zulässig, Positivität wird nicht vorausgesetzt. Für FSP ist eine ausgewählte Strategie im gelernten Kontext verfügbar, GS verwendet bekannte Strategie im vergleichbaren Kontext. Die konkrete überschaubare Länge ist didaktisch festgelegt, ohne erfundene amtliche Höchstzahl und ohne Leistungsforderung für beliebig lange Ketten. Eine Zufallsbelegung ohne erkennbaren Strategiebezug genügt nicht. Bei mehreren Lösungen gilt keine einzelne Musterlösung als einzig richtig.",
+  "limits": "Dieser Ausschnitt umfasst nur bekannte Zeichen und vorgegebene Endpunkte bei sonst freien Operanden/Zwischenwerten. Keine zusätzlichen Gleichheitsbindungen zwischen fehlenden Operanden, vorgegebenen inneren Werten, unbekannten Zeichen, Verzweigungen oder wechselnden Regeln. Solche Zusatzbedingungen müssen gesondert geprüft werden. Keine vollständige Aufzählung, Eindeutigkeitsbegründung, Unlösbarkeitsbeweis oder allgemeine Rekonstruktionsformel. Aufgaben, Lernhandlungen und Hilfsmittel legt ausschließlich die Lehrkraft fest; eigene Entwürfe bleiben erhalten und Freitext wird nicht automatisch fachlich validiert.",
+  "candidates": [
+    {
+      "band": "3/4",
+      "main": "page139_35571",
+      "children": [
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "level": "Kennen",
+      "decision": "Stufengleicher gelernter Knobelstrategieanschluss bevorzugt, nur gewählterWahlbereich2."
+    },
+    {
+      "band": "1/2",
+      "main": "page139_38021",
+      "children": [
+        "page139_38022",
+        "page139_38035",
+        "page139_38037"
+      ],
+      "level": "Einblick gewinnen",
+      "decision": "Positiver vorbereitender Kandidat, Orientierungstiefe verschieden. Kleinerer Rahmen20 aus37739 didaktisch möglich, kein pauschaler Ausschluss. Keine Lösbarkeitsbeweispflicht übernehmen."
+    },
+    {
+      "band": "3/4",
+      "main": "page139_35470",
+      "children": [
+        "page139_35479",
+        "page139_35485"
+      ],
+      "level": "Übertragen",
+      "decision": "Lokale Umkehr- und bekannte Vorwärts-/Rückwärtsketten auf126/127/129/130; nicht automatisch gelernte Strategie für gemeinsam freie Unbekannte."
+    }
+  ],
+  "learning_levels": "Amtliche Definitionen: GSÜbertragen2064 über187199/187201; FSPKennen35571, Belegtabelle erhalten. Finden/Beschreiben/Probieren sind Zielhandlungen, keine Ebenen.",
+  "number_scope": {
+    "relation": "reduced-fsp",
+    "gs_max": 1000,
+    "fsp_max": 100,
+    "gs_source_id": "page912_2064",
+    "fsp_source_id": "page139_35415",
+    "fsp_basis": "stage_goal_context",
+    "notice": "GS bis 1 000 ausdrücklich aus2064; FSP bis 100 didaktisch aus den übergreifenden Operationsvorstellungen35415 abgeleitet.35571/35577/35578/35580 nennen keine eigene Zahlenraumobergrenze. Keine vollständige GS-Zieldeckung: Zahlen oberhalb100 bis1000 und weiterführende Strukturuntersuchungen sind nicht abgedeckt. Kleinerer FSP-Zahlenraum allein ist kein Ausschlussgrund.",
+    "full_gs_goal_covered": false
+  },
+  "planning_scope": {
+    "status": "derived",
+    "summary": "Bis 100 · didaktisch aus übergreifendem Bandziel abgeleitet. Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei.",
+    "detail": "35415 nennt Operationsvorstellungen bis100. Die Knobelzeilen35571/35577/35578/35580 nennen keine eigene Obergrenze;100 wird für diesen arithmetischen Ausschnitt didaktisch übernommen. Die100 aus der benachbarten35479 wird nicht als Grenze des Wahlbereichs ausgegeben. GS2064 ausdrücklich bis1 000.",
+    "max_value": 100,
+    "source_ids": [
+      "Q-MA-page139_35571",
+      "Q-MA-page139_35415"
+    ],
+    "planning_rule": "Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Alle Start-, End-, Operanden-, Zwischen-, Probe-, Rechenteil- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100. Auch verworfene Versuche bleiben im Rahmen: keine negative Differenz und keine vorübergehende Überschreitung mit späterem Ausgleich. Ganze Anzahlen; keine Einheiten, Dezimalwerte, Multiplikation oder Division. GS entsprechend bis 1 000. MA180 erweitert bestehendeMA131 auf eine konkret festgelegte endliche lineare Additions-/Subtraktionskette mit mindestens zwei Übergängen. Startwert, Endwert, alle Operationszeichen und ihre Reihenfolge sind bekannt; sämtliche Operanden und inneren Zwischenwerte fehlen. Eine passende gemeinsame Belegung genügt. Die bisherige Zweischrittkette bleibt eingeschlossen; keine neue Karte nur wegen anderer Länge. Mindestens eine zulässige Belegung muss vorhanden sein; die Lehrkraft prüft dies vorab. Null bleibt zulässig, Positivität wird nicht vorausgesetzt. Für FSP ist eine ausgewählte Strategie im gelernten Kontext verfügbar, GS verwendet bekannte Strategie im vergleichbaren Kontext. Die konkrete überschaubare Länge ist didaktisch festgelegt, ohne erfundene amtliche Höchstzahl und ohne Leistungsforderung für beliebig lange Ketten. Eine Zufallsbelegung ohne erkennbaren Strategiebezug genügt nicht. Bei mehreren Lösungen gilt keine einzelne Musterlösung als einzig richtig. Dieser Ausschnitt umfasst nur bekannte Zeichen und vorgegebene Endpunkte bei sonst freien Operanden/Zwischenwerten. Keine zusätzlichen Gleichheitsbindungen zwischen fehlenden Operanden, vorgegebenen inneren Werten, unbekannten Zeichen, Verzweigungen oder wechselnden Regeln. Solche Zusatzbedingungen müssen gesondert geprüft werden. Keine vollständige Aufzählung, Eindeutigkeitsbegründung, Unlösbarkeitsbeweis oder allgemeine Rekonstruktionsformel. Aufgaben, Lernhandlungen und Hilfsmittel legt ausschließlich die Lehrkraft fest; eigene Entwürfe bleiben erhalten und Freitext wird nicht automatisch fachlich validiert."
+  },
+  "internal_reasoning": "Bei ausschließlich freien nichtnegativen Operanden einschließlichNull existiert eine Belegung genau dann, wennStart=Ende oder ein zur RichtungEnde−Start passendes Zeichen vorkommt. Interner Zeuge: Differenzbetrag an einem passenden Übergang, übrigeOperanden0. AlleWerte liegen zwischenEndpunkten. Keine vorgeschriebeneLernendenmethode. BeiZusatzbindungen gilt diese Aussage nicht; dieLehrkraft prüft den konkretenFall. Keine pauschalePositive-Operandenforderung.",
+  "source_verification": {
+    "method": "Amtliche HTML-Ansichten, Bandziel35415, beideKnobelbereiche undDefinitionen geprüft; bekannteAnkerhierarchie erhalten.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2064",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187201",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35415",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38021"
+    ],
+    "limits": "Keine neuePDF-Bildprüfung."
+  },
+  "tests": {
+    "status": "passed_local",
+    "checks": [
+      "update-mathematik.py",
+      "check-deutsch.py",
+      "prepare-pages.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "test-mathematik-chain-givens.py",
+      "check-mathematik-live-ma-180.cjs",
+      "check-learning-levels.cjs"
+    ],
+    "details": "750 interne Endpunktfälle; gezielte Karten129/130/131 und Regression007/018/084, Mobil131 bei320/390; 457Karten/914Seiten Ebenenbelege.",
+    "limits": "Keine neue Vollfunktionsprüfung aller144Mathematikkarten; keine UI-Logikänderung. Live-Prüfung ausstehend."
+  },
+  "counts": {
+    "cards": 144,
+    "inventory_rows": 231,
+    "known_open_questions": 25,
+    "new_first_reviews": 0,
+    "closed_questions": 0,
+    "new_cards": 0
+  },
+  "continuation": "GS3-187201: zusätzliche Bindungen gekoppelter Ketten prüfen, insbesondere derselbe fehlende Operand an mehreren Stellen, bekannte innere Werte und unbekannte Zeichen; von MA131 mit freien Operanden/inneren Werten abgrenzen. Dreiecksrest nur noch unbekannte Änderungen/Strukturregeln und allgemeine Beweise, bekannte Änderungen aufMA132 integriert. Danach übrigen Rest187201 zusammenführen. Deutsch abgeschlossen halten.",
+  "publication": {
+    "status": "pending_publication",
+    "app_version": "1.470"
+  }
+}

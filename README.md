@@ -939,3 +939,16 @@ Fall E: Sämtliche ursprünglichen, veränderten und verwendeten zwischenzeitlic
 144Karten,25offeneAnschlussfragen; keine neueErstzählung. App1.469. Nachweise in review_batch_179.json.
 
 GS3-187201: gekoppelte Ketten-Unbekannte fortsetzen. Bekannte innere Dreiecksänderungen sind begrenzt als MA132-FallE gebündelt; keine weiteren Karten nur für Beträge oder Positionen. Unbekannte Kompensation/Strukturregeln und allgemeine Beweise bleiben gesonderter Rest, keine pauschale Deckung. Beide FSP-Bänder, Lernzielebenen und sämtliche Zwischenwerte prüfen. Deutsch abgeschlossen halten.
+
+
+## MA-180 · Gekoppelte Ketten mit freien Unbekannten
+
+MA180 erweitert bestehendeMA131 auf eine konkret festgelegte endliche lineare Additions-/Subtraktionskette mit mindestens zwei Übergängen. Startwert, Endwert, alle Operationszeichen und ihre Reihenfolge sind bekannt; sämtliche Operanden und inneren Zwischenwerte fehlen. Eine passende gemeinsame Belegung genügt. Die bisherige Zweischrittkette bleibt eingeschlossen; keine neue Karte nur wegen anderer Länge.
+
+Mindestens eine zulässige Belegung muss vorhanden sein; die Lehrkraft prüft dies vorab. Null bleibt zulässig, Positivität wird nicht vorausgesetzt. Für FSP ist eine ausgewählte Strategie im gelernten Kontext verfügbar, GS verwendet bekannte Strategie im vergleichbaren Kontext. Die konkrete überschaubare Länge ist didaktisch festgelegt, ohne erfundene amtliche Höchstzahl und ohne Leistungsforderung für beliebig lange Ketten. Eine Zufallsbelegung ohne erkennbaren Strategiebezug genügt nicht. Bei mehreren Lösungen gilt keine einzelne Musterlösung als einzig richtig.
+
+Dieser Ausschnitt umfasst nur bekannte Zeichen und vorgegebene Endpunkte bei sonst freien Operanden/Zwischenwerten. Keine zusätzlichen Gleichheitsbindungen zwischen fehlenden Operanden, vorgegebenen inneren Werten, unbekannten Zeichen, Verzweigungen oder wechselnden Regeln. Solche Zusatzbedingungen müssen gesondert geprüft werden. Keine vollständige Aufzählung, Eindeutigkeitsbegründung, Unlösbarkeitsbeweis oder allgemeine Rekonstruktionsformel. Aufgaben, Lernhandlungen und Hilfsmittel legt ausschließlich die Lehrkraft fest; eigene Entwürfe bleiben erhalten und Freitext wird nicht automatisch fachlich validiert.
+
+GSÜbertragen bis1000 ausdrücklich; FSPKennen bis100 didaktisch aus35415, nur gewählterWahlbereich2.144Karten,25offeneFragen; keine neueErstzählung. App1.470; Nachweise in review_batch_180.json.
+
+GS3-187201: zusätzliche Bindungen gekoppelter Ketten prüfen, insbesondere derselbe fehlende Operand an mehreren Stellen, bekannte innere Werte und unbekannte Zeichen; von MA131 mit freien Operanden/inneren Werten abgrenzen. Dreiecksrest nur noch unbekannte Änderungen/Strukturregeln und allgemeine Beweise, bekannte Änderungen aufMA132 integriert. Danach übrigen Rest187201 zusammenführen. Deutsch abgeschlossen halten.
