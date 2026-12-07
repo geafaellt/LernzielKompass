@@ -1,7 +1,7 @@
 {
   "id": "MA-179",
   "date": "2026-12-07",
-  "status": "integrated_validated_pending_publication",
+  "status": "integrated_published_verified",
   "base_commit": "65a16bc77194673589d84324a0d7bbce4084fdc0",
   "scope": "GS3-187201: übrige bekannte innere Dreiecksveränderungen bündeln.",
   "decision": "MA178 als FallE auf bestehenderMA132 integriert. Fall E – bekannte innere Veränderungen gebündelt: Eine konkret festgelegte endliche Kombination vorab bekannter innerer Zu- und Abnahmen wird auf die drei Paarsummen einer bekannten additiven Rechendreiecksstruktur bezogen. Ausgangsbelegung, Paarzuordnung, Positionen, Richtungen und Beträge sind bekannt. Die Auswirkungen werden aus vertrauten additiven Beziehungen nachvollziehbar abgeleitet; unabhängiges Neuberechnen allein genügt nicht. Fälle C und D bleiben gesonderte Spezialfälle. Die Einschränkungen auf einzelne Einerschritte in A bis D gelten für diese Fälle, nicht als Betragsbeschränkung von E.",
@@ -75,7 +75,10 @@
       "check-learning-objects.py",
       "test-mathematik-triangle-known-changes.py",
       "check-mathematik-live-ma-179.cjs (local)",
-      "check-learning-levels.cjs (457 cards/914 sides, local)"
+      "check-learning-levels.cjs (457 cards/914 sides, local)",
+      "check-mathematik-live-ma-179.cjs (live)",
+      "check-learning-levels.cjs (live)",
+      "Live HTML byte-identical"
     ],
     "preservation": "Alle143anderen Mathematikkarten unverändert; FälleA/B/C/D erhalten. Lehrkraftentwürfe und leere Aufgaben-/Hilfsmittelfelder im Browser geprüft.",
     "limits": "Keine UI-Codeänderung; gezielter Browserlauf einschließlich Mobil320/390, kein neuer vollständiger144-Karten-Funktionslauf. Keine neue PDF-Bildprüfung."
@@ -90,8 +93,18 @@
   },
   "continuation": "GS3-187201: gekoppelte Ketten-Unbekannte fortsetzen. Bekannte innere Dreiecksänderungen sind begrenzt als MA132-FallE gebündelt; keine weiteren Karten nur für Beträge oder Positionen. Unbekannte Kompensation/Strukturregeln und allgemeine Beweise bleiben gesonderter Rest, keine pauschale Deckung. Beide FSP-Bänder, Lernzielebenen und sämtliche Zwischenwerte prüfen. Deutsch abgeschlossen halten.",
   "publication": {
-    "status": "pending_publication",
-    "app_version": "1.469"
+    "batch": "MA-179",
+    "status": "published_verified",
+    "date": "2026-12-07",
+    "app_version": "1.469",
+    "app_commit": "2c889f74569d7864bcbea08a470861ff4fde90da",
+    "pages_run": 47837274548,
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.469-ma179",
+    "live_sha256": "f4e3a5b9f55a0a7fae6807f685e05d9a33a91f8ce0904e1b1c850020368c15fe",
+    "live_byte_equal": true,
+    "tests": "Daten-, Deutsch-, Mathematik-, Zahlenraum- und Lerngegenstandsprüfungen bestanden. Interne Prüfung M6 vollständig,20/100/1000 Randstichproben plus Invariantenbegründung. GezielteBrowserprüfung132/136/144 sowie Regression007/018/084 lokal/live; Mobil132 bei320/390. Lernzielebenen457Karten/914Seiten lokal/live bestanden.",
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; kein neuer durchgängigerZeiger-/Scrollnachweis."
   },
   "integration": {
     "card": "MA-132",
