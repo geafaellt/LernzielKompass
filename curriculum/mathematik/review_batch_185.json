@@ -78,8 +78,14 @@
   },
   "continuation": "GS3-187201: in MA185 positiv geprüfte konkret festgelegte endliche Kette mit einem gemeinsamen unbekannten Operanden an allen Übergängen und gegebenenfalls festen inneren Werten als Erweiterung von MA131/Fall B integrieren. Nicht pauschal Fall C freigeben. Danach mehrere verschiedene gebundene Operanden und unbekannte Zeichen; übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.",
   "publication": {
-    "status": "pending",
+    "batch": "MA-185",
+    "status": "published_verified",
+    "audit_commit": "d599fdb68c1eddc009973e885215facb14042e34",
+    "pages_run": 48117448512,
+    "pages_status": "success",
     "app_changed": false,
-    "app_version": "1.472"
+    "app_version": "1.472",
+    "live_byte_equal": true,
+    "limits": "Audit ohne neue Browserprüfung; letzter Funktionsnachweis MA184. Positiver Anschluss noch nicht integriert."
   }
 }

@@ -7903,8 +7903,14 @@
   },
   "latest_audit_publication": {
     "batch": "MA-185",
-    "status": "pending",
+    "status": "published_verified",
+    "audit_commit": "d599fdb68c1eddc009973e885215facb14042e34",
+    "pages_run": 48117448512,
+    "pages_status": "success",
     "app_changed": false,
+    "app_version": "1.472",
+    "live_byte_equal": true,
+    "limits": "Audit ohne neue Browserprüfung; letzter Funktionsnachweis MA184. Positiver Anschluss noch nicht integriert.",
     "previous": {
       "batch": "MA-183",
       "status": "published_verified",
