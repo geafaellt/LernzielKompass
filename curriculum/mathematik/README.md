@@ -1,6 +1,6 @@
-# Mathematik-Abgleich · MA-186
+# Mathematik-Abgleich · MA-187
 
-**Aktueller Fortsetzungspunkt MA-186:** GS3-187201: mehrere verschiedene gebundene Operanden und unbekannte Zeichen prüfen; mögliche Abhängigkeiten über feste Zwischenwerte hinweg ausdrücklich beachten. MA131/Fall B enthält jetzt einen gemeinsamen Operanden an sämtlichen Übergängen einer festgelegten endlichen Kette, auch mit festen inneren Werten. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-187:** GS3-187201: in MA187 positiv geprüfte konkret festgelegte überschaubare Kette mit mehreren ausdrücklich vorgegebenen Operandengruppen als didaktisch begrenzten Fall D auf MA131 integrieren. Gleiche Gruppe bedeutet gleicher Wert, verschiedene Gruppen dürfen denselben Wert haben; keine Ungleichheit erfinden. Danach unbekannte Zeichen und teilweise bekannte Operanden abschließend abgrenzen, übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
@@ -2457,3 +2457,18 @@ Nicht eingeschlossen sind weitere zusätzliche Gleichheitsbindungen mit mehreren
 GS Übertragen bis1000 ausdrücklich; FSP Kennen bis100 didaktisch aus35415, nur gewählter Wahlbereich2. Alle Zwischenwerte begrenzt.144 Karten,25 Fragen;App1.473.
 
 GS3-187201: mehrere verschiedene gebundene Operanden und unbekannte Zeichen prüfen; mögliche Abhängigkeiten über feste Zwischenwerte hinweg ausdrücklich beachten. MA131/Fall B enthält jetzt einen gemeinsamen Operanden an sämtlichen Übergängen einer festgelegten endlichen Kette, auch mit festen inneren Werten. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.
+
+
+## MA-187 · Vorgegebene Operandengruppen
+
+Bedingt positiver didaktischer Teilanschluss: konkret festgelegte überschaubare endliche lineare Additions-/Subtraktionskette mit bekannten Zeichen, Start- und Endwert. Alle Operanden fehlen. Die Zugehörigkeit jedes Operanden zu einer Gruppe ist ausdrücklich vorgegeben; mindestens zwei Gruppen, mindestens eine davon wiederholt. Innerhalb jeder Gruppe gilt derselbe Wert; verschiedene Gruppen dürfen gleiche Werte annehmen. Innere Werte können fehlen oder vorgegeben sein. Eine passende gemeinsame Gesamtbelegung genügt. Die Bindungsstruktur muss im gelernten FSP-Strategiekontext verfügbar sein; keine pauschale Kompetenz für beliebige Bindungsmuster. Integration als Fall D auf MA131 offen.
+
+Die Lehrkraft sichert mindestens eine zulässige Gesamtbelegung sowie die Eignung einer bereits gelernten ausgewählten Strategie im konkreten FSP-Kontext. Für GS ist der Kontext vergleichbar. Die konkrete Länge, Anzahl und Anordnung der Gruppen sind didaktisch überschaubar festgelegt; keine erfundene amtliche Höchstzahl. Alle Vorgaben bleiben unverändert. Eine einzelne richtige Endzahl ohne Strategiebezug und korrekte innere Beziehungen reicht nicht. Keine allgemeine selbstständige Entdeckung der Gleichheitsstruktur voraussetzen.
+
+FSP-Zahlenraum / Geltungsbereich: didaktisch aus übergreifendem Ziel35415 abgeleitet bis100;35571 nennt keine eigene Obergrenze. GS bis1000 ausdrücklich2064. Alle Vorgaben, Gruppenwerte, ergänzten inneren Werte sowie verwendeten Probe-, Rechenteil-, Zwischen-, End- und Kontrollwerte einschließlich verworfener Versuche bleiben nichtnegative ganze Zahlen im jeweiligen Rahmen. Keine Überschreitung mit späterem Ausgleich; Null zulässig. Keine Einheiten/Dezimalwerte. Keine vollständige GS-Deckung oberhalb100. Interne symbolische Prüfmodelle und erschöpfende Suche sind keine Lernendenanforderung.
+
+Noch kein Anschluss für allgemeines algebraisches Lösen beliebiger Gleichungssysteme, unbekannte Bindungsstrukturen, zusätzlich verlangte Ungleichheit verschiedener Gruppen, teilweise bekannte Operanden, unbekannte Zeichen, Verzweigungen oder wechselnde Regeln. Keine vollständige Lösungsliste, Eindeutigkeits- oder Unlösbarkeitsbeweis. Getrennte Abschnittsbelegungen genügen nur, wenn alle gemeinsamen Gruppenwerte global übereinstimmen. Reine Endpunktprüfung genügt nicht. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitext wird nicht automatisch fachlich validiert.
+
+GS3-187201: in MA187 positiv geprüfte konkret festgelegte überschaubare Kette mit mehreren ausdrücklich vorgegebenen Operandengruppen als didaktisch begrenzten Fall D auf MA131 integrieren. Gleiche Gruppe bedeutet gleicher Wert, verschiedene Gruppen dürfen denselben Wert haben; keine Ungleichheit erfinden. Danach unbekannte Zeichen und teilweise bekannte Operanden abschließend abgrenzen, übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.
+
+144 Karten,25 Fragen; Audit ohne Appänderung,App1.473. Nachweise in review_batch_187.json.

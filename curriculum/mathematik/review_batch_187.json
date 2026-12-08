@@ -1,0 +1,86 @@
+{
+  "id": "MA-187",
+  "date": "2026-12-08",
+  "status": "positive_audit_pending_integration",
+  "base_commit": "043bc5332809e734d4e622425b2981e60b1f0784",
+  "scope": "GS3-187201: mehrere vorgegebene Gruppen fehlender Operanden",
+  "decision": "Bedingt positiver didaktischer Teilanschluss: konkret festgelegte überschaubare endliche lineare Additions-/Subtraktionskette mit bekannten Zeichen, Start- und Endwert. Alle Operanden fehlen. Die Zugehörigkeit jedes Operanden zu einer Gruppe ist ausdrücklich vorgegeben; mindestens zwei Gruppen, mindestens eine davon wiederholt. Innerhalb jeder Gruppe gilt derselbe Wert; verschiedene Gruppen dürfen gleiche Werte annehmen. Innere Werte können fehlen oder vorgegeben sein. Eine passende gemeinsame Gesamtbelegung genügt. Die Bindungsstruktur muss im gelernten FSP-Strategiekontext verfügbar sein; keine pauschale Kompetenz für beliebige Bindungsmuster. Integration als Fall D auf MA131 offen.",
+  "prerequisites": "Die Lehrkraft sichert mindestens eine zulässige Gesamtbelegung sowie die Eignung einer bereits gelernten ausgewählten Strategie im konkreten FSP-Kontext. Für GS ist der Kontext vergleichbar. Die konkrete Länge, Anzahl und Anordnung der Gruppen sind didaktisch überschaubar festgelegt; keine erfundene amtliche Höchstzahl. Alle Vorgaben bleiben unverändert. Eine einzelne richtige Endzahl ohne Strategiebezug und korrekte innere Beziehungen reicht nicht. Keine allgemeine selbstständige Entdeckung der Gleichheitsstruktur voraussetzen.",
+  "number_scope": "FSP-Zahlenraum / Geltungsbereich: didaktisch aus übergreifendem Ziel35415 abgeleitet bis100;35571 nennt keine eigene Obergrenze. GS bis1000 ausdrücklich2064. Alle Vorgaben, Gruppenwerte, ergänzten inneren Werte sowie verwendeten Probe-, Rechenteil-, Zwischen-, End- und Kontrollwerte einschließlich verworfener Versuche bleiben nichtnegative ganze Zahlen im jeweiligen Rahmen. Keine Überschreitung mit späterem Ausgleich; Null zulässig. Keine Einheiten/Dezimalwerte. Keine vollständige GS-Deckung oberhalb100. Interne symbolische Prüfmodelle und erschöpfende Suche sind keine Lernendenanforderung.",
+  "limits": "Noch kein Anschluss für allgemeines algebraisches Lösen beliebiger Gleichungssysteme, unbekannte Bindungsstrukturen, zusätzlich verlangte Ungleichheit verschiedener Gruppen, teilweise bekannte Operanden, unbekannte Zeichen, Verzweigungen oder wechselnde Regeln. Keine vollständige Lösungsliste, Eindeutigkeits- oder Unlösbarkeitsbeweis. Getrennte Abschnittsbelegungen genügen nur, wenn alle gemeinsamen Gruppenwerte global übereinstimmen. Reine Endpunktprüfung genügt nicht. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitext wird nicht automatisch fachlich validiert.",
+  "candidates": [
+    {
+      "band": "3/4",
+      "main": "page139_35571",
+      "children": [
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "level": "Kennen",
+      "decision": "Stufengleicher gelernter Knobelstrategieanschluss bevorzugt, nur gewählter Wahlbereich2. Gruppierung didaktisch;35571 belegt ausgewählte gelernte Strategien, keine universelle Algebra-Kompetenz."
+    },
+    {
+      "band": "1/2",
+      "main": "page139_38021",
+      "children": [
+        "page139_38022",
+        "page139_38035",
+        "page139_38037"
+      ],
+      "level": "Einblick gewinnen",
+      "decision": "Vorbereitender Kandidat bei gewähltem Wahlbereich4 und entsprechend zugänglicher konkreter Struktur; didaktisch20 aus37739. Kleinere Grenze allein kein Ausschluss. Orientierungstiefe verschieden, kein allgemeiner Lösbarkeitsbeweis."
+    },
+    {
+      "band": "3/4",
+      "main": "page139_35470",
+      "children": [
+        "page139_35479",
+        "page139_35485"
+      ],
+      "level": "Übertragen",
+      "decision": "Bekannte lokale Rechen- und Umkehrbeziehungen bilden Voraussetzungen. Kein pauschaler Anschluss der globalen Bindungssuche allein aus Rechenfertigkeit; unter eigenem Hauptziel belassen."
+    }
+  ],
+  "learning_levels": "GS Übertragen2064 über187199/187201; FSP Kennen35571. Definitionstabellen aus früheren Abrufen derselben Sitzung: vergleichbarer GS-Kontext versus gelernter FSP-Kontext. Finden/Beschreiben/Probieren sind Zielhandlungen.",
+  "internal_reasoning": "Eine Belegung ordnet jeder ausdrücklich bekannten Gruppe einen nichtnegativen Wert zu. Sequentielle Berechnung mit bekannten Zeichen erzeugt alle inneren Werte; zulässig nur bei Einhaltung jeder Zwischenwertgrenze und jeder festen Vorgabe. Umgekehrt bestimmen die benachbarten Werte und Zeichen die Operanden; Gleichheit innerhalb jeder Gruppe ist nötig und ausreichend für Konsistenz. Verschiedene Gruppen verlangen keine verschiedenen Werte. Identische Mengen vollständiger gültiger Pfade bleiben unter Filtern durch feste innere Werte identisch. Dieses interne Modell begründet die Konsistenzprüfung, nicht die didaktische Zugänglichkeit beliebiger Strukturen.",
+  "counterexamples": [
+    "Interner Audit:0+x=1+y=2+x=4 verlangt zuerstx1 und zuletztx2; getrennt passende lokale Beziehungen ergeben keine gemeinsame Belegung.",
+    "Interner Audit:0+x=1+y=2+x=3 ist mitx=y=1 gültig. Verschiedene Gruppenbezeichnungen begründen kein Ungleichheitsgebot."
+  ],
+  "source_verification": {
+    "method": "Amtliche HTML-Ansichten GS2064/187199/187201; FSP35571/35577/35578/35580,38021/38022/38035/38037 und35415 erneut gelesen. Definitionen und Rechen-Unterziele aus vorherigen Abrufen derselben Sitzung.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187201",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38021"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung. Lehrplan nennt die konkrete Operandengruppierung nicht wörtlich; ausdrücklich didaktischer Teilanschluss unter Kontextvoraussetzung."
+  },
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "test-mathematik-chain-groups.py",
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py"
+    ],
+    "structures_and_starts": 928,
+    "valid_paths": 6956,
+    "exhaustive_frame": "M3,Längen2–4,alle Zeichenfolgen und kanonischen Gruppierungen mit mindestens zwei Gruppen und Wiederholung; sämtliche Start- und Gruppenwerte",
+    "limits": "Allgemeine Konsistenz separat begründet; keine erschöpfende Prüfung bis100/1000 behauptet. Keine neue Browserprüfung bei unveränderter App."
+  },
+  "counts": {
+    "cards": 144,
+    "known_open_questions": 25,
+    "new_cards": 0,
+    "new_first_reviews": 0,
+    "closed_questions": 0
+  },
+  "continuation": "GS3-187201: in MA187 positiv geprüfte konkret festgelegte überschaubare Kette mit mehreren ausdrücklich vorgegebenen Operandengruppen als didaktisch begrenzten Fall D auf MA131 integrieren. Gleiche Gruppe bedeutet gleicher Wert, verschiedene Gruppen dürfen denselben Wert haben; keine Ungleichheit erfinden. Danach unbekannte Zeichen und teilweise bekannte Operanden abschließend abgrenzen, übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.",
+  "publication": {
+    "status": "pending",
+    "app_changed": false,
+    "app_version": "1.473"
+  }
+}
