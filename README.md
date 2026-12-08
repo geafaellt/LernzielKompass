@@ -952,3 +952,12 @@ Dieser Ausschnitt umfasst nur bekannte Zeichen und vorgegebene Endpunkte bei son
 GSÜbertragen bis1000 ausdrücklich; FSPKennen bis100 didaktisch aus35415, nur gewählterWahlbereich2.144Karten,25offeneFragen; keine neueErstzählung. App1.470; Nachweise in review_batch_180.json.
 
 GS3-187201: zusätzliche Bindungen gekoppelter Ketten prüfen, insbesondere derselbe fehlende Operand an mehreren Stellen, bekannte innere Werte und unbekannte Zeichen; von MA131 mit freien Operanden/inneren Werten abgrenzen. Dreiecksrest nur noch unbekannte Änderungen/Strukturregeln und allgemeine Beweise, bekannte Änderungen aufMA132 integriert. Danach übrigen Rest187201 zusammenführen. Deutsch abgeschlossen halten.
+
+
+## MA-182 · Gleicher Operand integriert
+
+Fall B: Genau zwei Übergänge mit bekannten Plus-/Minuszeichen und bekannten Start- und Endwerten; derselbe fehlende Operand gilt an beiden Stellen, der innere Zwischenwert fehlt. Die Gleichheitsbindung muss bei beiden Übergängen gleichzeitig erfüllt sein. Eine passende Belegung genügt. Die Lehrkraft sichert mindestens eine zulässige Belegung vorab; die freie Belegbarkeit aus Fall A genügt dafür nicht.
+
+GS Übertragen bis1000 ausdrücklich; FSP Kennen bis100 didaktisch aus35415, nur gewählter Wahlbereich2. Alle Zwischen-, Probe- und Kontrollwerte bleiben begrenzt. Keine Aufgaben, Lernhandlungen oder Hilfsmittel automatisch befüllen. 144 Karten,25 Fragen; App1.471.
+
+GS3-187201: bekannte innere Werte in Ketten und längere/mehrere Gleichheitsbindungen sowie unbekannte Zeichen getrennt prüfen. MA131 enthält freie endliche Ketten (A) und genau zwei Übergänge mit demselben fehlenden Operanden (B). Keine allgemeine Gleichungssystem- oder Beweispflicht ableiten. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.

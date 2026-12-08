@@ -1,6 +1,6 @@
-# Mathematik-Abgleich · MA-181
+# Mathematik-Abgleich · MA-182
 
-**Aktueller Fortsetzungspunkt MA-181:** GS3-187201: den in MA181 positiv geprüften Zweischrittfall mit demselben fehlenden Operanden an beiden Stellen als ausdrücklich gebundenen Fall in MA131 integrieren; keine neue Karte nur wegen Gleichheitsbindung. Danach bekannte innere Werte, längere/mehrere Gleichheitsbindungen und unbekannte Zeichen getrennt prüfen. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-182:** GS3-187201: bekannte innere Werte in Ketten und längere/mehrere Gleichheitsbindungen sowie unbekannte Zeichen getrennt prüfen. MA131 enthält freie endliche Ketten (A) und genau zwei Übergänge mit demselben fehlenden Operanden (B). Keine allgemeine Gleichungssystem- oder Beweispflicht ableiten. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
@@ -2398,3 +2398,12 @@ Keine Anforderung, sämtliche Lösungen zu finden, Eindeutigkeit oder Unlösbark
 GS3-187201: den in MA181 positiv geprüften Zweischrittfall mit demselben fehlenden Operanden an beiden Stellen als ausdrücklich gebundenen Fall in MA131 integrieren; keine neue Karte nur wegen Gleichheitsbindung. Danach bekannte innere Werte, längere/mehrere Gleichheitsbindungen und unbekannte Zeichen getrennt prüfen. Deutsch bleibt abgeschlossen.
 
 Audit ohne Appänderung; 144 Karten, 25 offene Fragen. Nachweise in review_batch_181.json.
+
+
+## MA-182 · Gleicher Operand integriert
+
+Fall B: Genau zwei Übergänge mit bekannten Plus-/Minuszeichen und bekannten Start- und Endwerten; derselbe fehlende Operand gilt an beiden Stellen, der innere Zwischenwert fehlt. Die Gleichheitsbindung muss bei beiden Übergängen gleichzeitig erfüllt sein. Eine passende Belegung genügt. Die Lehrkraft sichert mindestens eine zulässige Belegung vorab; die freie Belegbarkeit aus Fall A genügt dafür nicht.
+
+GS Übertragen bis1000 ausdrücklich; FSP Kennen bis100 didaktisch aus35415, nur gewählter Wahlbereich2. Alle Zwischen-, Probe- und Kontrollwerte bleiben begrenzt. Keine Aufgaben, Lernhandlungen oder Hilfsmittel automatisch befüllen. 144 Karten,25 Fragen; App1.471.
+
+GS3-187201: bekannte innere Werte in Ketten und längere/mehrere Gleichheitsbindungen sowie unbekannte Zeichen getrennt prüfen. MA131 enthält freie endliche Ketten (A) und genau zwei Übergänge mit demselben fehlenden Operanden (B). Keine allgemeine Gleichungssystem- oder Beweispflicht ableiten. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.

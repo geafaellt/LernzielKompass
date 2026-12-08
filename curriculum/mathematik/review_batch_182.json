@@ -1,0 +1,95 @@
+{
+  "id": "MA-182",
+  "date": "2026-12-08",
+  "status": "integrated_pending_validation",
+  "base_commit": "f8478f3e1053ba19262b5818e81eb827759dd2cc",
+  "scope": "GS3-187201: gleicher unbekannter Operand an beiden Stellen einer Zweischrittkette",
+  "decision": "MA181 in bestehender MA131 als Fall B integriert. Fall B: Genau zwei Übergänge mit bekannten Plus-/Minuszeichen und bekannten Start- und Endwerten; derselbe fehlende Operand gilt an beiden Stellen, der innere Zwischenwert fehlt. Die Gleichheitsbindung muss bei beiden Übergängen gleichzeitig erfüllt sein. Eine passende Belegung genügt. Die Lehrkraft sichert mindestens eine zulässige Belegung vorab; die freie Belegbarkeit aus Fall A genügt dafür nicht.",
+  "candidates": [
+    {
+      "band": "3/4",
+      "main": "page139_35571",
+      "children": [
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "level": "Kennen",
+      "decision": "Stufengleicher Strategieanschluss bevorzugt, nur gewählter Wahlbereich2 Zahlenzauberei; die Gleichheitsbindung ist didaktische Konkretisierung, keine wörtliche Lehrplanforderung."
+    },
+    {
+      "band": "1/2",
+      "main": "page139_38021",
+      "children": [
+        "page139_38022",
+        "page139_38035",
+        "page139_38037"
+      ],
+      "level": "Einblick gewinnen",
+      "decision": "Positiver vorbereitender Kandidat bei gewähltem Wahlbereich4, didaktischer Rahmen20 aus37739. Kleinere Zahlengrenze allein kein Ausschluss; Orientierungstiefe verschieden. Keine automatische allgemeine Beweispflicht aus38035."
+    },
+    {
+      "band": "3/4",
+      "main": "page139_35470",
+      "children": [
+        "page139_35479",
+        "page139_35485"
+      ],
+      "level": "Übertragen",
+      "decision": "Rechen- und lokale Umkehrbeziehungen als Voraussetzung; keine automatische vollständige Deckung der gebundenen gemeinsamen Suche durch bloße Rechenfertigkeit."
+    }
+  ],
+  "learning_levels": "GS Übertragen aus2064 über187199/187201; FSP Kennen35571. Amtliche Definitionen unterscheiden vergleichbaren Kontext und gelernten Kontext; tatsächlicher Kontext bleibt Lehrkraftprüfung.",
+  "fsp_scope": {
+    "status": "derived",
+    "source": "page139_35415",
+    "planning_limit": "GS bis1000 ausdrücklich aus page912_2064; FSP3/4 bis100 didaktisch aus übergreifendem Ziel page139_35415, nicht als eigene Grenze von35571. Sämtliche Vorgaben, Operanden, Zwischen-, Probe-, Rechenteil-, End- und Kontrollwerte einschließlich verworfener Versuche bleiben im jeweiligen nichtnegativen ganzzahligen Rahmen. Keine Überschreitung mit späterem Ausgleich; keine negativen Differenzen verlangen. Einheiten/Dezimalwerte ausgeschlossen. Keine vollständige GS-Deckung oberhalb100. Null bleibt erlaubt."
+  },
+  "internal_reasoning": {
+    "++": "e>=s, e-s gerade; x=(e-s)/2; Zwischenwert s+x zwischen Endpunkten.",
+    "--": "s>=e, s-e gerade; x=(s-e)/2; Zwischenwert s-x zwischen Endpunkten.",
+    "+-": "e=s, 0<=x<=M-s; Zwischenwert s+x.",
+    "-+": "e=s, 0<=x<=s; Zwischenwert s-x.",
+    "counterexample": "Start0, Ende1, Zeichen++: freie Operanden erlauben0 und1; gleicher ganzzahliger Operand erlaubt keine Belegung. MA180-Kriterium daher nicht übernehmen.",
+    "boundary": "StartM, EndeM, Zeichen+-: nurx0 zulässig; rechnerische Rückkehr allein sichert Zwischenwert nicht."
+  },
+  "limits": "Keine Anforderung, sämtliche Lösungen zu finden, Eindeutigkeit oder Unlösbarkeit zu beweisen, algebraische Formeln herzuleiten oder beliebige Gleichungssysteme zu lösen. Interne Formeln sind Prüfmittel, keine vorgeschlagenen Aufgaben, Lernhandlungen oder Hilfsmittel. Weitere Gleichheitsbindungen, längere Ketten, bekannte innere Werte und unbekannte Zeichen bleiben gesondert offen. Zielhandlungen Finden/Beschreiben/Probieren sind keine Lernzielebenen.",
+  "source_verification": {
+    "method": "Amtliche HTML-Ansichten GS2064/187199/187201, FSP35415/35571/35577/35578/35580 und38021/38022/38035/38037; Definitionstabellen aus vorangehendem Quellenabruf in derselben Sitzung.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187201",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38021"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung."
+  },
+  "counts": {
+    "cards": 144,
+    "known_open_questions": 25,
+    "new_first_reviews": 0,
+    "closed_questions": 0,
+    "new_cards": 0
+  },
+  "continuation": "GS3-187201: bekannte innere Werte in Ketten und längere/mehrere Gleichheitsbindungen sowie unbekannte Zeichen getrennt prüfen. MA131 enthält freie endliche Ketten (A) und genau zwei Übergänge mit demselben fehlenden Operanden (B). Keine allgemeine Gleichungssystem- oder Beweispflicht ableiten. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed_local",
+    "checks": [
+      "update-mathematik.py",
+      "check-deutsch.py",
+      "prepare-pages.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "test-mathematik-chain-equal-operands.py",
+      "check-mathematik-live-ma-182.cjs",
+      "check-learning-levels.cjs"
+    ],
+    "details": "42568 interne Fälle; 143 andere Karten unverändert; gezielte129/130/131 und Regression007/018/084, Mobil131 bei320/390;457Karten/914Seiten Ebenenbelege.",
+    "limits": "Erster Browserlauf scheiterte an veralteter Textprüfung; angepasst und erneut bestanden. Keine UI-Logikänderung, kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Liveprüfung ausstehend."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.471",
+    "app_changed": true
+  }
+}
