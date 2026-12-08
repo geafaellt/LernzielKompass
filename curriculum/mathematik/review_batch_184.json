@@ -1,0 +1,84 @@
+{
+  "id": "MA-184",
+  "date": "2026-12-08",
+  "status": "integrated_pending_validation",
+  "base_commit": "1657d6cd3eeb8326c4650dc436f7de9a1d7b1148",
+  "scope": "GS3-187201: bekannte innere Werte bei sonst freien Operanden",
+  "decision": "MA183 als Fall C in bestehende MA131 integriert. Fall C: Eine konkret festgelegte endliche Kette mit bekannten Zeichen, Start- und Endwert sowie mindestens einem vorgegebenen inneren Wert. Alle Operanden fehlen und sind voneinander unabhängig; weitere innere Werte können fehlen. Die vorgegebenen Werte bleiben unverändert. Eine gemeinsame gültige Ergänzung genügt. Die Lehrkraft sichert mindestens eine zulässige Gesamtbelegung vorab. Keine Kombination mit Gleichheitsbindungen zwischen Operanden; getrennte Abschnittslösbarkeit reicht bei solchen Bindungen nicht.",
+  "prerequisites": "FSP-Zahlenraum / Geltungsbereich: didaktisch aus übergreifendem Ziel35415 abgeleitet, bis100.35571 nennt keine eigene Obergrenze;100 nicht aus benachbarter35479 übertragen. GS bis1000 ausdrücklich2064. Alle bekannten und ergänzten Werte, Operanden, Rechenteil-, Probe-, Zwischen-, End- und Kontrollwerte einschließlich verworfener Versuche bleiben nichtnegative ganze Zahlen im jeweiligen Rahmen. Keine vorübergehende Überschreitung mit späterem Ausgleich; Null erlaubt. Keine Einheiten/Dezimalwerte. Keine vollständige GS-Deckung oberhalb100. Lehrkraft sichert mindestens eine zulässige Gesamtbelegung und einen gelernten FSP-Strategiekontext; konkrete überschaubare Länge didaktisch, keine erfundene amtliche Höchstzahl.",
+  "limits": "Bekannte Zwischenwerte zerlegen nur bei unabhängigen Operanden in unabhängig prüfbare Abschnitte. Wenn derselbe Operand abschnittsübergreifend gilt, reicht getrennte Abschnittslösbarkeit nicht. Keine pauschale Verbindung mit Fall B. Beispiel nur für internen Audit: 0 +x =1 +x =3 ist abschnittsweise mit freien Operanden lösbar, aber nicht mit demselben x. Keine Forderung nach allen Lösungen, Eindeutigkeits- oder Unlösbarkeitsbeweis, allgemeiner Formel oder beliebig langen Ketten. Aufgaben, Lernhandlungen und Hilfsmittel bleiben Lehrkraftentscheidung; interne Prüfkonstruktion wird nicht als Unterrichtsverfahren vorgegeben.",
+  "candidates": [
+    {
+      "band": "3/4",
+      "main": "page139_35571",
+      "children": [
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "level": "Kennen",
+      "decision": "Stufengleicher gelernter Knobelstrategieanschluss bevorzugt, nur gewählter Wahlbereich2. Konkrete Vorgabenverteilung didaktisch, kein amtlich vorgeschriebenes Kettenformat."
+    },
+    {
+      "band": "1/2",
+      "main": "page139_38021",
+      "children": [
+        "page139_38022",
+        "page139_38035",
+        "page139_38037"
+      ],
+      "level": "Einblick gewinnen",
+      "decision": "Positiver vorbereitender Kandidat, nur gewählter Wahlbereich4; didaktisch20 aus37739. Kleinere Grenze allein kein Ausschluss. Orientierungstiefe verschieden, kein allgemeiner Unlösbarkeitsbeweis."
+    },
+    {
+      "band": "3/4",
+      "main": "page139_35470",
+      "children": [
+        "page139_35479",
+        "page139_35485"
+      ],
+      "level": "Übertragen",
+      "decision": "Lokale fehlende Operanden zwischen zwei bekannten Nachbarwerten als Voraussetzung; keine automatische Gesamtdeckung einer gemeinsamen Suchstrategie. Wenn alle inneren Werte bekannt sind, verbleiben lokale Beziehungen; keine zusätzliche Karte allein dafür."
+    }
+  ],
+  "learning_levels": "GS Übertragen2064 über187199/187201; FSP Kennen35571. Vergleichbarer GS-Kontext und gelernter FSP-Kontext unterscheiden. Finden, Beschreiben und Probieren bleiben Zielhandlungen. Definitionstabellen im bisherigen Quellenabruf derselben Sitzung geprüft.",
+  "internal_reasoning": "Zwischen je zwei aufeinanderfolgenden vorgegebenen Werten ist eine Belegung genau dann möglich, wenn beide gleich sind oder mindestens ein Zeichen in Richtung der Wertänderung vorkommt. Notwendigkeit: ohne passendes Zeichen ist die Kette monoton in Gegenrichtung. Hinreichend: intern den Differenzbetrag einem passenden Übergang zuordnen, sonst0; alle Werte zwischen Abschnittsendpunkten. Unabhängige Abschnittsbelegungen stimmen an identischen festen Grenzen überein und bilden eine Gesamtbelegung. Dies ist eine interne Existenzbegründung, keine Lernendenmethode.",
+  "source_verification": {
+    "method": "Amtliche HTML-Ansichten GS2064/187199/187201, FSP35479/35485,35571/35577/35578/35580 und38021/38022/38035/38037 sowie Bandziel35415 erneut gelesen.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187201",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38021"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung."
+  },
+  "tests": {
+    "status": "passed_local",
+    "checks": [
+      "update-mathematik.py",
+      "check-deutsch.py",
+      "prepare-pages.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "test-mathematik-chain-checkpoints.py",
+      "check-mathematik-live-ma-184.cjs",
+      "check-learning-levels.cjs"
+    ],
+    "details": "35072 interne Fälle im dokumentierten endlichen Rahmen;143 andere Karten unverändert; gezielte129/130/131 und Regression007/018/084, Mobil131 bei320/390;457Karten/914Seiten Ebenenbelege.",
+    "limits": "Keine UI-Logikänderung, kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Liveprüfung ausstehend."
+  },
+  "counts": {
+    "cards": 144,
+    "known_open_questions": 25,
+    "new_cards": 0,
+    "new_first_reviews": 0,
+    "closed_questions": 0
+  },
+  "continuation": "GS3-187201: längere/mehrere Gleichheitsbindungen und unbekannte Zeichen prüfen; Abhängigkeiten über feste Zwischenwerte hinweg ausdrücklich beachten. MA131 enthält freie endliche Ketten (A), genau zwei Übergänge mit demselben fehlenden Operanden (B) und bekannte innere Werte bei sonst unabhängigen Operanden (C), keine automatische Kombination. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.",
+  "publication": {
+    "status": "pending",
+    "app_version": "1.472",
+    "app_changed": true
+  }
+}

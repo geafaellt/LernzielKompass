@@ -961,3 +961,12 @@ Fall B: Genau zwei Übergänge mit bekannten Plus-/Minuszeichen und bekannten St
 GS Übertragen bis1000 ausdrücklich; FSP Kennen bis100 didaktisch aus35415, nur gewählter Wahlbereich2. Alle Zwischen-, Probe- und Kontrollwerte bleiben begrenzt. Keine Aufgaben, Lernhandlungen oder Hilfsmittel automatisch befüllen. 144 Karten,25 Fragen; App1.471.
 
 GS3-187201: bekannte innere Werte in Ketten und längere/mehrere Gleichheitsbindungen sowie unbekannte Zeichen getrennt prüfen. MA131 enthält freie endliche Ketten (A) und genau zwei Übergänge mit demselben fehlenden Operanden (B). Keine allgemeine Gleichungssystem- oder Beweispflicht ableiten. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.
+
+
+## MA-184 · Bekannte innere Werte integriert
+
+Fall C: Eine konkret festgelegte endliche Kette mit bekannten Zeichen, Start- und Endwert sowie mindestens einem vorgegebenen inneren Wert. Alle Operanden fehlen und sind voneinander unabhängig; weitere innere Werte können fehlen. Die vorgegebenen Werte bleiben unverändert. Eine gemeinsame gültige Ergänzung genügt. Die Lehrkraft sichert mindestens eine zulässige Gesamtbelegung vorab. Keine Kombination mit Gleichheitsbindungen zwischen Operanden; getrennte Abschnittslösbarkeit reicht bei solchen Bindungen nicht.
+
+GS Übertragen bis1000 ausdrücklich; FSP Kennen bis100 didaktisch aus35415, nur gewählter Wahlbereich2. Alle Zwischen-, Probe- und Kontrollwerte bleiben begrenzt. Keine Aufgaben, Lernhandlungen oder Hilfsmittel automatisch befüllen. 144 Karten,25 Fragen; App1.472.
+
+GS3-187201: längere/mehrere Gleichheitsbindungen und unbekannte Zeichen prüfen; Abhängigkeiten über feste Zwischenwerte hinweg ausdrücklich beachten. MA131 enthält freie endliche Ketten (A), genau zwei Übergänge mit demselben fehlenden Operanden (B) und bekannte innere Werte bei sonst unabhängigen Operanden (C), keine automatische Kombination. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.
