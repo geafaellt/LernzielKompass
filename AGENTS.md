@@ -642,3 +642,18 @@ Fall C: Eine konkret festgelegte endliche Kette mit bekannten Zeichen, Start- un
 GS Übertragen bis1000 ausdrücklich; FSP Kennen bis100 didaktisch aus35415, nur gewählter Wahlbereich2. Alle Zwischen-, Probe- und Kontrollwerte bleiben begrenzt. Keine Aufgaben, Lernhandlungen oder Hilfsmittel automatisch befüllen. 144 Karten,25 Fragen; App1.472.
 
 GS3-187201: längere/mehrere Gleichheitsbindungen und unbekannte Zeichen prüfen; Abhängigkeiten über feste Zwischenwerte hinweg ausdrücklich beachten. MA131 enthält freie endliche Ketten (A), genau zwei Übergänge mit demselben fehlenden Operanden (B) und bekannte innere Werte bei sonst unabhängigen Operanden (C), keine automatische Kombination. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.
+
+
+## MA-185 · Ein gemeinsamer Operand über mehrere Übergänge
+
+Positiver didaktischer Teilanschluss: konkret festgelegte überschaubare endliche lineare Additions-/Subtraktionskette mit bekannten Zeichen, Start- und Endwert. An jedem Übergang gilt derselbe fehlende nichtnegative ganze Operand. Innere Werte können fehlen oder vorgegeben sein. Eine einzige gemeinsame gültige Ergänzung genügt; alle Vorgaben bleiben unverändert. Der gemeinsame Operand muss gleichzeitig jede Beziehung erfüllen, auch über vorgegebene innere Werte hinweg. MA131/Fall B ist bisher auf genau zwei Übergänge ohne feste innere Werte begrenzt; Erweiterung noch nicht integriert.
+
+Mindestens eine zulässige Gesamtbelegung und eine im FSP gelernten Kontext verfügbare ausgewählte Strategie müssen vorab gesichert sein. GS verwendet bekannte Strategie in vergleichbarem Kontext. Die konkrete Länge und Vorgabenverteilung sind didaktisch, keine erfundene amtliche Höchstzahl und keine Leistungsforderung für beliebig lange oder komplexe Ketten. Kein zufälliges Ergebnis ohne Strategiebezug; Beschreibung des eigenen Lösungswegs gehört zum ausgewählten Anschluss.
+
+FSP-Zahlenraum / Geltungsbereich: didaktisch aus übergreifendem Ziel35415 abgeleitet bis100;35571 nennt keine eigene Obergrenze. GS bis1000 ausdrücklich2064. Alle Vorgaben, der gemeinsame Operand, sämtliche ergänzten inneren Werte sowie verwendete Probe-, Rechenteil-, Zwischen-, End- und Kontrollwerte einschließlich verworfener Versuche bleiben nichtnegative ganze Zahlen im jeweiligen Rahmen. Keine Überschreitung mit späterem Ausgleich; Null zulässig. Keine Einheiten/Dezimalwerte. Keine vollständige GS-Deckung oberhalb100. Interne negative Koeffizienten sind keine zulässigen Lernenden-Zahlenwerte und werden nicht als Feinziel oder Verfahren übernommen.
+
+Nur ein gemeinsamer fehlender Operand für sämtliche Übergänge. Mehrere verschiedene gebundene Operanden, teilweise bekannte Operanden, unbekannte Zeichen, Verzweigungen und wechselnde Regeln bleiben gesondert offen. Keine vollständige Lösungsmengenbestimmung, Eindeutigkeits-/Unlösbarkeitsbeweis, Algebraformel oder allgemeines Gleichungssystem verlangen. Abschnittsweise passende Werte genügen nicht, wenn sie unterschiedliche Werte für denselben Operanden benötigen. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitext wird nicht automatisch fachlich validiert.
+
+GS3-187201: in MA185 positiv geprüfte konkret festgelegte endliche Kette mit einem gemeinsamen unbekannten Operanden an allen Übergängen und gegebenenfalls festen inneren Werten als Erweiterung von MA131/Fall B integrieren. Nicht pauschal Fall C freigeben. Danach mehrere verschiedene gebundene Operanden und unbekannte Zeichen; übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.
+
+144 Karten,25 Fragen; Audit ohne Appänderung,App1.472. Nachweise in review_batch_185.json.

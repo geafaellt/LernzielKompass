@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-184",
+  "last_batch": "MA-185",
   "complete": false,
   "counts": {
     "cards": 144,
@@ -4109,7 +4109,7 @@
     }
   },
   "next_id": "page912_187201",
-  "next_step": "GS3-187201: längere/mehrere Gleichheitsbindungen und unbekannte Zeichen prüfen; Abhängigkeiten über feste Zwischenwerte hinweg ausdrücklich beachten. MA131 enthält freie endliche Ketten (A), genau zwei Übergänge mit demselben fehlenden Operanden (B) und bekannte innere Werte bei sonst unabhängigen Operanden (C), keine automatische Kombination. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.",
+  "next_step": "GS3-187201: in MA185 positiv geprüfte konkret festgelegte endliche Kette mit einem gemeinsamen unbekannten Operanden an allen Übergängen und gegebenenfalls festen inneren Werten als Erweiterung von MA131/Fall B integrieren. Nicht pauschal Fall C freigeben. Danach mehrere verschiedene gebundene Operanden und unbekannte Zeichen; übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4484,7 +4484,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_184.json",
+  "last_review_file": "review_batch_185.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -7902,37 +7902,42 @@
     }
   },
   "latest_audit_publication": {
-    "batch": "MA-183",
-    "status": "published_verified",
-    "audit_commit": "9e6de2239d43c5450109306a0bc4cc31ee6b2467",
-    "pages_run": 48053218679,
-    "pages_status": "success",
+    "batch": "MA-185",
+    "status": "pending",
     "app_changed": false,
-    "app_version": "1.471",
-    "live_byte_equal": true,
-    "limits": "Audit ohne neue Browserprüfung; letzter Funktionsnachweis MA182. Positiver Anschluss noch nicht integriert.",
     "previous": {
-      "batch": "MA-181",
+      "batch": "MA-183",
       "status": "published_verified",
-      "audit_commit": "278e82912dc5a1415d19c321139fa64af5235160",
-      "pages_run": 47922850641,
+      "audit_commit": "9e6de2239d43c5450109306a0bc4cc31ee6b2467",
+      "pages_run": 48053218679,
       "pages_status": "success",
       "app_changed": false,
-      "app_version": "1.470",
+      "app_version": "1.471",
       "live_byte_equal": true,
-      "limits": "Audit ohne neue Browserprüfung; letzter Funktionsnachweis MA180. Positiver Anschluss noch nicht integriert.",
+      "limits": "Audit ohne neue Browserprüfung; letzter Funktionsnachweis MA182. Positiver Anschluss noch nicht integriert.",
       "previous": {
-        "batch": "MA-178",
-        "type": "audit_only",
+        "batch": "MA-181",
         "status": "published_verified",
-        "app_version": "1.468",
-        "app_unchanged": true,
-        "audit_commit": "5c86b30c4de90851da7c0be9d8faffb7ee248242",
-        "pages_run": 47809220826,
+        "audit_commit": "278e82912dc5a1415d19c321139fa64af5235160",
+        "pages_run": 47922850641,
         "pages_status": "success",
+        "app_changed": false,
+        "app_version": "1.470",
         "live_byte_equal": true,
-        "live_sha256": "f13e3f0dc4a7f38eec72814266caddfb9d0774f3f9de118cecae7ac7dd803beb",
-        "limits": "Keine neue Browserprüfung; App bytegleich zu MA177."
+        "limits": "Audit ohne neue Browserprüfung; letzter Funktionsnachweis MA180. Positiver Anschluss noch nicht integriert.",
+        "previous": {
+          "batch": "MA-178",
+          "type": "audit_only",
+          "status": "published_verified",
+          "app_version": "1.468",
+          "app_unchanged": true,
+          "audit_commit": "5c86b30c4de90851da7c0be9d8faffb7ee248242",
+          "pages_run": 47809220826,
+          "pages_status": "success",
+          "live_byte_equal": true,
+          "live_sha256": "f13e3f0dc4a7f38eec72814266caddfb9d0774f3f9de118cecae7ac7dd803beb",
+          "limits": "Keine neue Browserprüfung; App bytegleich zu MA177."
+        }
       }
     }
   },
