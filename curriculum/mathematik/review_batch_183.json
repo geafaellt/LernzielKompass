@@ -73,8 +73,14 @@
   },
   "continuation": "GS3-187201: in MA183 positiv geprüfte bekannte innere Werte bei sonst freien Operanden als Fall C auf MA131 integrieren; keine neue Karte für zusätzliche Vorgaben. Danach längere/mehrere Gleichheitsbindungen und unbekannte Zeichen; Abhängigkeiten über feste Zwischenwerte hinweg ausdrücklich prüfen. Deutsch bleibt abgeschlossen.",
   "publication": {
-    "status": "pending",
+    "batch": "MA-183",
+    "status": "published_verified",
+    "audit_commit": "9e6de2239d43c5450109306a0bc4cc31ee6b2467",
+    "pages_run": 48053218679,
+    "pages_status": "success",
     "app_changed": false,
-    "app_version": "1.471"
+    "app_version": "1.471",
+    "live_byte_equal": true,
+    "limits": "Audit ohne neue Browserprüfung; letzter Funktionsnachweis MA182. Positiver Anschluss noch nicht integriert."
   }
 }
