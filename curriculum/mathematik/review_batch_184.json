@@ -1,7 +1,7 @@
 {
   "id": "MA-184",
   "date": "2026-12-08",
-  "status": "integrated_pending_validation",
+  "status": "integrated_published_verified",
   "base_commit": "1657d6cd3eeb8326c4650dc436f7de9a1d7b1148",
   "scope": "GS3-187201: bekannte innere Werte bei sonst freien Operanden",
   "decision": "MA183 als Fall C in bestehende MA131 integriert. Fall C: Eine konkret festgelegte endliche Kette mit bekannten Zeichen, Start- und Endwert sowie mindestens einem vorgegebenen inneren Wert. Alle Operanden fehlen und sind voneinander unabhängig; weitere innere Werte können fehlen. Die vorgegebenen Werte bleiben unverändert. Eine gemeinsame gültige Ergänzung genügt. Die Lehrkraft sichert mindestens eine zulässige Gesamtbelegung vorab. Keine Kombination mit Gleichheitsbindungen zwischen Operanden; getrennte Abschnittslösbarkeit reicht bei solchen Bindungen nicht.",
@@ -53,7 +53,7 @@
     "limits": "Keine neue PDF-Bildprüfung."
   },
   "tests": {
-    "status": "passed_local",
+    "status": "passed_local_and_live",
     "checks": [
       "update-mathematik.py",
       "check-deutsch.py",
@@ -66,7 +66,7 @@
       "check-learning-levels.cjs"
     ],
     "details": "35072 interne Fälle im dokumentierten endlichen Rahmen;143 andere Karten unverändert; gezielte129/130/131 und Regression007/018/084, Mobil131 bei320/390;457Karten/914Seiten Ebenenbelege.",
-    "limits": "Keine UI-Logikänderung, kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Liveprüfung ausstehend."
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; kein neuer durchgängigerZeiger-/Scrollnachweis."
   },
   "counts": {
     "cards": 144,
@@ -77,8 +77,17 @@
   },
   "continuation": "GS3-187201: längere/mehrere Gleichheitsbindungen und unbekannte Zeichen prüfen; Abhängigkeiten über feste Zwischenwerte hinweg ausdrücklich beachten. MA131 enthält freie endliche Ketten (A), genau zwei Übergänge mit demselben fehlenden Operanden (B) und bekannte innere Werte bei sonst unabhängigen Operanden (C), keine automatische Kombination. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.",
   "publication": {
-    "status": "pending",
+    "batch": "MA-184",
+    "status": "published_verified",
+    "date": "2026-12-08",
     "app_version": "1.472",
-    "app_changed": true
+    "app_commit": "df7883554807e197402bec574b4406f5ab642594",
+    "pages_run": 48104521795,
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.472-ma184",
+    "live_sha256": "b427b0e29b1fbf3f23e27a30271caf3908534f2a0f209b4ab59f78ec340cf3ae",
+    "live_byte_equal": true,
+    "tests": "Daten-, Deutsch-, Mathematik-, Zahlenraum- und Lerngegenstandsprüfungen bestanden;35072 interne Fälle im dokumentierten endlichen Rahmen. GezielteBrowserprüfung129/130/131 und Regression007/018/084 lokal/live; Mobil131 bei320/390. Lernzielebenen457Karten/914Seiten lokal/live bestanden.",
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; kein neuer durchgängigerZeiger-/Scrollnachweis."
   }
 }
