@@ -1,7 +1,7 @@
 {
   "id": "MA-186",
   "date": "2026-12-08",
-  "status": "integrated_pending_validation",
+  "status": "integrated_published_verified",
   "base_commit": "90227f3674e333dd7d9b91944cd8f6ccd03f5d19",
   "scope": "GS3-187201: derselbe fehlende Operand über eine endliche Kette einschließlich fester innerer Werte",
   "decision": "MA185 als Erweiterung von MA131/Fall B integriert. Fall B: Eine konkret festgelegte endliche Kette mit mindestens zwei Übergängen und bekannten Zeichen, Start- und Endwert. An jedem Übergang gilt derselbe fehlende Operand. Innere Werte können fehlen oder vorgegeben sein. Ein gemeinsamer Operandenwert muss sämtliche Beziehungen und festen Wertvorgaben gleichzeitig erfüllen, auch über vorgegebene innere Werte hinweg. Die bisherige Zweischrittkette ist eingeschlossen; keine neue Karte nur wegen anderer Länge.",
@@ -58,7 +58,7 @@
     "limits": "Keine neue PDF-Bildprüfung."
   },
   "tests": {
-    "status": "passed_local",
+    "status": "passed_local_and_live",
     "checks": [
       "update-mathematik.py",
       "check-deutsch.py",
@@ -71,7 +71,7 @@
       "check-learning-levels.cjs"
     ],
     "details": "35520 interne Fälle im dokumentierten endlichen Rahmen;143 andere Karten unverändert; gezielte129/130/131 und Regression007/018/084, Mobil131 bei320/390;457Karten/914Seiten Ebenenbelege.",
-    "limits": "Erste Datenprüfung erkannte fehlenden Abstand bei Zahlenraumtext; berichtigt und alle Prüfungen erneut bestanden. Keine UI-Logikänderung, kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Liveprüfung ausstehend."
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; kein neuer durchgängigerZeiger-/Scrollnachweis. Erste Datenprüfung erkannte fehlenden Abstand bei Zahlenraumtext; berichtigt und alle Prüfungen erneut bestanden."
   },
   "counts": {
     "cards": 144,
@@ -82,8 +82,17 @@
   },
   "continuation": "GS3-187201: mehrere verschiedene gebundene Operanden und unbekannte Zeichen prüfen; mögliche Abhängigkeiten über feste Zwischenwerte hinweg ausdrücklich beachten. MA131/Fall B enthält jetzt einen gemeinsamen Operanden an sämtlichen Übergängen einer festgelegten endlichen Kette, auch mit festen inneren Werten. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.",
   "publication": {
-    "status": "pending",
+    "batch": "MA-186",
+    "status": "published_verified",
+    "date": "2026-12-08",
     "app_version": "1.473",
-    "app_changed": true
+    "app_commit": "58a5925567afa9b6f911b324161af68e496d04ae",
+    "pages_run": 48133293658,
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.473-ma186",
+    "live_sha256": "ef930db322672e22628623c896e77f44f45614ab3c024c5bd59c605e87a9bf5c",
+    "live_byte_equal": true,
+    "tests": "Daten-, Deutsch-, Mathematik-, Zahlenraum- und Lerngegenstandsprüfungen bestanden;35520 interne Fälle im dokumentierten endlichen Rahmen. GezielteBrowserprüfung129/130/131 und Regression007/018/084 lokal/live; Mobil131 bei320/390. Lernzielebenen457Karten/914Seiten lokal/live bestanden.",
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; kein neuer durchgängigerZeiger-/Scrollnachweis. Erste Datenprüfung erkannte fehlenden Abstand bei Zahlenraumtext; berichtigt und alle Prüfungen erneut bestanden."
   }
 }

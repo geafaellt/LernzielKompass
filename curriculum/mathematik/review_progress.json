@@ -6748,8 +6748,17 @@
   },
   "latest_publication": {
     "batch": "MA-186",
-    "status": "pending",
+    "status": "published_verified",
+    "date": "2026-12-08",
     "app_version": "1.473",
+    "app_commit": "58a5925567afa9b6f911b324161af68e496d04ae",
+    "pages_run": 48133293658,
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.473-ma186",
+    "live_sha256": "ef930db322672e22628623c896e77f44f45614ab3c024c5bd59c605e87a9bf5c",
+    "live_byte_equal": true,
+    "tests": "Daten-, Deutsch-, Mathematik-, Zahlenraum- und Lerngegenstandsprüfungen bestanden;35520 interne Fälle im dokumentierten endlichen Rahmen. GezielteBrowserprüfung129/130/131 und Regression007/018/084 lokal/live; Mobil131 bei320/390. Lernzielebenen457Karten/914Seiten lokal/live bestanden.",
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; kein neuer durchgängigerZeiger-/Scrollnachweis. Erste Datenprüfung erkannte fehlenden Abstand bei Zahlenraumtext; berichtigt und alle Prüfungen erneut bestanden.",
     "previous": {
       "batch": "MA-184",
       "status": "published_verified",
