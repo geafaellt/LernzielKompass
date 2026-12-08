@@ -970,3 +970,16 @@ Fall C: Eine konkret festgelegte endliche Kette mit bekannten Zeichen, Start- un
 GS Übertragen bis1000 ausdrücklich; FSP Kennen bis100 didaktisch aus35415, nur gewählter Wahlbereich2. Alle Zwischen-, Probe- und Kontrollwerte bleiben begrenzt. Keine Aufgaben, Lernhandlungen oder Hilfsmittel automatisch befüllen. 144 Karten,25 Fragen; App1.472.
 
 GS3-187201: längere/mehrere Gleichheitsbindungen und unbekannte Zeichen prüfen; Abhängigkeiten über feste Zwischenwerte hinweg ausdrücklich beachten. MA131 enthält freie endliche Ketten (A), genau zwei Übergänge mit demselben fehlenden Operanden (B) und bekannte innere Werte bei sonst unabhängigen Operanden (C), keine automatische Kombination. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.
+
+
+## MA-186 · Gemeinsamer Operand integriert
+
+Fall B: Eine konkret festgelegte endliche Kette mit mindestens zwei Übergängen und bekannten Zeichen, Start- und Endwert. An jedem Übergang gilt derselbe fehlende Operand. Innere Werte können fehlen oder vorgegeben sein. Ein gemeinsamer Operandenwert muss sämtliche Beziehungen und festen Wertvorgaben gleichzeitig erfüllen, auch über vorgegebene innere Werte hinweg. Die bisherige Zweischrittkette ist eingeschlossen; keine neue Karte nur wegen anderer Länge.
+
+Eine passende gemeinsame Belegung genügt. Die Lehrkraft sichert mindestens eine zulässige Gesamtbelegung vorab; freie oder getrennte Abschnittsbelegbarkeit genügt für Fall B nicht. Null bleibt zulässig, Positivität wird nicht vorausgesetzt. Für FSP ist eine ausgewählte Strategie im gelernten Kontext verfügbar, GS verwendet bekannte Strategie im vergleichbaren Kontext. Die konkrete überschaubare Länge ist didaktisch festgelegt, ohne erfundene amtliche Höchstzahl und ohne Leistungsforderung für beliebig lange Ketten. Eine Zufallsbelegung ohne erkennbaren Strategiebezug genügt nicht. Bei mehreren Lösungen gilt keine einzelne Musterlösung als einzig richtig.
+
+Nicht eingeschlossen sind weitere zusätzliche Gleichheitsbindungen mit mehreren verschiedenen gebundenen Operanden, teilweise bekannte Operanden, unbekannte Zeichen, Verzweigungen oder wechselnde Regeln. Keine vollständige Aufzählung, Eindeutigkeitsbegründung, Unlösbarkeitsbeweis, allgemeine Rekonstruktionsformel oder algebraisches Gleichungssystem. Interne Prüfmodelle mit Koeffizienten sind keine Lernendenanforderung. Aufgaben, Lernhandlungen und Hilfsmittel legt ausschließlich die Lehrkraft fest; eigene Entwürfe bleiben erhalten und Freitext wird nicht automatisch fachlich validiert.
+
+GS Übertragen bis1000 ausdrücklich; FSP Kennen bis100 didaktisch aus35415, nur gewählter Wahlbereich2. Alle Zwischenwerte begrenzt.144 Karten,25 Fragen;App1.473.
+
+GS3-187201: mehrere verschiedene gebundene Operanden und unbekannte Zeichen prüfen; mögliche Abhängigkeiten über feste Zwischenwerte hinweg ausdrücklich beachten. MA131/Fall B enthält jetzt einen gemeinsamen Operanden an sämtlichen Übergängen einer festgelegten endlichen Kette, auch mit festen inneren Werten. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.

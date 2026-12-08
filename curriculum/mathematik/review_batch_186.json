@@ -1,0 +1,89 @@
+{
+  "id": "MA-186",
+  "date": "2026-12-08",
+  "status": "integrated_pending_validation",
+  "base_commit": "90227f3674e333dd7d9b91944cd8f6ccd03f5d19",
+  "scope": "GS3-187201: derselbe fehlende Operand über eine endliche Kette einschließlich fester innerer Werte",
+  "decision": "MA185 als Erweiterung von MA131/Fall B integriert. Fall B: Eine konkret festgelegte endliche Kette mit mindestens zwei Übergängen und bekannten Zeichen, Start- und Endwert. An jedem Übergang gilt derselbe fehlende Operand. Innere Werte können fehlen oder vorgegeben sein. Ein gemeinsamer Operandenwert muss sämtliche Beziehungen und festen Wertvorgaben gleichzeitig erfüllen, auch über vorgegebene innere Werte hinweg. Die bisherige Zweischrittkette ist eingeschlossen; keine neue Karte nur wegen anderer Länge.",
+  "prerequisites": "Mindestens eine zulässige Gesamtbelegung und eine im FSP gelernten Kontext verfügbare ausgewählte Strategie müssen vorab gesichert sein. GS verwendet bekannte Strategie in vergleichbarem Kontext. Die konkrete Länge und Vorgabenverteilung sind didaktisch, keine erfundene amtliche Höchstzahl und keine Leistungsforderung für beliebig lange oder komplexe Ketten. Kein zufälliges Ergebnis ohne Strategiebezug; Beschreibung des eigenen Lösungswegs gehört zum ausgewählten Anschluss.",
+  "number_scope": "FSP-Zahlenraum / Geltungsbereich: didaktisch aus übergreifendem Ziel35415 abgeleitet bis100;35571 nennt keine eigene Obergrenze. GS bis1000 ausdrücklich2064. Alle Vorgaben, der gemeinsame Operand, sämtliche ergänzten inneren Werte sowie verwendete Probe-, Rechenteil-, Zwischen-, End- und Kontrollwerte einschließlich verworfener Versuche bleiben nichtnegative ganze Zahlen im jeweiligen Rahmen. Keine Überschreitung mit späterem Ausgleich; Null zulässig. Keine Einheiten/Dezimalwerte. Keine vollständige GS-Deckung oberhalb100. Interne negative Koeffizienten sind keine zulässigen Lernenden-Zahlenwerte und werden nicht als Feinziel oder Verfahren übernommen.",
+  "limits": "Nur ein gemeinsamer fehlender Operand für sämtliche Übergänge. Mehrere verschiedene gebundene Operanden, teilweise bekannte Operanden, unbekannte Zeichen, Verzweigungen und wechselnde Regeln bleiben gesondert offen. Keine vollständige Lösungsmengenbestimmung, Eindeutigkeits-/Unlösbarkeitsbeweis, Algebraformel oder allgemeines Gleichungssystem verlangen. Abschnittsweise passende Werte genügen nicht, wenn sie unterschiedliche Werte für denselben Operanden benötigen. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitext wird nicht automatisch fachlich validiert.",
+  "candidates": [
+    {
+      "band": "3/4",
+      "main": "page139_35571",
+      "children": [
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "level": "Kennen",
+      "decision": "Stufengleicher gelernter Knobelstrategieanschluss bevorzugt, nur gewählter Wahlbereich2. Konkrete Gleichheitsbindung didaktisch, kein amtlich vorgeschriebenes Kettenformat."
+    },
+    {
+      "band": "1/2",
+      "main": "page139_38021",
+      "children": [
+        "page139_38022",
+        "page139_38035",
+        "page139_38037"
+      ],
+      "level": "Einblick gewinnen",
+      "decision": "Positiver vorbereitender Kandidat bei gewähltem Wahlbereich4; didaktisch20 aus37739. Kleinere Grenze allein kein Ausschluss. Orientierungstiefe verschieden, kein allgemeiner Lösbarkeitsbeweis."
+    },
+    {
+      "band": "3/4",
+      "main": "page139_35470",
+      "children": [
+        "page139_35479",
+        "page139_35485"
+      ],
+      "level": "Übertragen",
+      "decision": "Lokale Rechen- und Umkehrbeziehungen bleiben Voraussetzung, keine automatische Gesamtdeckung der gemeinsamen gebundenen Suche."
+    }
+  ],
+  "learning_levels": "GS Übertragen2064 über187199/187201; FSP Kennen35571. Amtliche FSP-Definition erneut gelesen; GS-Definition aus früherem Quellenabruf derselben Sitzung. Finden/Beschreiben/Probieren sind getrennte Zielhandlungen.",
+  "internal_reasoning": "Mit Start s und gemeinsamem Operanden x gilt nach jedem Präfix i intern v_i=s+p_i*x, wobei p_i die Anzahl Pluszeichen minus Anzahl Minuszeichen im Präfix ist. Induktion über die Kettenschritte beweist die Identität. Eine Gesamtbelegung existiert genau bei einem gemeinsamen ganzzahligen x im Rahmen, das alle Präfixgrenzen und sämtliche festen Wertvorgaben gleichzeitig erfüllt. Endpunktgleichheit allein genügt nicht. Bei p_i=0 verlangt eine feste Vorgabe an dieser Stelle Gleichheit zum Start, bestimmt x aber nicht. Dies ist ein internes Prüfmodell; keine negative Koeffizientenrechnung, Multiplikationsformel oder Algebraanforderung an Lernende.",
+  "counterexamples": [
+    "Interner Audit:0+x=1+x=3 ist bei unabhängigen Operanden lösbar, bei gemeinsamem x nicht.",
+    "Interner Audit:StartM, Zeichen+−, EndeM erlaubt wegen Zwischenwertgrenze nurx0, obwohl die Endpunktgleichung jedesx zuließe."
+  ],
+  "source_verification": {
+    "method": "Amtliche HTML-Ansichten GS2064/187199/187201; FSP35571/35577/35578/35580,38021/38022/38035/38037 und35415 erneut gelesen, Lernzielebenendefinition FSP171ff erneut geprüft.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187201",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38021"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung."
+  },
+  "tests": {
+    "status": "passed_local",
+    "checks": [
+      "update-mathematik.py",
+      "check-deutsch.py",
+      "prepare-pages.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "test-mathematik-chain-repeated-operand.py",
+      "check-mathematik-live-ma-186.cjs",
+      "check-learning-levels.cjs"
+    ],
+    "details": "35520 interne Fälle im dokumentierten endlichen Rahmen;143 andere Karten unverändert; gezielte129/130/131 und Regression007/018/084, Mobil131 bei320/390;457Karten/914Seiten Ebenenbelege.",
+    "limits": "Erste Datenprüfung erkannte fehlenden Abstand bei Zahlenraumtext; berichtigt und alle Prüfungen erneut bestanden. Keine UI-Logikänderung, kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Liveprüfung ausstehend."
+  },
+  "counts": {
+    "cards": 144,
+    "known_open_questions": 25,
+    "new_cards": 0,
+    "new_first_reviews": 0,
+    "closed_questions": 0
+  },
+  "continuation": "GS3-187201: mehrere verschiedene gebundene Operanden und unbekannte Zeichen prüfen; mögliche Abhängigkeiten über feste Zwischenwerte hinweg ausdrücklich beachten. MA131/Fall B enthält jetzt einen gemeinsamen Operanden an sämtlichen Übergängen einer festgelegten endlichen Kette, auch mit festen inneren Werten. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.",
+  "publication": {
+    "status": "pending",
+    "app_version": "1.473",
+    "app_changed": true
+  }
+}

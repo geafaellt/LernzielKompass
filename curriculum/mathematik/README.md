@@ -1,6 +1,6 @@
-# Mathematik-Abgleich · MA-185
+# Mathematik-Abgleich · MA-186
 
-**Aktueller Fortsetzungspunkt MA-185:** GS3-187201: in MA185 positiv geprüfte konkret festgelegte endliche Kette mit einem gemeinsamen unbekannten Operanden an allen Übergängen und gegebenenfalls festen inneren Werten als Erweiterung von MA131/Fall B integrieren. Nicht pauschal Fall C freigeben. Danach mehrere verschiedene gebundene Operanden und unbekannte Zeichen; übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-186:** GS3-187201: mehrere verschiedene gebundene Operanden und unbekannte Zeichen prüfen; mögliche Abhängigkeiten über feste Zwischenwerte hinweg ausdrücklich beachten. MA131/Fall B enthält jetzt einen gemeinsamen Operanden an sämtlichen Übergängen einer festgelegten endlichen Kette, auch mit festen inneren Werten. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
@@ -2444,3 +2444,16 @@ Nur ein gemeinsamer fehlender Operand für sämtliche Übergänge. Mehrere versc
 GS3-187201: in MA185 positiv geprüfte konkret festgelegte endliche Kette mit einem gemeinsamen unbekannten Operanden an allen Übergängen und gegebenenfalls festen inneren Werten als Erweiterung von MA131/Fall B integrieren. Nicht pauschal Fall C freigeben. Danach mehrere verschiedene gebundene Operanden und unbekannte Zeichen; übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.
 
 144 Karten,25 Fragen; Audit ohne Appänderung,App1.472. Nachweise in review_batch_185.json.
+
+
+## MA-186 · Gemeinsamer Operand integriert
+
+Fall B: Eine konkret festgelegte endliche Kette mit mindestens zwei Übergängen und bekannten Zeichen, Start- und Endwert. An jedem Übergang gilt derselbe fehlende Operand. Innere Werte können fehlen oder vorgegeben sein. Ein gemeinsamer Operandenwert muss sämtliche Beziehungen und festen Wertvorgaben gleichzeitig erfüllen, auch über vorgegebene innere Werte hinweg. Die bisherige Zweischrittkette ist eingeschlossen; keine neue Karte nur wegen anderer Länge.
+
+Eine passende gemeinsame Belegung genügt. Die Lehrkraft sichert mindestens eine zulässige Gesamtbelegung vorab; freie oder getrennte Abschnittsbelegbarkeit genügt für Fall B nicht. Null bleibt zulässig, Positivität wird nicht vorausgesetzt. Für FSP ist eine ausgewählte Strategie im gelernten Kontext verfügbar, GS verwendet bekannte Strategie im vergleichbaren Kontext. Die konkrete überschaubare Länge ist didaktisch festgelegt, ohne erfundene amtliche Höchstzahl und ohne Leistungsforderung für beliebig lange Ketten. Eine Zufallsbelegung ohne erkennbaren Strategiebezug genügt nicht. Bei mehreren Lösungen gilt keine einzelne Musterlösung als einzig richtig.
+
+Nicht eingeschlossen sind weitere zusätzliche Gleichheitsbindungen mit mehreren verschiedenen gebundenen Operanden, teilweise bekannte Operanden, unbekannte Zeichen, Verzweigungen oder wechselnde Regeln. Keine vollständige Aufzählung, Eindeutigkeitsbegründung, Unlösbarkeitsbeweis, allgemeine Rekonstruktionsformel oder algebraisches Gleichungssystem. Interne Prüfmodelle mit Koeffizienten sind keine Lernendenanforderung. Aufgaben, Lernhandlungen und Hilfsmittel legt ausschließlich die Lehrkraft fest; eigene Entwürfe bleiben erhalten und Freitext wird nicht automatisch fachlich validiert.
+
+GS Übertragen bis1000 ausdrücklich; FSP Kennen bis100 didaktisch aus35415, nur gewählter Wahlbereich2. Alle Zwischenwerte begrenzt.144 Karten,25 Fragen;App1.473.
+
+GS3-187201: mehrere verschiedene gebundene Operanden und unbekannte Zeichen prüfen; mögliche Abhängigkeiten über feste Zwischenwerte hinweg ausdrücklich beachten. MA131/Fall B enthält jetzt einen gemeinsamen Operanden an sämtlichen Übergängen einer festgelegten endlichen Kette, auch mit festen inneren Werten. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.
