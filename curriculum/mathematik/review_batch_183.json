@@ -1,0 +1,80 @@
+{
+  "id": "MA-183",
+  "date": "2026-12-08",
+  "status": "positive_audit_pending_integration",
+  "base_commit": "9e3a0bfbb4606a49a83d77176af518b2f520e973",
+  "scope": "GS3-187201: bekannte innere Werte bei sonst freien Operanden",
+  "decision": "Positiver didaktischer Teilanschluss: konkret festgelegte endliche lineare Additions-/Subtraktionskette mit bekannten Zeichen, Start- und Endwert sowie mindestens einem vorgegebenen inneren Wert. Alle Operanden fehlen und sind voneinander unabhängig; weitere innere Werte können fehlen. Eine gemeinsame gültige Ergänzung genügt. Die vorgegebenen Werte bleiben unverändert. Keine Gleichheitsbindung zwischen Operanden. Noch nicht in MA131 integriert; deren Fall A lässt sämtliche inneren Werte offen.",
+  "prerequisites": "FSP-Zahlenraum / Geltungsbereich: didaktisch aus übergreifendem Ziel35415 abgeleitet, bis100.35571 nennt keine eigene Obergrenze;100 nicht aus benachbarter35479 übertragen. GS bis1000 ausdrücklich2064. Alle bekannten und ergänzten Werte, Operanden, Rechenteil-, Probe-, Zwischen-, End- und Kontrollwerte einschließlich verworfener Versuche bleiben nichtnegative ganze Zahlen im jeweiligen Rahmen. Keine vorübergehende Überschreitung mit späterem Ausgleich; Null erlaubt. Keine Einheiten/Dezimalwerte. Keine vollständige GS-Deckung oberhalb100. Lehrkraft sichert mindestens eine zulässige Gesamtbelegung und einen gelernten FSP-Strategiekontext; konkrete überschaubare Länge didaktisch, keine erfundene amtliche Höchstzahl.",
+  "limits": "Bekannte Zwischenwerte zerlegen nur bei unabhängigen Operanden in unabhängig prüfbare Abschnitte. Wenn derselbe Operand abschnittsübergreifend gilt, reicht getrennte Abschnittslösbarkeit nicht. Keine pauschale Verbindung mit Fall B. Beispiel nur für internen Audit: 0 +x =1 +x =3 ist abschnittsweise mit freien Operanden lösbar, aber nicht mit demselben x. Keine Forderung nach allen Lösungen, Eindeutigkeits- oder Unlösbarkeitsbeweis, allgemeiner Formel oder beliebig langen Ketten. Aufgaben, Lernhandlungen und Hilfsmittel bleiben Lehrkraftentscheidung; interne Prüfkonstruktion wird nicht als Unterrichtsverfahren vorgegeben.",
+  "candidates": [
+    {
+      "band": "3/4",
+      "main": "page139_35571",
+      "children": [
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "level": "Kennen",
+      "decision": "Stufengleicher gelernter Knobelstrategieanschluss bevorzugt, nur gewählter Wahlbereich2. Konkrete Vorgabenverteilung didaktisch, kein amtlich vorgeschriebenes Kettenformat."
+    },
+    {
+      "band": "1/2",
+      "main": "page139_38021",
+      "children": [
+        "page139_38022",
+        "page139_38035",
+        "page139_38037"
+      ],
+      "level": "Einblick gewinnen",
+      "decision": "Positiver vorbereitender Kandidat, nur gewählter Wahlbereich4; didaktisch20 aus37739. Kleinere Grenze allein kein Ausschluss. Orientierungstiefe verschieden, kein allgemeiner Unlösbarkeitsbeweis."
+    },
+    {
+      "band": "3/4",
+      "main": "page139_35470",
+      "children": [
+        "page139_35479",
+        "page139_35485"
+      ],
+      "level": "Übertragen",
+      "decision": "Lokale fehlende Operanden zwischen zwei bekannten Nachbarwerten als Voraussetzung; keine automatische Gesamtdeckung einer gemeinsamen Suchstrategie. Wenn alle inneren Werte bekannt sind, verbleiben lokale Beziehungen; keine zusätzliche Karte allein dafür."
+    }
+  ],
+  "learning_levels": "GS Übertragen2064 über187199/187201; FSP Kennen35571. Vergleichbarer GS-Kontext und gelernter FSP-Kontext unterscheiden. Finden, Beschreiben und Probieren bleiben Zielhandlungen. Definitionstabellen im bisherigen Quellenabruf derselben Sitzung geprüft.",
+  "internal_reasoning": "Zwischen je zwei aufeinanderfolgenden vorgegebenen Werten ist eine Belegung genau dann möglich, wenn beide gleich sind oder mindestens ein Zeichen in Richtung der Wertänderung vorkommt. Notwendigkeit: ohne passendes Zeichen ist die Kette monoton in Gegenrichtung. Hinreichend: intern den Differenzbetrag einem passenden Übergang zuordnen, sonst0; alle Werte zwischen Abschnittsendpunkten. Unabhängige Abschnittsbelegungen stimmen an identischen festen Grenzen überein und bilden eine Gesamtbelegung. Dies ist eine interne Existenzbegründung, keine Lernendenmethode.",
+  "source_verification": {
+    "method": "Amtliche HTML-Ansichten GS2064/187199/187201, FSP35479/35485,35571/35577/35578/35580 und38021/38022/38035/38037 sowie Bandziel35415 erneut gelesen.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187201",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38021"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung."
+  },
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "test-mathematik-chain-checkpoints.py",
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py"
+    ],
+    "internal_cases": 35072,
+    "exhaustive_frame": "M3, Längen2–4, alle nichtleeren Teilmengen fester innerer Positionen und alle Wertebelegungen",
+    "limits": "Allgemeine Aussage separat begründet; keine erschöpfende Prüfung bis100/1000 behauptet. Keine neue Browserprüfung bei unveränderter App."
+  },
+  "counts": {
+    "cards": 144,
+    "known_open_questions": 25,
+    "new_cards": 0,
+    "new_first_reviews": 0,
+    "closed_questions": 0
+  },
+  "continuation": "GS3-187201: in MA183 positiv geprüfte bekannte innere Werte bei sonst freien Operanden als Fall C auf MA131 integrieren; keine neue Karte für zusätzliche Vorgaben. Danach längere/mehrere Gleichheitsbindungen und unbekannte Zeichen; Abhängigkeiten über feste Zwischenwerte hinweg ausdrücklich prüfen. Deutsch bleibt abgeschlossen.",
+  "publication": {
+    "status": "pending",
+    "app_changed": false,
+    "app_version": "1.471"
+  }
+}

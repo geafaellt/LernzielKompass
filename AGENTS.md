@@ -620,3 +620,16 @@ Fall B: Genau zwei Übergänge mit bekannten Plus-/Minuszeichen und bekannten St
 GS Übertragen bis1000 ausdrücklich; FSP Kennen bis100 didaktisch aus35415, nur gewählter Wahlbereich2. Alle Zwischen-, Probe- und Kontrollwerte bleiben begrenzt. Keine Aufgaben, Lernhandlungen oder Hilfsmittel automatisch befüllen. 144 Karten,25 Fragen; App1.471.
 
 GS3-187201: bekannte innere Werte in Ketten und längere/mehrere Gleichheitsbindungen sowie unbekannte Zeichen getrennt prüfen. MA131 enthält freie endliche Ketten (A) und genau zwei Übergänge mit demselben fehlenden Operanden (B). Keine allgemeine Gleichungssystem- oder Beweispflicht ableiten. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.
+
+
+## MA-183 · Bekannte innere Werte
+
+Positiver didaktischer Teilanschluss: konkret festgelegte endliche lineare Additions-/Subtraktionskette mit bekannten Zeichen, Start- und Endwert sowie mindestens einem vorgegebenen inneren Wert. Alle Operanden fehlen und sind voneinander unabhängig; weitere innere Werte können fehlen. Eine gemeinsame gültige Ergänzung genügt. Die vorgegebenen Werte bleiben unverändert. Keine Gleichheitsbindung zwischen Operanden. Noch nicht in MA131 integriert; deren Fall A lässt sämtliche inneren Werte offen.
+
+FSP-Zahlenraum / Geltungsbereich: didaktisch aus übergreifendem Ziel35415 abgeleitet, bis100.35571 nennt keine eigene Obergrenze;100 nicht aus benachbarter35479 übertragen. GS bis1000 ausdrücklich2064. Alle bekannten und ergänzten Werte, Operanden, Rechenteil-, Probe-, Zwischen-, End- und Kontrollwerte einschließlich verworfener Versuche bleiben nichtnegative ganze Zahlen im jeweiligen Rahmen. Keine vorübergehende Überschreitung mit späterem Ausgleich; Null erlaubt. Keine Einheiten/Dezimalwerte. Keine vollständige GS-Deckung oberhalb100. Lehrkraft sichert mindestens eine zulässige Gesamtbelegung und einen gelernten FSP-Strategiekontext; konkrete überschaubare Länge didaktisch, keine erfundene amtliche Höchstzahl.
+
+Bekannte Zwischenwerte zerlegen nur bei unabhängigen Operanden in unabhängig prüfbare Abschnitte. Wenn derselbe Operand abschnittsübergreifend gilt, reicht getrennte Abschnittslösbarkeit nicht. Keine pauschale Verbindung mit Fall B. Beispiel nur für internen Audit: 0 +x =1 +x =3 ist abschnittsweise mit freien Operanden lösbar, aber nicht mit demselben x. Keine Forderung nach allen Lösungen, Eindeutigkeits- oder Unlösbarkeitsbeweis, allgemeiner Formel oder beliebig langen Ketten. Aufgaben, Lernhandlungen und Hilfsmittel bleiben Lehrkraftentscheidung; interne Prüfkonstruktion wird nicht als Unterrichtsverfahren vorgegeben.
+
+GS3-187201: in MA183 positiv geprüfte bekannte innere Werte bei sonst freien Operanden als Fall C auf MA131 integrieren; keine neue Karte für zusätzliche Vorgaben. Danach längere/mehrere Gleichheitsbindungen und unbekannte Zeichen; Abhängigkeiten über feste Zwischenwerte hinweg ausdrücklich prüfen. Deutsch bleibt abgeschlossen.
+
+144 Karten,25 Fragen; Audit ohne Appänderung, App1.471. Nachweise in review_batch_183.json.
