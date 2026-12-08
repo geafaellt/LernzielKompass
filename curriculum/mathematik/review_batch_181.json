@@ -84,8 +84,14 @@
     "limits": "Audit-only; keine neue Browserprüfung nötig oder behauptet. App1.470 zuletzt in MA180 live geprüft."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-181",
+    "status": "published_verified",
+    "audit_commit": "278e82912dc5a1415d19c321139fa64af5235160",
+    "pages_run": 47922850641,
+    "pages_status": "success",
+    "app_changed": false,
     "app_version": "1.470",
-    "app_changed": false
+    "live_byte_equal": true,
+    "limits": "Audit ohne neue Browserprüfung; letzter Funktionsnachweis MA180. Positiver Anschluss noch nicht integriert."
   }
 }
