@@ -1,7 +1,7 @@
 {
   "id": "MA-182",
   "date": "2026-12-08",
-  "status": "integrated_pending_validation",
+  "status": "integrated_published_verified",
   "base_commit": "f8478f3e1053ba19262b5818e81eb827759dd2cc",
   "scope": "GS3-187201: gleicher unbekannter Operand an beiden Stellen einer Zweischrittkette",
   "decision": "MA181 in bestehender MA131 als Fall B integriert. Fall B: Genau zwei Übergänge mit bekannten Plus-/Minuszeichen und bekannten Start- und Endwerten; derselbe fehlende Operand gilt an beiden Stellen, der innere Zwischenwert fehlt. Die Gleichheitsbindung muss bei beiden Übergängen gleichzeitig erfüllt sein. Eine passende Belegung genügt. Die Lehrkraft sichert mindestens eine zulässige Belegung vorab; die freie Belegbarkeit aus Fall A genügt dafür nicht.",
@@ -72,7 +72,7 @@
   },
   "continuation": "GS3-187201: bekannte innere Werte in Ketten und längere/mehrere Gleichheitsbindungen sowie unbekannte Zeichen getrennt prüfen. MA131 enthält freie endliche Ketten (A) und genau zwei Übergänge mit demselben fehlenden Operanden (B). Keine allgemeine Gleichungssystem- oder Beweispflicht ableiten. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.",
   "tests": {
-    "status": "passed_local",
+    "status": "passed_local_and_live",
     "checks": [
       "update-mathematik.py",
       "check-deutsch.py",
@@ -85,11 +85,20 @@
       "check-learning-levels.cjs"
     ],
     "details": "42568 interne Fälle; 143 andere Karten unverändert; gezielte129/130/131 und Regression007/018/084, Mobil131 bei320/390;457Karten/914Seiten Ebenenbelege.",
-    "limits": "Erster Browserlauf scheiterte an veralteter Textprüfung; angepasst und erneut bestanden. Keine UI-Logikänderung, kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Liveprüfung ausstehend."
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; kein neuer durchgängigerZeiger-/Scrollnachweis. Erster lokaler Browserlauf: veraltete Textprüfung korrigiert, Wiederholung bestanden. Erste Live-Ebenenprüfung: Ladezeitlimit; Wiederholung bestanden."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-182",
+    "status": "published_verified",
+    "date": "2026-12-08",
     "app_version": "1.471",
-    "app_changed": true
+    "app_commit": "0306acbec17c38f4e79110ff625a196aff96aade",
+    "pages_run": 47988734064,
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.471-ma182",
+    "live_sha256": "7b0dba269e97aab4f3a357404bfca6311d3b39afbee7ee5c15077cfad45f3828",
+    "live_byte_equal": true,
+    "tests": "Daten-, Deutsch-, Mathematik-, Zahlenraum- und Lerngegenstandsprüfungen bestanden;42568 interne Fälle. GezielteBrowserprüfung129/130/131 und Regression007/018/084 lokal/live; Mobil131 bei320/390. Lernzielebenen457Karten/914Seiten lokal/live bestanden.",
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; kein neuer durchgängigerZeiger-/Scrollnachweis. Erster lokaler Browserlauf: veraltete Textprüfung korrigiert, Wiederholung bestanden. Erste Live-Ebenenprüfung: Ladezeitlimit; Wiederholung bestanden."
   }
 }
