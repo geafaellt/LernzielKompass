@@ -1,7 +1,7 @@
 {
   "id": "MA-188",
   "date": "2026-12-09",
-  "status": "integrated_validated_pending_publication",
+  "status": "integrated_published_verified",
   "base_commit": "f9062c3d7fb7ffe697c4f288e5af0c84b182ee3c",
   "scope": "GS3-187201: mehrere vorgegebene Gruppen fehlender Operanden",
   "decision": "MA-188 integriert den in MA187 geprüften didaktischen Fall D auf bestehender MA131: ausdrücklich vorgegebene Gruppen fehlender Operanden, bekannte Zeichen und Endpunkte, innere Werte fehlend oder gegeben. Gleiche Gruppe bedeutet global gleicher Wert; verschiedene Gruppen dürfen denselben Wert haben. Alle Vorgaben und Zwischenwertgrenzen gelten gleichzeitig. Kontextvoraussetzung und vorab gesicherte Gesamtbelegung bleiben erforderlich; keine allgemeine Algebra-Kompetenz. Keine neue Karte, Erstzählung oder geschlossene Anschlussfrage.",
@@ -68,7 +68,9 @@
       "check-learning-objects.py",
       "test-mathematik-chain-groups.py",
       "check-mathematik-live-ma-188.cjs local",
-      "check-learning-levels.cjs local"
+      "check-learning-levels.cjs local",
+      "check-mathematik-live-ma-188.cjs live",
+      "check-learning-levels.cjs live"
     ],
     "internal_cases": 928,
     "valid_paths": 6956,
@@ -85,7 +87,17 @@
   },
   "continuation": "GS3-187201: unbekannte Zeichen und teilweise bekannte Operanden abschließend fachlich abgrenzen; vorhandene lokale Anschlüsse und MA131/Fälle A–D berücksichtigen. Danach übrigen Rest187201 zusammenführen, ohne neue Karten allein wegen Varianten oder Längen. Deutsch bleibt abgeschlossen.",
   "publication": {
-    "status": "pending",
-    "app_version": "1.474"
+    "batch": "MA-188",
+    "status": "published_verified",
+    "date": "2026-12-09",
+    "app_version": "1.474",
+    "app_commit": "c4b4da4c89265dad9ea2174001728a82e37c23af",
+    "pages_run": 48192870119,
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.474-ma188-verified",
+    "live_sha256": "12ed8197a743f6942e3d5f5ace24cd9d2e0c1a479e0c2db5b8f26eb2dd96c42d",
+    "live_byte_equal": true,
+    "tests": "Daten-, Deutsch-, Mathematik-, Zahlenraum- und Lerngegenstandsprüfungen bestanden;928 interne Struktur-/Startfälle,6956 gültige Pfade im dokumentierten endlichen Rahmen. Gezielte Browserprüfung129/130/131 und Regression007/018/084 lokal/live; Mobil131/084 bei320/390. Lernzielebenen457Karten/914Seiten lokal/live bestanden.143 andere Mathematikkarten unverändert.",
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung. Native Tastaturaktivierung; kein neuer durchgängigerZeiger-/Scrollnachweis. Erster Liveabruf vor Deploymentabschluss lieferte noch1.473; nach erfolgreichemDeployment Bytevergleich und Browserprüfung bestanden."
   }
 }
