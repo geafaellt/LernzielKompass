@@ -1,6 +1,6 @@
-# Mathematik-Abgleich · MA-188
+# Mathematik-Abgleich · MA-189
 
-**Aktueller Fortsetzungspunkt MA-188:** GS3-187201: unbekannte Zeichen und teilweise bekannte Operanden abschließend fachlich abgrenzen; vorhandene lokale Anschlüsse und MA131/Fälle A–D berücksichtigen. Danach übrigen Rest187201 zusammenführen, ohne neue Karten allein wegen Varianten oder Längen. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-189:** MA189 integrieren: MA131 um teilweise bekannte Operanden bei bekannten Zeichen erweitern (bekannte Gruppenzuordnung optional, Vorgaben global bindend). Separaten didaktischen Zeichenfall nur für vollständig bekannte Operanden und ausdrücklich vorgegebene endliche Zeichenvarianten aufnehmen. Keine automatische Kombination beider Fälle. Danach Rest187201 einschließlich doppelter historischer Frageneinträge konsolidieren; Deutsch abgeschlossen halten.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
@@ -2481,3 +2481,12 @@ MA-188 integriert den in MA187 geprüften didaktischen Fall D auf bestehender MA
 GS Übertragen bis 1 000 ausdrücklich; FSP Kennen bis 100 didaktisch aus35415, nur gewählter Wahlbereich2. 144 Karten,25 Fragen; App1.474. Prüf- und Veröffentlichungsnachweise in review_batch_188.json.
 
 GS3-187201: unbekannte Zeichen und teilweise bekannte Operanden abschließend fachlich abgrenzen; vorhandene lokale Anschlüsse und MA131/Fälle A–D berücksichtigen. Danach übrigen Rest187201 zusammenführen, ohne neue Karten allein wegen Varianten oder Längen. Deutsch bleibt abgeschlossen.
+
+
+## MA-189 · Teilvorgaben und Zeichenvarianten
+
+MA-189 prüft teilweise bekannte Operanden und unbekannte Zeichen getrennt. Zwei bedingt positive didaktische Ausschnitte unter GS Übertragen2064 / FSP Kennen35571: bekannte Zeichen mit teilweise feststehenden Operanden; alternativ vollständig bekannte Operanden mit Auswahl einer passenden Zeichenfolge aus ausdrücklich vorgegebenen endlichen Varianten. Integration auf bestehender MA131 offen. Keine automatische Kreuzkombination, keine neue Karte oder Erstzählung.
+
+MA189 integrieren: MA131 um teilweise bekannte Operanden bei bekannten Zeichen erweitern (bekannte Gruppenzuordnung optional, Vorgaben global bindend). Separaten didaktischen Zeichenfall nur für vollständig bekannte Operanden und ausdrücklich vorgegebene endliche Zeichenvarianten aufnehmen. Keine automatische Kombination beider Fälle. Danach Rest187201 einschließlich doppelter historischer Frageneinträge konsolidieren; Deutsch abgeschlossen halten.
+
+144 Karten,25 Fragen. Reiner Audit; App1.474 unverändert. Belege, Grenzen und Veröffentlichung in review_batch_189.json.

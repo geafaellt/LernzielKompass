@@ -1,0 +1,101 @@
+{
+  "id": "MA-189",
+  "date": "2026-12-09",
+  "status": "positive_audit_pending_integration",
+  "base_commit": "9d1ec21ebfe113cf3028636b98fe34f0cf732953",
+  "scope": "GS3-187201: teilweise bekannte Operanden und begrenzte Zeichenwahl",
+  "decision": "MA-189 prüft teilweise bekannte Operanden und unbekannte Zeichen getrennt. Zwei bedingt positive didaktische Ausschnitte unter GS Übertragen2064 / FSP Kennen35571: bekannte Zeichen mit teilweise feststehenden Operanden; alternativ vollständig bekannte Operanden mit Auswahl einer passenden Zeichenfolge aus ausdrücklich vorgegebenen endlichen Varianten. Integration auf bestehender MA131 offen. Keine automatische Kreuzkombination, keine neue Karte oder Erstzählung.",
+  "cases": [
+    {
+      "id": "E",
+      "decision": "Bedingt positiv: konkret festgelegte überschaubare endliche lineare Additions-/Subtraktionskette; Start, Ende und sämtliche Zeichen bekannt. Mindestens ein Operand gegeben und mindestens einer fehlend; innere Werte können gegeben sein oder fehlen. Unabhängige Operanden oder ausdrücklich bekannte Gruppenzuordnung. Eine gemeinsame Ergänzung genügt.",
+      "conditions": "Gegebene Operanden und innere Werte unverändert. Bei Gruppierung bindet ein gegebener Operand alle Stellen derselben Gruppe; mehrere Vorgaben derselben Gruppe müssen übereinstimmen. Verschiedene Gruppen dürfen gleich sein. Lehrkraft sichert vorab mindestens eine Gesamtbelegung und einen zugänglichen gelernten FSP-Strategiekontext; keine allgemeine Gleichungssystemkompetenz.",
+      "reasoning": "Die Vorgaben filtern die gültigen Gesamtbelegungen der bereits geprüften bekannten Struktur. Filtern kann alle Belegungen ausschließen; daher reicht die Lösbarkeit der Ausgangsstruktur nicht. Lokale Abschnittslösungen müssen an gemeinsamen Gruppen global zusammenpassen."
+    },
+    {
+      "id": "F",
+      "decision": "Bedingt positiv: konkret bekannte überschaubare endliche lineare Kette mit vollständig bekannten Operanden, bekannten Start-/Endwerten und gegebenenfalls inneren Werten. Mindestens ein Zeichen fehlt. Aus ausdrücklich vorgegebenenen endlich vielen vollständigen Plus-/Minuszeichenfolgen eine passende auswählen; bereits bekannte Zeichen bleiben fest.",
+      "conditions": "Alle angebotenen Varianten halten sämtliche Zwischen- und Kontrollwerte innerhalb des Zahlenrahmens, auch verworfene Varianten. Mindestens eine Variante erfüllt alle gegebenen Werte. Auswahl ist im gelernten FSP-Strategiekontext zugänglich; Länge und Variantenmenge didaktisch begrenzt, keine erfundene amtliche Höchstzahl. Eine passende Variante und nachvollziehbare eigene Wegbeschreibung genügen; keine Eindeutigkeit voraussetzen.",
+      "reasoning": "Bei vollständig bekannten Operanden bestimmt jede vorgegebene Zeichenfolge sämtliche inneren Werte. Endwertgleichheit allein genügt weder bei festen inneren Vorgaben noch bei Zahlenraumüberschreitungen. Null kann unterschiedliche Zeichenfolgen rechnerisch gleichwertig machen; auch positive Operanden sichern bei mehreren Übergängen keine Eindeutigkeit."
+    }
+  ],
+  "prerequisites": "Ausgewählte Strategie im gelernten FSP-Kontext, bekannte Strategie im vergleichbaren GS-Kontext. Lehrer prüft Gesamtbelegbarkeit und didaktische Zugänglichkeit. Kein Anspruch auf sämtliche Längen, Gruppierungen oder Vorgabenverteilungen. Aufgaben, Lernhandlungen und Hilfsmittel werden nicht vorgeschlagen oder automatisch befüllt. Lehrkraftentwürfe erhalten; Freitext nicht automatisch validiert.",
+  "number_scope": "GS bis 1 000 ausdrücklich2064; FSP bis 100 didaktisch aus übergreifendem35415, nicht als eigene Grenze35571 oder aus fremder35479. Sämtliche Vorgaben, Operanden, Gruppenwerte, Zwischen-, Probe-, Rechenteil-, End- und Kontrollwerte einschließlich verworfener Versuche nichtnegative ganze Zahlen im jeweiligen Rahmen. Kein späterer Ausgleich einer Überschreitung. Null zulässig. Keine Einheiten/Dezimalwerte. Keine vollständige GS-Deckung oberhalb100.",
+  "candidates": [
+    {
+      "band": "3/4",
+      "main": "page139_35571",
+      "children": [
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "level": "Kennen",
+      "decision": "Stufengleich bevorzugt, nur gewählter Wahlbereich2. Konkrete Vorgaben-/Zeichenvarianten didaktisch, kein amtlich vorgeschriebenes Kettenformat."
+    },
+    {
+      "band": "1/2",
+      "main": "page139_38021",
+      "children": [
+        "page139_38022",
+        "page139_38035",
+        "page139_38037"
+      ],
+      "level": "Einblick gewinnen",
+      "decision": "Vorbereitender Kandidat bei gewähltem Wahlbereich4; grundlegende Orientierung statt gleicher Strategietiefe. Bis20 aus37739 didaktisch, kleinerer Bereich allein kein Ausschluss. Keine allgemeine Lösbarkeits-/Eindeutigkeitsbeweispflicht."
+    },
+    {
+      "band": "3/4",
+      "main": "page139_35470",
+      "children": [
+        "page139_35479",
+        "page139_35485"
+      ],
+      "level": "Übertragen",
+      "decision": "Lokale Rechen-/Umkehrbeziehungen bleiben Voraussetzungen, kein Beleg für globale Suche."
+    },
+    {
+      "band": "3/4",
+      "main": "page139_35504",
+      "children": [
+        "page139_35509"
+      ],
+      "level": "Einblick gewinnen",
+      "decision": "MA122 bleibt lokaler sachbezogener Variantenvergleich; dieser Pflichtbereich wird nicht zum Knobel-Kennen umetikettiert."
+    }
+  ],
+  "learning_levels": "Amtliche Definitionen beider Lehrpläne erneut gelesen: GS Übertragen2064 über187199/187201; FSP Kennen35571. Vergleichbarer versus gelernter Kontext. Auswählen, Ergänzen, Probieren und Beschreiben bleiben Zielhandlungen. Zahlenketten sind GS-Bemerkungsbeispiel, keine eigene Lernzielebene.",
+  "limits": "Nicht bestätigt: freie Rekonstruktion beliebiger Zeichenfolgen ohne vorgegebene Varianten, gleichzeitige unbekannte Zeichen und unbekannte Operanden, unbekannte Gruppenzuordnung, variable Strukturregeln, Verzweigungen, allgemeine Algebra sowie vollständige Lösungsmenge oder Eindeutigkeits-/Unlösbarkeitsbeweis. Diese Grenzen sind keine pauschalen Nichtanschlüsse der gesamten Zielzeile. Kein neuer Feinzieltext vor Integration freigegeben.",
+  "source_verification": {
+    "method": "Amtliche HTML-Ansichten GS2064/187199/187201, FSP35571/35577/35578/35580,38021/38022/38035/38037 und35415 sowie beide Definitionstabellen erneut gelesen. Lokale Kandidaten anhand bestehender geprüfter Karten MA122/126 und MA187/188 abgegrenzt.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187201",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38021"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung; konkrete Fälle ausdrücklich didaktisch abgeleitet, nicht wörtlich amtlich vorgeschrieben."
+  },
+  "counts": {
+    "cards": 144,
+    "known_open_questions": 25,
+    "new_cards": 0,
+    "new_first_reviews": 0,
+    "closed_questions": 0
+  },
+  "continuation": "MA189 integrieren: MA131 um teilweise bekannte Operanden bei bekannten Zeichen erweitern (bekannte Gruppenzuordnung optional, Vorgaben global bindend). Separaten didaktischen Zeichenfall nur für vollständig bekannte Operanden und ausdrücklich vorgegebene endliche Zeichenvarianten aufnehmen. Keine automatische Kombination beider Fälle. Danach Rest187201 einschließlich doppelter historischer Frageneinträge konsolidieren; Deutsch abgeschlossen halten.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py"
+    ],
+    "limits": "Quellen-/Begriffsprüfung und interne Konsistenzargumente; kein neuer erschöpfender Modelltest und keine neue Browserprüfung bei unveränderter App. Letzter Live-Funktionsnachweis MA188.",
+    "app_unchanged": true
+  },
+  "publication": {
+    "status": "pending",
+    "app_changed": false,
+    "app_version": "1.474"
+  }
+}
