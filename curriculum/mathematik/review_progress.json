@@ -7927,9 +7927,14 @@
   },
   "latest_audit_publication": {
     "batch": "MA-192",
-    "status": "pending",
+    "status": "published_verified",
+    "audit_commit": "4701393c2b5e03a3fa7632fe19407af601052e1a",
+    "pages_run": 48330584933,
+    "pages_status": "success",
     "app_changed": false,
-    "app_version": "1.475"
+    "app_version": "1.475",
+    "live_byte_equal": true,
+    "limits": "Audit ohne neue Browserprüfung; letzter Live-Funktionsnachweis MA190. Positiver gemischter Anschluss noch nicht integriert."
   },
   "continuation_correction": {
     "batch": "MA-067",
