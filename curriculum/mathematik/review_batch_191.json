@@ -373,8 +373,14 @@
     "limits": "Keine neue Browserprüfung bei unveränderter App; letzter Live-Funktionsnachweis MA190."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-191",
+    "status": "published_verified",
+    "audit_commit": "3865c861cebe48103187a95cc7c0b7868cd12dd6",
+    "pages_run": 48329748156,
+    "pages_status": "success",
     "app_changed": false,
-    "app_version": "1.475"
+    "app_version": "1.475",
+    "live_byte_equal": true,
+    "limits": "Audit ohne neue Browserprüfung; letzter Live-Funktionsnachweis MA190. Eine konsolidierte Restfrage187201 offen; kein Zeilen- oder Gesamtabschluss."
   }
 }
