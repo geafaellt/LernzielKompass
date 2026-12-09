@@ -1,7 +1,7 @@
 {
   "id": "MA-193",
   "date": "2026-12-09",
-  "status": "integrated_validated_pending_publication",
+  "status": "integrated_published_verified",
   "base_commit": "ea9e9dc02559da9a2fbe5bb8b6807c4d620df6ce",
   "scope": "GS3-187201: vorgegebene Zeichenvarianten und fehlende Operanden gemeinsam",
   "decision": "MA-193 integriert Fall G auf MA131: vorgegebene endliche Zeichenvarianten und fehlende Operanden als gemeinsam passende Gesamtbelegung, mit unveränderten Vorgaben und bekannten Gruppen. Die konsolidierte Anschlussfrage187201 ist damit im dokumentierten Umfang abgeschlossen. Grenzen ausMA191 bleiben: keine freie beliebige Strukturentdeckung, allgemeine Algebra oder Vollständigkeits-/Eindeutigkeitsbeweise; keine vollständige GS-Zieldeckung.144 Karten,23 offene Registerfragen; eine fachliche Frage geschlossen, keine neue Karte oder Erstzählung.",
@@ -81,14 +81,26 @@
       "test-mathematik-scope.py",
       "check-learning-objects.py",
       "check-mathematik-live-ma-193.cjs local",
-      "check-learning-levels.cjs local"
+      "check-learning-levels.cjs local",
+      "check-mathematik-live-ma-193.cjs live",
+      "check-learning-levels.cjs live"
     ],
     "unchanged_other_math_cards": 143,
     "limits": "Keine UI-Codeänderung; gezielte Browserprüfung statt vollständigem144-Karten-Funktionslauf. Native Tastaturaktivierung; kein neuer durchgängigerZeiger-/Scrollnachweis. Keine neue PDF-Bildprüfung oder erschöpfende mathematische Modellprüfung."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.476"
+    "batch": "MA-193",
+    "status": "published_verified",
+    "date": "2026-12-09",
+    "app_version": "1.476",
+    "app_commit": "5159756c423936cdd493e78ba8dac974925895fd",
+    "pages_run": 48366076682,
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.476-ma193",
+    "live_sha256": "495d35f42575b8eb9f4c4f5ab4b28b5bd1bf4f7f602162fec52f7f6a7d9559ae",
+    "live_byte_equal": true,
+    "tests": "Daten-, Deutsch-, Mathematik-, Zahlenraum- und Lerngegenstandsprüfungen bestanden. Gezielte Browserprüfung129/130/131 und Regression007/018/084 lokal/live; Mobil131/084 bei320/390. Lernzielebenen457Karten/914Seiten lokal/live bestanden.143 andere Mathematikkarten unverändert.",
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger144-Karten-Funktionslauf, keine neue PDF-Bildprüfung oder erschöpfende mathematische Modellprüfung. Native Tastaturaktivierung; kein neuer durchgängigerZeiger-/Scrollnachweis."
   },
   "resolution_limits": [
     {
