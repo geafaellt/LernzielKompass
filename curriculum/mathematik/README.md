@@ -1,6 +1,6 @@
-# Mathematik-Abgleich · MA-190
+# Mathematik-Abgleich · MA-191
 
-**Aktueller Fortsetzungspunkt MA-190:** GS3-187201 konsolidieren: belegte lokale Anschlüsse und MA131/Fälle A–F sowie Mauer-/Dreiecksausschnitte bilanzieren. Übrige unbekannte Strukturregeln, freie Zeichenrekonstruktion, gleichzeitig fehlende Operanden/Zeichen und allgemeine Beweisforderungen begründet abschließend abgrenzen. Historisch doppelte Frageneinträge ohne Doppelzählung zusammenführen; danach nächsten offenen GS-Prüfblock bestimmen. Deutsch abgeschlossen halten.
+**Aktueller Fortsetzungspunkt MA-191:** GS3-187201: die verbleibende konkrete Kombinationsfrage prüfen: bekannte endliche lineare Struktur mit ausdrücklich vorgegebenen endlichen Zeichenvarianten und gleichzeitig fehlenden Operanden, bei bekannten Endpunkten. Keine freie Strukturentdeckung und keine universelle Algebra-Kompetenz. Gelernte Strategie35571/35577/35578/35580 und Orientierung38021 getrennt; Existenz, Gruppierung, innere Vorgaben und Grenzen sämtlicher Versuche prüfen. Danach187201 abschließend bilanzieren und nächsten GS-Prüfblock bestimmen. Deutsch abgeschlossen halten.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
@@ -2499,3 +2499,12 @@ MA-190 integriert die in MA189 geprüften Fälle E/F auf bestehender MA131: teil
 144 Karten,25 Fragen; App1.475. GS Übertragen bis 1 000 ausdrücklich; FSP Kennen bis 100 didaktisch aus35415, nur gewählter Wahlbereich2. Nachweise in review_batch_190.json.
 
 GS3-187201 konsolidieren: belegte lokale Anschlüsse und MA131/Fälle A–F sowie Mauer-/Dreiecksausschnitte bilanzieren. Übrige unbekannte Strukturregeln, freie Zeichenrekonstruktion, gleichzeitig fehlende Operanden/Zeichen und allgemeine Beweisforderungen begründet abschließend abgrenzen. Historisch doppelte Frageneinträge ohne Doppelzählung zusammenführen; danach nächsten offenen GS-Prüfblock bestimmen. Deutsch abgeschlossen halten.
+
+
+## MA-191 · Bilanz strukturierter Formate
+
+MA-191 konsolidiert den Prüfstand187201: positive lokale, Ketten-, Mauer- und Dreiecksanschlüsse bleiben erhalten. Zwei inzwischen inhaltsgleiche historische Frageeinträge ausMA133/142 werden mit vollständiger Herkunft zu einer Frage zusammengeführt. 25 Registereinträge werden24; dies ist eine Dublettenbereinigung, keine fachlich geschlossene Frage. Ein konkret begrenzter gemischter Unbekanntenfall bleibt offen; allgemeine unbegrenzte Rekonstruktions-/Beweisforderungen sind nicht als direkter Anschluss bestätigt.
+
+GS3-187201: die verbleibende konkrete Kombinationsfrage prüfen: bekannte endliche lineare Struktur mit ausdrücklich vorgegebenen endlichen Zeichenvarianten und gleichzeitig fehlenden Operanden, bei bekannten Endpunkten. Keine freie Strukturentdeckung und keine universelle Algebra-Kompetenz. Gelernte Strategie35571/35577/35578/35580 und Orientierung38021 getrennt; Existenz, Gruppierung, innere Vorgaben und Grenzen sämtlicher Versuche prüfen. Danach187201 abschließend bilanzieren und nächsten GS-Prüfblock bestimmen. Deutsch abgeschlossen halten.
+
+App1.475 unverändert; Quellen, Grenzen und Nachweise in review_batch_191.json.

@@ -1,0 +1,380 @@
+{
+  "id": "MA-191",
+  "date": "2026-12-09",
+  "status": "audit_consolidated_one_question_open",
+  "base_commit": "1cf49f86bbe9b6c58420f3bcebb313cd01a9b8c8",
+  "scope": "GS3 strukturierte Aufgabenformate187201: Bilanz und Dublettenbereinigung",
+  "decision": "MA-191 konsolidiert den Prüfstand187201: positive lokale, Ketten-, Mauer- und Dreiecksanschlüsse bleiben erhalten. Zwei inzwischen inhaltsgleiche historische Frageeinträge ausMA133/142 werden mit vollständiger Herkunft zu einer Frage zusammengeführt. 25 Registereinträge werden24; dies ist eine Dublettenbereinigung, keine fachlich geschlossene Frage. Ein konkret begrenzter gemischter Unbekanntenfall bleibt offen; allgemeine unbegrenzte Rekonstruktions-/Beweisforderungen sind nicht als direkter Anschluss bestätigt.",
+  "boundaries": [
+    {
+      "aspect": "Freie eindeutige Rekonstruktion einer unbekannten Strukturregel",
+      "decision": "Kein hinreichend belegter direkter Anschluss als allgemeine Anforderung. Die GS-Bemerkungsbeispiele legen keine beliebige Regelklasse fest; mehrere Regeln können endliche Vorgaben erfüllen. FSP35571 betrifft ausgewählte Strategien im gelernten Kontext,38021 grundlegende Orientierung. Bekannte feste Änderungen aufMA132 sowie begrenzte Regelwahl sind davon getrennt.",
+      "scope": "Kein Ausschluss konkreter bekannter didaktischer Regelklassen."
+    },
+    {
+      "aspect": "Vollständige Lösungsmenge und allgemeiner Eindeutigkeits-/Unlösbarkeitsbeweis",
+      "decision": "Nicht aus bloßer Nennung strukturierter Aufgabenformate oder Probieren ableiten. FSP38035 trägt eine begrenzte rechnerische Lösbarkeitsprüfung, nicht ohne Weiteres einen allgemeinen Beweis. MA144 bleibt mit seinen festgelegten Vorgaben positiv erhalten.",
+      "scope": "Ein passender Lösungsweg ist nicht mit der Vollständigkeit sämtlicher Lösungen gleichzusetzen."
+    },
+    {
+      "aspect": "Beliebige Längen, Gruppierungen, Verzweigungen und Algebra",
+      "decision": "Kein pauschaler Anschluss: ausgewählte gelernte Strategie und konkrete Zugänglichkeit fehlen bei einer unbeschränkten Leistungsforderung. Grenzen nicht durch erfundene amtliche Höchstlängen ersetzen.",
+      "scope": "Die ausgewählten endlichen Fälle MA131/A–F bleiben positiv."
+    },
+    {
+      "aspect": "Gleichzeitig fehlende Zeichen und Operanden",
+      "decision": "Aus MA190/E und F folgt keine automatische Kombination. Die konkrete Variante mit vorgegebenen endlichen Zeichenalternativen und bekannten Endpunkten bleibt eine prüfbare Anschlussfrage. Eine fehlende Karte und die bisherige Nichtfreigabe sind kein fachlicher Nichtanschluss.",
+      "scope": "Als einzige konsolidierte Restfrage187201 offen; keine vorzeitige Zeilenabschlussbehauptung."
+    }
+  ],
+  "existing_connections": [
+    {
+      "id": "MA-122",
+      "object": "Die Eignung zweier additiver oder subtraktiver Lösungsvarianten für dieselbe Frage in einem lebensnahen Sachverhalt.",
+      "gs_level": "Übertragen",
+      "fsp_level": "Einblick gewinnen",
+      "gs_ids": [
+        "page912_2064",
+        "page912_187197",
+        "page912_187199",
+        "page912_187201"
+      ],
+      "fsp_ids": [
+        "page139_35504",
+        "page139_35509"
+      ],
+      "scope_status": "derived",
+      "planning_boundary": "Didaktischer FSP-Rahmen bis 100: alle Ausgangszahlen, Operanden, Teilbeträge sowie relevanten Zwischen- und Endergebnisse beider Varianten sind nichtnegative ganze Anzahlen bis 100 einschließlich100. Auch ein zwischenzeitliches Überschreiten100 bei kleinerem Endergebnis ist ausgeschlossen. Die Bemerkung35504 nennt bis zu zwei Rechenschritte; deshalb umfasst jede ausgewählte Variante höchstens zwei tatsächliche Additions-/Subtraktionsschritte. Zwei Varianten sind nicht mit zwei Rechenschritten gleichzusetzen. GS entsprechend bis1 000. Maßzahlen mit Einheiten, Dezimalzahlen und Umrechnungen gehören nicht zu diesem Ausschnitt. Beide Varianten beziehen sich auf dieselbe Frage und dieselben Ausgangsdaten eines Sachverhalts aus dem Erfahrungsbereich. Addition/Subtraktion und der Sachbezug müssen verständlich sein. Für GS ist der Übertrag bekannter Strategien auf einen vergleichbaren Kontext maßgeblich. FSP verlangt hier grundlegende Orientierung und eine einfache sachbezogene Abwägung, keine selbstständige vertiefte Reflexion oder allgemeine Effizienzrangfolge. Die Lehrkraft legt den individuellen Unterstützungsbedarf fest. Keine feste Notationsform; ihr Vergleich ist hier nicht als eigener Anschluss bestätigt. Aufgaben, Lernhandlungen und Hilfsmittel legt ausschließlich die Lehrkraft fest. Eigene Lehrkraftentwürfe bleiben erhalten; Freitext ist nicht automatisch fachlich validiert. Für den lokalen Zeichenfall gilt zusätzlich: Für den neuen lokalen Zeichenfall beziehen sich beide vorgegebenen Varianten auf dieselbe verständliche Frage und dieselben bekannten Werte. Genau ein Übergang mit fehlendem Zeichen ist ausgewählt. Der Operand ist für die geforderte eindeutige rechnerische Wahl positiv; dies ist eine didaktische Auswahlbedingung, keine amtliche untere Zahlenraumgrenze. Ausgangswert, Operand und Folgewert sowie Bedeutung der Veränderung im Sachzusammenhang sind bekannt. Genau eine Variante passt rechnerisch und sachlich. Beide Kandidatenrechnungen einschließlich der verworfenen Variante und aller Kontrollwerte liegen im jeweiligen Planungsrahmen. FSP verlangt grundlegende Orientierung; Unterstützung legt die Lehrkraft fest. Bei Operand null liefern Plus und Minus denselben Zahlenwert; aus den Zahlen allein ist kein eindeutiges Zeichen bestimmbar. Solche Fälle sind von der eindeutigen Zeichenwahl dieses Feinziels ausgeschlossen, ohne Addition/Subtraktion mit null generell auszuschließen. Widersprüchliche Daten rechtfertigen keine erzwungene Zeichenwahl. Die Lehrkraft prüft die Passung des Sachkontexts; eine bloße Größer-/Kleiner-Regel ohne Sachbezug ist nicht als vollständiger Anschluss bestätigt. Die Vorgabe zweier Varianten und eines lokalen Übergangs ist didaktisch. Selbstständige Rekonstruktion beliebiger Zeichenfolgen ohne vorgegebene Varianten oder Sachbezug ist durch diesen Beleg nicht abgedeckt. FSP: Ausgangswert, Operand, Folgewert, beide Kandidatenergebnisse sowie alle relevanten Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100; GS entsprechend bis1 000. Der Ausgangswert ist mindestens so groß wie der Operand und ihre Summe liegt höchstens bei100 (GS1000), damit auch die verworfene Minus- beziehungsweise Plusvariante innerhalb des Rahmens bleibt. Kein Ausgleich einer Überschreitung durch spätere Schritte. Jede Zeichenvariante umfasst genau einen Übergang; der bestehende allgemeine Variantenvergleich bleibt auf höchstens zwei Schritte je Variante begrenzt. Aufgaben, Lernhandlungen und Hilfsmittel werden nicht automatisch vorgeschlagen oder befüllt; Lehrkraftentwürfe bleiben erhalten und Freitext wird nicht automatisch fachlich validiert."
+    },
+    {
+      "id": "MA-125",
+      "object": "Eine Summe ist zugleich Ausgangszahl der nächsten Addition – so hängen aufeinanderfolgende Rechenschritte zusammen.",
+      "gs_level": "Übertragen",
+      "fsp_level": "Übertragen",
+      "gs_ids": [
+        "page912_2064",
+        "page912_187199",
+        "page912_187201"
+      ],
+      "fsp_ids": [
+        "page139_35470",
+        "page139_35475"
+      ],
+      "scope_status": "explicit",
+      "planning_boundary": "FSP: alle Startzahlen, Summanden, Zwischensummen, weiterverwendeten Werte sowie relevanten Zwischen- und Endergebnisse bleiben positive ganze Zahlen bis 20. Zusätzlich sind beide Summanden jedes einzelnen Schritts didaktisch auf positive einstellige Zahlen eingeschränkt, damit jeder Schritt im gewählten Einspluseinsausschnitt bleibt. Wird eine Summe als erster Summand weiterverwendet, muss auch sie einstellig bleiben; eine zweistellige Summe darf hier nur Endergebnis sein. Auch ein Endergebnis bis20 berechtigt nicht zu ungeprüften größeren Zwischenwerten oder Summanden. Die einstellige Auswahl ist keine amtliche Grenze des Hauptziels, sondern didaktische Konkretisierung. Für GS bleiben alle beteiligten Zahlen und relevanten Zwischen-/Endergebnisse nichtnegative ganze Zahlen bis1 000. Keine Maßzahlen/Einheiten, Dezimalzahlen, Subtraktion, Multiplikation, rückwärts zu bestimmende Startwerte oder unbekannte Bildungsregeln im gespeicherten Feinziel. Umfang, Kontext und konkrete Darstellung legt die Lehrkraft fest. Aufgaben, Lernhandlungen und Hilfsmittel werden nicht vorgeschlagen oder automatisch befüllt. Eigene Entwürfe bleiben erhalten; Freitext ist nicht automatisch fachlich validiert."
+    },
+    {
+      "id": "MA-126",
+      "object": "Eine bekannte Summe und ein bekannter Summand bestimmen den fehlenden Summanden – Addition und Subtraktion beschreiben dieselbe Beziehung.",
+      "gs_level": "Übertragen",
+      "fsp_level": "Übertragen",
+      "gs_ids": [
+        "page912_2064",
+        "page912_187199",
+        "page912_187201"
+      ],
+      "fsp_ids": [
+        "page139_35470",
+        "page139_35479",
+        "page139_35485"
+      ],
+      "scope_status": "explicit",
+      "planning_boundary": "FSP: vorgegebene Summe, bekannter und fehlender Summand sowie sämtliche relevanten Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100. Der bekannte Summand ist höchstens so groß wie die Summe; die Differenz ist daher nichtnegativ. Auch die Addition des gefundenen und bekannten Summanden ergibt wieder die vorgegebene Summe innerhalb100. Werden intern Teilschritte genutzt, gelten dieselben Grenzen für alle Teilbeträge und Zwischenergebnisse. GS entsprechend bis1 000, einschließlich aller beteiligten Feldwerte des ausgewählten Mauer- oder Rechendreieckszusammenhangs. Kein Überschreiten des Rahmens bei Zwischenwerten, keine Maßzahlen/Einheiten, Dezimalzahlen, negativen Ergänzungen oder multiplikativen Formatregeln. Nur eine lokale Beziehung mit genau einem fehlenden Summanden und bekannter Summe; mehrreihige freie Mauerkonstruktion oder die gleichzeitige Rekonstruktion mehrerer innerer Dreieckswerte aus mehreren Paarsummen ist nicht durch dieses Feinziel abgedeckt. Diese Auswahl ist didaktisch, keine amtlich vorgeschriebene Mauer- oder Dreiecksform. Konkreten Kontext, Aufgaben, Lernhandlungen, Darstellungen und Hilfsmittel legt ausschließlich die Lehrkraft fest. Eigene Entwürfe bleiben erhalten; Freitext ist nicht automatisch fachlich validiert. Im Rechendreieck ist die lokale Paarzuordnung geklärt. Weitere mit dargestellte Beziehungen müssen widerspruchsfrei sein; die lokale Ergänzung darf nicht als vollständiger Nachweis für das Gesamtformat ausgegeben werden. Bei bekanntem Zuwachs und bekanntem Folgewert bleibt der fehlende vorhergehende Wert als Summand bestimmbar; kein ungeprüfter Startwert der ganzen Kette. Zusätzlich sind bei zwei bekannten benachbarten Werten und bekanntem Zeichen lokale unbekannte Zu- oder Abzüge enthalten. Für die neu geprüften Übergangsgrößen sind genau ein Übergang, seine Richtung, das Operationszeichen und beide benachbarten Werte bekannt. Nur der Operand fehlt. Beim Plusübergang ist der Folgewert mindestens so groß wie der vorhergehende Wert, beim Minusübergang höchstens so groß. Gleichheit bedeutet bei bekanntem Zeichen einen Zu- oder Abzug von null; daraus wird keine eindeutige Wahl eines unbekannten Operationszeichens abgeleitet. Die Zuordnung zu derselben additiven Beziehung ist bekannt und wird in einem vergleichbaren, für FSP lebensweltlichen Zusammenhang verwendet. Weitere dargestellte Vorgaben müssen widerspruchsfrei sein. FSP: beide benachbarten Werte, der gesuchte Operand, die jeweilige nichtnegative Differenz und sämtliche relevanten Rechenteil-, Zwischen-, End- und Kontrollwerte bleiben bis 100. Für Plus ist die bekannte Folgesumme die obere Grenze der lokalen Beziehung; für Minus ist es der bekannte vorhergehende Minuend. Auch die Summe aus Folgewert und gefundenem Abzug bleibt bis 100. GS entsprechend bis1 000. Keine negativen Operanden; kein Ausgleich von Zahlenraumüberschreitungen durch spätere Schritte. Nur eine lokale Beziehung mit genau einem fehlenden Wert, keine gekoppelten Leerstellen, kein unbekanntes Operationszeichen, keine unbekannte Kettenregel. Die Grenze100 stammt aus35479; Einspluseinsrahmen20 und didaktische Zusatzgrenzen aufMA-125 bleiben unverändert."
+    },
+    {
+      "id": "MA-127",
+      "object": "Die ursprüngliche Zahl ergibt sich aus dem verbliebenen Wert und dem abgezogenen Anteil: Addition macht die Subtraktion rückgängig.",
+      "gs_level": "Übertragen",
+      "fsp_level": "Übertragen",
+      "gs_ids": [
+        "page912_2064",
+        "page912_187199",
+        "page912_187201"
+      ],
+      "fsp_ids": [
+        "page139_35470",
+        "page139_35479",
+        "page139_35485"
+      ],
+      "scope_status": "explicit",
+      "planning_boundary": "FSP: bekannte Differenz, bekannter Subtrahend, rekonstruierter Minuend als ihre Summe sowie alle relevanten Teilbeträge, Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100. Die Summe aus Differenz und Subtrahend darf 100 nicht überschreiten; dass beide Summanden einzeln bis 100 liegen, genügt nicht. GS entsprechend bis 1 000 einschließlich der entstehenden Summe. Nur ein subtraktiver Vorwärtsschritt mit bekannter Differenz und bekanntem Subtrahenden; der unbekannte Ausgangswert wird durch Addition rekonstruiert. Keine negativen Werte, Einheiten/Maßzahlen, Dezimalzahlen, unbekannten Abzüge oder mehrschrittigen Rückwärtsketten. Keine Obergrenze aus35475 übernehmen. Weitere dargestellte Beziehungen sind widerspruchsfrei; unmittelbarer Vorgänger nicht ungeprüft als Startwert einer ganzen Kette ausgeben. Auswahl und Beschränkung sind didaktisch. Konkrete Aufgaben, Lernhandlungen, Darstellungen und Hilfsmittel legt ausschließlich die Lehrkraft fest; keine automatische Befüllung. Eigene Entwürfe bleiben erhalten; Freitext ist nicht automatisch fachlich validiert."
+    },
+    {
+      "id": "MA-128",
+      "object": "Die Abhängigkeit zweier aufeinanderfolgender Rechenschritte: Das erste Ergebnis ist Ausgangszahl des zweiten Schritts; eine Addition und eine Subtraktion in bekannter Reihenfolge.",
+      "gs_level": "Übertragen",
+      "fsp_level": "Einblick gewinnen",
+      "gs_ids": [
+        "page912_2064",
+        "page912_187199",
+        "page912_187201"
+      ],
+      "fsp_ids": [
+        "page139_35504",
+        "page139_35509"
+      ],
+      "scope_status": "derived",
+      "planning_boundary": "FSP: alle Ausgangszahlen, Operanden, Teilbeträge und relevanten Zwischen-, End- und Kontrollwerte sind nichtnegative ganze Anzahlen bis 100 einschließlich100. Ein Endwert innerhalb100 rechtfertigt kein zwischenzeitliches Überschreiten. Auch der Minuend und die entstehende Summe bleiben innerhalb100; kein negatives Subtraktionsergebnis. GS entsprechend bis1 000. Die bekannte Reihenfolge bleibt erhalten; das erste Ergebnis ist Ausgangszahl des zweiten Schritts. Genau eine Addition und eine Subtraktion bilden zusammen genau zwei tatsächliche Rechenschritte des Sachverhalts. Keine zusätzlichen sachlich erforderlichen Operationen in einem Übergang verbergen; auch interne Rechenteilwerte bleiben begrenzt. Startwert, beide Operanden, Operationszeichen und Reihenfolge sind bekannt. Der Sachbezug zu ganzen Anzahlen ist verständlich; die beiden Übergänge entsprechen zusammen genau zwei tatsächlichen Rechenschritten. Das erste Ergebnis wird unverändert im zweiten Übergang weiterverwendet. GS beschreibt diese Abhängigkeit in einem vergleichbaren Kontext. FSP gewinnt grundlegende Orientierung über die mathematische Darstellung; selbstständige Regelentdeckung oder vertiefte Reflexion werden nicht verlangt. Unterstützung legt die Lehrkraft individuell fest. Maßzahlen mit Einheiten, Dezimalzahlen, Umrechnungen, Multiplikation und Division gehören nicht zu diesem Ausschnitt. Rückwärtsketten, freie Regelentdeckung und Notationsvergleiche sind nicht abgedeckt. Konkrete Aufgaben, Lernhandlungen und Hilfsmittel legt ausschließlich die Lehrkraft fest; keine automatische Befüllung. Eigene Lehrkraftentwürfe bleiben erhalten; Freitext ist nicht automatisch fachlich validiert."
+    },
+    {
+      "id": "MA-129",
+      "object": "Die umgekehrte Abhängigkeit bekannter Rechenschritte: Vom Endwert aus führt die Umkehrung des jeweils letzten noch offenen Übergangs schrittweise über die zugehörigen Zwischenwerte zum Startwert.",
+      "gs_level": "Übertragen",
+      "fsp_level": "Übertragen",
+      "gs_ids": [
+        "page912_2064",
+        "page912_187199",
+        "page912_187201"
+      ],
+      "fsp_ids": [
+        "page139_35470",
+        "page139_35479",
+        "page139_35485"
+      ],
+      "scope_status": "explicit",
+      "planning_boundary": "FSP: bekannter Endwert, sämtliche Operanden, alle rekonstruierten Zwischenwerte, Startwert und alle relevanten Rechenteil-, Zwischen-, End- und Kontrollwerte sind nichtnegative ganze Zahlen bis 100 einschließlich100. Auch alle zugehörigen Vorwärtswerte müssen darin liegen. Ein zulässiger Start- oder Endwert rechtfertigt keinen Zwischenwert außerhalb100. Bei der Umkehrung einer Addition darf die Differenz nicht negativ sein; bei der Umkehrung einer Subtraktion darf die entstehende Summe100 nicht überschreiten. GS entsprechend bis1 000. Stets den letzten noch nicht rückgängig gemachten Übergang umkehren; jeder korrekt rekonstruierte Wert ist Ausgangswert der nächsten Rückrechnung. Die vollständige endliche lineare Folge, ihre Vorwärtsrichtung, alle Additions-/Subtraktionszeichen, alle Operanden und der Endwert sind bekannt und widerspruchsfrei. Einzelne Umkehrbeziehungen und ihre Reihenfolge sind bekannt; sie werden in einem vergleichbaren, für FSP lebensweltlichen Zusammenhang verwendet. Die Lehrkraft legt eine für das Kind überschaubare konkrete Kettenlänge und den Unterstützungsbedarf fest. Es wird keine Leistungsforderung für beliebig lange Ketten und keine selbstständige Entdeckung eines allgemeinen Algorithmus aufgestellt. Jede rückgängig gemachte Addition liefert eine nichtnegative Differenz, jede rückgängig gemachte Subtraktion eine Summe innerhalb der Grenze. Sämtliche rekonstruierten Werte müssen die ursprünglichen Übergänge erfüllen. Die konkrete Länge ist ein didaktischer Planungsparameter und keine erfundene amtliche Zahlenraum- oder Kettenlängengrenze. Die Zahlenraumgrenze bezieht sich auf die Rechenwerte, nicht auf die Anzahl der Übergänge. Ganze Anzahlen; keine Maßzahlen mit Einheiten, Dezimalzahlen, Umrechnungen oder multiplikativen Übergänge. Konkrete Aufgaben, Lernhandlungen und Hilfsmittel legt ausschließlich die Lehrkraft fest; keine automatische Befüllung. Eigene Lehrkraftentwürfe bleiben erhalten; Freitext ist nicht automatisch fachlich validiert."
+    },
+    {
+      "id": "MA-130",
+      "object": "Die Abhängigkeit bekannter aufeinanderfolgender Rechenschritte: Jeder Ergebniswert wird zum Ausgangswert des nächsten Additions- oder Subtraktionsübergangs.",
+      "gs_level": "Übertragen",
+      "fsp_level": "Übertragen",
+      "gs_ids": [
+        "page912_2064",
+        "page912_187199",
+        "page912_187201"
+      ],
+      "fsp_ids": [
+        "page139_35470",
+        "page139_35479"
+      ],
+      "scope_status": "explicit",
+      "planning_boundary": "FSP: Startwert, sämtliche Operanden und alle Rechenteil-, Zwischen-, End- und Kontrollwerte sind nichtnegative ganze Zahlen bis 100 einschließlich100. Ein Endwert bis100 rechtfertigt keinen Zwischenwert außerhalb100. Jede Differenz bleibt nichtnegativ und jede Summe höchstens100; GS entsprechend bis1 000. Startwert, alle Additions-/Subtraktionszeichen, Operanden und ihre Reihenfolge sind bekannt. Die Folge ist endlich, linear und widerspruchsfrei; jede Addition und Subtraktion ist im vergleichbaren Kontext bekannt. Auf FSP-Seite bleibt der Lebensweltbezug aus35470 Voraussetzung. Die Lehrkraft legt eine konkrete überschaubare Länge und den Unterstützungsbedarf fest. Jede Differenz ist nichtnegativ, jede Summe bleibt innerhalb der jeweiligen Grenze. 35479 enthält keine eigene maximale Schrittzahl. Daraus folgt keine Forderung für beliebig lange Ketten. Die Zwei-Schritt-Grenze aus35504 wird nicht auf35479 übertragen. Die Verkettung bekannter Additions-/Subtraktionsbeziehungen und ihre konkrete Länge sind didaktische Konkretisierungen, keine wörtliche amtliche Vorschrift für gemischte Ketten beliebiger Länge. Die Zerlegungsbeispiele35485 allein belegen keine allgemeine gemischte Kettenstrategie. Die Zahlenraumgrenze begrenzt die Werte, nicht die Anzahl der Übergänge. Ganze Anzahlen; keine Maßzahlen mit Einheiten, Dezimalzahlen, Umrechnungen oder multiplikativen Übergänge. Aufgaben, Lernhandlungen und Hilfsmittel legt ausschließlich die Lehrkraft fest; keine automatische Befüllung. Eigene Lehrkraftentwürfe bleiben erhalten; Freitext ist nicht automatisch fachlich validiert."
+    },
+    {
+      "id": "MA-131",
+      "object": "Eine passende gemeinsame Ergänzung einer konkret festgelegten endlichen Zahlenkette: unabhängige fehlende Operanden (A/C), gleiche oder gruppengebundene Operanden (B/D), teilweise gegebene Operanden bei bekannten Zeichen (E) oder eine passende vorgegebene Zeichenfolge bei vollständig bekannten Operanden (F). Start und Ende sind bekannt; innere Vorgaben bleiben erhalten.",
+      "gs_level": "Übertragen",
+      "fsp_level": "Kennen",
+      "gs_ids": [
+        "page912_2064",
+        "page912_187199",
+        "page912_187201"
+      ],
+      "fsp_ids": [
+        "page139_35571",
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "scope_status": "derived",
+      "planning_boundary": "Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Alle Start-, End-, Operanden-, Zwischen-, Probe-, Rechenteil- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100. Auch verworfene Versuche bleiben im Rahmen: keine negative Differenz und keine vorübergehende Überschreitung mit späterem Ausgleich. Ganze Anzahlen; keine Einheiten, Dezimalwerte, Multiplikation oder Division. GS entsprechend bis 1 000. Fall A: Eine konkret festgelegte endliche lineare Additions-/Subtraktionskette mit mindestens zwei Übergängen. Startwert, Endwert, alle Operationszeichen und ihre Reihenfolge sind bekannt; sämtliche Operanden und inneren Zwischenwerte fehlen und sind ohne zusätzliche Gleichheitsbindung zu ergänzen. Fall B: Eine konkret festgelegte endliche Kette mit mindestens zwei Übergängen und bekannten Zeichen, Start- und Endwert. An jedem Übergang gilt derselbe fehlende Operand. Innere Werte können fehlen oder vorgegeben sein. Ein gemeinsamer Operandenwert muss sämtliche Beziehungen und festen Wertvorgaben gleichzeitig erfüllen, auch über vorgegebene innere Werte hinweg. Die bisherige Zweischrittkette ist eingeschlossen; keine neue Karte nur wegen anderer Länge. Fall C: Eine konkret festgelegte endliche Kette mit bekannten Zeichen, Start- und Endwert sowie mindestens einem vorgegebenen inneren Wert. Alle Operanden fehlen und sind voneinander unabhängig; weitere innere Werte können fehlen. Die vorgegebenen Werte bleiben unverändert. Fall C erlaubt keine Gleichheitsbindung; der gesonderte Fall B erlaubt ausschließlich einen gemeinsamen Operanden für sämtliche Übergänge. Fall D: Eine konkret festgelegte überschaubare endliche Kette mit bekannten Zeichen, Start- und Endwert. Alle Operanden fehlen; ihre Zugehörigkeit zu mindestens zwei ausdrücklich vorgegebenen Gruppen ist bekannt, mindestens eine Gruppe wiederholt sich. Innerhalb derselben Gruppe gilt überall derselbe Wert; verschiedene Gruppen dürfen denselben Wert haben. Innere Werte können fehlen oder vorgegeben sein. Die gemeinsame Belegung erfüllt alle Gruppenbindungen und unveränderten Vorgaben gleichzeitig, auch über feste innere Werte hinweg. Die konkrete Gruppierung ist im gelernten FSP-Strategiekontext zugänglich; Länge, Anzahl und Anordnung der Gruppen legt die Lehrkraft didaktisch überschaubar fest, ohne erfundene amtliche Höchstzahl. Fall E: Eine konkret festgelegte überschaubare endliche Kette mit bekanntem Start, Ende und sämtlichen Zeichen. Mindestens ein Operand ist gegeben und mindestens einer fehlt; innere Werte können fehlen oder gegeben sein. Operanden sind unabhängig oder ihre Gruppenzuordnung ist ausdrücklich bekannt. Ein vorgegebener Operand bindet alle Stellen derselben Gruppe; mehrere Vorgaben derselben Gruppe müssen übereinstimmen. Verschiedene Gruppen dürfen denselben Wert haben. Alle Vorgaben bleiben unverändert; eine passende Gesamtbelegung ist vorab gesichert. Fall F: Eine konkret festgelegte überschaubare endliche Kette mit vollständig bekannten Operanden, bekanntem Start und Ende sowie gegebenenfalls inneren Vorgaben. Mindestens ein Zeichen fehlt. Aus ausdrücklich vorgegebenen endlich vielen vollständigen Plus-/Minuszeichenfolgen wird eine passende gewählt; bekannte Zeichen bleiben fest. Sämtliche angebotenen Varianten einschließlich verworfener Varianten halten alle Zwischen- und Kontrollwerte im Zahlenrahmen. Mindestens eine Variante erfüllt alle gegebenen Werte. Auch bei positiven Operanden kann die passende Zeichenfolge mehrdeutig sein; Null bleibt zulässig. Eine passende Variante genügt. Die Variantenmenge und Länge sind didaktisch überschaubar festgelegt; keine erfundene amtliche Höchstzahl. Eine passende gemeinsame Belegung genügt. Die Lehrkraft sichert mindestens eine zulässige Gesamtbelegung vorab; freie oder getrennte Abschnittsbelegbarkeit genügt für Fall B, D und gruppengebundenen Fall E nicht. Null bleibt zulässig, Positivität wird nicht vorausgesetzt. Für FSP ist eine ausgewählte Strategie im gelernten Kontext verfügbar, GS verwendet bekannte Strategie im vergleichbaren Kontext. Die konkrete überschaubare Länge ist didaktisch festgelegt, ohne erfundene amtliche Höchstzahl und ohne Leistungsforderung für beliebig lange Ketten. Eine Zufallsbelegung ohne erkennbaren Strategiebezug genügt nicht. Bei mehreren Lösungen gilt keine einzelne Musterlösung als einzig richtig. Nicht eingeschlossen sind unbekannte Bindungsstrukturen, zusätzlich verlangte Ungleichheit verschiedener Gruppen, gleichzeitig unbekannte Operanden und Zeichen, freie Zeichenrekonstruktion ohne vorgegebene Varianten, Verzweigungen oder wechselnde Regeln. Fall D belegt keine allgemeine Kompetenz für beliebige Bindungsmuster oder Gleichungssysteme. Keine vollständige Aufzählung, Eindeutigkeitsbegründung, Unlösbarkeitsbeweis, allgemeine Rekonstruktionsformel oder algebraisches Gleichungssystem. Interne Prüfmodelle mit Koeffizienten sind keine Lernendenanforderung. Aufgaben, Lernhandlungen und Hilfsmittel legt ausschließlich die Lehrkraft fest; eigene Entwürfe bleiben erhalten und Freitext wird nicht automatisch fachlich validiert. Fälle E und F sind getrennte didaktische Ausschnitte und werden nicht automatisch kombiniert. Auch diese konkreten Strukturen müssen im gelernten FSP-Strategiekontext zugänglich sein; GS verwendet eine bekannte Strategie im vergleichbaren Kontext."
+    },
+    {
+      "id": "MA-132",
+      "object": "Genau eine bekannte Änderung um eins: In einer linearen Kette wirkt sie ab der Änderungsstelle weiter; im additiven Rechendreieck betrifft sie genau zwei Paarsummen, die dritte bleibt gleich. Alternativ: Drei bekannte kompensierte innere Änderungen um eins verändern genau eine äußere Paarsumme um zwei; die zwei anderen bleiben im Endzustand gleich. Weiterer begrenzter Fall: Auswirkungen einer festgelegten Kombination bekannter innerer Zu- und Abnahmen auf die drei Paarsummen.",
+      "gs_level": "Übertragen",
+      "fsp_level": "Übertragen",
+      "gs_ids": [
+        "page912_2064",
+        "page912_187199",
+        "page912_187201"
+      ],
+      "fsp_ids": [
+        "page139_35470",
+        "page139_35479",
+        "page139_35485"
+      ],
+      "scope_status": "explicit",
+      "planning_boundary": "Kettenfälle A/B (die folgenden Kettenbedingungen gelten nur für diese Fälle): Fall A – nur Startwert: Alle ursprünglichen und veränderten Startwerte, beide Operanden, Summen beziehungsweise Differenzen, die Änderung um eins sowie alle relevanten Zwischen- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100 einschließlich100; GS entsprechend bis1 000. Bei Addition und Erhöhung liegt die ursprüngliche Summe höchstens bei99, bei Verminderung liegt der ursprüngliche Startwert mindestens bei1. Bei Subtraktion und Erhöhung liegt der ursprüngliche Minuend höchstens bei99. Bei Subtraktion und Verminderung liegt die ursprüngliche Differenz mindestens bei1: Der Minuend muss mindestens um eins größer als der feste Subtrahend sein. Ein positiver Minuend allein genügt hierfür nicht. Für GS gelten die entsprechenden oberen Bedingungen999 statt99. Diese Zulässigkeitsbedingungen sind didaktische Folgerungen aus der Veränderung innerhalb des belegten Zahlenraums, keine neuen amtlichen Zahlenraumgrenzen. Kein Überschreiten mit späterem Ausgleich. Ganze Anzahlen; Einheiten, Dezimalbrüche und Umrechnungen sind nicht Gegenstand. Für die bekannte endliche Kette gilt zusätzlich an jeder Position einschließlich Start, aller Zwischenwerte und Endwert: Bei Erhöhung um eins sind die ursprünglichen Werte höchstens99, bei Verminderung sind sie mindestens1; GS entsprechend höchstens999 beziehungsweise mindestens1. Alle zweiten Operanden bleiben unverändert innerhalb0..100, auf GS-Seite0..1000. Für sie wird keine pauschale Verringerung auf99 oder Erhöhung der Untergrenze auf1 erfunden. Die Prüfung nur von Start- und Endwert genügt nicht. Ein innerer ursprünglicher Wert100 verhindert die Erhöhung, ein innerer ursprünglicher Wert0 die Verminderung; GS entsprechend1000 beziehungsweise0. Alle ursprünglichen und veränderten Rechenteil-, Zwischen-, End- und Kontrollwerte müssen die belegte Grenze einhalten. Kein vorübergehendes Überschreiten mit späterem Ausgleich. Fall B – ein zweiter Operand: Der ursprüngliche Startwert bleibt fest. Genau ein bekannter zweiter Operand wird an einer bekannten Position um eins erhöht oder vermindert. Beim Erhöhen ist dieser ursprüngliche Operand höchstens99, beim Vermindern mindestens1; GS entsprechend999 beziehungsweise1. Auch sein neuer Wert bleibt innerhalb0..100 beziehungsweise0..1000. Bei Addition und Operand-Erhöhung oder Subtraktion und Operand-Verminderung steigt das Ergebnis um eins: Sämtliche ursprünglichen Kettenwerte ab dem Ergebnis des geänderten Übergangs bis einschließlich Endwert sind dann höchstens99; GS999. Bei Addition und Operand-Verminderung oder Subtraktion und Operand-Erhöhung sinkt das Ergebnis um eins: Sämtliche ursprünglichen Werte ab diesem Ergebnis bis einschließlich Endwert sind mindestens1. Die vorherigen Werte bleiben unverändert und dürfen weiterhin den gesamten belegten Zahlenraum nutzen. Die zusätzlichen Bedingungen gelten nicht pauschal für alle unveränderten Werte oder Operanden. Ein gültiger geänderter Operand allein gewährleistet noch keine gültigen Folgewerte; jeder betroffene Zwischenwert ist getrennt zu prüfen. Spätere Subtraktion mit festem Subtrahenden kehrt die entstandene Abweichung nicht erneut um. Die Ausgangskette ist bekannt, endlich und linear; ihre Werte, alle Additions-/Subtraktionszeichen, zweiten Operanden und deren Reihenfolge sind bekannt. Die bekannte Nachbarbeziehung wird auf den gewählten Veränderungsfall bezogen: entweder nur Startwertänderung (Fall A) oder Änderung genau eines zweiten Operanden (Fall B). Änderungsposition und Richtung sind bekannt; keine gleichzeitige Änderung mehrerer Größen. Der zweite Operand und das Operationszeichen bleiben an allen nachfolgenden Übergängen unverändert. Die konkrete überschaubare Länge wird didaktisch festgelegt;35479/35485 nennen keine eigene maximale Schrittzahl. Keine Leistungsforderung für beliebig lange Ketten. Die Ausgangs- und Nachbarkette gehören zu vergleichbaren Kontexten; auf FSP-Seite bleibt der Lebensweltbezug aus35470 Voraussetzung. Das Ableiten der unveränderten und veränderten Werte vom bekannten Zusammenhang muss erkennbar sein; unabhängiges Neuberechnen beider Ketten allein genügt nicht. Die Auswahl einer Veränderung um eins, Operandenrolle und Position, die konkrete Kettenlänge, die schrittweise Fortführung sowie die Zulässigkeitsbedingungen sind didaktische Konkretisierungen. Keine zusätzlichen amtlichen Lernzielebenen oder Zahlenraumgrenzen. Keine unbekannten Zeichen, unbekannten oder wertabhängigen beziehungsweise rekursiven Regeln, Verzweigungen, mehreren gleichzeitigen Änderungen, beliebigen Änderungsbeträge oder multiplikativen Übergänge.187200 wird nicht als systematische Folgen-/Regelvariation abgedeckt. Mauer- und weiterführende gekoppelte Strukturen werden durch die Kettenfälle A/B nicht abgedeckt. Aufgaben, Lernhandlungen und Hilfsmittel legt ausschließlich die Lehrkraft fest; keine automatische Befüllung. Eigene Lehrkraftentwürfe bleiben erhalten; Freitext ist nicht automatisch fachlich validiert. Fall C – ein innerer Dreieckswert: Alle ursprünglichen und neuen inneren Werte und äußeren Paarsummen sowie verwendete Rechenteil-, Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100, GS bis 1 000. Bei Erhöhung um eins sind beide betroffenen ursprünglichen Summen höchstens99, GS999. Bei Verminderung ist der veränderte ursprüngliche innere Wert mindestens1. Die unveränderte dritte Summe darf weiterhin100, GS1000, betragen. Keine pauschale99-Grenze für unveränderte Werte. Diese Zulässigkeitsbedingungen sind didaktische Folgerungen, keine neuen amtlichen Grenzen. Kein Überschreiten mit späterem Ausgleich; keine Einheiten, Dezimalzahlen oder Umrechnungen. Für Fall C sind alle drei inneren Ausgangswerte, die drei äußeren Ausgangssummen, die Paarzuordnung, Änderungsposition und Richtung bekannt. Genau ein innerer Wert ändert sich, die beiden anderen bleiben fest. Bekannte Nachbarbeziehungen werden im vergleichbaren Kontext verwendet; auf FSP-Seite ist der Lebensweltbezug aus35470 Voraussetzung. Eine nachvollziehbare Ableitung der beiden Änderungen und der unveränderten dritten Summe ist erforderlich; bloßes unabhängiges Neuberechnen genügt nicht. Die betroffenen äußeren Summen dürfen nicht zugleich als unveränderliche Vorgaben festgehalten werden. Ergänzen bei festen Vorgaben aufMA136 und Veränderungsvergleich aufMA132 bleiben unterschiedliche Ausschnitte. Der neue Fall C deckt ausschließlich den bekannten Nachbarbezug bei einer inneren Änderung um eins. Keine mehreren gleichzeitigen Änderungen, beliebigen Änderungsbeträge, unbekannten Regeln oder allgemeinen Formel-, Vollständigkeits-, Eindeutigkeits- und Beweisforderungen. Allgemeine Dreiecksvariation und andere gekoppelte Strukturen sind dadurch nicht pauschal abgedeckt. Keine vollständige GS-Zieldeckung: Der GS-Zahlenraum oberhalb100 bis1000 bleibt außerhalb des FSP-Teilanschlusses. Fall D – bekannte Kompensation im Rechendreieck: Die beiden inneren Werte einer ausgewählten äußeren Paarsumme ändern sich jeweils um eins gleichsinnig; der dritte innere Wert ändert sich um eins gegensinnig. Diese drei Änderungen sind vorab bekannt. Daraus wird die Änderung genau einer äußeren Summe um zwei abgeleitet; die beiden anderen äußeren Summen bleiben im Endzustand unverändert. Kein Erschließen einer unbekannten Kompensation allein aus einer äußeren Vorgabe. Fall D: Alle ursprünglichen, veränderten und tatsächlich verwendeten zwischenzeitlichen inneren Werte und äußeren Paarsummen sowie Rechenteil-, Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100. Bei Erhöhung der ausgewählten äußeren Summe um zwei ist deren Ausgangswert höchstens98; der gegenüberliegende zu vermindernde innere Wert ist mindestens1. Bei Verminderung dieser Summe um zwei sind beide beteiligten zu vermindernden inneren Werte mindestens1. Die beiden anderen äußeren Summen bleiben nur im Endzustand unverändert: Gültige Anfangs- und Endzustände allein sichern keine zulässigen Zwischenwerte. Kein vorübergehendes Überschreiten mit späterem Ausgleich. Die Lehrkraft prüft den konkreten Zugang einschließlich aller verwendeten Zwischenwerte. Die Bedingungen sind didaktische Folgerungen aus dem belegten Zahlenraum, keine neuen amtlichen Grenzen. Ganze Anzahlen, keine Einheiten oder Dezimalwerte. GS entsprechend bis 1 000, höchstens998 statt98. Fall D ist eine didaktische Verbindung bekannter Nachbarbeziehungen, kein ausdrücklich genanntes FSP-Format. Alle Ausgangswerte, Paarzuordnungen und Änderungsrichtungen sind bekannt; der FSP-Lebensweltbezug aus35470 bleibt Voraussetzung. GS Übertragen aus2064, FSP Übertragen aus35470; Vergleichen und Ableiten sind Zielhandlungen. Keine allgemeinen Kompensations-, Formel-, Eindeutigkeits- oder Vollständigkeitsbeweise. Keine beliebigen Änderungsbeträge oder unbekannten Regeln. MA136 betrifft passende Belegungen, MA144 die gesondert begrenzte Lösbarkeit. Diese Anschlüsse werden nicht durch Fall D ersetzt. Fall E – bekannte innere Veränderungen gebündelt: Eine konkret festgelegte endliche Kombination vorab bekannter innerer Zu- und Abnahmen wird auf die drei Paarsummen einer bekannten additiven Rechendreiecksstruktur bezogen. Ausgangsbelegung, Paarzuordnung, Positionen, Richtungen und Beträge sind bekannt. Die Auswirkungen werden aus vertrauten additiven Beziehungen nachvollziehbar abgeleitet; unabhängiges Neuberechnen allein genügt nicht. Fälle C und D bleiben gesonderte Spezialfälle. Die Einschränkungen auf einzelne Einerschritte in A bis D gelten für diese Fälle, nicht als Betragsbeschränkung von E. Fall E: Sämtliche ursprünglichen, veränderten und verwendeten zwischenzeitlichen inneren Werte und äußeren Paarsummen, Änderungsbeträge sowie Rechenteil-, Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100. Gültige Anfangs- und Endzustände allein sichern nicht jeden konkreten Zugang: Alle tatsächlich verwendeten Zwischenwerte sind zu prüfen. Keine vorübergehende Überschreitung mit späterem Ausgleich; auch Hilfsrechnungen und Summen von Änderungsbeträgen dürfen den Rahmen nicht überschreiten. Keine negative Differenznotation verlangen. Ganze Anzahlen, keine Einheiten oder Dezimalwerte. Keine allgemeine Beweispflicht. GS entsprechend bis 1 000. Fall E ist eine didaktische Verknüpfung bekannter Additions-/Subtraktionsbeziehungen und Teilschritte aus35479/35485 unterÜbertragen35470. Vergleichbarer FSP-Lebensweltkontext bleibt Voraussetzung. Unbekannte Änderungen aus äußeren Vorgaben, unbekannte Paarregeln und allgemeine Formel-, Vollständigkeits- oder Eindeutigkeitsbeweise sind nicht eingeschlossen. Kein Anspruch für beliebig große oder unbegrenzt lange Kombinationen; konkreten überschaubaren Ausschnitt didaktisch festlegen, keine amtliche Höchstzahl erfinden. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt ausschließlich die Lehrkraft. Eigene Entwürfe bleiben erhalten; Freitext wird nicht automatisch fachlich validiert."
+    },
+    {
+      "id": "MA-135",
+      "object": "Eine passende gemeinsame Belegung der drei Summenbeziehungen einer bekannten Zahlenmauer bei vorgegebener Zielzahl; vorhandene äußere Vorgaben bleiben erhalten.",
+      "gs_level": "Übertragen",
+      "fsp_level": "Kennen",
+      "gs_ids": [
+        "page912_2064",
+        "page912_187199",
+        "page912_187201"
+      ],
+      "fsp_ids": [
+        "page139_35571",
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "scope_status": "derived",
+      "planning_boundary": "FSP: alle gegebenen und gefundenen Feldwerte, beide mittleren Summen, die Zielsumme sowie sämtliche relevanten Rechenteil-, Probe-, Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100 einschließlich100; GS entsprechend bis1 000. Auch verworfene Kandidaten müssen innerhalb des Rahmens bleiben; zulässige einzelne Ausgangswerte allein genügen nicht. Die Lehrkraft prüft die vollständigen Beziehungen für den zugelassenen Suchraum vorab. Kein nachträglicher Ausgleich einer Überschreitung. Ganze Anzahlen ohne Einheiten, Dezimalzahlen oder Umrechnungen. Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Additive Regel, räumliche Paarzuordnung und dreireihige Struktur sind bekannt. Die ausgewählte Strategie ist im gelernten FSP-Kontext verfügbar; GS verwendet Bekanntes in vergleichbarem Kontext. Mindestens eine zulässige Belegung existiert; die Lehrkraft prüft Vorgaben und zugelassenen Suchraum vorab. Null ist zulässig, eine zusätzliche Positivitätsbedingung wird nicht erfunden. Bekannte additive Zahlenmauer mit genau drei Reihen: drei untere Felder, zwei mittlere Summen und eine obere Zielzahl. Die Zielzahl ist gegeben; zusätzlich sind entweder beide, genau eines oder keines der beiden äußeren unteren Felder vorgegeben. Die untere Mitte und beide mittleren Felder sind nicht vorgegeben. Die Lehrkraft legt die Vorgabenverteilung vorab fest; Vorgaben werden unverändert beibehalten. Eine passende gemeinsame Belegung aller fehlenden Felder genügt. Mehrere zulässige Belegungen sind gleichwertig; eine einzelne Musterlösung ist dann nicht einzig richtig. Der untere Mittelwert ist in beiden mittleren Summen derselbe. Alle drei Summenbeziehungen und sämtliche Vorgaben müssen gleichzeitig stimmen; die Zielzahl allein genügt nicht zur Kontrolle. Keine freie Regelentdeckung, andere Höhe, andere Vorgabenpositionen oder systematische Veränderungsregel eingeschlossen. Keine Forderung nach sämtlichen Lösungen, Eindeutigkeits- oder Unlösbarkeitsbeweis. Allgemeine Halbierungs-, Paritäts- oder Belegungsformeln sind kein vorgeschriebener Lernendenweg. Drei Reihen und die drei Vorgabenvarianten sind didaktisch ausgewählt, keine amtlichen Höhen- oder Formatgrenzen. Aufgaben, Lernhandlungen, Darstellungen und Hilfsmittel bestimmt ausschließlich die Lehrkraft. Eigene Entwürfe bleiben erhalten; Freitext ist nicht automatisch fachlich validiert."
+    },
+    {
+      "id": "MA-136",
+      "object": "Eine gemeinsame Belegung der drei inneren Werte und drei äußeren Paarsummen erhält alle Vorgaben und erfüllt alle Paarbeziehungen zugleich.",
+      "gs_level": "Übertragen",
+      "fsp_level": "Kennen",
+      "gs_ids": [
+        "page912_2064",
+        "page912_187199",
+        "page912_187201"
+      ],
+      "fsp_ids": [
+        "page139_35571",
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "scope_status": "derived",
+      "planning_boundary": "FSP: alle gegebenen und ergänzten inneren und äußeren Werte sowie sämtliche Rechenteil-, Probe-, Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100 einschließlich100; GS entsprechend bis1 000. Auch verworfene Kandidaten bleiben im Rahmen. Allein zulässige Vorgaben sichern weder eine passende Gesamtbelegung noch zulässige Zwischenschritte. Insbesondere darf die Summe zweier oder aller drei äußeren Werte den Rahmen nicht überschreiten, wenn sie als Zwischenschritt verwendet wird; späteres Subtrahieren oder Halbieren heilt keine Überschreitung. Eine solche Summenformel ist nicht vorgeschrieben. Auch neu entstehende äußere Summen müssen im Rahmen bleiben, selbst wenn alle inneren Werte einzeln zulässig sind. Ganze Anzahlen ohne Einheiten, Dezimalzahlen oder Umrechnungen. 100 ist didaktisch aus dem übergreifenden Bandziel35415 abgeleitet, keine eigene Obergrenze von35571/35577/35578/35580 und keine Übernahme aus der benachbarten35479. GS2064 nennt1000 ausdrücklich. Die Paarzuordnung und die additive Regel sind bekannt. Die Lehrkraft legt die innere/äußere Vorgabenverteilung und den zulässigen Such- und Rechenbereich fest: mindestens ein Feld ist gegeben und mindestens eines fehlt. Diese Auswahl ist didaktisch, keine amtliche Vorgabenzahl. Mindestens eine vollständige Belegung mit nichtnegativen ganzen Zahlen innerhalb des jeweiligen Zahlenrahmens existiert; die Lehrkraft prüft dies vorab. Null ist zulässig. Die ausgewählte Strategie muss im FSP-Kontext bereits gelernt sein; GS verwendet Bekanntes im vergleichbaren Kontext. Nicht jede mögliche Vorgabenverteilung muss beherrscht werden. Keine vollständige GS-Zieldeckung: Der Anschluss umfasst die ausgewählte bekannte additive Struktur mit drei inneren und drei äußeren Feldern. Unbekannte Rechenregeln, mehr als drei innere Werte, allgemeine Veränderungsbeziehungen sowie die systematische Beherrschung sämtlicher Vorgabenverteilungen sind nicht eingeschlossen. Eine passende Belegung und die nachvollziehbare Beschreibung des eigenen Wegs genügen. Mehrere richtige Belegungen sind zulässig; keine Vorgabe einer einzigen Ziellösung ohne gesonderte Prüfung. Allgemeine Formel-, Vollständigkeits-, Eindeutigkeits- oder Unlösbarkeitsbegründungen werden nicht verlangt. Der GS-Zahlenraum oberhalb100 bis1000 ist nicht durch den FSP-Teilanschluss gedeckt. Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Aufgaben, Lernhandlungen, Darstellungen und Hilfsmittel bestimmt ausschließlich die Lehrkraft. Eigene Entwürfe bleiben erhalten; Freitext ist nicht automatisch fachlich validiert."
+    },
+    {
+      "id": "MA-144",
+      "object": "Zwei feste innere Werte und drei äußere Summenvorgaben lassen eine gemeinsame Ergänzung zu oder widersprechen einander.",
+      "gs_level": "Übertragen",
+      "fsp_level": "Einblick gewinnen",
+      "gs_ids": [
+        "page912_2064",
+        "page912_187199",
+        "page912_187201"
+      ],
+      "fsp_ids": [
+        "page139_38021",
+        "page139_38035"
+      ],
+      "scope_status": "derived",
+      "planning_boundary": "FSP-Zahlenraum / Geltungsbereich: didaktisch aus übergreifendem Ziel abgeleitet, bis20 auspage139_37739. Die Zielzeile38035 und ihr Hauptziel38021 enthalten keine eigene Obergrenze. Nicht die20 aus37885 als fremde Zeilengrenze übernehmen. GS bis1000 ausdrücklich aus2064. Alle Vorgaben, ergänzten Werte und verwendeten Rechenteil-, Zwischen-, End- und Kontrollwerte bleiben nichtnegative ganze Zahlen im jeweiligen Rahmen. Eine unzulässige Ergänzung oder Summe darf nicht erst außerhalb des Rahmens berechnet und später verworfen werden. Widerspruch darf durch passende begrenzte Beziehungen festgestellt werden; das interne Prüfverfahren wird nicht als Lernendenmethode vorgeschrieben. Keine Einheiten oder Dezimalwerte. Keine vollständige GS-Zieldeckung oberhalb20 bis1000. Paarzuordnung und additive Beziehungen sind bekannt. Genau zwei innere Werte und drei äußere Summen sind fest vorgegeben. Lösbare und widersprüchliche Vorgaben sind zulässig; die Lehrkraft prüft den Einzelfall und einen im Zahlenraum bleibenden Zugang vorab. FSP1/2-Wahlbereich4 Zahlenzauberei muss gewählt sein. Einblick gewinnen erfordert keine selbstständige allgemeine Beweisführung. Die Entscheidung betrifft die gemeinsame Erfüllbarkeit aller Vorgaben, nicht nur einen erfolglosen Versuch oder die Kontrolle eines beliebig gewählten Kandidaten. Nicht enthalten sind die allgemeine Lösbarkeit bei drei unbekannten inneren Werten, beliebige Vorgabenverteilungen, ein Paritätskriterium für isolierte äußere ±1-Änderungen, sämtliche Lösungen oder unbekannte Strukturregeln. MA136 setzt mindestens eine gültige Belegung voraus und hat FSP-Kennen3/4; sie darf nicht stillschweigend in eine1/2-Lösbarkeitskarte umgewandelt werden. MA126 bleibt lokaler Umkehrbezug; MA132 bleibt Veränderungsbezug. Für die spätere Integration ist eine getrennte Karte sachlich begründet, kein Duplikat nur wegen anderer Zahlen. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt ausschließlich die Lehrkraft. Eigene Entwürfe bleiben erhalten; Freitext ist nicht automatisch fachlich validiert. Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei."
+    }
+  ],
+  "candidates": [
+    {
+      "band": "3/4",
+      "main": "page139_35571",
+      "children": [
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "level": "Kennen",
+      "decision": "Stufengleich bevorzugt, nur gewählter Wahlbereich2. Konkrete Vorgaben-/Zeichenvarianten didaktisch, kein amtlich vorgeschriebenes Kettenformat."
+    },
+    {
+      "band": "1/2",
+      "main": "page139_38021",
+      "children": [
+        "page139_38022",
+        "page139_38035",
+        "page139_38037"
+      ],
+      "level": "Einblick gewinnen",
+      "decision": "Vorbereitender Kandidat bei gewähltem Wahlbereich4; grundlegende Orientierung statt gleicher Strategietiefe. Bis20 aus37739 didaktisch, kleinerer Bereich allein kein Ausschluss. Keine allgemeine Lösbarkeits-/Eindeutigkeitsbeweispflicht."
+    },
+    {
+      "band": "3/4",
+      "main": "page139_35470",
+      "children": [
+        "page139_35479",
+        "page139_35485"
+      ],
+      "level": "Übertragen",
+      "decision": "Lokale Rechen-/Umkehrbeziehungen bleiben Voraussetzungen, kein Beleg für globale Suche."
+    },
+    {
+      "band": "3/4",
+      "main": "page139_35504",
+      "children": [
+        "page139_35509"
+      ],
+      "level": "Einblick gewinnen",
+      "decision": "MA122 bleibt lokaler sachbezogener Variantenvergleich; dieser Pflichtbereich wird nicht zum Knobel-Kennen umetikettiert."
+    }
+  ],
+  "number_scope": "Keine neuen Grenzen. Je Karte ausdrücklich belegte oder didaktisch aus Bandziel abgeleitete FSP20/100 gegenüber GS1000 erhalten, einschließlich aller Zwischen-/Probe-/Kontrollwerte. Kleinere FSP-Grenze allein kein Ausschluss. Keine neuen Feinziele, Aufgaben, Lernhandlungen oder Hilfsmittel.",
+  "learning_levels": "Amtliche Hauptziele und Definitionen aus MA189/190 unverändert: Übertragen2064, Kennen35571, Einblick gewinnen38021 und gesonderte lokale Hauptziele. Konkrete Zielhandlungen bleiben getrennt. Keine neue Lernzielebene aus Formatnamen oder Bemerkungen.",
+  "source_verification": {
+    "method": "Amtliche GS2064/187199/187201 und FSP35571/35577/35578/35580 sowie38021/38022/38035/38037 erneut gelesen; vorhandene Karten und Prüfpakete189/190 zur Bilanz herangezogen.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187201",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38021"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung. Bilanz ist kein Gesamtabschluss187201 oder Mathematik."
+  },
+  "merged_original_questions": [
+    {
+      "gs_id": "page912_187201",
+      "scope": "Rest187201: unbekannte Zeichen, teilweise bekannte Operanden; unbekannte Änderungen/Strukturregeln und Begründungsansprüche abschließend bilanzieren. Bereits integrierte Kettenfälle A–D nicht erneut prüfen.",
+      "status": "offen",
+      "reason": "MA131/Fälle A–D umfassen konkret festgelegte endliche Ketten mit bekannten Zeichen und Endpunkten: unabhängige fehlende Operanden, einen gemeinsamen Operanden oder ausdrücklich bekannte Operandengruppen; innere Vorgaben gemäß Fall. Kontext, Gesamtbelegung und sämtliche Werte begrenzt. Keine allgemeine Algebra-Kompetenz.",
+      "candidate_ids": [
+        "page139_37885",
+        "page139_38017",
+        "page139_38019",
+        "page139_38021",
+        "page139_38022",
+        "page139_38035",
+        "page139_38037",
+        "page139_35485",
+        "page139_35571",
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "follow_up": "GS3-187201: unbekannte Zeichen und teilweise bekannte Operanden abschließend fachlich abgrenzen; vorhandene lokale Anschlüsse und MA131/Fälle A–D berücksichtigen. Danach übrigen Rest187201 zusammenführen, ohne neue Karten allein wegen Varianten oder Längen. Deutsch bleibt abgeschlossen.",
+      "recorded_by": "MA-133",
+      "last_review": "MA-188",
+      "limited_connection": "MA-131;MA-132;MA-136;MA-144"
+    },
+    {
+      "gs_id": "page912_187201",
+      "scope": "Rest187201: unbekannte Zeichen, teilweise bekannte Operanden; unbekannte Änderungen/Strukturregeln und Begründungsansprüche abschließend bilanzieren. Bereits integrierte Kettenfälle A–D nicht erneut prüfen.",
+      "status": "offen",
+      "reason": "MA131/Fälle A–D umfassen konkret festgelegte endliche Ketten mit bekannten Zeichen und Endpunkten: unabhängige fehlende Operanden, einen gemeinsamen Operanden oder ausdrücklich bekannte Operandengruppen; innere Vorgaben gemäß Fall. Kontext, Gesamtbelegung und sämtliche Werte begrenzt. Keine allgemeine Algebra-Kompetenz.",
+      "candidate_ids": [
+        "page139_37866",
+        "page139_37885",
+        "page139_38021",
+        "page139_38022",
+        "page139_38035",
+        "page139_38037",
+        "page139_35479",
+        "page139_35485",
+        "page139_35504",
+        "page139_35509",
+        "page139_35571",
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "follow_up": "GS3-187201: unbekannte Zeichen und teilweise bekannte Operanden abschließend fachlich abgrenzen; vorhandene lokale Anschlüsse und MA131/Fälle A–D berücksichtigen. Danach übrigen Rest187201 zusammenführen, ohne neue Karten allein wegen Varianten oder Längen. Deutsch bleibt abgeschlossen.",
+      "recorded_by": "MA-142",
+      "last_review": "MA-188",
+      "limited_connection": "MA-131",
+      "boundary_note": "Unbekannter Operand bei bekannten benachbarten Werten ist nicht gleich unbekannte Bildungsregel. Unbeschränkte eindeutige Regelrekonstruktion ohne festgelegte Regelklasse ist kein bestätigter direkter Anschluss und keine neu erfundene GS-Pflicht."
+    }
+  ],
+  "counts": {
+    "cards": 144,
+    "inventory_rows": 231,
+    "open_entries_before": 25,
+    "open_entries_after": 24,
+    "duplicate_entries_removed": 1,
+    "substantive_questions_closed": 0,
+    "new_first_reviews": 0
+  },
+  "continuation": "GS3-187201: die verbleibende konkrete Kombinationsfrage prüfen: bekannte endliche lineare Struktur mit ausdrücklich vorgegebenen endlichen Zeichenvarianten und gleichzeitig fehlenden Operanden, bei bekannten Endpunkten. Keine freie Strukturentdeckung und keine universelle Algebra-Kompetenz. Gelernte Strategie35571/35577/35578/35580 und Orientierung38021 getrennt; Existenz, Gruppierung, innere Vorgaben und Grenzen sämtlicher Versuche prüfen. Danach187201 abschließend bilanzieren und nächsten GS-Prüfblock bestimmen. Deutsch abgeschlossen halten.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py"
+    ],
+    "app_unchanged": true,
+    "register_check": "25 vorherige Einträge minus1 zusammengeführte Dublette =24; beide Originaleinträge im Paket erhalten;0 inhaltliche Abschlüsse.",
+    "limits": "Keine neue Browserprüfung bei unveränderter App; letzter Live-Funktionsnachweis MA190."
+  },
+  "publication": {
+    "status": "pending",
+    "app_changed": false,
+    "app_version": "1.475"
+  }
+}
