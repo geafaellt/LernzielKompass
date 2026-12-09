@@ -1001,3 +1001,12 @@ MA-190 integriert die in MA189 geprüften Fälle E/F auf bestehender MA131: teil
 144 Karten,25 Fragen; App1.475. GS Übertragen bis 1 000 ausdrücklich; FSP Kennen bis 100 didaktisch aus35415, nur gewählter Wahlbereich2. Nachweise in review_batch_190.json.
 
 GS3-187201 konsolidieren: belegte lokale Anschlüsse und MA131/Fälle A–F sowie Mauer-/Dreiecksausschnitte bilanzieren. Übrige unbekannte Strukturregeln, freie Zeichenrekonstruktion, gleichzeitig fehlende Operanden/Zeichen und allgemeine Beweisforderungen begründet abschließend abgrenzen. Historisch doppelte Frageneinträge ohne Doppelzählung zusammenführen; danach nächsten offenen GS-Prüfblock bestimmen. Deutsch abgeschlossen halten.
+
+
+## MA-193 · Gemischte Kette und Abschluss der Anschlussfrage
+
+MA-193 integriert Fall G auf MA131: vorgegebene endliche Zeichenvarianten und fehlende Operanden als gemeinsam passende Gesamtbelegung, mit unveränderten Vorgaben und bekannten Gruppen. Die konsolidierte Anschlussfrage187201 ist damit im dokumentierten Umfang abgeschlossen. Grenzen ausMA191 bleiben: keine freie beliebige Strukturentdeckung, allgemeine Algebra oder Vollständigkeits-/Eindeutigkeitsbeweise; keine vollständige GS-Zieldeckung.144 Karten,23 offene Registerfragen; eine fachliche Frage geschlossen, keine neue Karte oder Erstzählung.
+
+GS3 schriftliche Addition2068 und sämtliche zugehörigen Unterziele vollständig inventarisieren und einzeln prüfen, einschließlich bereits zugeordneter2069/MA005. Gegen beide FSP-Bänder prüfen; Algorithmus, Bündelung, Summandenzahl, Zahlenraum und Lernzielebene getrennt. GS4/MA007 als Bestandsbezug erhalten. Keine erneute Variantenzerlegung187201 ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.
+
+App1.476; Quellen, Grenzen und Nachweise in review_batch_193.json.

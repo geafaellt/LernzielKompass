@@ -730,3 +730,12 @@ MA-192 bestätigt einen bedingten didaktischen Teilanschluss für die verbleiben
 MA192 als Fall G auf MA131 integrieren: vorgegebene endliche Zeichenvarianten plus mindestens ein fehlender Operand, bekannte Endpunkte und feste lineare Struktur, optionale unveränderte Operanden-/Innenvorgaben und ausdrücklich bekannte Gruppen. Gesamtbelegung und Grenzen aller Versuche sichern. Danach konsolidierte Restfrage187201 mit dokumentierten Grenzen abschließen und nächsten offenen GS-Prüfblock bestimmen; keine weitere Aufteilung nur nach Länge oder Vorgabenposition. Deutsch bleibt abgeschlossen.
 
 144 Karten,24 Fragen; App1.475 unverändert. Nachweise in review_batch_192.json.
+
+
+## MA-193 · Gemischte Kette und Abschluss der Anschlussfrage
+
+MA-193 integriert Fall G auf MA131: vorgegebene endliche Zeichenvarianten und fehlende Operanden als gemeinsam passende Gesamtbelegung, mit unveränderten Vorgaben und bekannten Gruppen. Die konsolidierte Anschlussfrage187201 ist damit im dokumentierten Umfang abgeschlossen. Grenzen ausMA191 bleiben: keine freie beliebige Strukturentdeckung, allgemeine Algebra oder Vollständigkeits-/Eindeutigkeitsbeweise; keine vollständige GS-Zieldeckung.144 Karten,23 offene Registerfragen; eine fachliche Frage geschlossen, keine neue Karte oder Erstzählung.
+
+GS3 schriftliche Addition2068 und sämtliche zugehörigen Unterziele vollständig inventarisieren und einzeln prüfen, einschließlich bereits zugeordneter2069/MA005. Gegen beide FSP-Bänder prüfen; Algorithmus, Bündelung, Summandenzahl, Zahlenraum und Lernzielebene getrennt. GS4/MA007 als Bestandsbezug erhalten. Keine erneute Variantenzerlegung187201 ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.
+
+App1.476; Quellen, Grenzen und Nachweise in review_batch_193.json.

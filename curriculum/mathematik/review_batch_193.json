@@ -1,0 +1,110 @@
+{
+  "id": "MA-193",
+  "date": "2026-12-09",
+  "status": "integrated_validated_pending_publication",
+  "base_commit": "ea9e9dc02559da9a2fbe5bb8b6807c4d620df6ce",
+  "scope": "GS3-187201: vorgegebene Zeichenvarianten und fehlende Operanden gemeinsam",
+  "decision": "MA-193 integriert Fall G auf MA131: vorgegebene endliche Zeichenvarianten und fehlende Operanden als gemeinsam passende Gesamtbelegung, mit unveränderten Vorgaben und bekannten Gruppen. Die konsolidierte Anschlussfrage187201 ist damit im dokumentierten Umfang abgeschlossen. Grenzen ausMA191 bleiben: keine freie beliebige Strukturentdeckung, allgemeine Algebra oder Vollständigkeits-/Eindeutigkeitsbeweise; keine vollständige GS-Zieldeckung.144 Karten,23 offene Registerfragen; eine fachliche Frage geschlossen, keine neue Karte oder Erstzählung.",
+  "positive_scope": "Konkret festgelegte überschaubare endliche lineare Additions-/Subtraktionskette mit bekannten Endpunkten. Mindestens ein Zeichen und ein Operand fehlen. Die zulässigen vollständigen Zeichenfolgen sind ausdrücklich endlich vorgegeben und erhalten bereits bekannte Zeichen. Operanden sind unabhängig oder die Gruppenzuordnung ist ausdrücklich bekannt. Gegebene Operanden und innere Werte bleiben unverändert. Gesucht ist ein Paar aus einer angebotenen Zeichenfolge und einer dazu passenden gemeinsamen Wertebelegung, nicht zwei unabhängig richtige Teilergebnisse.",
+  "prerequisites": "Die konkrete kombinierte Suche muss durch eine ausgewählte bereits gelernte FSP-Strategie zugänglich sein; bloße Kenntnis der getrennten Fälle E/F genügt nicht. GS nutzt Bekanntes im vergleichbaren Kontext. Lehrkraft legt Länge, Variantenmenge und Gruppierung didaktisch überschaubar fest, ohne erfundene amtliche Höchstzahl. Mindestens eine angebotene Zeichenfolge besitzt mindestens eine zulässige Gesamtbelegung; nicht jede Zeichenfolge muss lösbar sein. Ein gegebener Gruppenwert bindet alle Stellen derselben Gruppe; unterschiedliche Gruppen dürfen gleiche Werte haben. Alle Vorgaben müssen gleichzeitig erfüllt werden.",
+  "number_scope": "GS bis 1 000 ausdrücklich2064; FSP bis 100 didaktisch aus übergreifendem35415, keine eigene Grenze35571 und keine Übernahme aus fremder35479. Sämtliche Vorgaben, Operanden, Gruppenwerte, Zwischen-, Probe-, Rechenteil-, End- und Kontrollwerte einschließlich verworfener Versuche bleiben nichtnegative ganze Zahlen im jeweiligen Rahmen. Eine angebotene Zeichenfolge ist keine Erlaubnis, sie mit beliebigen Operanden außerhalb des Rahmens durchzurechnen. Lehrkraft sichert einen zugänglichen begrenzten Suchweg; keine negative Differenz oder Überschreitung mit späterem Ausgleich. Null zulässig, keine Einheiten oder Dezimalwerte. Keine vollständige GS-Deckung oberhalb100.",
+  "internal_reasoning": "Für jede angebotene Zeichenfolge gilt die bereits geprüfte Gesamtbelegungsbedingung der bekannten linearen Struktur. Die gültigen Paare bilden die Vereinigung dieser getrennten gültigen Mengen. Vorgegebene Operanden/Innenwerte und Gruppengleichheit filtern jede Menge. Die Vereinigung kann leer sein; Existenz muss vorab gesichert werden. Die Aussage begründet die Konsistenz, nicht eine generelle didaktische Zugänglichkeit oder die Beherrschung erschöpfender Suche.",
+  "limits": "Keine freie Entdeckung von Zeichenfolgen oder Strukturregeln, unbekannte Gruppenzuordnung, variable Reihenfolge, Verzweigungen oder allgemeine Gleichungssysteme. Keine vollständige Lösungsmenge, Eindeutigkeits- oder Unlösbarkeitsbeweis. Eine richtige Endzahl allein reicht nicht. Keine automatische Kombination sämtlicher anderer Kartenfälle. Aufgaben, Lernhandlungen und Hilfsmittel bleiben Lehrkraftentscheidung; Freitext nicht automatisch validiert.",
+  "candidates": [
+    {
+      "band": "3/4",
+      "main": "page139_35571",
+      "children": [
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "level": "Kennen",
+      "decision": "Stufengleich bevorzugt, nur gewählter Wahlbereich2. Konkrete Vorgaben-/Zeichenvarianten didaktisch, kein amtlich vorgeschriebenes Kettenformat."
+    },
+    {
+      "band": "1/2",
+      "main": "page139_38021",
+      "children": [
+        "page139_38022",
+        "page139_38035",
+        "page139_38037"
+      ],
+      "level": "Einblick gewinnen",
+      "decision": "Vorbereitender Kandidat bei gewähltem Wahlbereich4; grundlegende Orientierung statt gleicher Strategietiefe. Bis20 aus37739 didaktisch, kleinerer Bereich allein kein Ausschluss. Keine allgemeine Lösbarkeits-/Eindeutigkeitsbeweispflicht."
+    },
+    {
+      "band": "3/4",
+      "main": "page139_35470",
+      "children": [
+        "page139_35479",
+        "page139_35485"
+      ],
+      "level": "Übertragen",
+      "decision": "Lokale Rechen-/Umkehrbeziehungen bleiben Voraussetzungen, kein Beleg für globale Suche."
+    },
+    {
+      "band": "3/4",
+      "main": "page139_35504",
+      "children": [
+        "page139_35509"
+      ],
+      "level": "Einblick gewinnen",
+      "decision": "MA122 bleibt lokaler sachbezogener Variantenvergleich; dieser Pflichtbereich wird nicht zum Knobel-Kennen umetikettiert."
+    }
+  ],
+  "learning_levels": "GS Übertragen2064 über187199/187201; FSP Kennen35571 im gewählten Wahlbereich2. FSP1/2 Einblick gewinnen38021 im gewählten Wahlbereich4 bleibt vorbereitender Kandidat,20 didaktisch aus37739; kleinerer Zahlenraum allein kein Ausschluss. Definitionen: vergleichbarer GS-Kontext versus gelernter FSP-Kontext; Orientierung ist nicht gleiche Strategietiefe. Auswählen, Ergänzen und Beschreiben bleiben Zielhandlungen. Zahlenketten sind GS-Bemerkungsbeispiel.",
+  "source_verification": {
+    "method": "Amtliche GS2064/187199/187201 und FSP35571/35577/35578/35580,38021/38022/38035/38037 sowie FSP-Definitionen erneut gelesen. Lokale Kandidaten und GS-Definition aus vorangehenden Prüfungen derselben Sitzung.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187201",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38021"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung. Gemischte Unbekanntenverteilung ausdrücklich didaktisch, kein wörtliches FSP-Formatziel."
+  },
+  "counts": {
+    "cards": 144,
+    "known_open_questions": 23,
+    "new_cards": 0,
+    "new_first_reviews": 0,
+    "closed_questions": 1
+  },
+  "continuation": "GS3 schriftliche Addition2068 und sämtliche zugehörigen Unterziele vollständig inventarisieren und einzeln prüfen, einschließlich bereits zugeordneter2069/MA005. Gegen beide FSP-Bänder prüfen; Algorithmus, Bündelung, Summandenzahl, Zahlenraum und Lernzielebene getrennt. GS4/MA007 als Bestandsbezug erhalten. Keine erneute Variantenzerlegung187201 ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "update-mathematik.py",
+      "check-deutsch.py",
+      "prepare-pages.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "check-mathematik-live-ma-193.cjs local",
+      "check-learning-levels.cjs local"
+    ],
+    "unchanged_other_math_cards": 143,
+    "limits": "Keine UI-Codeänderung; gezielte Browserprüfung statt vollständigem144-Karten-Funktionslauf. Native Tastaturaktivierung; kein neuer durchgängigerZeiger-/Scrollnachweis. Keine neue PDF-Bildprüfung oder erschöpfende mathematische Modellprüfung."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.476"
+  },
+  "resolution_limits": [
+    {
+      "aspect": "Freie eindeutige Rekonstruktion einer unbekannten Strukturregel",
+      "decision": "Kein hinreichend belegter direkter Anschluss als allgemeine Anforderung. Die GS-Bemerkungsbeispiele legen keine beliebige Regelklasse fest; mehrere Regeln können endliche Vorgaben erfüllen. FSP35571 betrifft ausgewählte Strategien im gelernten Kontext,38021 grundlegende Orientierung. Bekannte feste Änderungen aufMA132 sowie begrenzte Regelwahl sind davon getrennt.",
+      "scope": "Kein Ausschluss konkreter bekannter didaktischer Regelklassen."
+    },
+    {
+      "aspect": "Vollständige Lösungsmenge und allgemeiner Eindeutigkeits-/Unlösbarkeitsbeweis",
+      "decision": "Nicht aus bloßer Nennung strukturierter Aufgabenformate oder Probieren ableiten. FSP38035 trägt eine begrenzte rechnerische Lösbarkeitsprüfung, nicht ohne Weiteres einen allgemeinen Beweis. MA144 bleibt mit seinen festgelegten Vorgaben positiv erhalten.",
+      "scope": "Ein passender Lösungsweg ist nicht mit der Vollständigkeit sämtlicher Lösungen gleichzusetzen."
+    },
+    {
+      "aspect": "Beliebige Längen, Gruppierungen, Verzweigungen und Algebra",
+      "decision": "Kein pauschaler Anschluss: ausgewählte gelernte Strategie und konkrete Zugänglichkeit fehlen bei einer unbeschränkten Leistungsforderung. Grenzen nicht durch erfundene amtliche Höchstlängen ersetzen.",
+      "scope": "Die ausgewählten endlichen Fälle MA131/A–F bleiben positiv."
+    }
+  ]
+}
