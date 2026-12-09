@@ -7931,9 +7931,14 @@
   },
   "latest_audit_publication": {
     "batch": "MA-189",
-    "status": "pending",
+    "status": "published_verified",
+    "audit_commit": "613dca36fec549b5f01f50379ee71fc11ef18d80",
+    "pages_run": 48202013363,
+    "pages_status": "success",
     "app_changed": false,
-    "app_version": "1.474"
+    "app_version": "1.474",
+    "live_byte_equal": true,
+    "limits": "Audit ohne neue Browserprüfung; letzter Funktionsnachweis MA188. Positive Erweiterungen noch nicht integriert."
   },
   "continuation_correction": {
     "batch": "MA-067",
