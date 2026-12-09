@@ -1,6 +1,6 @@
-# Mathematik-Abgleich · MA-191
+# Mathematik-Abgleich · MA-192
 
-**Aktueller Fortsetzungspunkt MA-191:** GS3-187201: die verbleibende konkrete Kombinationsfrage prüfen: bekannte endliche lineare Struktur mit ausdrücklich vorgegebenen endlichen Zeichenvarianten und gleichzeitig fehlenden Operanden, bei bekannten Endpunkten. Keine freie Strukturentdeckung und keine universelle Algebra-Kompetenz. Gelernte Strategie35571/35577/35578/35580 und Orientierung38021 getrennt; Existenz, Gruppierung, innere Vorgaben und Grenzen sämtlicher Versuche prüfen. Danach187201 abschließend bilanzieren und nächsten GS-Prüfblock bestimmen. Deutsch abgeschlossen halten.
+**Aktueller Fortsetzungspunkt MA-192:** MA192 als Fall G auf MA131 integrieren: vorgegebene endliche Zeichenvarianten plus mindestens ein fehlender Operand, bekannte Endpunkte und feste lineare Struktur, optionale unveränderte Operanden-/Innenvorgaben und ausdrücklich bekannte Gruppen. Gesamtbelegung und Grenzen aller Versuche sichern. Danach konsolidierte Restfrage187201 mit dokumentierten Grenzen abschließen und nächsten offenen GS-Prüfblock bestimmen; keine weitere Aufteilung nur nach Länge oder Vorgabenposition. Deutsch bleibt abgeschlossen.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
@@ -2508,3 +2508,12 @@ MA-191 konsolidiert den Prüfstand187201: positive lokale, Ketten-, Mauer- und D
 GS3-187201: die verbleibende konkrete Kombinationsfrage prüfen: bekannte endliche lineare Struktur mit ausdrücklich vorgegebenen endlichen Zeichenvarianten und gleichzeitig fehlenden Operanden, bei bekannten Endpunkten. Keine freie Strukturentdeckung und keine universelle Algebra-Kompetenz. Gelernte Strategie35571/35577/35578/35580 und Orientierung38021 getrennt; Existenz, Gruppierung, innere Vorgaben und Grenzen sämtlicher Versuche prüfen. Danach187201 abschließend bilanzieren und nächsten GS-Prüfblock bestimmen. Deutsch abgeschlossen halten.
 
 App1.475 unverändert; Quellen, Grenzen und Nachweise in review_batch_191.json.
+
+
+## MA-192 · Gemeinsame Zeichen- und Operandensuche
+
+MA-192 bestätigt einen bedingten didaktischen Teilanschluss für die verbleibende gemischte Kettenfrage: eine passende gemeinsame Auswahl aus vorgegebenen endlichen Zeichenfolgen und Ergänzung fehlender Operanden in einer bekannten überschaubaren linearen Struktur. Integration als Fall G auf bestehender MA131 offen; keine neue Karte, Erstzählung oder geschlossene Frage.
+
+MA192 als Fall G auf MA131 integrieren: vorgegebene endliche Zeichenvarianten plus mindestens ein fehlender Operand, bekannte Endpunkte und feste lineare Struktur, optionale unveränderte Operanden-/Innenvorgaben und ausdrücklich bekannte Gruppen. Gesamtbelegung und Grenzen aller Versuche sichern. Danach konsolidierte Restfrage187201 mit dokumentierten Grenzen abschließen und nächsten offenen GS-Prüfblock bestimmen; keine weitere Aufteilung nur nach Länge oder Vorgabenposition. Deutsch bleibt abgeschlossen.
+
+144 Karten,24 Fragen; App1.475 unverändert. Nachweise in review_batch_192.json.

@@ -1,0 +1,89 @@
+{
+  "id": "MA-192",
+  "date": "2026-12-09",
+  "status": "positive_audit_pending_integration",
+  "base_commit": "7864dc8152dcaf7ad976d4c94a47865eec4d669f",
+  "scope": "GS3-187201: vorgegebene Zeichenvarianten und fehlende Operanden gemeinsam",
+  "decision": "MA-192 bestätigt einen bedingten didaktischen Teilanschluss für die verbleibende gemischte Kettenfrage: eine passende gemeinsame Auswahl aus vorgegebenen endlichen Zeichenfolgen und Ergänzung fehlender Operanden in einer bekannten überschaubaren linearen Struktur. Integration als Fall G auf bestehender MA131 offen; keine neue Karte, Erstzählung oder geschlossene Frage.",
+  "positive_scope": "Konkret festgelegte überschaubare endliche lineare Additions-/Subtraktionskette mit bekannten Endpunkten. Mindestens ein Zeichen und ein Operand fehlen. Die zulässigen vollständigen Zeichenfolgen sind ausdrücklich endlich vorgegeben und erhalten bereits bekannte Zeichen. Operanden sind unabhängig oder die Gruppenzuordnung ist ausdrücklich bekannt. Gegebene Operanden und innere Werte bleiben unverändert. Gesucht ist ein Paar aus einer angebotenen Zeichenfolge und einer dazu passenden gemeinsamen Wertebelegung, nicht zwei unabhängig richtige Teilergebnisse.",
+  "prerequisites": "Die konkrete kombinierte Suche muss durch eine ausgewählte bereits gelernte FSP-Strategie zugänglich sein; bloße Kenntnis der getrennten Fälle E/F genügt nicht. GS nutzt Bekanntes im vergleichbaren Kontext. Lehrkraft legt Länge, Variantenmenge und Gruppierung didaktisch überschaubar fest, ohne erfundene amtliche Höchstzahl. Mindestens eine angebotene Zeichenfolge besitzt mindestens eine zulässige Gesamtbelegung; nicht jede Zeichenfolge muss lösbar sein. Ein gegebener Gruppenwert bindet alle Stellen derselben Gruppe; unterschiedliche Gruppen dürfen gleiche Werte haben. Alle Vorgaben müssen gleichzeitig erfüllt werden.",
+  "number_scope": "GS bis 1 000 ausdrücklich2064; FSP bis 100 didaktisch aus übergreifendem35415, keine eigene Grenze35571 und keine Übernahme aus fremder35479. Sämtliche Vorgaben, Operanden, Gruppenwerte, Zwischen-, Probe-, Rechenteil-, End- und Kontrollwerte einschließlich verworfener Versuche bleiben nichtnegative ganze Zahlen im jeweiligen Rahmen. Eine angebotene Zeichenfolge ist keine Erlaubnis, sie mit beliebigen Operanden außerhalb des Rahmens durchzurechnen. Lehrkraft sichert einen zugänglichen begrenzten Suchweg; keine negative Differenz oder Überschreitung mit späterem Ausgleich. Null zulässig, keine Einheiten oder Dezimalwerte. Keine vollständige GS-Deckung oberhalb100.",
+  "internal_reasoning": "Für jede angebotene Zeichenfolge gilt die bereits geprüfte Gesamtbelegungsbedingung der bekannten linearen Struktur. Die gültigen Paare bilden die Vereinigung dieser getrennten gültigen Mengen. Vorgegebene Operanden/Innenwerte und Gruppengleichheit filtern jede Menge. Die Vereinigung kann leer sein; Existenz muss vorab gesichert werden. Die Aussage begründet die Konsistenz, nicht eine generelle didaktische Zugänglichkeit oder die Beherrschung erschöpfender Suche.",
+  "limits": "Keine freie Entdeckung von Zeichenfolgen oder Strukturregeln, unbekannte Gruppenzuordnung, variable Reihenfolge, Verzweigungen oder allgemeine Gleichungssysteme. Keine vollständige Lösungsmenge, Eindeutigkeits- oder Unlösbarkeitsbeweis. Eine richtige Endzahl allein reicht nicht. Keine automatische Kombination sämtlicher anderer Kartenfälle. Aufgaben, Lernhandlungen und Hilfsmittel bleiben Lehrkraftentscheidung; Freitext nicht automatisch validiert.",
+  "candidates": [
+    {
+      "band": "3/4",
+      "main": "page139_35571",
+      "children": [
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "level": "Kennen",
+      "decision": "Stufengleich bevorzugt, nur gewählter Wahlbereich2. Konkrete Vorgaben-/Zeichenvarianten didaktisch, kein amtlich vorgeschriebenes Kettenformat."
+    },
+    {
+      "band": "1/2",
+      "main": "page139_38021",
+      "children": [
+        "page139_38022",
+        "page139_38035",
+        "page139_38037"
+      ],
+      "level": "Einblick gewinnen",
+      "decision": "Vorbereitender Kandidat bei gewähltem Wahlbereich4; grundlegende Orientierung statt gleicher Strategietiefe. Bis20 aus37739 didaktisch, kleinerer Bereich allein kein Ausschluss. Keine allgemeine Lösbarkeits-/Eindeutigkeitsbeweispflicht."
+    },
+    {
+      "band": "3/4",
+      "main": "page139_35470",
+      "children": [
+        "page139_35479",
+        "page139_35485"
+      ],
+      "level": "Übertragen",
+      "decision": "Lokale Rechen-/Umkehrbeziehungen bleiben Voraussetzungen, kein Beleg für globale Suche."
+    },
+    {
+      "band": "3/4",
+      "main": "page139_35504",
+      "children": [
+        "page139_35509"
+      ],
+      "level": "Einblick gewinnen",
+      "decision": "MA122 bleibt lokaler sachbezogener Variantenvergleich; dieser Pflichtbereich wird nicht zum Knobel-Kennen umetikettiert."
+    }
+  ],
+  "learning_levels": "GS Übertragen2064 über187199/187201; FSP Kennen35571 im gewählten Wahlbereich2. FSP1/2 Einblick gewinnen38021 im gewählten Wahlbereich4 bleibt vorbereitender Kandidat,20 didaktisch aus37739; kleinerer Zahlenraum allein kein Ausschluss. Definitionen: vergleichbarer GS-Kontext versus gelernter FSP-Kontext; Orientierung ist nicht gleiche Strategietiefe. Auswählen, Ergänzen und Beschreiben bleiben Zielhandlungen. Zahlenketten sind GS-Bemerkungsbeispiel.",
+  "source_verification": {
+    "method": "Amtliche GS2064/187199/187201 und FSP35571/35577/35578/35580,38021/38022/38035/38037 sowie FSP-Definitionen erneut gelesen. Lokale Kandidaten und GS-Definition aus vorangehenden Prüfungen derselben Sitzung.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187201",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38021"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung. Gemischte Unbekanntenverteilung ausdrücklich didaktisch, kein wörtliches FSP-Formatziel."
+  },
+  "counts": {
+    "cards": 144,
+    "known_open_questions": 24,
+    "new_cards": 0,
+    "new_first_reviews": 0,
+    "closed_questions": 0
+  },
+  "continuation": "MA192 als Fall G auf MA131 integrieren: vorgegebene endliche Zeichenvarianten plus mindestens ein fehlender Operand, bekannte Endpunkte und feste lineare Struktur, optionale unveränderte Operanden-/Innenvorgaben und ausdrücklich bekannte Gruppen. Gesamtbelegung und Grenzen aller Versuche sichern. Danach konsolidierte Restfrage187201 mit dokumentierten Grenzen abschließen und nächsten offenen GS-Prüfblock bestimmen; keine weitere Aufteilung nur nach Länge oder Vorgabenposition. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py"
+    ],
+    "app_unchanged": true,
+    "limits": "Quellen-/Begriffsprüfung und internes Mengenargument; kein neuer erschöpfender Modelltest und keine neue Browserprüfung bei unveränderter App. Letzter Live-Funktionsnachweis MA190."
+  },
+  "publication": {
+    "status": "pending",
+    "app_changed": false,
+    "app_version": "1.475"
+  }
+}
