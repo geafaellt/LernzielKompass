@@ -992,3 +992,12 @@ MA-188 integriert den in MA187 geprüften didaktischen Fall D auf bestehender MA
 GS Übertragen bis 1 000 ausdrücklich; FSP Kennen bis 100 didaktisch aus35415, nur gewählter Wahlbereich2. 144 Karten,25 Fragen; App1.474. Prüf- und Veröffentlichungsnachweise in review_batch_188.json.
 
 GS3-187201: unbekannte Zeichen und teilweise bekannte Operanden abschließend fachlich abgrenzen; vorhandene lokale Anschlüsse und MA131/Fälle A–D berücksichtigen. Danach übrigen Rest187201 zusammenführen, ohne neue Karten allein wegen Varianten oder Längen. Deutsch bleibt abgeschlossen.
+
+
+## MA-190 · Teilvorgaben und Zeichenwahl integriert
+
+MA-190 integriert die in MA189 geprüften Fälle E/F auf bestehender MA131: teilweise gegebene Operanden bei bekannten Zeichen mit optional bekannter Gruppenzuordnung; getrennt davon Auswahl einer passenden vorgegebenen Zeichenfolge bei vollständig bekannten Operanden. Alle Vorgaben und Zwischenwerte einschließlich verworfener Varianten begrenzt; keine automatische Kombination. Keine neue Karte, Erstzählung oder geschlossene Frage.
+
+144 Karten,25 Fragen; App1.475. GS Übertragen bis 1 000 ausdrücklich; FSP Kennen bis 100 didaktisch aus35415, nur gewählter Wahlbereich2. Nachweise in review_batch_190.json.
+
+GS3-187201 konsolidieren: belegte lokale Anschlüsse und MA131/Fälle A–F sowie Mauer-/Dreiecksausschnitte bilanzieren. Übrige unbekannte Strukturregeln, freie Zeichenrekonstruktion, gleichzeitig fehlende Operanden/Zeichen und allgemeine Beweisforderungen begründet abschließend abgrenzen. Historisch doppelte Frageneinträge ohne Doppelzählung zusammenführen; danach nächsten offenen GS-Prüfblock bestimmen. Deutsch abgeschlossen halten.
