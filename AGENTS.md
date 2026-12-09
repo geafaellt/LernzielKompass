@@ -739,3 +739,12 @@ MA-193 integriert Fall G auf MA131: vorgegebene endliche Zeichenvarianten und fe
 GS3 schriftliche Addition2068 und sämtliche zugehörigen Unterziele vollständig inventarisieren und einzeln prüfen, einschließlich bereits zugeordneter2069/MA005. Gegen beide FSP-Bänder prüfen; Algorithmus, Bündelung, Summandenzahl, Zahlenraum und Lernzielebene getrennt. GS4/MA007 als Bestandsbezug erhalten. Keine erneute Variantenzerlegung187201 ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.
 
 App1.476; Quellen, Grenzen und Nachweise in review_batch_193.json.
+
+
+## MA-194 · Schriftliche Addition inventarisiert
+
+MA-194 inventarisiert GS3 schriftliche Addition vollständig:2068 Hauptziel Kennen,2069 Unterziel,2070 und187202 Unterunterziele. Vier neue Inventurzeilen, davon2068/2069 bereits aufMA005 zugeordnet und keine neuen Erstanschlüsse. Zweieraddition bestätigt; FSP-Bemerkung zur Summandenzahl ist ein positiver Differenzierungskandidat für drei Summanden. Bündelveranschaulichung und Algorithmusbeschreibung bleiben konkrete Prüf-/Integrationsfragen, keine pauschalen Nichtanschlüsse.
+
+MA194 weiterführen: MA005 im GS3-Block2068/2069 präzisieren, dritten Summanden nur als ausdrücklich didaktische Differenzierung aus FSP35499-Bemerkung prüfen.2070 Bündelveranschaulichung und187202 Algorithmusbeschreibung gegen FSP35498/35499 und35461/35468 konkret abschließen; Voraussetzungen nicht als vollständigen Verfahrensbeleg ausgeben. GS-Zahlenrahmen gesondert belegen oder als gewählten Planungsrahmen kennzeichnen, keine Übernahme aus Nachbarhauptziel2064. Danach schriftliche Subtraktion2076. Deutsch abgeschlossen halten.
+
+235 Inventurzeilen,144 Karten,24 offene Fragen; App1.476 unverändert. Nachweise in review_batch_194.json.

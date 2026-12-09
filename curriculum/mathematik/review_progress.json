@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-193",
+  "last_batch": "MA-194",
   "complete": false,
   "counts": {
     "cards": 144,
@@ -4109,7 +4109,7 @@
     }
   },
   "next_id": "page912_187201",
-  "next_step": "GS3 schriftliche Addition2068 und sämtliche zugehörigen Unterziele vollständig inventarisieren und einzeln prüfen, einschließlich bereits zugeordneter2069/MA005. Gegen beide FSP-Bänder prüfen; Algorithmus, Bündelung, Summandenzahl, Zahlenraum und Lernzielebene getrennt. GS4/MA007 als Bestandsbezug erhalten. Keine erneute Variantenzerlegung187201 ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.",
+  "next_step": "MA194 weiterführen: MA005 im GS3-Block2068/2069 präzisieren, dritten Summanden nur als ausdrücklich didaktische Differenzierung aus FSP35499-Bemerkung prüfen.2070 Bündelveranschaulichung und187202 Algorithmusbeschreibung gegen FSP35498/35499 und35461/35468 konkret abschließen; Voraussetzungen nicht als vollständigen Verfahrensbeleg ausgeben. GS-Zahlenrahmen gesondert belegen oder als gewählten Planungsrahmen kennzeichnen, keine Übernahme aus Nachbarhauptziel2064. Danach schriftliche Subtraktion2076. Deutsch abgeschlossen halten.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4484,7 +4484,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_193.json",
+  "last_review_file": "review_batch_194.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -5007,6 +5007,24 @@
       ],
       "follow_up": "Den Darstellungsbezug gegenüber der Wegwahl gesondert prüfen; beide FSP-Bänder, übergreifende Sprach-/Darstellungsziele und tatsächliche Lernzielebenen berücksichtigen. Keine feste Notation vorschnell normieren.",
       "recorded_by": "MA-128"
+    },
+    {
+      "gs_id": "page912_2068",
+      "scope": "Dritter Summand als Differenzierung, Bündelveranschaulichung2070, Algorithmusbeschreibung187202 und konkreter GS-Planungsrahmen.",
+      "status": "offen",
+      "reason": "MA-194 inventarisiert GS3 schriftliche Addition vollständig:2068 Hauptziel Kennen,2069 Unterziel,2070 und187202 Unterunterziele. Vier neue Inventurzeilen, davon2068/2069 bereits aufMA005 zugeordnet und keine neuen Erstanschlüsse. Zweieraddition bestätigt; FSP-Bemerkung zur Summandenzahl ist ein positiver Differenzierungskandidat für drei Summanden. Bündelveranschaulichung und Algorithmusbeschreibung bleiben konkrete Prüf-/Integrationsfragen, keine pauschalen Nichtanschlüsse.",
+      "candidate_ids": [
+        "page139_35498",
+        "page139_35499",
+        "page139_35461",
+        "page139_35468",
+        "page139_37851",
+        "page139_37885"
+      ],
+      "follow_up": "MA194 weiterführen: MA005 im GS3-Block2068/2069 präzisieren, dritten Summanden nur als ausdrücklich didaktische Differenzierung aus FSP35499-Bemerkung prüfen.2070 Bündelveranschaulichung und187202 Algorithmusbeschreibung gegen FSP35498/35499 und35461/35468 konkret abschließen; Voraussetzungen nicht als vollständigen Verfahrensbeleg ausgeben. GS-Zahlenrahmen gesondert belegen oder als gewählten Planungsrahmen kennzeichnen, keine Übernahme aus Nachbarhauptziel2064. Danach schriftliche Subtraktion2076. Deutsch abgeschlossen halten.",
+      "recorded_by": "MA-194",
+      "last_review": "MA-194",
+      "limited_connection": "MA-005"
     }
   ],
   "remaining_scopes": [
@@ -6049,10 +6067,11 @@
       "page912_187182",
       "page912_2052",
       "page912_2064",
-      "page912_1803"
+      "page912_1803",
+      "page912_2068"
     ],
-    "rows": 231,
-    "note": "MA193:144 Karten,110 stufengleich/34 stufenübergreifend,231 Inventurzeilen;23 offene Registerfragen. Eine konsolidierte Frage187201 mit dokumentierten Grenzen abgeschlossen, keine neue Erstzählung.",
+    "rows": 235,
+    "note": "MA194:235 Inventurzeilen,144 Karten;23 bestehende Fragen plus1 gebündelte Prüf-/Integrationsfrage Schriftliche Addition =24. Neue Inventur ist nicht gleich fachlicher Abschluss.",
     "sampled_gs_blocks": [
       "page912_2267"
     ]
@@ -7907,15 +7926,10 @@
     }
   },
   "latest_audit_publication": {
-    "batch": "MA-192",
-    "status": "published_verified",
-    "audit_commit": "4701393c2b5e03a3fa7632fe19407af601052e1a",
-    "pages_run": 48330584933,
-    "pages_status": "success",
+    "batch": "MA-194",
+    "status": "pending",
     "app_changed": false,
-    "app_version": "1.475",
-    "live_byte_equal": true,
-    "limits": "Audit ohne neue Browserprüfung; letzter Live-Funktionsnachweis MA190. Positiver gemischter Anschluss noch nicht integriert."
+    "app_version": "1.476"
   },
   "continuation_correction": {
     "batch": "MA-067",

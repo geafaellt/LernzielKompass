@@ -1,0 +1,114 @@
+{
+  "id": "MA-194",
+  "date": "2026-12-09",
+  "status": "inventory_and_candidate_audit",
+  "base_commit": "010e4c45bbaa52ca91032f1d2c3198eb68432b22",
+  "scope": "GS3 schriftliche Addition2068 vollständig inventarisiert",
+  "decision": "MA-194 inventarisiert GS3 schriftliche Addition vollständig:2068 Hauptziel Kennen,2069 Unterziel,2070 und187202 Unterunterziele. Vier neue Inventurzeilen, davon2068/2069 bereits aufMA005 zugeordnet und keine neuen Erstanschlüsse. Zweieraddition bestätigt; FSP-Bemerkung zur Summandenzahl ist ein positiver Differenzierungskandidat für drei Summanden. Bündelveranschaulichung und Algorithmusbeschreibung bleiben konkrete Prüf-/Integrationsfragen, keine pauschalen Nichtanschlüsse.",
+  "rows": [
+    {
+      "gs_id": "page912_2068",
+      "level": 1,
+      "target": "Kennen des schriftlichen Verfahrens der Addition",
+      "decision": "Hauptziel Kennen; bestehender begrenzter Anschluss MA005 bestätigt. Keine eigene Zahlenraumobergrenze in dieser Zeile.",
+      "main": "page912_2068",
+      "official_learning_level": "Kennen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2068"
+    },
+    {
+      "gs_id": "page912_2069",
+      "level": 2,
+      "target": "Addieren von bis zu drei Summanden, auch mit Übertrag",
+      "decision": "Zwei Summanden einschließlich Übertrag direkt zu35499 unterKennen35498 belegt. Dritter Summand: FSP-Bemerkung Differenzierung Anzahl der Summanden ist ein positiver didaktischer Kandidat, kein ausdrücklich verbindliches Drei-Summanden-Ziel. GS-Materialnennung nur Bemerkung, keine automatische Hilfsmittelvorgabe.",
+      "main": "page912_2068",
+      "official_learning_level": "Kennen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2069"
+    },
+    {
+      "gs_id": "page912_2070",
+      "level": 3,
+      "target": "Veranschaulichen des Bündelns beim Übertrag",
+      "decision": "Bündeln/Stellenwerte35468 sind Voraussetzungen; schriftlicher Übertrag35499 allein belegt noch nicht jede Veranschaulichungsanforderung. Konkreter didaktischer Anschluss im gelernten Verfahren weiterzuprüfen. Keine ganze Zeile als Nichtanschluss.",
+      "main": "page912_2068",
+      "official_learning_level": "Kennen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2070"
+    },
+    {
+      "gs_id": "page912_187202",
+      "level": 3,
+      "target": "Beschreiben des Additionsalgorithmus",
+      "decision": "Kein eigener amtlicher Operator Beschreiben; Kennen aus2068. FSP35498/35499 belegt Verfahren,35485 andere individuelle Rechenwege unterÜbertragen35470. Eine algorithmusspezifische Beschreibung ist nicht durch bloßes Übernehmen des benachbarten Kommunikationshinweises belegt. Konkretisierung offen.",
+      "main": "page912_2068",
+      "official_learning_level": "Kennen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187202"
+    }
+  ],
+  "candidates": [
+    {
+      "band": "3/4",
+      "main": "page139_35498",
+      "children": [
+        "page139_35499"
+      ],
+      "level": "Kennen",
+      "decision": "Stufengleicher direkter Verfahrensanschluss für zwei Summanden, auch Übertrag. Unterschiedliche Stellenzahlen, Kommazahlen bei Währung/Länge und Differenzierung der Summandenzahl sind Bemerkungen. Keine eigene numerische Obergrenze."
+    },
+    {
+      "band": "3/4",
+      "main": "page139_35461",
+      "children": [
+        "page139_35468"
+      ],
+      "level": "Beherrschen",
+      "decision": "Zahlenaufbau/Bündelung und Stellenwert als Voraussetzungen; nicht automatisch schriftlicher Algorithmus oder seine Beschreibung."
+    },
+    {
+      "band": "1/2",
+      "main": "page139_37851",
+      "children": [
+        "page139_37885"
+      ],
+      "level": "Einblick gewinnen",
+      "decision": "Rechenhandlungen und Rechenwege bis20 sowie Zahlenaufbau/Zehnerübergang vorbereitend. Kein hinreichender direkter Beleg des schriftlichen Verfahrens. Ausschluss beruht auf Verfahren und Zielniveau, nicht allein kleinerem Zahlenraum."
+    }
+  ],
+  "number_scope": "FSP-MA005 bis100 didaktisch aus35415 bleibt korrekt gekennzeichnet;35498/35499 nennen keine eigene Obergrenze. Nichtnegative ganzzahlige Summanden, alle Zwischenwerte und Summe bleiben im gewählten Rahmen. Währung/Länge und Kommaschreibweise gesondert; daraus keinen allgemeinen Dezimalzahlenanschluss ableiten. GS2068–187202 nennen ebenfalls keine eigene Obergrenze;1000 aus benachbartem Hauptziel2064 nicht als ausdrückliche Grenze2068 ausgeben. Ein GS-Planungsrahmen muss gesondert belegt oder ausdrücklich didaktisch gewählt werden.",
+  "existing_card_review": "MA005 bleibt unverändert: zwei Summanden, FSP100 didaktisch. GS-Feinziel hat noch keinen konkreten Planungsrahmen; der pauschale Hinweis gesamte GS-Zahlenraumforderung ist zu präzisieren. MA007/GS4 nicht verändert. Keine Aufgaben, Lernhandlungen oder Hilfsmittel automatisch befüllen.",
+  "source_verification": {
+    "method": "Amtliche HTML-Ansichten und GS-Roh-HTML mit Klassen lze1/2/3 für2068,2069,2070,187202 gelesen; Block endet vor2076. FSP1/2 Rechenhandlungen, FSP3/4 Stellenwerte und schriftliche Verfahren einschließlich Bemerkungen gelesen.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2068",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35499",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37851"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung. Die zwei neuen Unterunterziele sind inventarisiert und Kandidaten geprüft, noch nicht als fachlich abgeschlossen markiert."
+  },
+  "counts": {
+    "cards": 144,
+    "inventory_rows_before": 231,
+    "inventory_rows_after": 235,
+    "new_inventory_rows": 4,
+    "previously_assigned_rows": 2,
+    "new_unassigned_rows_in_audit": 2,
+    "new_cards": 0,
+    "closed_questions": 0,
+    "open_questions": 24
+  },
+  "continuation": "MA194 weiterführen: MA005 im GS3-Block2068/2069 präzisieren, dritten Summanden nur als ausdrücklich didaktische Differenzierung aus FSP35499-Bemerkung prüfen.2070 Bündelveranschaulichung und187202 Algorithmusbeschreibung gegen FSP35498/35499 und35461/35468 konkret abschließen; Voraussetzungen nicht als vollständigen Verfahrensbeleg ausgeben. GS-Zahlenrahmen gesondert belegen oder als gewählten Planungsrahmen kennzeichnen, keine Übernahme aus Nachbarhauptziel2064. Danach schriftliche Subtraktion2076. Deutsch abgeschlossen halten.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py"
+    ],
+    "correction": "Erste Mathematikprüfung beanstandete unbenutzte neue Kartenanker. Auditanker bleiben im Prüfpaket/Zeilenaudit statt im Register ausschließlich verwendeter App-Anker; erneut bestanden.",
+    "limits": "Keine neue Browserprüfung bei unveränderter App; letzter Live-Funktionsnachweis MA193.",
+    "app_unchanged": true
+  },
+  "publication": {
+    "status": "pending",
+    "app_changed": false,
+    "app_version": "1.476"
+  }
+}
