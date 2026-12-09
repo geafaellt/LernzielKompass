@@ -983,3 +983,12 @@ Nicht eingeschlossen sind weitere zusätzliche Gleichheitsbindungen mit mehreren
 GS Übertragen bis1000 ausdrücklich; FSP Kennen bis100 didaktisch aus35415, nur gewählter Wahlbereich2. Alle Zwischenwerte begrenzt.144 Karten,25 Fragen;App1.473.
 
 GS3-187201: mehrere verschiedene gebundene Operanden und unbekannte Zeichen prüfen; mögliche Abhängigkeiten über feste Zwischenwerte hinweg ausdrücklich beachten. MA131/Fall B enthält jetzt einen gemeinsamen Operanden an sämtlichen Übergängen einer festgelegten endlichen Kette, auch mit festen inneren Werten. Danach übrigen Rest187201 zusammenführen. Deutsch bleibt abgeschlossen.
+
+
+## MA-188 · Operandengruppen integriert
+
+MA-188 integriert den in MA187 geprüften didaktischen Fall D auf bestehender MA131: ausdrücklich vorgegebene Gruppen fehlender Operanden, bekannte Zeichen und Endpunkte, innere Werte fehlend oder gegeben. Gleiche Gruppe bedeutet global gleicher Wert; verschiedene Gruppen dürfen denselben Wert haben. Alle Vorgaben und Zwischenwertgrenzen gelten gleichzeitig. Kontextvoraussetzung und vorab gesicherte Gesamtbelegung bleiben erforderlich; keine allgemeine Algebra-Kompetenz. Keine neue Karte, Erstzählung oder geschlossene Anschlussfrage.
+
+GS Übertragen bis 1 000 ausdrücklich; FSP Kennen bis 100 didaktisch aus35415, nur gewählter Wahlbereich2. 144 Karten,25 Fragen; App1.474. Prüf- und Veröffentlichungsnachweise in review_batch_188.json.
+
+GS3-187201: unbekannte Zeichen und teilweise bekannte Operanden abschließend fachlich abgrenzen; vorhandene lokale Anschlüsse und MA131/Fälle A–D berücksichtigen. Danach übrigen Rest187201 zusammenführen, ohne neue Karten allein wegen Varianten oder Längen. Deutsch bleibt abgeschlossen.
