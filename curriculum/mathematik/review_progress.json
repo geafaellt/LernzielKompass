@@ -7927,9 +7927,14 @@
   },
   "latest_audit_publication": {
     "batch": "MA-194",
-    "status": "pending",
+    "status": "published_verified",
+    "audit_commit": "12ea73d4479627997854862b358fbecd2713725e",
+    "pages_run": 48380746886,
+    "pages_status": "success",
     "app_changed": false,
-    "app_version": "1.476"
+    "app_version": "1.476",
+    "live_byte_equal": true,
+    "limits": "Audit ohne neue Browserprüfung; letzter Live-Funktionsnachweis MA193. Teilfragen zur schriftlichen Addition offen. Transportfehler beim Ref-Aufruf durch erneutes Lesen von main geklärt: Commit veröffentlicht."
   },
   "continuation_correction": {
     "batch": "MA-067",
