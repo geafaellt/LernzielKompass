@@ -1010,3 +1010,10 @@ MA-193 integriert Fall G auf MA131: vorgegebene endliche Zeichenvarianten und fe
 GS3 schriftliche Addition2068 und sämtliche zugehörigen Unterziele vollständig inventarisieren und einzeln prüfen, einschließlich bereits zugeordneter2069/MA005. Gegen beide FSP-Bänder prüfen; Algorithmus, Bündelung, Summandenzahl, Zahlenraum und Lernzielebene getrennt. GS4/MA007 als Bestandsbezug erhalten. Keine erneute Variantenzerlegung187201 ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.
 
 App1.476; Quellen, Grenzen und Nachweise in review_batch_193.json.
+
+
+## MA-196 · Schriftliche Addition integriert
+
+MA005 enthält den begrenzten Zweieranschluss, drei Summanden als didaktische Differenzierung sowie konkrete Bündelveranschaulichung und Beschreibung. Voraussetzungen, übergreifender Sprachbeleg und amtliche Lernzielebene Kennen bleiben getrennt. GS1000 gewählt, FSP100 aus35415 abgeleitet; keine erfundene ausdrückliche Verfahrensgrenze.144 Karten,236 Inventurzeilen (2076 als offener Fortsetzungspunkt ergänzt),23 offene Registerfragen. App1.477.
+
+GS3 schriftliche Subtraktion2076 und sämtliche Unterziele vollständig inventarisieren und gegen beide FSP-Bänder prüfen. Verfahrenswahl, Entbündelung, Beschreibung und Zahlenraum getrennt behandeln; MA005/MA007 erhalten. Deutsch bleibt abgeschlossen.

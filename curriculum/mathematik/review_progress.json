@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-195",
+  "last_batch": "MA-196",
   "complete": false,
   "counts": {
     "cards": 144,
@@ -4106,10 +4106,32 @@
       "area": "Wahlbereich 4: Zahlenzauberei",
       "operator": "",
       "version": "2019"
+    },
+    "page912_2070": {
+      "id": "page912_2070",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "level": 3,
+      "parent_target_id": "page912_2068",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2070",
+      "version": "2026"
+    },
+    "page912_187202": {
+      "id": "page912_187202",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "level": 3,
+      "parent_target_id": "page912_2068",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187202",
+      "version": "2026"
     }
   },
-  "next_id": "page912_2068",
-  "next_step": "MA195 auf bestehender MA-005 integrieren: zwei Summanden als ausdrücklichen Kern, drei nur als didaktische Differenzierung; Bündelveranschaulichung2070 und konkrete Beschreibung187202 mit getrennten Belegarten aufnehmen. FSP35415 als übergreifenden Sprach- und Zahlenraumkontext kennzeichnen,35468 nur als Stellenwertvoraussetzung. GS bis1000 ausdrücklich gewählter didaktischer Planungsrahmen, keine amtliche Obergrenze2068. Alle Summanden, relevanten Zwischenwerte und Summe begrenzen; bei drei Summanden Übertrag2 berücksichtigen. Danach Frage2068 mit Grenzen schließen und schriftliche Subtraktion2076 prüfen. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_2076",
+  "next_step": "GS3 schriftliche Subtraktion2076 und sämtliche Unterziele vollständig inventarisieren und gegen beide FSP-Bänder prüfen. Verfahrenswahl, Entbündelung, Beschreibung und Zahlenraum getrennt behandeln; MA005/MA007 erhalten. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4484,7 +4506,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_195.json",
+  "last_review_file": "review_batch_196.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -5007,24 +5029,6 @@
       ],
       "follow_up": "Den Darstellungsbezug gegenüber der Wegwahl gesondert prüfen; beide FSP-Bänder, übergreifende Sprach-/Darstellungsziele und tatsächliche Lernzielebenen berücksichtigen. Keine feste Notation vorschnell normieren.",
       "recorded_by": "MA-128"
-    },
-    {
-      "gs_id": "page912_2068",
-      "scope": "Dritter Summand als Differenzierung, Bündelveranschaulichung2070, Algorithmusbeschreibung187202 und konkreter GS-Planungsrahmen.",
-      "status": "offen",
-      "reason": "Fachliche Ausschnitte in MA195 begrenzt entschieden; Integration und Anzeigeprüfung auf MA005 noch offen. Keine neue Frage und kein neuer Erstanschluss.",
-      "candidate_ids": [
-        "page139_35498",
-        "page139_35499",
-        "page139_35461",
-        "page139_35468",
-        "page139_37851",
-        "page139_37885"
-      ],
-      "follow_up": "MA195 auf bestehender MA-005 integrieren: zwei Summanden als ausdrücklichen Kern, drei nur als didaktische Differenzierung; Bündelveranschaulichung2070 und konkrete Beschreibung187202 mit getrennten Belegarten aufnehmen. FSP35415 als übergreifenden Sprach- und Zahlenraumkontext kennzeichnen,35468 nur als Stellenwertvoraussetzung. GS bis1000 ausdrücklich gewählter didaktischer Planungsrahmen, keine amtliche Obergrenze2068. Alle Summanden, relevanten Zwischenwerte und Summe begrenzen; bei drei Summanden Übertrag2 berücksichtigen. Danach Frage2068 mit Grenzen schließen und schriftliche Subtraktion2076 prüfen. Deutsch bleibt abgeschlossen.",
-      "recorded_by": "MA-194",
-      "last_review": "MA-195",
-      "limited_connection": "MA-005"
     }
   ],
   "remaining_scopes": [
@@ -6068,10 +6072,11 @@
       "page912_2052",
       "page912_2064",
       "page912_1803",
-      "page912_2068"
+      "page912_2068",
+      "page912_2076"
     ],
-    "rows": 235,
-    "note": "MA195:235 Inventurzeilen,144 Karten,24 offene Registerfragen. Schriftliche Addition fachlich begrenzt präzisiert; Kartenintegration offen. Keine neue Inventur oder Erstzählung.",
+    "rows": 236,
+    "note": "MA196:236 Inventurzeilen;2076 als offener Fortsetzungspunkt aufgenommen, Unterziele noch zu inventarisieren.144 Karten,23 offene Registerfragen.",
     "sampled_gs_blocks": [
       "page912_2267"
     ]
@@ -7933,8 +7938,7 @@
     "pages_status": "success",
     "app_changed": false,
     "app_version": "1.476",
-    "live_byte_equal": true,
-    "limits": "Reiner Audit; keine neue Browserprüfung. Kartenintegration bleibt offen."
+    "live_byte_equal": true
   },
   "continuation_correction": {
     "batch": "MA-067",

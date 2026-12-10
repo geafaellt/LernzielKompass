@@ -1,7 +1,7 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-09.3",
-  "checked_on": "2026-12-09",
+  "version": "MA-2026-12-10.1",
+  "checked_on": "2026-12-10",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
   "areas": [
@@ -2036,6 +2036,18 @@
       "title": "FSP Mathematik1/2 · Prüfen der rechnerischen Lösbarkeit unterEinblick gewinnen38021",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38035",
       "version": "2019"
+    },
+    {
+      "id": "Q-MA-page912_2070",
+      "title": "GS Mathematik 3 · Veranschaulichen des Bündelns beim Übertrag",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2070",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187202",
+      "title": "GS Mathematik 3 · Beschreiben des Additionsalgorithmus",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187202",
+      "version": "2026"
     }
   ],
   "connections": [
@@ -2377,17 +2389,19 @@
     {
       "id": "MA-005",
       "subject": "Mathematik",
-      "theme": "Schriftliches Addieren zweier Summanden",
+      "theme": "Schriftliche Addition: Summanden, Übertrag und Rechenweg",
       "app_area": "MA-page912_1999",
       "status": "Begrenzter Anschluss · Zahlenraum didaktisch abgeleitet",
       "gs_anchor": "GS Mathematik Kl. 3 · Lernbereich 2: Zahl und Operation · Schriftliche Addition, auch mit Übertrag",
-      "fsp_anchor": "FSP Lernen Mathematik Kl. 3/4 · Lernbereich 2: Die Welt um mich herum · Schriftliche Addition mit zwei Summanden, auch mit Übertrag",
+      "fsp_anchor": "FSP Lernen Mathematik Kl. 3/4 · Lernbereich 2: Die Welt um mich herum · Schriftliche Addition mit zwei Summanden, auch mit Übertrag · dritter Summand didaktische Differenzierung; Bündelung als Voraussetzung, Beschreibung übergreifend gestützt",
       "gs_operator": "Kennen",
       "fsp_operator": "Kennen",
-      "operator_relation": "GS: Kennen · FSP: Kennen. Gemeinsam belegt ist das schriftliche Addieren zweier Summanden einschließlich Übertrag. Der dritte Summand und die gesamte GS-Zahlenraumforderung sind nicht mit diesem FSP-Ausschnitt gleichzusetzen.",
+      "operator_relation": "GS: Kennen aus2068 · FSP: Kennen aus35498. Kenntnisse im gelernten Kontext; keine routinemäßige Beherrschung voraussetzen. Addieren, Veranschaulichen und Beschreiben sind Zielhandlungen, keine zusätzlichen Lernzielebenen.",
       "gs_target_ids": [
         "page912_2068",
-        "page912_2069"
+        "page912_2069",
+        "page912_2070",
+        "page912_187202"
       ],
       "fsp_target_ids": [
         "page139_35498",
@@ -2398,7 +2412,11 @@
         "Q-MA-page912_2069",
         "Q-MA-page139_35498",
         "Q-MA-page139_35499",
-        "Q-MA-page139_35415"
+        "Q-MA-page139_35415",
+        "Q-MA-page912_2070",
+        "Q-MA-page912_187202",
+        "Q-MA-page139_35461",
+        "Q-MA-page139_35468"
       ],
       "stage_alignment": {
         "gs_anchor_grade": "3",
@@ -2409,46 +2427,52 @@
         "relation": "same-band"
       },
       "content_review_required": true,
-      "app_review_message": "Gemeinsam belegt ist das schriftliche Addieren zweier Summanden einschließlich Übertrag. Der dritte Summand und die gesamte GS-Zahlenraumforderung sind nicht mit diesem FSP-Ausschnitt gleichzusetzen.",
-      "shared_object_suggestion": "Zwei Zahlen, eine Summe – Stellenwerte und Übertrag bei der schriftlichen Addition.",
+      "app_review_message": "Zwei Summanden mit Übertrag sind ausdrücklich belegt (35499). Drei Summanden sind didaktische Differenzierung aus der Bemerkung zur Summandenzahl. Die Darstellung des konkreten Übertrags als wertgleiches Bündeln verbindet das gelernte Verfahren mit der gesonderten Stellenwertvoraussetzung35461/35468; diese ist kein eigener Verfahrensbeleg und ihr Beherrschen wird nicht als Ebene dieses Anschlusses übernommen. Die umgangssprachliche Beschreibung des eigenen gelernten Rechenwegs ist didaktisch aus dem Verfahren und dem übergreifenden Sprachziel35415 konkretisiert. Keine allgemeine Algorithmusbeschreibung oder Beweisforderung. GS bis 1 000 ist hier ein gewählter didaktischer Planungsrahmen, keine ausdrückliche Obergrenze2068. FSP bis 100 ist didaktisch aus35415 abgeleitet;35498/35499 nennen keine eigene Obergrenze. Keine vollständige GS-Zieldeckung: oberhalb100 sowie allgemeine Verfahrensbegründung und flexible Darstellungsvielfalt sind nicht abgedeckt. Keine Aufgaben, Lernhandlungen oder Hilfsmittel automatisch befüllen; Lehrkraftentwürfe bleiben ungeprüfter Freitext.",
+      "shared_object_suggestion": "Stellenwerte und Übertrag im gelernten schriftlichen Additionsverfahren.",
       "fine_goals": [
         {
           "track": "Grundschule",
-          "goal": "Das Kind kennt das schriftliche Additionsverfahren für zwei Summanden mit Übertrag.",
-          "criterion": "Die Stellen sind richtig zugeordnet, der Übertrag wird berücksichtigt und die Summe stimmt."
+          "goal": "Das Kind kennt im gelernten Kontext das schriftliche Additionsverfahren für zwei nichtnegative ganzzahlige Summanden, auch mit Übertrag, bis 1 000. Drei Summanden sind ein alternativ gewählter didaktischer Differenzierungsausschnitt und setzen das dafür gelernte Verfahren voraus. Es stellt den konkreten Übertrag als wertgleiches dekadisches Bündeln dar und beschreibt den eigenen Rechenweg in richtiger Reihenfolge.",
+          "criterion": "Stellenzuordnung und Summe stimmen. Vorhandene Überträge werden mit ihrem Stellenwert richtig berücksichtigt; bei drei Summanden kann der Übertrag auch2 betragen. Die Bündelung erhält den Wert. Die Beschreibung des konkreten Wegs erfasst Stellenzuordnung, stellenweise Addition und vorhandenen Übertrag. Alle Summanden, relevanten Rechenteil-, Zwischen- und Endwerte bleiben nichtnegative ganze Zahlen bis 1 000. Keine Kommazahlen, Einheitenumrechnungen, allgemeine Algorithmusformulierung oder Beweisforderung.",
+          "status": "Didaktische Konkretisierung; GS-Zahlenrahmen ausdrücklich gewählt, nicht als amtliche Obergrenze der Zielzeile belegt.",
+          "range_max": 1000
         },
         {
           "track": "FSP Lernen",
-          "goal": "Das Kind kennt das schriftliche Additionsverfahren für zwei nichtnegative ganzzahlige Summanden mit Übertrag im Zahlenraum bis 100.",
-          "criterion": "Stellenzuordnung, Übertrag und Ergebnis stimmen; beide Summanden, relevante Zwischenwerte und die Summe liegen bis 100. Die Zahlen sind ganzzahlig und nichtnegativ.",
+          "goal": "Das Kind kennt im gelernten Kontext das schriftliche Additionsverfahren für zwei nichtnegative ganzzahlige Summanden, auch mit Übertrag, bis 100. Drei Summanden sind ein alternativ gewählter didaktischer Differenzierungsausschnitt und setzen das dafür gelernte Verfahren voraus. Es stellt den konkreten Übertrag als wertgleiches dekadisches Bündeln dar und beschreibt den eigenen Rechenweg in richtiger Reihenfolge.",
+          "criterion": "Stellenzuordnung und Summe stimmen. Vorhandene Überträge werden mit ihrem Stellenwert richtig berücksichtigt; bei drei Summanden kann der Übertrag auch2 betragen. Die Bündelung erhält den Wert. Die Beschreibung des konkreten Wegs erfasst Stellenzuordnung, stellenweise Addition und vorhandenen Übertrag. Alle Summanden, relevanten Rechenteil-, Zwischen- und Endwerte bleiben nichtnegative ganze Zahlen bis 100. Keine Kommazahlen, Einheitenumrechnungen, allgemeine Algorithmusformulierung oder Beweisforderung.",
           "scope_status": "derived",
-          "status": "Didaktische Konkretisierung; die Zahlenraumgrenze ist aus dem übergreifenden Ziel abgeleitet.",
+          "status": "Didaktische Konkretisierung; FSP-Zahlenrahmen aus übergreifendem Ziel35415 abgeleitet; drei Summanden aus Bemerkung, Bündelung und Beschreibung didaktisch konkretisiert.",
           "range_max": 100
         }
       ],
       "fsp_scope": {
         "status": "derived",
-        "summary": "Bis 100 · didaktischer Rahmen für zwei ganzzahlige Summanden",
-        "detail": "Das übergreifende FSP3/4-Ziel nennt Operationsvorstellungen im Zahlenraum bis 100. Das Ziel zum schriftlichen Verfahren nennt zwei Summanden und Übertrag, aber keine eigene Zahlenraumobergrenze. Für dieses Feinziel wird deshalb ein ganzzahliger Ausschnitt bis 100 gewählt. Dies ist keine amtliche Höchstgrenze aller schriftlichen Additionen; die Bemerkung lässt unterschiedliche Stellenzahlen und bei Größen auch Kommazahlen zu.",
+        "summary": "Bis 100 · didaktischer Rahmen; zwei Summanden, optional drei als Differenzierung",
+        "detail": "Übergreifendes Ziel35415 trägt den didaktischen Rahmen bis100.35498/35499 nennen keine eigene Zahlenraumobergrenze. Zwei Summanden ausdrücklich; drei aus Differenzierungsbemerkung didaktisch gewählt. Bündelveranschaulichung und Beschreibung des konkreten gelernten Wegs sind didaktische Konkretisierungen mit getrennten Voraussetzungen und Sprachkontext. GS bis 1 000 ist ebenfalls ein ausdrücklich gewählter Planungsrahmen, keine in2068 genannte Obergrenze. Keine vollständige GS-Zieldeckung.",
         "max_value": 100,
         "source_ids": [
           "Q-MA-page139_35499",
           "Q-MA-page139_35415"
         ],
-        "planning_rule": "Beide nichtnegativen ganzzahligen Summanden, relevante Zwischenwerte und die Summe bleiben bis 100. Kommazahlen, Größenumrechnungen und weitere Summanden gehören nicht zu diesem Feinziel."
+        "planning_rule": "Zwei nichtnegative ganzzahlige Summanden, alternativ drei bei dafür gelerntem Verfahren. Alle Summanden, relevanten Rechenteil-, Zwischen- und Endwerte bleiben bis 100; kein zwischenzeitliches Überschreiten. Übertrag und Stellenwert unterscheiden, auch Übertrag2 bei drei Summanden berücksichtigen. Keine Kommazahlen oder Einheitenumrechnungen. Nur konkreter gelernter Rechenweg; keine allgemeine Algorithmus- oder Beweisforderung. Darstellung und Hilfsmittel bestimmt die Lehrkraft; Freitext ist nicht automatisch fachlich validiert."
       },
       "context_source_ids": [
         "Q-MA-page139_35415"
       ],
       "scope_review": {
-        "batch": "MA-010",
+        "batch": "MA-196",
         "decision": "derived",
         "target_limit_explicit": false,
         "reference_pages": [
           17,
           21
         ]
-      }
+      },
+      "prerequisite_source_ids": [
+        "Q-MA-page139_35461",
+        "Q-MA-page139_35468"
+      ]
     },
     {
       "id": "MA-006",

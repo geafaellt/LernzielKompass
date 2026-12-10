@@ -1,0 +1,56 @@
+{
+  "id": "MA-196",
+  "date": "2026-12-10",
+  "status": "integrated_with_documented_limits",
+  "base_commit": "efea70be8c6f3e0cae9f71a8ca0af75a4189e5ad",
+  "scope": "MA005 schriftliche Addition; Integration der fachlichen Entscheidungen MA195",
+  "decision": "Zwei Summanden mit Übertrag sind ausdrücklich belegt (35499). Drei Summanden sind didaktische Differenzierung aus der Bemerkung zur Summandenzahl. Die Darstellung des konkreten Übertrags als wertgleiches Bündeln verbindet das gelernte Verfahren mit der gesonderten Stellenwertvoraussetzung35461/35468; diese ist kein eigener Verfahrensbeleg und ihr Beherrschen wird nicht als Ebene dieses Anschlusses übernommen. Die umgangssprachliche Beschreibung des eigenen gelernten Rechenwegs ist didaktisch aus dem Verfahren und dem übergreifenden Sprachziel35415 konkretisiert. Keine allgemeine Algorithmusbeschreibung oder Beweisforderung. GS bis 1 000 ist hier ein gewählter didaktischer Planungsrahmen, keine ausdrückliche Obergrenze2068. FSP bis 100 ist didaktisch aus35415 abgeleitet;35498/35499 nennen keine eigene Obergrenze. Keine vollständige GS-Zieldeckung: oberhalb100 sowie allgemeine Verfahrensbegründung und flexible Darstellungsvielfalt sind nicht abgedeckt. Keine Aufgaben, Lernhandlungen oder Hilfsmittel automatisch befüllen; Lehrkraftentwürfe bleiben ungeprüfter Freitext.",
+  "resolved_question": {
+    "gs_id": "page912_2068",
+    "scope": "Dritter Summand als Differenzierung, Bündelveranschaulichung2070, Algorithmusbeschreibung187202 und konkreter GS-Planungsrahmen.",
+    "status": "offen",
+    "reason": "Fachliche Ausschnitte in MA195 begrenzt entschieden; Integration und Anzeigeprüfung auf MA005 noch offen. Keine neue Frage und kein neuer Erstanschluss.",
+    "candidate_ids": [
+      "page139_35498",
+      "page139_35499",
+      "page139_35461",
+      "page139_35468",
+      "page139_37851",
+      "page139_37885"
+    ],
+    "follow_up": "MA195 auf bestehender MA-005 integrieren: zwei Summanden als ausdrücklichen Kern, drei nur als didaktische Differenzierung; Bündelveranschaulichung2070 und konkrete Beschreibung187202 mit getrennten Belegarten aufnehmen. FSP35415 als übergreifenden Sprach- und Zahlenraumkontext kennzeichnen,35468 nur als Stellenwertvoraussetzung. GS bis1000 ausdrücklich gewählter didaktischer Planungsrahmen, keine amtliche Obergrenze2068. Alle Summanden, relevanten Zwischenwerte und Summe begrenzen; bei drei Summanden Übertrag2 berücksichtigen. Danach Frage2068 mit Grenzen schließen und schriftliche Subtraktion2076 prüfen. Deutsch bleibt abgeschlossen.",
+    "recorded_by": "MA-194",
+    "last_review": "MA-195",
+    "limited_connection": "MA-005"
+  },
+  "source_review": "Amtliche Definition Kennen beider Pläne erneut gelesen: gelerntes Gebiet/Kontext. Hauptziel2068 bzw35498, keine Zielhandlung als Lernzielebene. Fachliche Einzelentscheidungen und beide FSP-Bänder siehe MA194/195; stufengleich3/4 bevorzugt. Keine neue PDF-Bildprüfung.",
+  "counts": {
+    "cards": 144,
+    "inventory_rows": 236,
+    "new_cards": 0,
+    "closed_questions": 1,
+    "open_questions": 23,
+    "new_inventory_rows": 1
+  },
+  "continuation": "GS3 schriftliche Subtraktion2076 und sämtliche Unterziele vollständig inventarisieren und gegen beide FSP-Bänder prüfen. Verfahrenswahl, Entbündelung, Beschreibung und Zahlenraum getrennt behandeln; MA005/MA007 erhalten. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "correction": "Erster Check beanstandete nicht inventarisierten Fortsetzungspunkt2076; Hauptziel als offen aufgenommen, Unterziele weiterhin offen.",
+    "checks": [
+      "update-mathematik.py",
+      "check-deutsch.py",
+      "prepare-pages.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "check-mathematik-live-ma-196.cjs",
+      "check-learning-levels.cjs"
+    ],
+    "limits": "Keine UI-Codeänderung; gezielter Funktionslauf MA005/MA007 mit Regression und Mobil320/390, kein neuer vollständiger144-Karten-Funktionslauf. Browserdownload nach Verbindungsabbrüchen per fortgesetztem HTTP/1.1 erfolgreich.143 andere Mathematikkarten unverändert.",
+    "browser_retry": "Lernzielebenentest scheiterte zunächst am Browserstart-Zeitlimit; Wiederholung bestanden:457 Karten/914 Seiten."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.477"
+  }
+}

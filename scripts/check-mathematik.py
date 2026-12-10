@@ -219,6 +219,18 @@ for card in cards:
     additional_gs_ids = check_additional_gs_groups(card)
     used_anchors.update(additional_gs_ids)
     expected_sources.update('Q-MA-' + rid for rid in additional_gs_ids)
+    # Prerequisites are source evidence, never additional learning-level parents.
+    prerequisite_ids = card.get('prerequisite_source_ids', [])
+    assert len(prerequisite_ids) == len(set(prerequisite_ids)), card_id
+    for sid in prerequisite_ids:
+        rid = sid.removeprefix('Q-MA-')
+        assert rid in anchors and rid not in card['fsp_target_ids'], (card_id, sid)
+        row = anchors[rid]
+        assert rid.startswith('page139_') and row['grade'] == fsp_band, (card_id, sid)
+        assert sources[sid]['url'] == row['url'], (card_id, sid)
+        assert sources[sid]['version'] == row['version'] == '2019', (card_id, sid)
+        expected_sources.add(sid)
+        used_anchors.add(rid)
     context_ids = card.get('context_source_ids', [])
     assert len(context_ids) == len(set(context_ids)), card_id
     for sid in context_ids:

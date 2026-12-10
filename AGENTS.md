@@ -757,3 +757,10 @@ Dritter Summand als didaktische Differenzierung, Bündeln beim konkreten Übertr
 MA195 auf bestehender MA-005 integrieren: zwei Summanden als ausdrücklichen Kern, drei nur als didaktische Differenzierung; Bündelveranschaulichung2070 und konkrete Beschreibung187202 mit getrennten Belegarten aufnehmen. FSP35415 als übergreifenden Sprach- und Zahlenraumkontext kennzeichnen,35468 nur als Stellenwertvoraussetzung. GS bis1000 ausdrücklich gewählter didaktischer Planungsrahmen, keine amtliche Obergrenze2068. Alle Summanden, relevanten Zwischenwerte und Summe begrenzen; bei drei Summanden Übertrag2 berücksichtigen. Danach Frage2068 mit Grenzen schließen und schriftliche Subtraktion2076 prüfen. Deutsch bleibt abgeschlossen.
 
 144 Karten,235 Inventurzeilen,24 offene Fragen; App1.476 unverändert. Deutsch bleibt abgeschlossen.
+
+
+## MA-196 · Schriftliche Addition integriert
+
+MA005 enthält den begrenzten Zweieranschluss, drei Summanden als didaktische Differenzierung sowie konkrete Bündelveranschaulichung und Beschreibung. Voraussetzungen, übergreifender Sprachbeleg und amtliche Lernzielebene Kennen bleiben getrennt. GS1000 gewählt, FSP100 aus35415 abgeleitet; keine erfundene ausdrückliche Verfahrensgrenze.144 Karten,236 Inventurzeilen (2076 als offener Fortsetzungspunkt ergänzt),23 offene Registerfragen. App1.477.
+
+GS3 schriftliche Subtraktion2076 und sämtliche Unterziele vollständig inventarisieren und gegen beide FSP-Bänder prüfen. Verfahrenswahl, Entbündelung, Beschreibung und Zahlenraum getrennt behandeln; MA005/MA007 erhalten. Deutsch bleibt abgeschlossen.
