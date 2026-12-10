@@ -1,0 +1,75 @@
+{
+  "id": "MA-195",
+  "date": "2026-12-10",
+  "status": "bounded_candidates_reviewed_integration_pending",
+  "base_commit": "62715c8c82162bb0256b3c91305e0a478f6c2b6b",
+  "scope": "GS3 schriftliche Addition: Summandenzahl, Bündelung, Verfahrensbeschreibung und Planungsrahmen",
+  "rows": [
+    {
+      "gs_id": "page912_2068",
+      "decision": "Kennen bleibt die amtliche Ebene beider Verfahrenshauptziele2068/35498. Der gesamte Block ist nicht durch einen einzelnen richtigen Rechenerfolg nachgewiesen. Keine ausdrückliche Zahlenraumobergrenze der Verfahrenszeilen. GS1000 ist für die geplante Karte eine gewählte didaktische Begrenzung, nicht aus Nachbarziel2064 geerbte Evidenz.",
+      "official_learning_level": "Kennen",
+      "integration": "pending_on_existing_MA-005"
+    },
+    {
+      "gs_id": "page912_2069",
+      "decision": "Zwei Summanden mit Übertrag direkt durch35499 belegt. Drei Summanden als begrenzte didaktische Differenzierung durch die Bemerkung zur Summandenzahl gestützt; kein amtliches Drei-Summanden-Unterziel. Voraussetzung: gelerntes Verfahren für die gewählte Summandenzahl. Ein Übertrag kann bei drei Summanden2 betragen; Kriterien dürfen ihn nicht auf1 beschränken.",
+      "official_learning_level": "Kennen",
+      "integration": "pending_on_existing_MA-005"
+    },
+    {
+      "gs_id": "page912_2070",
+      "decision": "Bedingter didaktischer Teilanschluss: den konkreten Übertrag im gelernten schriftlichen Additionsweg als wertgleiches dekadisches Bündeln darstellen. Verfahrensbeleg35498/35499 und Stellenwertvoraussetzung35461/35468 gemeinsam, aber getrennt ausweisen.35468 allein belegt kein schriftliches Verfahren. Kein ausdrückliches FSP-Unterziel zur Veranschaulichung behaupten; keine bestimmte Darstellung oder Hilfsmittel automatisch vorgeben.",
+      "official_learning_level": "Kennen",
+      "integration": "pending_on_existing_MA-005"
+    },
+    {
+      "gs_id": "page912_187202",
+      "decision": "Bedingter didaktischer Teilanschluss: die Schritte des eigenen gelernten schriftlichen Additionswegs in ihrer richtigen Reihenfolge umgangssprachlich beschreiben, einschließlich Stellenzuordnung und vorhandenem Übertrag.35498/35499 liefert den Verfahrensgegenstand, übergreifendes Sprachziel35415 die Beschreibung eigener Rechenwege. Kein übernommener Operator aus35485. Keine allgemeine Algorithmusformulierung, formale Fachsprache oder Beweisforderung daraus ableiten.",
+      "official_learning_level": "Kennen",
+      "integration": "pending_on_existing_MA-005"
+    }
+  ],
+  "fsp_band_review": {
+    "3/4": "Stufengleichen Verfahrensanschluss35498/35499 bevorzugen;35461/35468 nur als gesonderte Voraussetzung und35415 als übergreifenden Kontext verwenden.",
+    "1/2": "37851/37863/37871/37885 belegen vorbereitende Rechenhandlungen, Stellenwerte und individuelle Wege, kein hinreichend belegtes schriftliches Additionsverfahren. Kein Ausschluss allein wegen Zahlenraum20."
+  },
+  "scope_rule": "FSP bis100 didaktisch aus35415 abgeleitet; Verfahrenszeilen ohne eigene Obergrenze. GS bis1000 nur ausdrücklich gewählter didaktischer Planungsrahmen. Nichtnegative ganze Summanden, alle relevanten Rechenteil-, Zwischen- und Endwerte innerhalb des jeweiligen Rahmens. Übertrag als Stellenanzahl und sein Stellenwert korrekt unterscheiden. Währungs-/Längeneinheiten und Kommaschreibweise nicht mit allgemeinem Dezimalzahlenrechnen gleichsetzen und nicht in diesen Ausschnitt aufnehmen. Keine vollständige GS-Zieldeckung.",
+  "source_verification": {
+    "method": "Amtliche HTML-Ansichten beider Pläne erneut gelesen; FSP-Roh-HTML bestätigt35415 als übergreifenden Sprachkontext und35498/35499 als Haupt-/Unterziel.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2068",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2070",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187202",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35498",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35499",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35468",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35415",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37851"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung. Die zusammengesetzten Unterzielanschlüsse sind didaktische Ableitungen, keine wörtlich übereinstimmenden FSP-Unterziele."
+  },
+  "counts": {
+    "cards": 144,
+    "inventory_rows": 235,
+    "open_questions": 24,
+    "new_cards": 0,
+    "new_inventory_rows": 0,
+    "closed_questions": 0
+  },
+  "continuation": "MA195 auf bestehender MA-005 integrieren: zwei Summanden als ausdrücklichen Kern, drei nur als didaktische Differenzierung; Bündelveranschaulichung2070 und konkrete Beschreibung187202 mit getrennten Belegarten aufnehmen. FSP35415 als übergreifenden Sprach- und Zahlenraumkontext kennzeichnen,35468 nur als Stellenwertvoraussetzung. GS bis1000 ausdrücklich gewählter didaktischer Planungsrahmen, keine amtliche Obergrenze2068. Alle Summanden, relevanten Zwischenwerte und Summe begrenzen; bei drei Summanden Übertrag2 berücksichtigen. Danach Frage2068 mit Grenzen schließen und schriftliche Subtraktion2076 prüfen. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py"
+    ],
+    "limits": "Reiner Audit ohne Appänderung; keine neue Browserprüfung. App-Integration und deren Tests stehen aus."
+  },
+  "publication": {
+    "status": "pending",
+    "app_changed": false,
+    "app_version": "1.476"
+  }
+}

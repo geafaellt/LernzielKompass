@@ -748,3 +748,12 @@ MA-194 inventarisiert GS3 schriftliche Addition vollständig:2068 Hauptziel Kenn
 MA194 weiterführen: MA005 im GS3-Block2068/2069 präzisieren, dritten Summanden nur als ausdrücklich didaktische Differenzierung aus FSP35499-Bemerkung prüfen.2070 Bündelveranschaulichung und187202 Algorithmusbeschreibung gegen FSP35498/35499 und35461/35468 konkret abschließen; Voraussetzungen nicht als vollständigen Verfahrensbeleg ausgeben. GS-Zahlenrahmen gesondert belegen oder als gewählten Planungsrahmen kennzeichnen, keine Übernahme aus Nachbarhauptziel2064. Danach schriftliche Subtraktion2076. Deutsch abgeschlossen halten.
 
 235 Inventurzeilen,144 Karten,24 offene Fragen; App1.476 unverändert. Nachweise in review_batch_194.json.
+
+
+## MA-195 · Schriftliche Addition fachlich präzisiert
+
+Dritter Summand als didaktische Differenzierung, Bündeln beim konkreten Übertrag und Beschreibung des eigenen gelernten Verfahrens begrenzt bestätigt. Verfahrensziel, Stellenwertvoraussetzung und übergreifendes Sprachziel bleiben getrennt. Belege und Grenzen: review_batch_195.json. Kartenintegration steht noch aus; keine neue Karte oder geschlossene Registerfrage.
+
+MA195 auf bestehender MA-005 integrieren: zwei Summanden als ausdrücklichen Kern, drei nur als didaktische Differenzierung; Bündelveranschaulichung2070 und konkrete Beschreibung187202 mit getrennten Belegarten aufnehmen. FSP35415 als übergreifenden Sprach- und Zahlenraumkontext kennzeichnen,35468 nur als Stellenwertvoraussetzung. GS bis1000 ausdrücklich gewählter didaktischer Planungsrahmen, keine amtliche Obergrenze2068. Alle Summanden, relevanten Zwischenwerte und Summe begrenzen; bei drei Summanden Übertrag2 berücksichtigen. Danach Frage2068 mit Grenzen schließen und schriftliche Subtraktion2076 prüfen. Deutsch bleibt abgeschlossen.
+
+144 Karten,235 Inventurzeilen,24 offene Fragen; App1.476 unverändert. Deutsch bleibt abgeschlossen.
