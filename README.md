@@ -1017,3 +1017,10 @@ App1.476; Quellen, Grenzen und Nachweise in review_batch_193.json.
 MA005 enthält den begrenzten Zweieranschluss, drei Summanden als didaktische Differenzierung sowie konkrete Bündelveranschaulichung und Beschreibung. Voraussetzungen, übergreifender Sprachbeleg und amtliche Lernzielebene Kennen bleiben getrennt. GS1000 gewählt, FSP100 aus35415 abgeleitet; keine erfundene ausdrückliche Verfahrensgrenze.144 Karten,236 Inventurzeilen (2076 als offener Fortsetzungspunkt ergänzt),23 offene Registerfragen. App1.477.
 
 GS3 schriftliche Subtraktion2076 und sämtliche Unterziele vollständig inventarisieren und gegen beide FSP-Bänder prüfen. Verfahrenswahl, Entbündelung, Beschreibung und Zahlenraum getrennt behandeln; MA005/MA007 erhalten. Deutsch bleibt abgeschlossen.
+
+
+## MA-198 · Schriftliches Abziehverfahren integriert
+
+MA145 verbindet GS2076/2077/187203/187206 mit FSP35498/35500/35502. Beide Kennen; Entbündelung als Bemerkungsbeleg, konkrete Beschreibung didaktisch aus35415. GS1000 gewählt/FSP100 abgeleitet, einschließlich Zwischenwerte und Nullstellen.145 Karten,111 stufengleich,34 stufenübergreifend,239 Inventurzeilen,24 Registerfragen. App1.478.
+
+Schriftliche Subtraktion2076 abschließend bilanzieren: Ergänzungsverfahren35501 als gesonderten positiven Kandidaten prüfen, Verfahren und Nullfall nicht mit Entbündelung im Abziehverfahren gleichsetzen. MA145 erhält den integrierten Abziehausschnitt. Danach GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren. Deutsch bleibt abgeschlossen.

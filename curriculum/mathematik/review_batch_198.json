@@ -1,0 +1,35 @@
+{
+  "id": "MA-198",
+  "date": "2026-12-10",
+  "status": "integrated_with_remaining_procedure_question",
+  "base_commit": "2c1bd8dba7c0fab98a065db5ac4932bbdc803571",
+  "decision": "Stufengleicher begrenzter Anschluss: schriftliches Abziehverfahren mit einem Subtrahenden, auch mit Übertrag (FSP35500/35502). Die Entbündelveranschaulichung ist in der Bemerkung zu35502 belegt; sie ist kein eigenes FSP-Hauptziel. Die umgangssprachliche Beschreibung des eigenen gelernten Wegs ist didaktisch aus dem Verfahren und dem übergreifenden Sprachziel35415 konkretisiert. Beim Entbündeln bleibt der Gesamtwert des Minuenden erhalten und der Subtrahend unverändert. Kein gleichsinniges Erhöhen beider Operanden daraus ableiten. Ergänzungsverfahren35501 ist ein gesonderter positiver Kandidat, hier nicht integriert. GS bis 1 000 ist ein ausdrücklich gewählter didaktischer Planungsrahmen, keine Obergrenze der Zielzeile2076. FSP bis 100 ist aus35415 didaktisch abgeleitet; Verfahrenszeilen nennen keine eigene Obergrenze. Keine vollständige GS-Zieldeckung: Zahlen oberhalb100, allgemeine Algorithmusformulierung und Verfahrensbegründungen sind nicht erfasst. Aufgaben, Lernhandlungen, Darstellung und Hilfsmittel bestimmt die Lehrkraft; Freitext wird nicht automatisch fachlich validiert.",
+  "source_review": "Fachliche Einzelprüfung und beide FSP-Bänder MA197; amtliche Zielblöcke und Definition Kennen erneut gelesen. GS2076 Hauptziel,2077 Unterziel,187203/187206 Unterunterziele. FSP35498 Hauptziel,35500 Unterziel,35502 Unterunterziel; Bemerkung und übergreifender Kontext35415 getrennt. Keine neue PDF-Bildprüfung.",
+  "counts": {
+    "cards": 145,
+    "new_cards": 1,
+    "new_inventory_rows": 0,
+    "inventory_rows": 239,
+    "open_questions": 24,
+    "closed_questions": 0
+  },
+  "continuation": "Schriftliche Subtraktion2076 abschließend bilanzieren: Ergänzungsverfahren35501 als gesonderten positiven Kandidaten prüfen, Verfahren und Nullfall nicht mit Entbündelung im Abziehverfahren gleichsetzen. MA145 erhält den integrierten Abziehausschnitt. Danach GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "update-mathematik.py",
+      "check-deutsch.py",
+      "prepare-pages.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "check-mathematik-live-ma-198.cjs",
+      "check-learning-levels.cjs"
+    ],
+    "limits": "Keine UI-Codeänderung; gezielter Funktionslauf MA005/MA007/MA145 mit Regression und Mobil320/390, kein neuer vollständiger145-Karten-Funktionslauf. Lernzielebenen458Karten/916Seiten geprüft.144 Bestandskarten unverändert. Keine neue PDF-Bildprüfung."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.478"
+  }
+}

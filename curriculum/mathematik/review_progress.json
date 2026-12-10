@@ -1,8 +1,8 @@
 {
-  "last_batch": "MA-197",
+  "last_batch": "MA-198",
   "complete": false,
   "counts": {
-    "cards": 144,
+    "cards": 145,
     "cross_band": 34
   },
   "source_plans": {
@@ -4128,10 +4128,76 @@
       "operator": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187202",
       "version": "2026"
+    },
+    "page912_2076": {
+      "id": "page912_2076",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "level": 1,
+      "parent_target_id": "page912_2076",
+      "operator": "Kennen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2076",
+      "version": "2026"
+    },
+    "page912_2077": {
+      "id": "page912_2077",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "level": 2,
+      "parent_target_id": "page912_2076",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2077",
+      "version": "2026"
+    },
+    "page912_187203": {
+      "id": "page912_187203",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "level": 3,
+      "parent_target_id": "page912_2076",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187203",
+      "version": "2026"
+    },
+    "page912_187206": {
+      "id": "page912_187206",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "level": 3,
+      "parent_target_id": "page912_2076",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187206",
+      "version": "2026"
+    },
+    "page139_35500": {
+      "id": "page139_35500",
+      "grade": "3/4",
+      "area_id": "MA-page139_35417",
+      "area": "Lernbereich 2: Die Welt um mich herum",
+      "level": 2,
+      "parent_target_id": "page139_35498",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35500",
+      "version": "2019"
+    },
+    "page139_35502": {
+      "id": "page139_35502",
+      "grade": "3/4",
+      "area_id": "MA-page139_35417",
+      "area": "Lernbereich 2: Die Welt um mich herum",
+      "level": 3,
+      "parent_target_id": "page139_35498",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35502",
+      "version": "2019"
     }
   },
   "next_id": "page912_2076",
-  "next_step": "MA197 integrieren: eine neue Karte für das gelernte schriftliche Abziehverfahren mit einem Subtrahenden, Entbündelung im Minuenden und konkreter Beschreibung des eigenen Wegs. GS2076/2077/187203/187206; FSP35498/35500/35502 plus übergreifender Kontext35415. Bemerkungsbeleg zur Entbündelung und didaktischer Sprachanschluss getrennt markieren. GS1000 gewählt, FSP100 didaktisch abgeleitet; Nullstellen, wertgleiche Umgruppierung und alle Zwischenwerte beachten. Ergänzungsverfahren35501 nicht als Nichtanschluss oder bereits integrierte Entbündelung ausgeben. Danach Rest des Blocks bilanzieren und187205 Multiplikation/Division fortsetzen. Deutsch bleibt abgeschlossen.",
+  "next_step": "Schriftliche Subtraktion2076 abschließend bilanzieren: Ergänzungsverfahren35501 als gesonderten positiven Kandidaten prüfen, Verfahren und Nullfall nicht mit Entbündelung im Abziehverfahren gleichsetzen. MA145 erhält den integrierten Abziehausschnitt. Danach GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4506,7 +4572,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_197.json",
+  "last_review_file": "review_batch_198.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -5032,11 +5098,11 @@
     },
     {
       "gs_id": "page912_2076",
-      "scope": "Integration des begrenzten schriftlichen Abziehverfahrens einschließlich Entbündelung und Beschreibung; Ergänzungsverfahren gesondert bilanzieren.",
+      "scope": "Gesonderter Anschluss des Ergänzungsverfahrens35501 und Abschlussbilanz2076.",
       "status": "offen",
       "recorded_by": "MA-197",
-      "last_review": "MA-197",
-      "reason": "Positive Quellenprüfung MA197; Integration und Anzeigenachweise stehen aus.",
+      "last_review": "MA-198",
+      "reason": "Abziehverfahren einschließlich Entbündelung und konkreter Beschreibung aufMA145 integriert. Ergänzungsverfahren ist kein Nichtanschluss, aber noch nicht integriert.",
       "candidate_ids": [
         "page139_35498",
         "page139_35500",
@@ -5044,7 +5110,8 @@
         "page139_35502",
         "page139_35415"
       ],
-      "follow_up": "MA197 integrieren: eine neue Karte für das gelernte schriftliche Abziehverfahren mit einem Subtrahenden, Entbündelung im Minuenden und konkreter Beschreibung des eigenen Wegs. GS2076/2077/187203/187206; FSP35498/35500/35502 plus übergreifender Kontext35415. Bemerkungsbeleg zur Entbündelung und didaktischer Sprachanschluss getrennt markieren. GS1000 gewählt, FSP100 didaktisch abgeleitet; Nullstellen, wertgleiche Umgruppierung und alle Zwischenwerte beachten. Ergänzungsverfahren35501 nicht als Nichtanschluss oder bereits integrierte Entbündelung ausgeben. Danach Rest des Blocks bilanzieren und187205 Multiplikation/Division fortsetzen. Deutsch bleibt abgeschlossen."
+      "follow_up": "Schriftliche Subtraktion2076 abschließend bilanzieren: Ergänzungsverfahren35501 als gesonderten positiven Kandidaten prüfen, Verfahren und Nullfall nicht mit Entbündelung im Abziehverfahren gleichsetzen. MA145 erhält den integrierten Abziehausschnitt. Danach GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren. Deutsch bleibt abgeschlossen.",
+      "limited_connection": "MA-145"
     }
   ],
   "remaining_scopes": [
@@ -6092,7 +6159,7 @@
       "page912_2076"
     ],
     "rows": 239,
-    "note": "MA197:239 Inventurzeilen; schriftliche Subtraktion vollständig mit2076/2077/187203/187206.144 Karten,23 bestehende Fragen plus1 gebündelte Integrationsfrage =24. Keine Kartenintegration oder neue Erstanschlüsse behauptet.",
+    "note": "MA198:239 Inventurzeilen,145 Karten,24 Registerfragen. Vier bereits inventarisierte GS-Zeilen aufMA145 begrenzt zugeordnet; keine neue Inventur. Ergänzungsverfahren als Restfrage erhalten.",
     "sampled_gs_blocks": [
       "page912_2267"
     ]

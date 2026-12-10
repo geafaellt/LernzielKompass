@@ -1,10 +1,10 @@
-# Mathematik-Abgleich · MA-197
+# Mathematik-Abgleich · MA-198
 
-**Aktueller Fortsetzungspunkt MA-197:** MA197 integrieren: eine neue Karte für das gelernte schriftliche Abziehverfahren mit einem Subtrahenden, Entbündelung im Minuenden und konkreter Beschreibung des eigenen Wegs. GS2076/2077/187203/187206; FSP35498/35500/35502 plus übergreifender Kontext35415. Bemerkungsbeleg zur Entbündelung und didaktischer Sprachanschluss getrennt markieren. GS1000 gewählt, FSP100 didaktisch abgeleitet; Nullstellen, wertgleiche Umgruppierung und alle Zwischenwerte beachten. Ergänzungsverfahren35501 nicht als Nichtanschluss oder bereits integrierte Entbündelung ausgeben. Danach Rest des Blocks bilanzieren und187205 Multiplikation/Division fortsetzen. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-198:** Schriftliche Subtraktion2076 abschließend bilanzieren: Ergänzungsverfahren35501 als gesonderten positiven Kandidaten prüfen, Verfahren und Nullfall nicht mit Entbündelung im Abziehverfahren gleichsetzen. MA145 erhält den integrierten Abziehausschnitt. Danach GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren. Deutsch bleibt abgeschlossen.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
-Einhundertvierundvierzig Karten dokumentieren begrenzte Anschlüsse. Einhundertzehn liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143 und MA-144 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
+Einhundertfünfundvierzig Karten dokumentieren begrenzte Anschlüsse. Einhundertelf liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143 und MA-144 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
 
 | Karten | Geprüfte Ausschnitte |
 | --- | --- |
@@ -2558,3 +2558,10 @@ GS3 schriftliche Subtraktion2076 und sämtliche Unterziele vollständig inventar
 GS2076/2077/187203/187206 vollständig inventarisiert und gegen beide FSP-Bänder geprüft. Stufengleicher positiver Anschluss an das gelernte Abziehverfahren35498/35500/35502; Entbündelung als Bemerkungsbeleg, konkrete Beschreibung didaktisch mit Sprachkontext35415. Ergänzungsverfahren bleibt getrennt. Integration offen.239 Inventurzeilen,144 Karten,24 Registerfragen. App1.477 unverändert.
 
 MA197 integrieren: eine neue Karte für das gelernte schriftliche Abziehverfahren mit einem Subtrahenden, Entbündelung im Minuenden und konkreter Beschreibung des eigenen Wegs. GS2076/2077/187203/187206; FSP35498/35500/35502 plus übergreifender Kontext35415. Bemerkungsbeleg zur Entbündelung und didaktischer Sprachanschluss getrennt markieren. GS1000 gewählt, FSP100 didaktisch abgeleitet; Nullstellen, wertgleiche Umgruppierung und alle Zwischenwerte beachten. Ergänzungsverfahren35501 nicht als Nichtanschluss oder bereits integrierte Entbündelung ausgeben. Danach Rest des Blocks bilanzieren und187205 Multiplikation/Division fortsetzen. Deutsch bleibt abgeschlossen.
+
+
+## MA-198 · Schriftliches Abziehverfahren integriert
+
+MA145 verbindet GS2076/2077/187203/187206 mit FSP35498/35500/35502. Beide Kennen; Entbündelung als Bemerkungsbeleg, konkrete Beschreibung didaktisch aus35415. GS1000 gewählt/FSP100 abgeleitet, einschließlich Zwischenwerte und Nullstellen.145 Karten,111 stufengleich,34 stufenübergreifend,239 Inventurzeilen,24 Registerfragen. App1.478.
+
+Schriftliche Subtraktion2076 abschließend bilanzieren: Ergänzungsverfahren35501 als gesonderten positiven Kandidaten prüfen, Verfahren und Nullfall nicht mit Entbündelung im Abziehverfahren gleichsetzen. MA145 erhält den integrierten Abziehausschnitt. Danach GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren. Deutsch bleibt abgeschlossen.

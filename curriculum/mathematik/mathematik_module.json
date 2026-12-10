@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-10.1",
+  "version": "MA-2026-12-10.2",
   "checked_on": "2026-12-10",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2048,6 +2048,42 @@
       "title": "GS Mathematik 3 · Beschreiben des Additionsalgorithmus",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187202",
       "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_2076",
+      "title": "GS Mathematik3 · Schriftliche Subtraktion · page912_2076",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2076",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_2077",
+      "title": "GS Mathematik3 · Schriftliche Subtraktion · page912_2077",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2077",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187203",
+      "title": "GS Mathematik3 · Schriftliche Subtraktion · page912_187203",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187203",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187206",
+      "title": "GS Mathematik3 · Schriftliche Subtraktion · page912_187206",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187206",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page139_35500",
+      "title": "FSP Mathematik3/4 · Schriftliche Subtraktion · page139_35500",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35500",
+      "version": "2019"
+    },
+    {
+      "id": "Q-MA-page139_35502",
+      "title": "FSP Mathematik3/4 · Schriftliche Subtraktion · page139_35502",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35502",
+      "version": "2019"
     }
   ],
   "connections": [
@@ -13880,6 +13916,91 @@
         "Q-MA-page139_38035",
         "Q-MA-page139_37739"
       ]
+    },
+    {
+      "id": "MA-145",
+      "subject": "Mathematik",
+      "theme": "Schriftliches Abziehen mit Entbündelung",
+      "app_area": "MA-page912_1999",
+      "status": "Begrenzter Anschluss · Zahlenraum didaktisch abgeleitet",
+      "gs_anchor": "GS Mathematik Kl.3 · Zahl und Operation · Schriftliche Subtraktion mit einem Subtrahenden",
+      "fsp_anchor": "FSP Lernen Mathematik Kl.3/4 · Die Welt um mich herum · Schriftliches Abziehverfahren",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Kennen",
+      "operator_relation": "GS: Kennen aus2076 · FSP: Kennen aus35498. Kenntnisse im gelernten Kontext; keine routinemäßige Beherrschung voraussetzen. Subtrahieren, Veranschaulichen und Beschreiben sind Zielhandlungen, keine Lernzielebenen.",
+      "gs_target_ids": [
+        "page912_2076",
+        "page912_2077",
+        "page912_187203",
+        "page912_187206"
+      ],
+      "fsp_target_ids": [
+        "page139_35498",
+        "page139_35500",
+        "page139_35502"
+      ],
+      "source_ids": [
+        "Q-MA-page912_2076",
+        "Q-MA-page912_2077",
+        "Q-MA-page912_187203",
+        "Q-MA-page912_187206",
+        "Q-MA-page139_35498",
+        "Q-MA-page139_35500",
+        "Q-MA-page139_35502",
+        "Q-MA-page139_35415"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "3",
+        "gs_curriculum_band": "3/4",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher begrenzter Anschluss: schriftliches Abziehverfahren mit einem Subtrahenden, auch mit Übertrag (FSP35500/35502). Die Entbündelveranschaulichung ist in der Bemerkung zu35502 belegt; sie ist kein eigenes FSP-Hauptziel. Die umgangssprachliche Beschreibung des eigenen gelernten Wegs ist didaktisch aus dem Verfahren und dem übergreifenden Sprachziel35415 konkretisiert. Beim Entbündeln bleibt der Gesamtwert des Minuenden erhalten und der Subtrahend unverändert. Kein gleichsinniges Erhöhen beider Operanden daraus ableiten. Ergänzungsverfahren35501 ist ein gesonderter positiver Kandidat, hier nicht integriert. GS bis 1 000 ist ein ausdrücklich gewählter didaktischer Planungsrahmen, keine Obergrenze der Zielzeile2076. FSP bis 100 ist aus35415 didaktisch abgeleitet; Verfahrenszeilen nennen keine eigene Obergrenze. Keine vollständige GS-Zieldeckung: Zahlen oberhalb100, allgemeine Algorithmusformulierung und Verfahrensbegründungen sind nicht erfasst. Aufgaben, Lernhandlungen, Darstellung und Hilfsmittel bestimmt die Lehrkraft; Freitext wird nicht automatisch fachlich validiert.",
+      "shared_object_suggestion": "Wertgleiche Entbündelung im Minuenden beim gelernten schriftlichen Abziehen.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind kennt im gelernten Kontext das schriftliche Abziehverfahren mit einem nichtnegativen ganzzahligen Subtrahenden und einem mindestens gleich großen Minuenden bis 1 000, auch mit notwendiger Entbündelung. Es veranschaulicht die wertgleiche Umgruppierung des Minuenden und beschreibt den eigenen gelernten Rechenweg in richtiger Reihenfolge.",
+          "criterion": "Stellenzuordnung und Differenz stimmen. Jede Entbündelung erhält den Gesamtwert des Minuenden; der Subtrahend bleibt unverändert. Nullstellen und erforderliche Entbündelungen über mehrere Stellen werden im gelernten Verfahren richtig berücksichtigt. Stellenanzahlen und Stellenwerte werden unterschieden. Die Beschreibung erfasst Stellenzuordnung, notwendige Entbündelungen und stellenweises Abziehen. Minuend, Subtrahend, Differenz und alle relevanten Rechenteil-, Zwischen- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 1 000. Keine Kommazahlen, Einheitenumrechnungen, allgemeine Algorithmusformulierung oder Beweisforderung.",
+          "status": "Didaktische Konkretisierung; GS-Zahlenrahmen gewählt, nicht als amtliche Obergrenze2076 belegt.",
+          "range_max": 1000
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind kennt im gelernten Kontext das schriftliche Abziehverfahren mit einem nichtnegativen ganzzahligen Subtrahenden und einem mindestens gleich großen Minuenden bis 100, auch mit notwendiger Entbündelung. Es veranschaulicht die wertgleiche Umgruppierung des Minuenden und beschreibt den eigenen gelernten Rechenweg in richtiger Reihenfolge.",
+          "criterion": "Stellenzuordnung und Differenz stimmen. Jede Entbündelung erhält den Gesamtwert des Minuenden; der Subtrahend bleibt unverändert. Nullstellen und erforderliche Entbündelungen über mehrere Stellen werden im gelernten Verfahren richtig berücksichtigt. Stellenanzahlen und Stellenwerte werden unterschieden. Die Beschreibung erfasst Stellenzuordnung, notwendige Entbündelungen und stellenweises Abziehen. Minuend, Subtrahend, Differenz und alle relevanten Rechenteil-, Zwischen- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100. Keine Kommazahlen, Einheitenumrechnungen, allgemeine Algorithmusformulierung oder Beweisforderung.",
+          "scope_status": "derived",
+          "status": "Didaktische Konkretisierung; FSP-Zahlenrahmen aus35415 abgeleitet; Entbündelung auf Bemerkungsbeleg35502 und konkrete Beschreibung auf übergreifenden Sprachkontext gestützt.",
+          "range_max": 100
+        }
+      ],
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 100 · didaktischer Rahmen für das gelernte Abziehverfahren",
+        "detail": "Das übergreifende Ziel35415 nennt Operationsvorstellungen bis100;35498/35500/35502 nennen keine eigene Obergrenze. Der ganzzahlige Rahmen bis100 ist didaktisch abgeleitet. Entbündelung ist Bemerkungsbeleg35502, konkrete Rechenwegbeschreibung didaktisch aus35415 mit Verfahrensbezug. GS bis 1 000 ist ein ausdrücklich gewählter Planungsrahmen, keine belegte Verfahrensobergrenze. Keine vollständige GS-Zieldeckung.",
+        "max_value": 100,
+        "source_ids": [
+          "Q-MA-page139_35500",
+          "Q-MA-page139_35502",
+          "Q-MA-page139_35415"
+        ],
+        "planning_rule": "Minuend mindestens Subtrahend; beide Operanden, Differenz und sämtliche relevanten Rechenteil-, Zwischen- und Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100. Die Entbündelung erhält den Wert des Minuenden; Subtrahend unverändert. Umgruppierte Stellenanzahlen sind keine neu zusammengesetzte dezimale Zahl. Nullstellen und mehrfache Entbündelung nur im dafür gelernten Abziehverfahren. Kein Ergänzungsverfahren, gleichsinniges Erhöhen beider Operanden, negative Differenzen, Kommazahlen oder Einheitenumrechnungen. Keine allgemeine Algorithmus- oder Beweisforderung. Aufgaben und Hilfsmittel legt die Lehrkraft fest; eigene Entwürfe bleiben ungeprüfter Freitext."
+      },
+      "context_source_ids": [
+        "Q-MA-page139_35415"
+      ],
+      "scope_review": {
+        "batch": "MA-198",
+        "decision": "derived",
+        "target_limit_explicit": false,
+        "reference_pages": [
+          17,
+          21
+        ]
+      }
     }
   ]
 }
