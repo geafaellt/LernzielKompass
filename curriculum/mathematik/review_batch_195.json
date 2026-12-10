@@ -68,8 +68,14 @@
     "limits": "Reiner Audit ohne Appänderung; keine neue Browserprüfung. App-Integration und deren Tests stehen aus."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-195",
+    "status": "published_verified",
+    "audit_commit": "e100cdbfc7d9dd564c4b0c34860834f70c1527fd",
+    "pages_run": 48455666753,
+    "pages_status": "success",
     "app_changed": false,
-    "app_version": "1.476"
+    "app_version": "1.476",
+    "live_byte_equal": true,
+    "limits": "Reiner Audit; keine neue Browserprüfung. Kartenintegration bleibt offen."
   }
 }
