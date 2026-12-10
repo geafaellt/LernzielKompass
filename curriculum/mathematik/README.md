@@ -1,6 +1,6 @@
-# Mathematik-Abgleich · MA-196
+# Mathematik-Abgleich · MA-197
 
-**Aktueller Fortsetzungspunkt MA-196:** GS3 schriftliche Subtraktion2076 und sämtliche Unterziele vollständig inventarisieren und gegen beide FSP-Bänder prüfen. Verfahrenswahl, Entbündelung, Beschreibung und Zahlenraum getrennt behandeln; MA005/MA007 erhalten. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-197:** MA197 integrieren: eine neue Karte für das gelernte schriftliche Abziehverfahren mit einem Subtrahenden, Entbündelung im Minuenden und konkreter Beschreibung des eigenen Wegs. GS2076/2077/187203/187206; FSP35498/35500/35502 plus übergreifender Kontext35415. Bemerkungsbeleg zur Entbündelung und didaktischer Sprachanschluss getrennt markieren. GS1000 gewählt, FSP100 didaktisch abgeleitet; Nullstellen, wertgleiche Umgruppierung und alle Zwischenwerte beachten. Ergänzungsverfahren35501 nicht als Nichtanschluss oder bereits integrierte Entbündelung ausgeben. Danach Rest des Blocks bilanzieren und187205 Multiplikation/Division fortsetzen. Deutsch bleibt abgeschlossen.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
@@ -2551,3 +2551,10 @@ MA195 auf bestehender MA-005 integrieren: zwei Summanden als ausdrücklichen Ker
 MA005 enthält den begrenzten Zweieranschluss, drei Summanden als didaktische Differenzierung sowie konkrete Bündelveranschaulichung und Beschreibung. Voraussetzungen, übergreifender Sprachbeleg und amtliche Lernzielebene Kennen bleiben getrennt. GS1000 gewählt, FSP100 aus35415 abgeleitet; keine erfundene ausdrückliche Verfahrensgrenze.144 Karten,236 Inventurzeilen (2076 als offener Fortsetzungspunkt ergänzt),23 offene Registerfragen. App1.477.
 
 GS3 schriftliche Subtraktion2076 und sämtliche Unterziele vollständig inventarisieren und gegen beide FSP-Bänder prüfen. Verfahrenswahl, Entbündelung, Beschreibung und Zahlenraum getrennt behandeln; MA005/MA007 erhalten. Deutsch bleibt abgeschlossen.
+
+
+## MA-197 · Schriftliche Subtraktion geprüft
+
+GS2076/2077/187203/187206 vollständig inventarisiert und gegen beide FSP-Bänder geprüft. Stufengleicher positiver Anschluss an das gelernte Abziehverfahren35498/35500/35502; Entbündelung als Bemerkungsbeleg, konkrete Beschreibung didaktisch mit Sprachkontext35415. Ergänzungsverfahren bleibt getrennt. Integration offen.239 Inventurzeilen,144 Karten,24 Registerfragen. App1.477 unverändert.
+
+MA197 integrieren: eine neue Karte für das gelernte schriftliche Abziehverfahren mit einem Subtrahenden, Entbündelung im Minuenden und konkreter Beschreibung des eigenen Wegs. GS2076/2077/187203/187206; FSP35498/35500/35502 plus übergreifender Kontext35415. Bemerkungsbeleg zur Entbündelung und didaktischer Sprachanschluss getrennt markieren. GS1000 gewählt, FSP100 didaktisch abgeleitet; Nullstellen, wertgleiche Umgruppierung und alle Zwischenwerte beachten. Ergänzungsverfahren35501 nicht als Nichtanschluss oder bereits integrierte Entbündelung ausgeben. Danach Rest des Blocks bilanzieren und187205 Multiplikation/Division fortsetzen. Deutsch bleibt abgeschlossen.
