@@ -778,3 +778,10 @@ MA197 integrieren: eine neue Karte für das gelernte schriftliche Abziehverfahre
 MA145 verbindet GS2076/2077/187203/187206 mit FSP35498/35500/35502. Beide Kennen; Entbündelung als Bemerkungsbeleg, konkrete Beschreibung didaktisch aus35415. GS1000 gewählt/FSP100 abgeleitet, einschließlich Zwischenwerte und Nullstellen.145 Karten,111 stufengleich,34 stufenübergreifend,239 Inventurzeilen,24 Registerfragen. App1.478.
 
 Schriftliche Subtraktion2076 abschließend bilanzieren: Ergänzungsverfahren35501 als gesonderten positiven Kandidaten prüfen, Verfahren und Nullfall nicht mit Entbündelung im Abziehverfahren gleichsetzen. MA145 erhält den integrierten Abziehausschnitt. Danach GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren. Deutsch bleibt abgeschlossen.
+
+
+## MA-199 · Ergänzungsverfahren abgegrenzt
+
+Ergänzungsverfahren35501 als positiver stufengleicher Ausschnitt gegenüberGS2076/2077 bestätigt; konkrete Beschreibung187206 didaktisch mit Sprachkontext35415. Entbündelung187203 bleibt beim bestehenden AbziehanschlussMA145. Keine bestimmte Übertragsvariante aus bloßer Nennung ableiten; Nullfälle und tatsächliche Zwischenwerte beachten. Integration offen.145 Karten,239 Inventurzeilen,24 Fragen; App1.478 unverändert.
+
+MA199 integrieren: Ergänzungsverfahren als eigenen klar abgegrenzten Verfahrensausschnitt neben MA145 aufnehmen. GS2076/2077/187206, FSP35498/35500/35501 plus Sprach-/Zahlenraumkontext35415. GS187203 nicht als durch Ergänzen gedeckt zuordnen. Kein bestimmtes Übertrags-/Ausgleichsschema aus bloßer Verfahrensnennung erfinden; gelerntes Verfahren voraussetzen, Nullfälle und alle tatsächlich verwendeten Zwischenwerte begrenzen. Danach Frage2076 mit dokumentierten Grenzen schließen und GS3-Hauptziel187205 vollständig inventarisieren. Deutsch bleibt abgeschlossen.
