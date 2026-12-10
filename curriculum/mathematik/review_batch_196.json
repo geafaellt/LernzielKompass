@@ -50,7 +50,17 @@
     "browser_retry": "Lernzielebenentest scheiterte zunächst am Browserstart-Zeitlimit; Wiederholung bestanden:457 Karten/914 Seiten."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.477"
+    "batch": "MA-196",
+    "status": "published_verified",
+    "date": "2026-12-10",
+    "app_version": "1.477",
+    "app_commit": "490832d64be8c01fbb17154bcec195ab4324d367",
+    "pages_run": 48475967300,
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.477-ma196-verified",
+    "live_sha256": "ace770e6237338c45688d53f99592887f27ff8ee5e2785464cae7259fe35110b",
+    "live_byte_equal": true,
+    "tests": "Daten-, Deutsch-, Mathematik-, Zahlenraum- und Lerngegenstandsprüfungen bestanden. MA005/MA007 gezielt lokal/live einschließlich Quellen, Geltungsbereich Karte/Ziele/Output, Zielübernahme, Lehrkraftentwürfen und Mobil320/390. Lernzielebenen457Karten/914Seiten lokal/live bestanden.",
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger144-Karten-Funktionslauf oder PDF-Bildnachweis. Browserdownload mehrfach unterbrochen, fortgesetzt erfolgreich. Lernzielebenentest lokal zunächst Browserstart-Zeitlimit; Wiederholung bestanden. Gezielter Live-Test zunächst Navigationszeitlimit; Wiederholung mit deaktiviertem HTTP/2/QUIC bestanden."
   }
 }
