@@ -107,8 +107,14 @@
     "limits": "Reiner Audit ohne Appänderung; keine neue Browserprüfung. Letzter Live-Funktionsnachweis MA196. Neue Karte bleibt offen."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-197",
+    "status": "published_verified",
+    "audit_commit": "77b770a0981b119f29c6fd89f01bce8f1ccfa6c3",
+    "pages_run": 48482342138,
+    "pages_status": "success",
     "app_changed": false,
-    "app_version": "1.477"
+    "app_version": "1.477",
+    "live_byte_equal": true,
+    "limits": "Reiner Audit ohne neue Browserprüfung; letzter Live-Funktionsnachweis MA196. Kartenintegration zur Subtraktion offen."
   }
 }
