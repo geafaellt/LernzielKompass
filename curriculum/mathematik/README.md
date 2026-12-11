@@ -1,10 +1,10 @@
-# Mathematik-Abgleich · MA-199
+# Mathematik-Abgleich · MA-200
 
-**Aktueller Fortsetzungspunkt MA-199:** MA199 integrieren: Ergänzungsverfahren als eigenen klar abgegrenzten Verfahrensausschnitt neben MA145 aufnehmen. GS2076/2077/187206, FSP35498/35500/35501 plus Sprach-/Zahlenraumkontext35415. GS187203 nicht als durch Ergänzen gedeckt zuordnen. Kein bestimmtes Übertrags-/Ausgleichsschema aus bloßer Verfahrensnennung erfinden; gelerntes Verfahren voraussetzen, Nullfälle und alle tatsächlich verwendeten Zwischenwerte begrenzen. Danach Frage2076 mit dokumentierten Grenzen schließen und GS3-Hauptziel187205 vollständig inventarisieren. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-200:** GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren und beide FSP-Bänder prüfen. Zugehörige Unterziele, Rechenstrategien, Zahlenräume und Lernzielebenen getrennt bewerten. Schriftliche Subtraktion2076 ist mit MA145/MA146 im dokumentierten Umfang bilanziert; keine vollständige GS-Zieldeckung. Deutsch bleibt abgeschlossen.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
-Einhundertfünfundvierzig Karten dokumentieren begrenzte Anschlüsse. Einhundertelf liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143 und MA-144 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
+Einhundertsechsundvierzig Karten dokumentieren begrenzte Anschlüsse. Einhundertzwölf liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143 und MA-144 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
 
 | Karten | Geprüfte Ausschnitte |
 | --- | --- |
@@ -2572,3 +2572,10 @@ Schriftliche Subtraktion2076 abschließend bilanzieren: Ergänzungsverfahren3550
 Ergänzungsverfahren35501 als positiver stufengleicher Ausschnitt gegenüberGS2076/2077 bestätigt; konkrete Beschreibung187206 didaktisch mit Sprachkontext35415. Entbündelung187203 bleibt beim bestehenden AbziehanschlussMA145. Keine bestimmte Übertragsvariante aus bloßer Nennung ableiten; Nullfälle und tatsächliche Zwischenwerte beachten. Integration offen.145 Karten,239 Inventurzeilen,24 Fragen; App1.478 unverändert.
 
 MA199 integrieren: Ergänzungsverfahren als eigenen klar abgegrenzten Verfahrensausschnitt neben MA145 aufnehmen. GS2076/2077/187206, FSP35498/35500/35501 plus Sprach-/Zahlenraumkontext35415. GS187203 nicht als durch Ergänzen gedeckt zuordnen. Kein bestimmtes Übertrags-/Ausgleichsschema aus bloßer Verfahrensnennung erfinden; gelerntes Verfahren voraussetzen, Nullfälle und alle tatsächlich verwendeten Zwischenwerte begrenzen. Danach Frage2076 mit dokumentierten Grenzen schließen und GS3-Hauptziel187205 vollständig inventarisieren. Deutsch bleibt abgeschlossen.
+
+
+## MA-200 · Ergänzungsverfahren integriert
+
+MA146 ergänzt GS2076/2077/187206 mit FSP35498/35500/35501, beide Kennen. Entbündelung187203 bleibt ausschließlich aufMA145. Konkrete Variante gelernt; Nullfälle und alle tatsächlichen Zwischenwerte begrenzt. GS1000 gewählt/FSP100 abgeleitet.146 Karten,112 stufengleich,34 stufenübergreifend,240 Inventurzeilen,23 Registerfragen. App1.479.
+
+GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren und beide FSP-Bänder prüfen. Zugehörige Unterziele, Rechenstrategien, Zahlenräume und Lernzielebenen getrennt bewerten. Schriftliche Subtraktion2076 ist mit MA145/MA146 im dokumentierten Umfang bilanziert; keine vollständige GS-Zieldeckung. Deutsch bleibt abgeschlossen.

@@ -785,3 +785,10 @@ Schriftliche Subtraktion2076 abschließend bilanzieren: Ergänzungsverfahren3550
 Ergänzungsverfahren35501 als positiver stufengleicher Ausschnitt gegenüberGS2076/2077 bestätigt; konkrete Beschreibung187206 didaktisch mit Sprachkontext35415. Entbündelung187203 bleibt beim bestehenden AbziehanschlussMA145. Keine bestimmte Übertragsvariante aus bloßer Nennung ableiten; Nullfälle und tatsächliche Zwischenwerte beachten. Integration offen.145 Karten,239 Inventurzeilen,24 Fragen; App1.478 unverändert.
 
 MA199 integrieren: Ergänzungsverfahren als eigenen klar abgegrenzten Verfahrensausschnitt neben MA145 aufnehmen. GS2076/2077/187206, FSP35498/35500/35501 plus Sprach-/Zahlenraumkontext35415. GS187203 nicht als durch Ergänzen gedeckt zuordnen. Kein bestimmtes Übertrags-/Ausgleichsschema aus bloßer Verfahrensnennung erfinden; gelerntes Verfahren voraussetzen, Nullfälle und alle tatsächlich verwendeten Zwischenwerte begrenzen. Danach Frage2076 mit dokumentierten Grenzen schließen und GS3-Hauptziel187205 vollständig inventarisieren. Deutsch bleibt abgeschlossen.
+
+
+## MA-200 · Ergänzungsverfahren integriert
+
+MA146 ergänzt GS2076/2077/187206 mit FSP35498/35500/35501, beide Kennen. Entbündelung187203 bleibt ausschließlich aufMA145. Konkrete Variante gelernt; Nullfälle und alle tatsächlichen Zwischenwerte begrenzt. GS1000 gewählt/FSP100 abgeleitet.146 Karten,112 stufengleich,34 stufenübergreifend,240 Inventurzeilen,23 Registerfragen. App1.479.
+
+GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren und beide FSP-Bänder prüfen. Zugehörige Unterziele, Rechenstrategien, Zahlenräume und Lernzielebenen getrennt bewerten. Schriftliche Subtraktion2076 ist mit MA145/MA146 im dokumentierten Umfang bilanziert; keine vollständige GS-Zieldeckung. Deutsch bleibt abgeschlossen.

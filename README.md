@@ -1024,3 +1024,10 @@ GS3 schriftliche Subtraktion2076 und sämtliche Unterziele vollständig inventar
 MA145 verbindet GS2076/2077/187203/187206 mit FSP35498/35500/35502. Beide Kennen; Entbündelung als Bemerkungsbeleg, konkrete Beschreibung didaktisch aus35415. GS1000 gewählt/FSP100 abgeleitet, einschließlich Zwischenwerte und Nullstellen.145 Karten,111 stufengleich,34 stufenübergreifend,239 Inventurzeilen,24 Registerfragen. App1.478.
 
 Schriftliche Subtraktion2076 abschließend bilanzieren: Ergänzungsverfahren35501 als gesonderten positiven Kandidaten prüfen, Verfahren und Nullfall nicht mit Entbündelung im Abziehverfahren gleichsetzen. MA145 erhält den integrierten Abziehausschnitt. Danach GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren. Deutsch bleibt abgeschlossen.
+
+
+## MA-200 · Ergänzungsverfahren integriert
+
+MA146 ergänzt GS2076/2077/187206 mit FSP35498/35500/35501, beide Kennen. Entbündelung187203 bleibt ausschließlich aufMA145. Konkrete Variante gelernt; Nullfälle und alle tatsächlichen Zwischenwerte begrenzt. GS1000 gewählt/FSP100 abgeleitet.146 Karten,112 stufengleich,34 stufenübergreifend,240 Inventurzeilen,23 Registerfragen. App1.479.
+
+GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren und beide FSP-Bänder prüfen. Zugehörige Unterziele, Rechenstrategien, Zahlenräume und Lernzielebenen getrennt bewerten. Schriftliche Subtraktion2076 ist mit MA145/MA146 im dokumentierten Umfang bilanziert; keine vollständige GS-Zieldeckung. Deutsch bleibt abgeschlossen.

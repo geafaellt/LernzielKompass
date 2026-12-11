@@ -1,8 +1,8 @@
 {
-  "last_batch": "MA-199",
+  "last_batch": "MA-200",
   "complete": false,
   "counts": {
-    "cards": 145,
+    "cards": 146,
     "cross_band": 34
   },
   "source_plans": {
@@ -4194,10 +4194,21 @@
       "operator": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35502",
       "version": "2019"
+    },
+    "page139_35501": {
+      "id": "page139_35501",
+      "grade": "3/4",
+      "area_id": "MA-page139_35417",
+      "area": "Lernbereich 2: Die Welt um mich herum",
+      "level": 3,
+      "parent_target_id": "page139_35498",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35501",
+      "version": "2019"
     }
   },
-  "next_id": "page912_2076",
-  "next_step": "MA199 integrieren: Ergänzungsverfahren als eigenen klar abgegrenzten Verfahrensausschnitt neben MA145 aufnehmen. GS2076/2077/187206, FSP35498/35500/35501 plus Sprach-/Zahlenraumkontext35415. GS187203 nicht als durch Ergänzen gedeckt zuordnen. Kein bestimmtes Übertrags-/Ausgleichsschema aus bloßer Verfahrensnennung erfinden; gelerntes Verfahren voraussetzen, Nullfälle und alle tatsächlich verwendeten Zwischenwerte begrenzen. Danach Frage2076 mit dokumentierten Grenzen schließen und GS3-Hauptziel187205 vollständig inventarisieren. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187205",
+  "next_step": "GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren und beide FSP-Bänder prüfen. Zugehörige Unterziele, Rechenstrategien, Zahlenräume und Lernzielebenen getrennt bewerten. Schriftliche Subtraktion2076 ist mit MA145/MA146 im dokumentierten Umfang bilanziert; keine vollständige GS-Zieldeckung. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4572,7 +4583,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_199.json",
+  "last_review_file": "review_batch_200.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -5095,23 +5106,6 @@
       ],
       "follow_up": "Den Darstellungsbezug gegenüber der Wegwahl gesondert prüfen; beide FSP-Bänder, übergreifende Sprach-/Darstellungsziele und tatsächliche Lernzielebenen berücksichtigen. Keine feste Notation vorschnell normieren.",
       "recorded_by": "MA-128"
-    },
-    {
-      "gs_id": "page912_2076",
-      "scope": "Gesonderter Anschluss des Ergänzungsverfahrens35501 und Abschlussbilanz2076.",
-      "status": "offen",
-      "recorded_by": "MA-197",
-      "last_review": "MA-199",
-      "reason": "Ergänzungsverfahren fachlich begrenzt bestätigt; gesonderte Integration offen. Entbündelungszeile bleibt beiMA145.",
-      "candidate_ids": [
-        "page139_35498",
-        "page139_35500",
-        "page139_35501",
-        "page139_35502",
-        "page139_35415"
-      ],
-      "follow_up": "MA199 integrieren: Ergänzungsverfahren als eigenen klar abgegrenzten Verfahrensausschnitt neben MA145 aufnehmen. GS2076/2077/187206, FSP35498/35500/35501 plus Sprach-/Zahlenraumkontext35415. GS187203 nicht als durch Ergänzen gedeckt zuordnen. Kein bestimmtes Übertrags-/Ausgleichsschema aus bloßer Verfahrensnennung erfinden; gelerntes Verfahren voraussetzen, Nullfälle und alle tatsächlich verwendeten Zwischenwerte begrenzen. Danach Frage2076 mit dokumentierten Grenzen schließen und GS3-Hauptziel187205 vollständig inventarisieren. Deutsch bleibt abgeschlossen.",
-      "limited_connection": "MA-145"
     }
   ],
   "remaining_scopes": [
@@ -6156,10 +6150,11 @@
       "page912_2064",
       "page912_1803",
       "page912_2068",
-      "page912_2076"
+      "page912_2076",
+      "page912_187205"
     ],
-    "rows": 239,
-    "note": "MA199:239 Inventurzeilen,145 Karten,24 Registerfragen. Ergänzungsverfahren fachlich begrenzt bestätigt, Integration offen. Keine neue Inventur, Karte oder erneute Erstzählung.",
+    "rows": 240,
+    "note": "MA200:240 Inventurzeilen;187205 als offener Fortsetzungspunkt aufgenommen, dessen Unterziele noch offen.146 Karten,23 Registerfragen. Ergänzungsverfahren aufMA146 ergänzt, keine erneute Erstzählung der drei GS-Zeilen.",
     "sampled_gs_blocks": [
       "page912_2267"
     ]
