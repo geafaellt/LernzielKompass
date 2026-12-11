@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-200",
+  "last_batch": "MA-201",
   "complete": false,
   "counts": {
     "cards": 146,
@@ -4207,8 +4207,8 @@
       "version": "2019"
     }
   },
-  "next_id": "page912_187205",
-  "next_step": "GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren und beide FSP-Bänder prüfen. Zugehörige Unterziele, Rechenstrategien, Zahlenräume und Lernzielebenen getrennt bewerten. Schriftliche Subtraktion2076 ist mit MA145/MA146 im dokumentierten Umfang bilanziert; keine vollständige GS-Zieldeckung. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187209",
+  "next_step": "MA201 fortsetzen: zuerst GS187209 Aufgabenfamilien als stufengleichen begrenzten Anschluss an FSP35439/35441/35442/35443 integrieren; GS Übertragen aus187205, FSP Kennen aus35439. Positive Faktoren, exakte Division, GS1000 ausdrücklich/FSP100 didaktisch aus35415, alle Werte einschließlich Umkehrkontrolle begrenzen. MA049 als GS1/2-Bestandsanschluss unverändert erhalten. Danach187210 Nachbaraufgaben,187214 Regeln2/5/10 und187217 Divisionskontrolle integrieren; übrige Zeilen des vollständig inventarisierten Blocks gesondert prüfen. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4583,7 +4583,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_200.json",
+  "last_review_file": "review_batch_201.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -5106,6 +5106,25 @@
       ],
       "follow_up": "Den Darstellungsbezug gegenüber der Wegwahl gesondert prüfen; beide FSP-Bänder, übergreifende Sprach-/Darstellungsziele und tatsächliche Lernzielebenen berücksichtigen. Keine feste Notation vorschnell normieren.",
       "recorded_by": "MA-128"
+    },
+    {
+      "gs_id": "page912_187205",
+      "scope": "Multiplikation/Division GS3:17 Zielzeilen einschließlich Aufgabenfamilien, Nachbarbeziehungen, Teilbarkeit, Bruchteile und Muster.",
+      "status": "offen",
+      "recorded_by": "MA-201",
+      "reason": "Vollständige Inventur und beidseitige Kandidatenprüfung, positive Teilanschlüsse noch nicht integriert; übrige Inhalte gesondert zu klären.",
+      "candidate_ids": [
+        "page139_35435",
+        "page139_35437",
+        "page139_35438",
+        "page139_35439",
+        "page139_35441",
+        "page139_35442",
+        "page139_35443",
+        "page139_35444",
+        "page139_35447"
+      ],
+      "follow_up": "MA201 fortsetzen: zuerst GS187209 Aufgabenfamilien als stufengleichen begrenzten Anschluss an FSP35439/35441/35442/35443 integrieren; GS Übertragen aus187205, FSP Kennen aus35439. Positive Faktoren, exakte Division, GS1000 ausdrücklich/FSP100 didaktisch aus35415, alle Werte einschließlich Umkehrkontrolle begrenzen. MA049 als GS1/2-Bestandsanschluss unverändert erhalten. Danach187210 Nachbaraufgaben,187214 Regeln2/5/10 und187217 Divisionskontrolle integrieren; übrige Zeilen des vollständig inventarisierten Blocks gesondert prüfen. Deutsch bleibt abgeschlossen."
     }
   ],
   "remaining_scopes": [
@@ -6153,8 +6172,8 @@
       "page912_2076",
       "page912_187205"
     ],
-    "rows": 240,
-    "note": "MA200:240 Inventurzeilen;187205 als offener Fortsetzungspunkt aufgenommen, dessen Unterziele noch offen.146 Karten,23 Registerfragen. Ergänzungsverfahren aufMA146 ergänzt, keine erneute Erstzählung der drei GS-Zeilen.",
+    "rows": 256,
+    "note": "MA201: GS3-Block187205 mit17 Zielzeilen vollständig inventarisiert, davon16 neu und Hauptziel schonMA200 erfasst. Quellen-Vorprüfung beider FSP-Bänder; Einzelintegration und übrige Anschlussfragen offen. Keine neue Karte, keine abgeschlossene Gesamtprüfung.146 Karten,24 Registerfragen.",
     "sampled_gs_blocks": [
       "page912_2267"
     ]

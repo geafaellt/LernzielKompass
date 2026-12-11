@@ -1,6 +1,6 @@
-# Mathematik-Abgleich · MA-200
+# Mathematik-Abgleich · MA-201
 
-**Aktueller Fortsetzungspunkt MA-200:** GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren und beide FSP-Bänder prüfen. Zugehörige Unterziele, Rechenstrategien, Zahlenräume und Lernzielebenen getrennt bewerten. Schriftliche Subtraktion2076 ist mit MA145/MA146 im dokumentierten Umfang bilanziert; keine vollständige GS-Zieldeckung. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-201:** MA201 fortsetzen: zuerst GS187209 Aufgabenfamilien als stufengleichen begrenzten Anschluss an FSP35439/35441/35442/35443 integrieren; GS Übertragen aus187205, FSP Kennen aus35439. Positive Faktoren, exakte Division, GS1000 ausdrücklich/FSP100 didaktisch aus35415, alle Werte einschließlich Umkehrkontrolle begrenzen. MA049 als GS1/2-Bestandsanschluss unverändert erhalten. Danach187210 Nachbaraufgaben,187214 Regeln2/5/10 und187217 Divisionskontrolle integrieren; übrige Zeilen des vollständig inventarisierten Blocks gesondert prüfen. Deutsch bleibt abgeschlossen.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
@@ -2579,3 +2579,10 @@ MA199 integrieren: Ergänzungsverfahren als eigenen klar abgegrenzten Verfahrens
 MA146 ergänzt GS2076/2077/187206 mit FSP35498/35500/35501, beide Kennen. Entbündelung187203 bleibt ausschließlich aufMA145. Konkrete Variante gelernt; Nullfälle und alle tatsächlichen Zwischenwerte begrenzt. GS1000 gewählt/FSP100 abgeleitet.146 Karten,112 stufengleich,34 stufenübergreifend,240 Inventurzeilen,23 Registerfragen. App1.479.
 
 GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren und beide FSP-Bänder prüfen. Zugehörige Unterziele, Rechenstrategien, Zahlenräume und Lernzielebenen getrennt bewerten. Schriftliche Subtraktion2076 ist mit MA145/MA146 im dokumentierten Umfang bilanziert; keine vollständige GS-Zieldeckung. Deutsch bleibt abgeschlossen.
+
+
+## MA-201 · Multiplikation und Division inventarisiert
+
+MA201 inventarisiert den gesamten GS3-Block187205 mit17 Zeilen (16 neu). Positive begrenzte Inhaltsbelege für Aufgabenfamilien, Nachbaraufgaben, Regeln2/5/10 und Divisionskontrolle; Integration offen. Übrige Kandidaten bleiben ausdrücklich ungeklärt, kein pauschaler Nichtanschluss.146 Karten,256 Inventurzeilen,24 Registerfragen; App1.479 unverändert.
+
+MA201 fortsetzen: zuerst GS187209 Aufgabenfamilien als stufengleichen begrenzten Anschluss an FSP35439/35441/35442/35443 integrieren; GS Übertragen aus187205, FSP Kennen aus35439. Positive Faktoren, exakte Division, GS1000 ausdrücklich/FSP100 didaktisch aus35415, alle Werte einschließlich Umkehrkontrolle begrenzen. MA049 als GS1/2-Bestandsanschluss unverändert erhalten. Danach187210 Nachbaraufgaben,187214 Regeln2/5/10 und187217 Divisionskontrolle integrieren; übrige Zeilen des vollständig inventarisierten Blocks gesondert prüfen. Deutsch bleibt abgeschlossen.
