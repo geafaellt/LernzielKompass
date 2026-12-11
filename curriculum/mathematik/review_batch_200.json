@@ -42,12 +42,23 @@
       "check-learning-objects.py: 313 Objekte, 125 Overrides",
       "145 bisherige Mathematikkarten unverändert",
       "check-mathematik-live-ma-200.cjs lokal: MA145/146, Regressionen, Entwurfserhalt, Scope an drei Stellen, mobile 320/390",
-      "check-learning-levels.cjs lokal: 459 Karten, 918 Seiten, amtliche Belege, keine Zielhandlungen als Ebenen"
+      "check-learning-levels.cjs lokal: 459 Karten, 918 Seiten, amtliche Belege, keine Zielhandlungen als Ebenen",
+      "Live: check-mathematik-live-ma-200.cjs und check-learning-levels.cjs bestanden; ausgelieferte HTML bytegleich"
     ],
-    "limits": "Datenänderung ohne UI-Logikänderung; gezielte Browserprüfung, kein neuer vollständiger funktionaler Durchlauf aller Mathematikkarten. Keine neue PDF-Bildprüfung. Live-Prüfung folgt nach Veröffentlichung."
+    "limits": "Datenänderung ohne UI-Logikänderung; gezielte Browserprüfung lokal/live, kein neuer vollständiger funktionaler Durchlauf aller Mathematikkarten. Keine neue PDF-Bildprüfung."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.479"
+    "batch": "MA-200",
+    "status": "published_verified",
+    "date": "2026-12-11",
+    "app_version": "1.479",
+    "app_commit": "59caee6eda3649d0795a89bda754612f93f782ca",
+    "pages_run": 48761727784,
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.479-ma200",
+    "live_sha256": "d5ef4f81f33412c8c16460f0b878ed3843769fe39ee03567dc3ec2b1bb145054",
+    "live_byte_equal": true,
+    "tests": "Daten-, Deutsch-, Mathematik-, Zahlenraum- und Lerngegenstandsprüfungen bestanden. MA145/MA146 gezielt lokal/live einschließlich Quellen, Geltungsbereich Karte/Ziele/Output, Zielübernahme, Lehrkraftentwürfen und Mobil320/390. Lernzielebenen459Karten/918Seiten lokal/live bestanden.",
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger146-Karten-Funktionslauf oder PDF-Bildnachweis.145 Bestandskarten unverändert. Lernzielebenenprüfung nach Desktop-Neustart erneut ausgeführt und bestanden. GS3 Multiplikation/Division187205 und übrige23 Anschlussfragen bleiben offen."
   }
 }
