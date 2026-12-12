@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-11.1",
+  "version": "MA-2026-12-11.2",
   "checked_on": "2026-12-11",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2090,6 +2090,24 @@
       "title": "FSP Mathematik3/4 · Ergänzungsverfahren",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35501",
       "version": "2019"
+    },
+    {
+      "id": "Q-MA-page912_187205",
+      "title": "GS Mathematik3 · Übertragen des Wissens über die Multiplikation und Division auf das Rechnen im Zahlenraum bis 1 000",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187205",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187207",
+      "title": "GS Mathematik3 · Lösen von Multiplikations- und Divisionsaufgaben",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187207",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187209",
+      "title": "GS Mathematik3 · Beziehung zwischen Multiplikation und Division",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187209",
+      "version": "2026"
     }
   ],
   "connections": [
@@ -14089,6 +14107,93 @@
           17,
           21
         ]
+      }
+    },
+    {
+      "id": "MA-147",
+      "subject": "Mathematik",
+      "theme": "Aufgabenfamilien aus Multiplikation und Division in Klasse 3",
+      "app_area": "MA-page912_1999",
+      "status": "Begrenzter stufengleicher Anschluss · FSP-Zahlenraum didaktisch abgeleitet",
+      "gs_anchor": "GS Mathematik Kl.3 · Zahl und Operation · Beziehung zwischen Multiplikation und Division unter Übertragen bis 1 000",
+      "fsp_anchor": "FSP Lernen Mathematik Kl.3/4 · Einer braucht den anderen · Umkehrbeziehung und Vierergruppen unter Kennen",
+      "gs_operator": "Übertragen",
+      "fsp_operator": "Kennen",
+      "operator_relation": "GS: Übertragen aus187205, Kenntnisse in vergleichbaren Kontexten verwenden. FSP: Kennen aus35439, Kenntnisse im gelernten Kontext verfügbar haben. Ableiten und Zuordnen sind Zielhandlungen, keine Lernzielebenen. Das benachbarte GS-Beherrschen2089 wird nicht übernommen.",
+      "gs_target_ids": [
+        "page912_187205",
+        "page912_187207",
+        "page912_187209"
+      ],
+      "fsp_target_ids": [
+        "page139_35439",
+        "page139_35441",
+        "page139_35442",
+        "page139_35443"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187205",
+        "Q-MA-page912_187207",
+        "Q-MA-page912_187209",
+        "Q-MA-page139_35439",
+        "Q-MA-page139_35441",
+        "Q-MA-page139_35442",
+        "Q-MA-page139_35443",
+        "Q-MA-page139_35415"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "3",
+        "gs_curriculum_band": "3/4",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187209 nennt die Beziehung zwischen Multiplikation und Division unter187207 und Übertragen187205; Aufgabenfamilien stehen in der Bemerkung. FSP35441 nennt die Umkehrbeziehung, die Bemerkung35442 Vierergruppen und das Vertauschen der Faktoren;35443 ergänzt die Zuordnung zur Umkehroperation im kleinen Einmaleins. Die Auswahl einer bekannten Multiplikation mit positiven ganzen Faktoren ist didaktisch; sie verlangt keinen neuen Algorithmus zum Berechnen beliebiger Produkte. Aus ihr werden vertauschte Multiplikation und zwei restfreie Divisionen verknüpft. Gleiche Faktoren und der Faktor1 sind zulässig; bei gleichen Faktoren fallen Gleichungen zusammen, vier verschiedene Gleichungen werden dann nicht verlangt. GS bis 1 000 ist ausdrücklich durch187205 belegt. FSP bis 100 wird didaktisch aus dem übergreifenden Operationsziel35415 abgeleitet;35439/35441/35442 nennen keine eigene Obergrenze. Beide Faktoren, Produkt, Dividenden, Divisoren, Quotienten und alle Zwischen-/Kontrollwerte müssen im jeweiligen Rahmen bleiben. Keine vollständige GS-Zieldeckung: oberhalb100 bis1000, Nullfälle, Restdivision, Bruchquotienten, sämtliche Sachdeutungen und freie Strategiewahl sind nicht gedeckt. Der Zahlenraum allein ist kein Nichtanschlussgrund. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; eigene Freitexte sind nicht automatisch fachlich validiert.",
+      "shared_object_suggestion": "Zwei positive Faktoren und ihr Produkt als zusammengehörige Multiplikations- und Divisionsbeziehungen.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind nutzt in einem vergleichbaren Kontext eine bekannte Multiplikation mit positiven ganzen Faktoren, um die vertauschte Multiplikation und die beiden zugehörigen restfreien Divisionen als Aufgabenfamilie zu verknüpfen. Alle beteiligten Zahlen bleiben bis 1 000.",
+          "criterion": "Beide Reihenfolgen der Faktoren ergeben das bekannte Produkt. Das Produkt geteilt durch jeweils einen Faktor ergibt den anderen Faktor; Dividend und Divisor werden nicht beliebig vertauscht. Gleiche Faktoren und Faktor1 sind zulässig; bei gleichen Faktoren werden zusammenfallende Gleichungen nicht als verschiedene gezählt. Beide Faktoren, Produkt, Dividenden, Divisoren, Quotienten sowie alle tatsächlich berechneten Zwischen- und Kontrollwerte bleiben positive ganze Zahlen bis 1 000. Keine Division durch null, Restdivision oder Bruchquotienten. Der Familienzusammenhang ist richtig zugeordnet; vier isolierte Rechnungen ohne Zusammenhang genügen nicht.",
+          "status": "Didaktische Konkretisierung; positive Faktoren und bekannte Ausgangsmultiplikation sind gewählte Einschränkungen, keine amtliche Untergrenze.",
+          "range_max": 1000
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind nutzt im gelernten Kontext eine bekannte Multiplikation mit positiven ganzen Faktoren, um die vertauschte Multiplikation und die beiden zugehörigen restfreien Divisionen als Aufgabenfamilie zu verknüpfen. Alle beteiligten Zahlen bleiben bis 100.",
+          "criterion": "Beide Reihenfolgen der Faktoren ergeben das bekannte Produkt. Das Produkt geteilt durch jeweils einen Faktor ergibt den anderen Faktor; Dividend und Divisor werden nicht beliebig vertauscht. Gleiche Faktoren und Faktor1 sind zulässig; bei gleichen Faktoren werden zusammenfallende Gleichungen nicht als verschiedene gezählt. Beide Faktoren, Produkt, Dividenden, Divisoren, Quotienten sowie alle tatsächlich berechneten Zwischen- und Kontrollwerte bleiben positive ganze Zahlen bis 100. Keine Division durch null, Restdivision oder Bruchquotienten. Der Familienzusammenhang ist richtig zugeordnet; vier isolierte Rechnungen ohne Zusammenhang genügen nicht.",
+          "status": "Didaktische Konkretisierung; positive Faktoren und bekannte Ausgangsmultiplikation sind gewählte Einschränkungen, keine amtliche Untergrenze.",
+          "range_max": 100,
+          "scope_status": "derived"
+        }
+      ],
+      "context_source_ids": [
+        "Q-MA-page139_35415"
+      ],
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 100 · didaktisch aus dem übergreifenden Stufenbandziel abgeleitet",
+        "detail": "FSP35441/35442 belegen Umkehrbeziehung und Vierergruppen ohne eigene Zahlenraumobergrenze. Bis100 ist didaktisch aus35415 abgeleitet;35443 nennt ergänzend das kleine Einmaleins, begrenzt aber nicht automatisch sämtliche Familien auf Faktoren bis10. GS bis 1 000 ausdrücklich aus187205; der gewählte FSP-Ausschnitt deckt das GS-Ziel nicht vollständig.",
+        "max_value": 100,
+        "source_ids": [
+          "Q-MA-page139_35415"
+        ],
+        "planning_rule": "Bekannte Multiplikation mit positiven ganzen Faktoren als didaktische Voraussetzung. Faktoren, Produkt, Dividenden, Divisoren, Quotienten sowie alle tatsächlich berechneten Zwischen- und Kontrollwerte bleiben bis 100. Keine zeitweilige Überschreitung mit späterem Ausgleich. Faktor1 und gleiche Faktoren zulässig; zusammenfallende Gleichungen nicht doppelt als verschieden zählen. Division nur exakt und durch einen positiven Faktor, nie durch null. Keine Pflicht zu vier verschiedenen Gleichungen, kein freies Berechnen beliebiger Produkte, keine Restdivision, Bruchquotienten oder Einheitenumrechnungen. Aufgaben und Hilfsmittel bestimmt die Lehrkraft; eigene Entwürfe fachlich prüfen."
+      },
+      "evidence_classification": {
+        "gs": "187209 Unterunterziel unter187207 und Hauptziel187205/Übertragen; Aufgabenfamilien als Bemerkung. Zahlenraum1000 ausdrücklich im Hauptziel.",
+        "fsp": "35441 Zielzeile, Vierergruppen/Vertauschen in Bemerkung35442, Zuordnung zur Umkehroperation in Bemerkung35443; gemeinsames Hauptziel35439/Kennen.",
+        "context_only_gs_ids": [
+          "page912_187205",
+          "page912_187207"
+        ]
+      },
+      "scope_review": {
+        "batch": "MA-202",
+        "decision": "derived",
+        "target_limit_explicit": false
       }
     }
   ]

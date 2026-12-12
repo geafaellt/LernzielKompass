@@ -1038,3 +1038,10 @@ GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren und bei
 MA201 inventarisiert den gesamten GS3-Block187205 mit17 Zeilen (16 neu). Positive begrenzte Inhaltsbelege für Aufgabenfamilien, Nachbaraufgaben, Regeln2/5/10 und Divisionskontrolle; Integration offen. Übrige Kandidaten bleiben ausdrücklich ungeklärt, kein pauschaler Nichtanschluss.146 Karten,256 Inventurzeilen,24 Registerfragen; App1.479 unverändert.
 
 MA201 fortsetzen: zuerst GS187209 Aufgabenfamilien als stufengleichen begrenzten Anschluss an FSP35439/35441/35442/35443 integrieren; GS Übertragen aus187205, FSP Kennen aus35439. Positive Faktoren, exakte Division, GS1000 ausdrücklich/FSP100 didaktisch aus35415, alle Werte einschließlich Umkehrkontrolle begrenzen. MA049 als GS1/2-Bestandsanschluss unverändert erhalten. Danach187210 Nachbaraufgaben,187214 Regeln2/5/10 und187217 Divisionskontrolle integrieren; übrige Zeilen des vollständig inventarisierten Blocks gesondert prüfen. Deutsch bleibt abgeschlossen.
+
+
+## MA-202 · Aufgabenfamilien Klasse 3 integriert
+
+MA147 verbindet GS187209 unterÜbertragen187205 mit FSP35441/35442/35443 unterKennen35439. Positive Faktoren, bekannte Ausgangsmultiplikation, exakte Division; Faktor1 und gleiche Faktoren zulässig. GS1000 ausdrücklich/FSP100 didaktisch.147 Karten,113 stufengleich,34 stufenübergreifend,256 Inventurzeilen,24 Registerfragen. App1.480.
+
+GS187210 Nachbaraufgaben als stufengleichen begrenzten Anschluss an FSP35439/35442 prüfen und integrieren. Beide Produkte, veränderter Faktor und Ausgleichsbetrag begrenzen; GS Übertragen1000 ausdrücklich/FSP Kennen100 didaktisch aus35415. Danach187214 Regeln2/5/10 und187217 Divisionskontrolle; übrige Zeilen des GS3-Blocks187205 bleiben gesondert offen. Aufgabenfamilien187209 sind aufMA147 im dokumentierten Umfang integriert, keine erneute Variantenzerlegung ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.

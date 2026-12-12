@@ -1,0 +1,53 @@
+{
+  "id": "MA-202",
+  "date": "2026-12-11",
+  "base_commit": "5f4736bc0881159c6ac2c16b5d3054d5889c5a9b",
+  "status": "integrated_with_documented_limits",
+  "decision": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187209 nennt die Beziehung zwischen Multiplikation und Division unter187207 und Übertragen187205; Aufgabenfamilien stehen in der Bemerkung. FSP35441 nennt die Umkehrbeziehung, die Bemerkung35442 Vierergruppen und das Vertauschen der Faktoren;35443 ergänzt die Zuordnung zur Umkehroperation im kleinen Einmaleins. Die Auswahl einer bekannten Multiplikation mit positiven ganzen Faktoren ist didaktisch; sie verlangt keinen neuen Algorithmus zum Berechnen beliebiger Produkte. Aus ihr werden vertauschte Multiplikation und zwei restfreie Divisionen verknüpft. Gleiche Faktoren und der Faktor1 sind zulässig; bei gleichen Faktoren fallen Gleichungen zusammen, vier verschiedene Gleichungen werden dann nicht verlangt. GS bis 1 000 ist ausdrücklich durch187205 belegt. FSP bis 100 wird didaktisch aus dem übergreifenden Operationsziel35415 abgeleitet;35439/35441/35442 nennen keine eigene Obergrenze. Beide Faktoren, Produkt, Dividenden, Divisoren, Quotienten und alle Zwischen-/Kontrollwerte müssen im jeweiligen Rahmen bleiben. Keine vollständige GS-Zieldeckung: oberhalb100 bis1000, Nullfälle, Restdivision, Bruchquotienten, sämtliche Sachdeutungen und freie Strategiewahl sind nicht gedeckt. Der Zahlenraum allein ist kein Nichtanschlussgrund. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; eigene Freitexte sind nicht automatisch fachlich validiert.",
+  "source_review": "Amtliche GS- und FSP-HTML-Zielblöcke erneut gelesen, Hierarchie im Roh-HTML und Begriffsdefinitionen ausMA201 geprüft. GS187205 Ebene1,187207 Ebene2,187209 Ebene3. FSP35439 Ebene1,35441/42/43 Ebene2. Bemerkungsbelege und übergreifender Zahlenrahmen getrennt. Keine neue PDF-Bildprüfung.",
+  "fsp_12_review": {
+    "band": "1/2",
+    "ids": [
+      "page139_37804",
+      "page139_37816",
+      "page139_37851",
+      "page139_37863",
+      "page139_37885",
+      "page139_37950",
+      "page139_37952",
+      "page139_38021",
+      "page139_38022"
+    ],
+    "decision": "Mengenstruktur, additive Rechenwege und Schrittzählen sind Vorläufer; additive Nachbar-/Umkehraufgaben belegen keine multiplikativen Aufgabenfamilien. Allgemeine Knobelstrategien tragen keine beliebigen multiplikativen Verfahren. Kleinerer Zahlenraum20 allein ist kein Ausschlussgrund; keine pauschale Nichtanschlussentscheidung für Mengen-/Musteraspekte."
+  },
+  "existing_cards": "MA049 bleibt GS1/2-Bestandsanschluss mit eigenem begrenztem Umfang, unverändert. Alle146 bisherigen Mathematikkarten unverändert; neue Karte ist eine andere GS-Zielzeile, keine erneute Zählung derselben GS-Zeile.",
+  "counts": {
+    "cards": 147,
+    "new_cards": 1,
+    "inventory_rows": 256,
+    "new_inventory_rows": 0,
+    "open_questions": 24,
+    "closed_questions": 0
+  },
+  "continuation": "GS187210 Nachbaraufgaben als stufengleichen begrenzten Anschluss an FSP35439/35442 prüfen und integrieren. Beide Produkte, veränderter Faktor und Ausgleichsbetrag begrenzen; GS Übertragen1000 ausdrücklich/FSP Kennen100 didaktisch aus35415. Danach187214 Regeln2/5/10 und187217 Divisionskontrolle; übrige Zeilen des GS3-Blocks187205 bleiben gesondert offen. Aufgabenfamilien187209 sind aufMA147 im dokumentierten Umfang integriert, keine erneute Variantenzerlegung ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "update-mathematik.py",
+      "check-deutsch.py",
+      "prepare-pages.py",
+      "check-mathematik.py:147 Karten/333 Quellen",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "Alle146 Bestandskarten unverändert",
+      "check-mathematik-live-ma-202.cjs lokal:MA049/MA147, Scope, Übernahme, Freitexterhalt, Mobil320/390",
+      "check-learning-levels.cjs lokal:460 Karten/920 Seiten"
+    ],
+    "corrections": "Kontextzeilen187205/187207 zunächst im Audit als Deckung zugeordnet; Prüffehler behoben, nur187209 trägtMA147. Kopierter Mobiltest erwartete zunächstKennen aufGS-Seite; auf amtlichesÜbertragen korrigiert, Wiederholung bestanden.",
+    "limits": "Keine UI-Codeänderung; gezielter Browserlauf, kein vollständiger147-Karten-Funktionslauf. Keine neue PDF-Bildprüfung. Live-Nachweis folgt."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.480"
+  }
+}

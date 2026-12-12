@@ -1,10 +1,10 @@
-# Mathematik-Abgleich · MA-201
+# Mathematik-Abgleich · MA-202
 
-**Aktueller Fortsetzungspunkt MA-201:** MA201 fortsetzen: zuerst GS187209 Aufgabenfamilien als stufengleichen begrenzten Anschluss an FSP35439/35441/35442/35443 integrieren; GS Übertragen aus187205, FSP Kennen aus35439. Positive Faktoren, exakte Division, GS1000 ausdrücklich/FSP100 didaktisch aus35415, alle Werte einschließlich Umkehrkontrolle begrenzen. MA049 als GS1/2-Bestandsanschluss unverändert erhalten. Danach187210 Nachbaraufgaben,187214 Regeln2/5/10 und187217 Divisionskontrolle integrieren; übrige Zeilen des vollständig inventarisierten Blocks gesondert prüfen. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-202:** GS187210 Nachbaraufgaben als stufengleichen begrenzten Anschluss an FSP35439/35442 prüfen und integrieren. Beide Produkte, veränderter Faktor und Ausgleichsbetrag begrenzen; GS Übertragen1000 ausdrücklich/FSP Kennen100 didaktisch aus35415. Danach187214 Regeln2/5/10 und187217 Divisionskontrolle; übrige Zeilen des GS3-Blocks187205 bleiben gesondert offen. Aufgabenfamilien187209 sind aufMA147 im dokumentierten Umfang integriert, keine erneute Variantenzerlegung ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
-Einhundertsechsundvierzig Karten dokumentieren begrenzte Anschlüsse. Einhundertzwölf liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143 und MA-144 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
+Einhundertsiebenundvierzig Karten dokumentieren begrenzte Anschlüsse. Einhundertdreizehn liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143 und MA-144 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
 
 | Karten | Geprüfte Ausschnitte |
 | --- | --- |
@@ -2586,3 +2586,10 @@ GS3-Hauptziel187205 Multiplikation/Division vollständig inventarisieren und bei
 MA201 inventarisiert den gesamten GS3-Block187205 mit17 Zeilen (16 neu). Positive begrenzte Inhaltsbelege für Aufgabenfamilien, Nachbaraufgaben, Regeln2/5/10 und Divisionskontrolle; Integration offen. Übrige Kandidaten bleiben ausdrücklich ungeklärt, kein pauschaler Nichtanschluss.146 Karten,256 Inventurzeilen,24 Registerfragen; App1.479 unverändert.
 
 MA201 fortsetzen: zuerst GS187209 Aufgabenfamilien als stufengleichen begrenzten Anschluss an FSP35439/35441/35442/35443 integrieren; GS Übertragen aus187205, FSP Kennen aus35439. Positive Faktoren, exakte Division, GS1000 ausdrücklich/FSP100 didaktisch aus35415, alle Werte einschließlich Umkehrkontrolle begrenzen. MA049 als GS1/2-Bestandsanschluss unverändert erhalten. Danach187210 Nachbaraufgaben,187214 Regeln2/5/10 und187217 Divisionskontrolle integrieren; übrige Zeilen des vollständig inventarisierten Blocks gesondert prüfen. Deutsch bleibt abgeschlossen.
+
+
+## MA-202 · Aufgabenfamilien Klasse 3 integriert
+
+MA147 verbindet GS187209 unterÜbertragen187205 mit FSP35441/35442/35443 unterKennen35439. Positive Faktoren, bekannte Ausgangsmultiplikation, exakte Division; Faktor1 und gleiche Faktoren zulässig. GS1000 ausdrücklich/FSP100 didaktisch.147 Karten,113 stufengleich,34 stufenübergreifend,256 Inventurzeilen,24 Registerfragen. App1.480.
+
+GS187210 Nachbaraufgaben als stufengleichen begrenzten Anschluss an FSP35439/35442 prüfen und integrieren. Beide Produkte, veränderter Faktor und Ausgleichsbetrag begrenzen; GS Übertragen1000 ausdrücklich/FSP Kennen100 didaktisch aus35415. Danach187214 Regeln2/5/10 und187217 Divisionskontrolle; übrige Zeilen des GS3-Blocks187205 bleiben gesondert offen. Aufgabenfamilien187209 sind aufMA147 im dokumentierten Umfang integriert, keine erneute Variantenzerlegung ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.
