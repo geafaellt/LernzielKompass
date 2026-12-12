@@ -46,12 +46,23 @@
       "check-learning-objects.py",
       "Alle149 Bestandskarten unverändert",
       "check-mathematik-live-ma-205.cjs lokal:MA147/MA150, Scope, Übernahme, Freitexterhalt, Mobil320/390",
-      "check-learning-levels.cjs lokal:463 Karten/926 Seiten"
+      "check-learning-levels.cjs lokal:463 Karten/926 Seiten",
+      "Live: gezielter MA147/MA150-Browserlauf und Lernzielebenen463Karten/926Seiten bestanden; HTML bytegleich"
     ],
-    "limits": "Keine UI-Codeänderung; gezielter Browserlauf, kein vollständiger150-Karten-Funktionslauf. Keine neue PDF-Bildprüfung. Live-Nachweis folgt."
+    "limits": "Keine UI-Codeänderung; gezielter Browserlauf lokal/live, kein vollständiger150-Karten-Funktionslauf. Keine neue PDF-Bildprüfung."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.483"
+    "batch": "MA-205",
+    "status": "published_verified",
+    "date": "2026-12-12",
+    "app_version": "1.483",
+    "app_commit": "52deef7a8b3e040c581326f213855b038b9b0a66",
+    "pages_run": 49018580360,
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.483-ma205",
+    "live_sha256": "3b1426f1809fa376265ac29dfcfce6f15cb349a845f29cefb09b7d74b77cbaed",
+    "live_byte_equal": true,
+    "tests": "Daten-, Deutsch-, Mathematik-, Zahlenraum- und Lerngegenstandsprüfungen bestanden. MA147/MA150 gezielt lokal/live einschließlich Quellen, Geltungsbereich Karte/Ziele/Output, Zielübernahme, Lehrkraftentwürfen und Mobil320/390. Lernzielebenen463Karten/926Seiten lokal/live bestanden.",
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger150-Karten-Funktionslauf oder PDF-Bildnachweis.149 Bestandskarten unverändert.24 Registerfragen bleiben offen; nächster Ausschnitt187213/203453 Teilbarkeit und Division mit Rest. Multiplikationskontrolle187217 gesondert offen."
   }
 }
