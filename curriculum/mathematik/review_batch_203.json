@@ -1,0 +1,58 @@
+{
+  "id": "MA-203",
+  "date": "2026-12-12",
+  "base_commit": "1e95495ef93915eafb8b1c5def5bf6fa3c7d8294",
+  "status": "integrated_with_documented_limits",
+  "decision": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187210 ist ein Unterunterziel unter187207 und Übertragen187205; die Bemerkung zeigt den Übergang von10·8 zu11·8. FSP35442 unterKennen35439 belegt Nachbaraufgaben in der Bemerkung am Übergang von5·8 zu6·8. Der gemeinsame Kern ist ein um genau eins erhöhter Faktor bei unverändertem zweiten Faktor; das bekannte Produkt wächst um diesen zweiten Faktor. Die entsprechende Verringerung um eins ist als didaktische Umkehrung dieser Nachbarbeziehung aufgenommen, kein zusätzlicher ausdrücklicher FSP-Zieltext. Ausgangsprodukt und Beziehung müssen bekannt sein; FSP im gelernten, GS im vergleichbaren Kontext. Es werden keine beliebigen unbekannten Produkte oder allgemeinen Rechengesetzbeweise verlangt. GS bis 1 000 ausdrücklich aus187205; FSP bis 100 didaktisch aus dem übergreifenden Operationsziel35415, nicht als eigene Grenze35442. Alle ursprünglichen und veränderten Faktoren, Ausgangs-/Zielprodukte, Additions-/Subtraktionsbeträge und tatsächlichen Zwischen-/Kontrollwerte bleiben im jeweiligen Rahmen. Nichtnegative ganze Zahlen; bei Verringerung erster Faktor mindestens1. Null und Eins sind zulässig; bei zweitem Faktor0 bleibt das Produkt0. Keine vollständige GS-Zieldeckung oberhalb100 bis1000, keine gleichzeitige Veränderung beider Faktoren, freien Strategiesammlungen oder Division. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
+  "source_review": {
+    "method": "Amtliche GS- und FSP-HTML-Zeilen, Bemerkungen und Lernzieledefinitionen erneut gelesen. GSÜbertragen aus187205, FSPKennen aus35439, keine Übernahme aus Nachbarhauptzielen. Hierarchie ausMA201:187210 Ebene3 unter187207 Ebene2, Hauptziel187205; FSP35442 Ebene2 unter35439.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187210",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187205",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35442",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35439",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35415"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung. Verringerung ist didaktische Umkehrung des belegten positiven Nachbarschritts."
+  },
+  "fsp_12_review": {
+    "ids": [
+      "page139_37851",
+      "page139_37863",
+      "page139_37885",
+      "page139_37950",
+      "page139_38021"
+    ],
+    "decision": "Additive Nachbaraufgaben37885 gehören zur Addition/Subtraktion37863 unterEinblick gewinnen37851; kein Beleg für multiplikative Produktänderung um den festen Faktor. Schrittzählen und allgemeines Knobeln sind vorbereitend. Der spezifische Bemerkungsbeleg35442 begründet die stufengleiche Wahl, nicht allein der größere Zahlenraum."
+  },
+  "existing_cards": "MA048 bleibt GS1/2-Karte mit bekanntem Quadratprodukt und eigenem eingeschränktem Umfang. Alle147 Bestandskarten unverändert. Keine erneute Erstzählung187210.",
+  "counts": {
+    "cards": 148,
+    "new_cards": 1,
+    "inventory_rows": 256,
+    "new_inventory_rows": 0,
+    "open_questions": 24,
+    "closed_questions": 0
+  },
+  "continuation": "GS187214 Teilbarkeitsregeln2/3/5/9/10/100 einzeln prüfen: stufengleichen ausdrücklichen Teilanschluss2/5/10 an FSP35439/35444 integrieren, übrige Regeln gesondert bilanzieren. Zusammenhang mit187213 Teilbarkeit,187215 Quersumme und187221 Fachbegriffen getrennt halten. Danach187217 Divisionskontrolle. Aufgabenfamilien187209 und Nachbaraufgaben187210 sind aufMA147/MA148 im dokumentierten Umfang integriert; keine erneute Variantenzerlegung ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "update-mathematik.py",
+      "check-deutsch.py",
+      "prepare-pages.py",
+      "check-mathematik.py:148 Karten/334 Quellen",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "Alle147 Bestandskarten unverändert",
+      "check-mathematik-live-ma-203.cjs lokal:MA048/MA148, Scope, Übernahme, Freitexterhalt, Mobil320/390",
+      "check-learning-levels.cjs lokal:461 Karten/922 Seiten"
+    ],
+    "corrections": "Zahlenraumprüfer erkannte Formulierung zwischen0 und100 nicht; auf von0 bis100 vereinheitlicht. Alle Prüfungen einschließlich gezieltem Browserlauf danach bestanden.",
+    "limits": "Keine UI-Codeänderung; gezielter Browserlauf, kein vollständiger148-Karten-Funktionslauf. Keine neue PDF-Bildprüfung. Live-Nachweis folgt."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.481"
+  }
+}

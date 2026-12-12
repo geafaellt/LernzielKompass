@@ -1,8 +1,8 @@
 {
-  "last_batch": "MA-202",
+  "last_batch": "MA-203",
   "complete": false,
   "counts": {
-    "cards": 147,
+    "cards": 148,
     "cross_band": 34
   },
   "source_plans": {
@@ -4244,10 +4244,23 @@
       "version": "2026",
       "target": "Beziehung zwischen Multiplikation und Division",
       "remarks": "Aufgabenfamilien"
+    },
+    "page912_187210": {
+      "id": "page912_187210",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "level": 3,
+      "parent_target_id": "page912_187205",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187210",
+      "version": "2026",
+      "target": "Nachbaraufgaben",
+      "remarks": "10 · 8 = 80 ⇒ 11 · 8 = 88"
     }
   },
-  "next_id": "page912_187210",
-  "next_step": "GS187210 Nachbaraufgaben als stufengleichen begrenzten Anschluss an FSP35439/35442 prüfen und integrieren. Beide Produkte, veränderter Faktor und Ausgleichsbetrag begrenzen; GS Übertragen1000 ausdrücklich/FSP Kennen100 didaktisch aus35415. Danach187214 Regeln2/5/10 und187217 Divisionskontrolle; übrige Zeilen des GS3-Blocks187205 bleiben gesondert offen. Aufgabenfamilien187209 sind aufMA147 im dokumentierten Umfang integriert, keine erneute Variantenzerlegung ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187214",
+  "next_step": "GS187214 Teilbarkeitsregeln2/3/5/9/10/100 einzeln prüfen: stufengleichen ausdrücklichen Teilanschluss2/5/10 an FSP35439/35444 integrieren, übrige Regeln gesondert bilanzieren. Zusammenhang mit187213 Teilbarkeit,187215 Quersumme und187221 Fachbegriffen getrennt halten. Danach187217 Divisionskontrolle. Aufgabenfamilien187209 und Nachbaraufgaben187210 sind aufMA147/MA148 im dokumentierten Umfang integriert; keine erneute Variantenzerlegung ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4622,7 +4635,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_202.json",
+  "last_review_file": "review_batch_203.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -5151,7 +5164,7 @@
       "scope": "Multiplikation/Division GS3:17 Zielzeilen einschließlich Aufgabenfamilien, Nachbarbeziehungen, Teilbarkeit, Bruchteile und Muster.",
       "status": "offen",
       "recorded_by": "MA-201",
-      "reason": "Aufgabenfamilien187209 begrenzt integriert; übrige Zielzeilen und vollständiger Hauptzielumfang bleiben offen.",
+      "reason": "Aufgabenfamilien187209 und Nachbaraufgaben187210 begrenzt integriert; übrige Zeilen und vollständiger Hauptzielumfang offen.",
       "candidate_ids": [
         "page139_35435",
         "page139_35437",
@@ -5163,9 +5176,9 @@
         "page139_35444",
         "page139_35447"
       ],
-      "follow_up": "GS187210 Nachbaraufgaben als stufengleichen begrenzten Anschluss an FSP35439/35442 prüfen und integrieren. Beide Produkte, veränderter Faktor und Ausgleichsbetrag begrenzen; GS Übertragen1000 ausdrücklich/FSP Kennen100 didaktisch aus35415. Danach187214 Regeln2/5/10 und187217 Divisionskontrolle; übrige Zeilen des GS3-Blocks187205 bleiben gesondert offen. Aufgabenfamilien187209 sind aufMA147 im dokumentierten Umfang integriert, keine erneute Variantenzerlegung ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.",
-      "last_review": "MA-202",
-      "limited_connection": "MA-147"
+      "follow_up": "GS187214 Teilbarkeitsregeln2/3/5/9/10/100 einzeln prüfen: stufengleichen ausdrücklichen Teilanschluss2/5/10 an FSP35439/35444 integrieren, übrige Regeln gesondert bilanzieren. Zusammenhang mit187213 Teilbarkeit,187215 Quersumme und187221 Fachbegriffen getrennt halten. Danach187217 Divisionskontrolle. Aufgabenfamilien187209 und Nachbaraufgaben187210 sind aufMA147/MA148 im dokumentierten Umfang integriert; keine erneute Variantenzerlegung ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.",
+      "last_review": "MA-203",
+      "limited_connection": "MA-147;MA-148"
     }
   ],
   "remaining_scopes": [
@@ -6214,7 +6227,7 @@
       "page912_187205"
     ],
     "rows": 256,
-    "note": "MA202:256 Inventurzeilen unverändert; Aufgabenfamilien187209 aufMA147 begrenzt integriert, Hauptziel187205 und187207 nur Kontext.147 Karten,24 Registerfragen, keine erneute Erstzählung.",
+    "note": "MA203:256 Inventurzeilen unverändert; Nachbaraufgaben187210 aufMA148 begrenzt integriert, Hauptziel187205 und187207 nur Kontext.148 Karten,24 Registerfragen, keine erneute Erstzählung.",
     "sampled_gs_blocks": [
       "page912_2267"
     ]

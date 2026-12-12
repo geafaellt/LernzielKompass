@@ -1,7 +1,7 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-11.2",
-  "checked_on": "2026-12-11",
+  "version": "MA-2026-12-12.1",
+  "checked_on": "2026-12-12",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
   "areas": [
@@ -2107,6 +2107,12 @@
       "id": "Q-MA-page912_187209",
       "title": "GS Mathematik3 · Beziehung zwischen Multiplikation und Division",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187209",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187210",
+      "title": "GS Mathematik3 · Nachbaraufgaben",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187210",
       "version": "2026"
     }
   ],
@@ -14192,6 +14198,89 @@
       },
       "scope_review": {
         "batch": "MA-202",
+        "decision": "derived",
+        "target_limit_explicit": false
+      }
+    },
+    {
+      "id": "MA-148",
+      "subject": "Mathematik",
+      "theme": "Multiplikative Nachbaraufgaben in Klasse 3",
+      "app_area": "MA-page912_1999",
+      "status": "Begrenzter stufengleicher Anschluss · FSP-Zahlenraum didaktisch abgeleitet",
+      "gs_anchor": "GS Mathematik Kl.3 · Zahl und Operation · Nachbaraufgaben unter Übertragen bis 1 000",
+      "fsp_anchor": "FSP Lernen Mathematik Kl.3/4 · Einer braucht den anderen · Multiplikative Nachbaraufgaben als Bemerkung unter Kennen",
+      "gs_operator": "Übertragen",
+      "fsp_operator": "Kennen",
+      "operator_relation": "GS: Übertragen aus187205, Kenntnisse in vergleichbaren Kontexten verwenden. FSP: Kennen aus35439, Kenntnisse im gelernten Kontext verfügbar haben. Ableiten und Verändern sind Zielhandlungen, keine zusätzlichen Lernzielebenen. Das GS-Beherrschen2089 und das additive FSP-Übertragen35470 gehören nicht zu diesen Zielzeilen.",
+      "gs_target_ids": [
+        "page912_187205",
+        "page912_187207",
+        "page912_187210"
+      ],
+      "fsp_target_ids": [
+        "page139_35439",
+        "page139_35442"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187205",
+        "Q-MA-page912_187207",
+        "Q-MA-page912_187210",
+        "Q-MA-page139_35439",
+        "Q-MA-page139_35442",
+        "Q-MA-page139_35415"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "3",
+        "gs_curriculum_band": "3/4",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187210 ist ein Unterunterziel unter187207 und Übertragen187205; die Bemerkung zeigt den Übergang von10·8 zu11·8. FSP35442 unterKennen35439 belegt Nachbaraufgaben in der Bemerkung am Übergang von5·8 zu6·8. Der gemeinsame Kern ist ein um genau eins erhöhter Faktor bei unverändertem zweiten Faktor; das bekannte Produkt wächst um diesen zweiten Faktor. Die entsprechende Verringerung um eins ist als didaktische Umkehrung dieser Nachbarbeziehung aufgenommen, kein zusätzlicher ausdrücklicher FSP-Zieltext. Ausgangsprodukt und Beziehung müssen bekannt sein; FSP im gelernten, GS im vergleichbaren Kontext. Es werden keine beliebigen unbekannten Produkte oder allgemeinen Rechengesetzbeweise verlangt. GS bis 1 000 ausdrücklich aus187205; FSP bis 100 didaktisch aus dem übergreifenden Operationsziel35415, nicht als eigene Grenze35442. Alle ursprünglichen und veränderten Faktoren, Ausgangs-/Zielprodukte, Additions-/Subtraktionsbeträge und tatsächlichen Zwischen-/Kontrollwerte bleiben im jeweiligen Rahmen. Nichtnegative ganze Zahlen; bei Verringerung erster Faktor mindestens1. Null und Eins sind zulässig; bei zweitem Faktor0 bleibt das Produkt0. Keine vollständige GS-Zieldeckung oberhalb100 bis1000, keine gleichzeitige Veränderung beider Faktoren, freien Strategiesammlungen oder Division. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
+      "shared_object_suggestion": "Ein benachbarter Faktor und die dadurch veränderte Anzahl gleich großer Gruppen.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind nutzt in einem vergleichbaren Kontext ein bekanntes Produkt, um das Nachbarprodukt bei einem um genau eins erhöhten oder verringerten ersten Faktor und unverändertem zweiten Faktor abzuleiten. Alle beteiligten Zahlen bleiben nichtnegative ganze Zahlen bis 1 000.",
+          "criterion": "Bei Erhöhung des ersten Faktors kommt zum bekannten Produkt genau der unveränderte zweite Faktor hinzu; bei Verringerung wird genau dieser abgezogen. Vor der Verringerung ist der erste Faktor mindestens1. Null und Eins sind zulässig; beim zweiten Faktor0 bleibt das Produkt0. Ursprünglicher und veränderter erster Faktor, zweiter Faktor, beide Produkte, hinzugefügter oder abgezogener Betrag und alle tatsächlich berechneten Zwischen- und Kontrollwerte bleiben von 0 bis 1 000. Die Zuordnung von Faktoränderung und Produktänderung stimmt; bloßes isoliertes Neuberechnen zeigt den Nachbarbezug nicht. Kein vorübergehendes Überschreiten mit späterem Ausgleich, keine negativen Werte.",
+          "status": "Didaktische Konkretisierung; Erhöhung als Bemerkungsbeleg, Verringerung als didaktische Umkehrung. Bekannte Ausgangsmultiplikation und genau ein Nachbarschritt sind gewählte Einschränkungen.",
+          "range_max": 1000
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind nutzt im gelernten Kontext ein bekanntes Produkt, um das Nachbarprodukt bei einem um genau eins erhöhten oder verringerten ersten Faktor und unverändertem zweiten Faktor abzuleiten. Alle beteiligten Zahlen bleiben nichtnegative ganze Zahlen bis 100.",
+          "criterion": "Bei Erhöhung des ersten Faktors kommt zum bekannten Produkt genau der unveränderte zweite Faktor hinzu; bei Verringerung wird genau dieser abgezogen. Vor der Verringerung ist der erste Faktor mindestens1. Null und Eins sind zulässig; beim zweiten Faktor0 bleibt das Produkt0. Ursprünglicher und veränderter erster Faktor, zweiter Faktor, beide Produkte, hinzugefügter oder abgezogener Betrag und alle tatsächlich berechneten Zwischen- und Kontrollwerte bleiben von 0 bis 100. Die Zuordnung von Faktoränderung und Produktänderung stimmt; bloßes isoliertes Neuberechnen zeigt den Nachbarbezug nicht. Kein vorübergehendes Überschreiten mit späterem Ausgleich, keine negativen Werte.",
+          "status": "Didaktische Konkretisierung; Erhöhung als Bemerkungsbeleg, Verringerung als didaktische Umkehrung. Bekannte Ausgangsmultiplikation und genau ein Nachbarschritt sind gewählte Einschränkungen.",
+          "range_max": 100,
+          "scope_status": "derived"
+        }
+      ],
+      "context_source_ids": [
+        "Q-MA-page139_35415"
+      ],
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 100 · didaktisch aus dem übergreifenden Stufenbandziel abgeleitet",
+        "detail": "FSP35442 nennt multiplikative Nachbaraufgaben als Bemerkung unterKennen35439, ohne eigene numerische Obergrenze. Bis100 ist didaktisch aus35415 abgeleitet. GS bis 1 000 ist ausdrücklich durch187205 belegt. Der kleinere FSP-Rahmen trägt einen fachlichen Teilanschluss, keine vollständige GS-Zieldeckung.",
+        "max_value": 100,
+        "source_ids": [
+          "Q-MA-page139_35415"
+        ],
+        "planning_rule": "Bekanntes Ausgangsprodukt; genau ein erster Faktor wird um1 erhöht oder verringert, zweiter Faktor bleibt unverändert. Bei Verringerung erster Faktor mindestens1. Alle ursprünglichen und veränderten Faktoren, beide Produkte, hinzugefügten/abgezogenen Beträge sowie tatsächlich berechneten Zwischen-/Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100. Null und Eins zulässig; zweiter Faktor0 ergibt vor und nach dem Schritt Produkt0. Auch bei Produkt0 darf ein veränderter Faktor nicht über100 liegen. Keine vorübergehende Überschreitung mit späterem Ausgleich, negativen Zahlen, Bruchteile, Division oder Einheitenumrechnungen. Verringerung ausdrücklich didaktisch aus der Nachbarbeziehung abgeleitet. Aufgaben und Hilfsmittel bestimmt die Lehrkraft; eigene Entwürfe fachlich prüfen."
+      },
+      "evidence_classification": {
+        "gs": "187210 Unterunterziel unter187207 und Hauptziel187205/Übertragen; konkreter positiver Nachbarschritt in der Bemerkung. Zahlenraum1000 ausdrücklich im Hauptziel.",
+        "fsp": "35442 Zielzeile zu Lösungswegen unter35439/Kennen; multiplikative Nachbaraufgabe in Bemerkung. Negativer Nachbarschritt didaktische Umkehrung, kein wörtlicher Unterzieltext.",
+        "context_only_gs_ids": [
+          "page912_187205",
+          "page912_187207"
+        ]
+      },
+      "scope_review": {
+        "batch": "MA-203",
         "decision": "derived",
         "target_limit_explicit": false
       }

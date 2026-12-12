@@ -1,10 +1,10 @@
-# Mathematik-Abgleich · MA-202
+# Mathematik-Abgleich · MA-203
 
-**Aktueller Fortsetzungspunkt MA-202:** GS187210 Nachbaraufgaben als stufengleichen begrenzten Anschluss an FSP35439/35442 prüfen und integrieren. Beide Produkte, veränderter Faktor und Ausgleichsbetrag begrenzen; GS Übertragen1000 ausdrücklich/FSP Kennen100 didaktisch aus35415. Danach187214 Regeln2/5/10 und187217 Divisionskontrolle; übrige Zeilen des GS3-Blocks187205 bleiben gesondert offen. Aufgabenfamilien187209 sind aufMA147 im dokumentierten Umfang integriert, keine erneute Variantenzerlegung ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-203:** GS187214 Teilbarkeitsregeln2/3/5/9/10/100 einzeln prüfen: stufengleichen ausdrücklichen Teilanschluss2/5/10 an FSP35439/35444 integrieren, übrige Regeln gesondert bilanzieren. Zusammenhang mit187213 Teilbarkeit,187215 Quersumme und187221 Fachbegriffen getrennt halten. Danach187217 Divisionskontrolle. Aufgabenfamilien187209 und Nachbaraufgaben187210 sind aufMA147/MA148 im dokumentierten Umfang integriert; keine erneute Variantenzerlegung ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
-Einhundertsiebenundvierzig Karten dokumentieren begrenzte Anschlüsse. Einhundertdreizehn liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143 und MA-144 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
+Einhundertachtundvierzig Karten dokumentieren begrenzte Anschlüsse. Einhundertvierzehn liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143 und MA-144 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
 
 | Karten | Geprüfte Ausschnitte |
 | --- | --- |
@@ -2593,3 +2593,10 @@ MA201 fortsetzen: zuerst GS187209 Aufgabenfamilien als stufengleichen begrenzten
 MA147 verbindet GS187209 unterÜbertragen187205 mit FSP35441/35442/35443 unterKennen35439. Positive Faktoren, bekannte Ausgangsmultiplikation, exakte Division; Faktor1 und gleiche Faktoren zulässig. GS1000 ausdrücklich/FSP100 didaktisch.147 Karten,113 stufengleich,34 stufenübergreifend,256 Inventurzeilen,24 Registerfragen. App1.480.
 
 GS187210 Nachbaraufgaben als stufengleichen begrenzten Anschluss an FSP35439/35442 prüfen und integrieren. Beide Produkte, veränderter Faktor und Ausgleichsbetrag begrenzen; GS Übertragen1000 ausdrücklich/FSP Kennen100 didaktisch aus35415. Danach187214 Regeln2/5/10 und187217 Divisionskontrolle; übrige Zeilen des GS3-Blocks187205 bleiben gesondert offen. Aufgabenfamilien187209 sind aufMA147 im dokumentierten Umfang integriert, keine erneute Variantenzerlegung ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.
+
+
+## MA-203 · Multiplikative Nachbaraufgaben Klasse 3
+
+MA148 verbindet GS187210 unterÜbertragen187205 mit FSP-Bemerkung35442 unterKennen35439. Erhöhung eines Faktors um1 belegt, Verringerung als didaktische Umkehrung. Alle Faktoren, Produkte und Zwischenwerte begrenzt; Nullfälle berücksichtigt. GS1000 ausdrücklich/FSP100 didaktisch.148 Karten,114 stufengleich,34 stufenübergreifend,256 Inventurzeilen,24 Registerfragen. App1.481.
+
+GS187214 Teilbarkeitsregeln2/3/5/9/10/100 einzeln prüfen: stufengleichen ausdrücklichen Teilanschluss2/5/10 an FSP35439/35444 integrieren, übrige Regeln gesondert bilanzieren. Zusammenhang mit187213 Teilbarkeit,187215 Quersumme und187221 Fachbegriffen getrennt halten. Danach187217 Divisionskontrolle. Aufgabenfamilien187209 und Nachbaraufgaben187210 sind aufMA147/MA148 im dokumentierten Umfang integriert; keine erneute Variantenzerlegung ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.
