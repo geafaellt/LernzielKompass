@@ -1052,3 +1052,10 @@ GS187210 Nachbaraufgaben als stufengleichen begrenzten Anschluss an FSP35439/354
 MA148 verbindet GS187210 unterÜbertragen187205 mit FSP-Bemerkung35442 unterKennen35439. Erhöhung eines Faktors um1 belegt, Verringerung als didaktische Umkehrung. Alle Faktoren, Produkte und Zwischenwerte begrenzt; Nullfälle berücksichtigt. GS1000 ausdrücklich/FSP100 didaktisch.148 Karten,114 stufengleich,34 stufenübergreifend,256 Inventurzeilen,24 Registerfragen. App1.481.
 
 GS187214 Teilbarkeitsregeln2/3/5/9/10/100 einzeln prüfen: stufengleichen ausdrücklichen Teilanschluss2/5/10 an FSP35439/35444 integrieren, übrige Regeln gesondert bilanzieren. Zusammenhang mit187213 Teilbarkeit,187215 Quersumme und187221 Fachbegriffen getrennt halten. Danach187217 Divisionskontrolle. Aufgabenfamilien187209 und Nachbaraufgaben187210 sind aufMA147/MA148 im dokumentierten Umfang integriert; keine erneute Variantenzerlegung ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.
+
+
+## MA-204 · Teilbarkeitsregeln Klasse 3
+
+MA149 verbindet Regeln2/5/10 ausGS187214 unterÜbertragen187205 mitFSP35444 unterKennen35439. Einerziffernkriterien didaktisch, Nullfall berücksichtigt. GS1000 ausdrücklich/FSP100 didaktisch. Regeln3/9/100 ohne hinreichenden direkten Beleg inFSP1/2 und3/4; keine ganze Zeile negativ.149 Karten,115 stufengleich,34 stufenübergreifend,256 Inventurzeilen,24 Registerfragen. App1.482.
+
+GS187217 Kontrolle durch Umkehroperation als stufengleichen Teilanschluss an FSP35439/35447 konkret prüfen und integrieren. FSP-Ziel bezieht sich auf Divisionsaufgaben; Kontrolle der Multiplikation und Restdivision nicht pauschal mitdecken. GS Übertragen1000 ausdrücklich/FSP Kennen100 didaktisch aus35415, alle Kontrollwerte begrenzen. Danach übrige offene Zeilen des Blocks187205, insbesondere187213/203453 Restverständnis,187215 Quersummenherleitung und187221 Fachbegriffe getrennt prüfen.187214 ist für2/5/10 aufMA149 integriert, für3/9/100 ohne hinreichenden direkten FSP1/2- oder3/4-Regelbeleg bilanziert. Deutsch bleibt abgeschlossen.

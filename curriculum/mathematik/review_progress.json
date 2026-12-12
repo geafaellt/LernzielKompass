@@ -1,8 +1,8 @@
 {
-  "last_batch": "MA-203",
+  "last_batch": "MA-204",
   "complete": false,
   "counts": {
-    "cards": 148,
+    "cards": 149,
     "cross_band": 34
   },
   "source_plans": {
@@ -4257,10 +4257,23 @@
       "version": "2026",
       "target": "Nachbaraufgaben",
       "remarks": "10 · 8 = 80 ⇒ 11 · 8 = 88"
+    },
+    "page912_187214": {
+      "id": "page912_187214",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "level": 3,
+      "parent_target_id": "page912_187205",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187214",
+      "version": "2026",
+      "target": "Teilbarkeitsregeln 2, 3, 5, 9, 10 und 100",
+      "remarks": ""
     }
   },
-  "next_id": "page912_187214",
-  "next_step": "GS187214 Teilbarkeitsregeln2/3/5/9/10/100 einzeln prüfen: stufengleichen ausdrücklichen Teilanschluss2/5/10 an FSP35439/35444 integrieren, übrige Regeln gesondert bilanzieren. Zusammenhang mit187213 Teilbarkeit,187215 Quersumme und187221 Fachbegriffen getrennt halten. Danach187217 Divisionskontrolle. Aufgabenfamilien187209 und Nachbaraufgaben187210 sind aufMA147/MA148 im dokumentierten Umfang integriert; keine erneute Variantenzerlegung ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187217",
+  "next_step": "GS187217 Kontrolle durch Umkehroperation als stufengleichen Teilanschluss an FSP35439/35447 konkret prüfen und integrieren. FSP-Ziel bezieht sich auf Divisionsaufgaben; Kontrolle der Multiplikation und Restdivision nicht pauschal mitdecken. GS Übertragen1000 ausdrücklich/FSP Kennen100 didaktisch aus35415, alle Kontrollwerte begrenzen. Danach übrige offene Zeilen des Blocks187205, insbesondere187213/203453 Restverständnis,187215 Quersummenherleitung und187221 Fachbegriffe getrennt prüfen.187214 ist für2/5/10 aufMA149 integriert, für3/9/100 ohne hinreichenden direkten FSP1/2- oder3/4-Regelbeleg bilanziert. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4635,7 +4648,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_203.json",
+  "last_review_file": "review_batch_204.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -5164,7 +5177,7 @@
       "scope": "Multiplikation/Division GS3:17 Zielzeilen einschließlich Aufgabenfamilien, Nachbarbeziehungen, Teilbarkeit, Bruchteile und Muster.",
       "status": "offen",
       "recorded_by": "MA-201",
-      "reason": "Aufgabenfamilien187209 und Nachbaraufgaben187210 begrenzt integriert; übrige Zeilen und vollständiger Hauptzielumfang offen.",
+      "reason": "Aufgabenfamilien, Nachbaraufgaben und Regeln2/5/10 begrenzt integriert; übrige Zeilen und vollständiger Hauptzielumfang offen.",
       "candidate_ids": [
         "page139_35435",
         "page139_35437",
@@ -5176,9 +5189,9 @@
         "page139_35444",
         "page139_35447"
       ],
-      "follow_up": "GS187214 Teilbarkeitsregeln2/3/5/9/10/100 einzeln prüfen: stufengleichen ausdrücklichen Teilanschluss2/5/10 an FSP35439/35444 integrieren, übrige Regeln gesondert bilanzieren. Zusammenhang mit187213 Teilbarkeit,187215 Quersumme und187221 Fachbegriffen getrennt halten. Danach187217 Divisionskontrolle. Aufgabenfamilien187209 und Nachbaraufgaben187210 sind aufMA147/MA148 im dokumentierten Umfang integriert; keine erneute Variantenzerlegung ohne neue konkrete Quellenfrage. Deutsch bleibt abgeschlossen.",
-      "last_review": "MA-203",
-      "limited_connection": "MA-147;MA-148"
+      "follow_up": "GS187217 Kontrolle durch Umkehroperation als stufengleichen Teilanschluss an FSP35439/35447 konkret prüfen und integrieren. FSP-Ziel bezieht sich auf Divisionsaufgaben; Kontrolle der Multiplikation und Restdivision nicht pauschal mitdecken. GS Übertragen1000 ausdrücklich/FSP Kennen100 didaktisch aus35415, alle Kontrollwerte begrenzen. Danach übrige offene Zeilen des Blocks187205, insbesondere187213/203453 Restverständnis,187215 Quersummenherleitung und187221 Fachbegriffe getrennt prüfen.187214 ist für2/5/10 aufMA149 integriert, für3/9/100 ohne hinreichenden direkten FSP1/2- oder3/4-Regelbeleg bilanziert. Deutsch bleibt abgeschlossen.",
+      "last_review": "MA-204",
+      "limited_connection": "MA-147;MA-148;MA-149"
     }
   ],
   "remaining_scopes": [
@@ -6227,7 +6240,7 @@
       "page912_187205"
     ],
     "rows": 256,
-    "note": "MA203:256 Inventurzeilen unverändert; Nachbaraufgaben187210 aufMA148 begrenzt integriert, Hauptziel187205 und187207 nur Kontext.148 Karten,24 Registerfragen, keine erneute Erstzählung.",
+    "note": "MA204:256 Inventurzeilen unverändert; Regeln2/5/10 aus187214 aufMA149 integriert,3/9/100 als nicht hinreichend direkt belegt bilanziert.149 Karten,24 Registerfragen. Keine ganze Zeile als Nichtanschluss oder neue Erstzählung.",
     "sampled_gs_blocks": [
       "page912_2267"
     ]

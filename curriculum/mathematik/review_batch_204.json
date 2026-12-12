@@ -1,0 +1,85 @@
+{
+  "id": "MA-204",
+  "date": "2026-12-12",
+  "base_commit": "d30e6a1e4ded65aa50ed3d7299f9538c70b791cd",
+  "status": "integrated_with_documented_limits",
+  "decision": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187214 nennt Regeln2/3/5/9/10/100 unter187207 und Übertragen187205. FSP35444 nennt ausdrücklich die Regeln2/5/10 unterKennen35439; gerade/ungerade steht in der Bemerkung. Die drei gemeinsamen Regeln werden didaktisch als bekannte Einerziffernregeln konkretisiert. 2: letzte Ziffer0/2/4/6/8;5:0/5;10:0. Teilbarkeit bedeutet ganzzahliges Teilen ohne Rest. Die Zahl0 ist durch2,5 und10 teilbar; eine Division durch0 ist damit nicht gemeint. GS bis 1 000 ausdrücklich aus187205; FSP bis 100 didaktisch aus dem übergreifenden Operationsziel35415, nicht als eigene Grenze35444. Alle beurteilten Zahlen und tatsächlich berechneten ganzzahligen Quotienten, Zwischen- und Kontrollwerte bleiben im jeweiligen Rahmen. Keine vollständige GS-Zieldeckung: oberhalb100 bis1000 und die Regeln3/9/100 sind nicht eingeschlossen. Für3/9/100 wurde in den beiden untersuchten FSP-Bändern kein hinreichend konkreter Regelbeleg gefunden; allgemeine Lösungsstrategien ersetzen ihn nicht. Die Nennung100 in FSP-Klasse7 (35744) liegt außerhalb dieses Abgleichs. Die eigenständige Quersummenherleitung187215, Restdeutung187213 und aktive Fachwortforderung187221 sind damit nicht abgeschlossen. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
+  "source_review": {
+    "method": "Amtliche GS- und FSP-HTML-Zeilen erneut gelesen, FSP-Roh-HTML am12.12. geladen und sämtliche Nennungen von Teilbarkeit/Quersumme kontrolliert. Pflichtbereich35444 unter35439. Hierarchie und Definitionen Übertragen/Kennen ausMA201/203 erneut zugrunde gelegt; keine Zielhandlung als Ebene. Die100-Nennung35744 liegt in Klasse7/Lernbereich2 (nicht in5/6); Roh-HTML-Überschriften geprüft.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187214",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187205",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35444",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35439",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35415",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35744"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung. Abwesenheit eines hinreichenden Regelbelegs ist auf die untersuchten Bänder1/2 und3/4 bezogen, kein Verbot didaktischer Erweiterungen."
+  },
+  "rule_decisions": [
+    {
+      "rules": [
+        2,
+        5,
+        10
+      ],
+      "status": "positive_direct_content",
+      "evidence": "FSP35444, Kennen35439; Einerziffernkriterien didaktisch konkretisiert."
+    },
+    {
+      "rules": [
+        3,
+        9
+      ],
+      "status": "no_sufficient_direct_rule_connection",
+      "reason": "Keine konkrete Nennung in1/2 oder3/4. Schrittzählen, Grundaufgaben und allgemeine Knobelstrategien belegen keine Quersummenregel oder deren Herleitung."
+    },
+    {
+      "rules": [
+        100
+      ],
+      "status": "no_sufficient_direct_rule_connection",
+      "reason": "FSP35444 begrenzt die genannten Regeln auf2/5/10. Stellenwertstruktur allein belegt nicht den Regelauftrag.100 ist im späteren Klasse7 genannt und wird nicht in3/4 vorgezogen; kleinerer Zahlenraum allein ist kein Ausschlussgrund."
+    }
+  ],
+  "fsp_12_review": {
+    "ids": [
+      "page139_37851",
+      "page139_37863",
+      "page139_37885",
+      "page139_37950",
+      "page139_38021"
+    ],
+    "decision": "Additive Wege, Schrittzählen und allgemeines Knobeln sind Voraussetzungen, kein konkreter Teilbarkeitsregelbeleg. Stufengleicher ausdrücklicher Inhalt35444 wird bevorzugt."
+  },
+  "existing_cards": "MA023 bleibt GS1/2-Bestandsanschluss gerade/ungerade mit eigenem Umfang. Alle148 Bestandskarten unverändert. Keine erneute Erstzählung187214.",
+  "counts": {
+    "cards": 149,
+    "new_cards": 1,
+    "inventory_rows": 256,
+    "new_inventory_rows": 0,
+    "open_questions": 24,
+    "closed_questions": 0
+  },
+  "continuation": "GS187217 Kontrolle durch Umkehroperation als stufengleichen Teilanschluss an FSP35439/35447 konkret prüfen und integrieren. FSP-Ziel bezieht sich auf Divisionsaufgaben; Kontrolle der Multiplikation und Restdivision nicht pauschal mitdecken. GS Übertragen1000 ausdrücklich/FSP Kennen100 didaktisch aus35415, alle Kontrollwerte begrenzen. Danach übrige offene Zeilen des Blocks187205, insbesondere187213/203453 Restverständnis,187215 Quersummenherleitung und187221 Fachbegriffe getrennt prüfen.187214 ist für2/5/10 aufMA149 integriert, für3/9/100 ohne hinreichenden direkten FSP1/2- oder3/4-Regelbeleg bilanziert. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "update-mathematik.py",
+      "check-deutsch.py",
+      "prepare-pages.py",
+      "check-mathematik.py:149 Karten/335 Quellen",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "Alle148 Bestandskarten unverändert",
+      "check-mathematik-live-ma-204.cjs lokal:MA023/MA149, Scope, Übernahme, Freitexterhalt, Mobil320/390",
+      "check-learning-levels.cjs lokal:462 Karten/924 Seiten"
+    ],
+    "corrections": "Spätere Nennung der Regel100 anhand Roh-HTML-Überschriften als Klasse7/35744 verifiziert; zunächst angenommene5/6 vor Veröffentlichung korrigiert. Prüfungen danach wiederholt bestanden.",
+    "limits": "Keine UI-Codeänderung; gezielter Browserlauf, kein vollständiger149-Karten-Funktionslauf. Keine neue PDF-Bildprüfung. Live-Nachweis folgt."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.482"
+  }
+}
