@@ -820,3 +820,10 @@ GS187214 Teilbarkeitsregeln2/3/5/9/10/100 einzeln prüfen: stufengleichen ausdr�
 MA149 verbindet Regeln2/5/10 ausGS187214 unterÜbertragen187205 mitFSP35444 unterKennen35439. Einerziffernkriterien didaktisch, Nullfall berücksichtigt. GS1000 ausdrücklich/FSP100 didaktisch. Regeln3/9/100 ohne hinreichenden direkten Beleg inFSP1/2 und3/4; keine ganze Zeile negativ.149 Karten,115 stufengleich,34 stufenübergreifend,256 Inventurzeilen,24 Registerfragen. App1.482.
 
 GS187217 Kontrolle durch Umkehroperation als stufengleichen Teilanschluss an FSP35439/35447 konkret prüfen und integrieren. FSP-Ziel bezieht sich auf Divisionsaufgaben; Kontrolle der Multiplikation und Restdivision nicht pauschal mitdecken. GS Übertragen1000 ausdrücklich/FSP Kennen100 didaktisch aus35415, alle Kontrollwerte begrenzen. Danach übrige offene Zeilen des Blocks187205, insbesondere187213/203453 Restverständnis,187215 Quersummenherleitung und187221 Fachbegriffe getrennt prüfen.187214 ist für2/5/10 aufMA149 integriert, für3/9/100 ohne hinreichenden direkten FSP1/2- oder3/4-Regelbeleg bilanziert. Deutsch bleibt abgeschlossen.
+
+
+## MA-205 · Divisionskontrolle Klasse 3
+
+MA150 verbindetGS187217 unterÜbertragen187205 mitFSP35447 unterKennen35439. Exakte Division, positiver Divisor, Nullfälle und falsche Vermutungen mit begrenzten Kontrollprodukten. GS1000 ausdrücklich/FSP100 didaktisch.150 Karten,116 stufengleich,34 stufenübergreifend,256 Inventurzeilen,24 Registerfragen. App1.483.
+
+GS187213 Teilbarkeit und203453 Division mit Rest gemeinsam gegen beide FSP-Bänder prüfen. Gerecht verteilen35435/35438, Umkehrbeziehung35441, Regeln35444 und Kontrolle35447 in ihren eigenen Ebenen und Grenzen unterscheiden; exakte Division nicht automatisch als Restdivisionsbeleg ausgeben. Danach187215 Quersummenherleitung und187221 Fachbegriffe sowie restliche offene Zeilen des Blocks187205. Divisionskontrolle187217 ist aufMA150 nur für ohne Rest lösbare Divisionen bilanziert; Multiplikationskontrolle bleibt gesondert offen. Deutsch bleibt abgeschlossen.

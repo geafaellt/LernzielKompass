@@ -1,0 +1,57 @@
+{
+  "id": "MA-205",
+  "date": "2026-12-12",
+  "base_commit": "b56231404c85c7caf87ce2dd8db02350f1058fc7",
+  "status": "integrated_with_documented_limits",
+  "decision": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187217 ist ein Unterziel direkt unterÜbertragen187205, nicht unter187207. FSP35447 unterKennen35439 nennt ausdrücklich Kontrolle durch Umkehroperation bei Divisionsaufgaben. Gewählt ist die Kontrolle eines vermuteten ganzzahligen Ergebnisses einer ohne Rest lösbaren Division: Divisor mal vermuteter Quotient wird mit dem ursprünglichen Dividenden verglichen. Gleichheit bestätigt das Ergebnis, Ungleichheit widerlegt es; eine anschließende Korrektur oder Fehlersuche ist keine zusätzliche Pflicht. Der Divisor ist positiv; Dividend und vermuteter Quotient dürfen0 sein. Auch falsche Ergebnisvermutungen sind zulässig, sofern ihr Kontrollprodukt im Bereich bleibt. GS bis 1 000 ausdrücklich aus187205; FSP bis 100 didaktisch aus dem übergreifenden Operationsziel35415, keine eigene Grenze35447. Dividend, Divisor, tatsächlicher und vermuteter Quotient, Kontrollprodukt sowie alle Zwischenwerte müssen im jeweiligen Rahmen bleiben. Keine vollständige GS-Zieldeckung: oberhalb100 bis1000, Kontrolle von Multiplikationen, Restdivision und Bruchquotienten sind nicht eingeschlossen. FSP1/2-Kontrolle37889 steht im additiven Kontext und ist kein hinreichender Divisionskontrollbeleg; kleinerer Zahlenraum allein ist kein Ausschlussgrund. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
+  "source_review": {
+    "method": "Amtliche GS- und FSP-HTML-Zeilen erneut gelesen, Hierarchie im Roh-HTML undMA201 kontrolliert. GS187217 Ebene2 direkt unter187205. FSP35447 Ebene2 unter35439. Definitionen Übertragen/Kennen aus amtlicher Beschreibung beider Pläne gelten; Kontrollieren ist keine eigene Lernzielebene.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187217",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35447",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187205",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35439",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35415"
+    ],
+    "limits": "Keine neue PDF-Bildprüfung. Nur exakte Divisionskontrolle, keine vollständige GS-Zieldeckung."
+  },
+  "fsp_12_review": {
+    "ids": [
+      "page139_37851",
+      "page139_37863",
+      "page139_37885",
+      "page139_37889",
+      "page139_38021"
+    ],
+    "decision": "Umkehren/Vertauschen37889 im additiven Kontext unterEinblick gewinnen37851. Allgemeines Knobeln kein konkreter Divisionskontrollbeleg.35447 liefert stufengleichen direkten Inhalt; kleinerer Zahlenraum ist nicht allein ausschlaggebend."
+  },
+  "existing_cards": "MA147 Aufgabenfamilien und alle149 bisherigen Karten unverändert; Kontrolle als eigenes GS-Unterziel187217. Keine neue Erstzählung.",
+  "counts": {
+    "cards": 150,
+    "new_cards": 1,
+    "inventory_rows": 256,
+    "new_inventory_rows": 0,
+    "open_questions": 24,
+    "closed_questions": 0
+  },
+  "continuation": "GS187213 Teilbarkeit und203453 Division mit Rest gemeinsam gegen beide FSP-Bänder prüfen. Gerecht verteilen35435/35438, Umkehrbeziehung35441, Regeln35444 und Kontrolle35447 in ihren eigenen Ebenen und Grenzen unterscheiden; exakte Division nicht automatisch als Restdivisionsbeleg ausgeben. Danach187215 Quersummenherleitung und187221 Fachbegriffe sowie restliche offene Zeilen des Blocks187205. Divisionskontrolle187217 ist aufMA150 nur für ohne Rest lösbare Divisionen bilanziert; Multiplikationskontrolle bleibt gesondert offen. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "update-mathematik.py",
+      "check-deutsch.py",
+      "prepare-pages.py",
+      "check-mathematik.py:150 Karten/337 Quellen",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "Alle149 Bestandskarten unverändert",
+      "check-mathematik-live-ma-205.cjs lokal:MA147/MA150, Scope, Übernahme, Freitexterhalt, Mobil320/390",
+      "check-learning-levels.cjs lokal:463 Karten/926 Seiten"
+    ],
+    "limits": "Keine UI-Codeänderung; gezielter Browserlauf, kein vollständiger150-Karten-Funktionslauf. Keine neue PDF-Bildprüfung. Live-Nachweis folgt."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.483"
+  }
+}

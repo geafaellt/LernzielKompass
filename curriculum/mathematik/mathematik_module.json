@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-12.2",
+  "version": "MA-2026-12-12.3",
   "checked_on": "2026-12-12",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2120,6 +2120,18 @@
       "title": "GS Mathematik3 · Teilbarkeitsregeln",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187214",
       "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187217",
+      "title": "GS Mathematik3 · Umkehrkontrolle",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187217",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page139_35447",
+      "title": "FSP Mathematik3/4 · Divisionskontrolle",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35447",
+      "version": "2019"
     }
   ],
   "connections": [
@@ -14370,6 +14382,86 @@
       },
       "scope_review": {
         "batch": "MA-204",
+        "decision": "derived",
+        "target_limit_explicit": false
+      }
+    },
+    {
+      "id": "MA-150",
+      "subject": "Mathematik",
+      "theme": "Divisionsresultate mit der Umkehroperation kontrollieren",
+      "app_area": "MA-page912_1999",
+      "status": "Begrenzter stufengleicher Anschluss · FSP-Zahlenraum didaktisch abgeleitet",
+      "gs_anchor": "GS Mathematik Kl.3 · Zahl und Operation · Kontrolle durch Umkehroperation unter Übertragen bis 1 000",
+      "fsp_anchor": "FSP Lernen Mathematik Kl.3/4 · Einer braucht den anderen · Divisionskontrolle unter Kennen",
+      "gs_operator": "Übertragen",
+      "fsp_operator": "Kennen",
+      "operator_relation": "GS: Übertragen aus187205, Kenntnisse in vergleichbaren Kontexten verwenden. FSP: Kennen aus35439, Kenntnisse im gelernten Kontext verfügbar haben. Kontrollieren und Vergleichen sind Zielhandlungen, keine zusätzlichen Lernzielebenen.",
+      "gs_target_ids": [
+        "page912_187205",
+        "page912_187217"
+      ],
+      "fsp_target_ids": [
+        "page139_35439",
+        "page139_35447"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187205",
+        "Q-MA-page912_187217",
+        "Q-MA-page139_35439",
+        "Q-MA-page139_35447",
+        "Q-MA-page139_35415"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "3",
+        "gs_curriculum_band": "3/4",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187217 ist ein Unterziel direkt unterÜbertragen187205, nicht unter187207. FSP35447 unterKennen35439 nennt ausdrücklich Kontrolle durch Umkehroperation bei Divisionsaufgaben. Gewählt ist die Kontrolle eines vermuteten ganzzahligen Ergebnisses einer ohne Rest lösbaren Division: Divisor mal vermuteter Quotient wird mit dem ursprünglichen Dividenden verglichen. Gleichheit bestätigt das Ergebnis, Ungleichheit widerlegt es; eine anschließende Korrektur oder Fehlersuche ist keine zusätzliche Pflicht. Der Divisor ist positiv; Dividend und vermuteter Quotient dürfen0 sein. Auch falsche Ergebnisvermutungen sind zulässig, sofern ihr Kontrollprodukt im Bereich bleibt. GS bis 1 000 ausdrücklich aus187205; FSP bis 100 didaktisch aus dem übergreifenden Operationsziel35415, keine eigene Grenze35447. Dividend, Divisor, tatsächlicher und vermuteter Quotient, Kontrollprodukt sowie alle Zwischenwerte müssen im jeweiligen Rahmen bleiben. Keine vollständige GS-Zieldeckung: oberhalb100 bis1000, Kontrolle von Multiplikationen, Restdivision und Bruchquotienten sind nicht eingeschlossen. FSP1/2-Kontrolle37889 steht im additiven Kontext und ist kein hinreichender Divisionskontrollbeleg; kleinerer Zahlenraum allein ist kein Ausschlussgrund. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
+      "shared_object_suggestion": "Divisor und vermuteter Quotient ergeben im Kontrollprodukt den ursprünglichen Dividenden oder weichen davon ab.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind kontrolliert in einem vergleichbaren Kontext ein vermutetes ganzzahliges Ergebnis einer ohne Rest lösbaren Division durch Multiplikation mit dem positiven Divisor und Vergleich mit dem ursprünglichen Dividenden. Alle beteiligten Zahlen bleiben bis 1 000.",
+          "criterion": "Die Kontrollmultiplikation verwendet den unveränderten Divisor und den vermuteten Quotienten. Das richtig berechnete Produkt wird mit dem ursprünglichen Dividenden verglichen: Gleichheit bestätigt die Vermutung, Ungleichheit verwirft sie. Dividend, tatsächlicher und vermuteter Quotient dürfen0 sein; der Divisor ist niemals0. Auch bei einer falschen Vermutung bleiben Dividend, Divisor, beide Quotienten, Kontrollprodukt und alle tatsächlich berechneten Zwischenwerte nichtnegative ganze Zahlen bis 1 000. Ein richtiges Urteil ohne passende Kontrollrechnung genügt nicht. Keine Pflicht zur Korrektur des falschen Ergebnisses, Restdivision oder Berechnung eines Bruchquotienten.",
+          "status": "Didaktische Konkretisierung des ausdrücklichen Divisionskontrollziels; ohne Rest lösbare Division und begrenzte Ergebnisvermutungen als ausgewählte Voraussetzungen.",
+          "range_max": 1000
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind kontrolliert im gelernten Kontext ein vermutetes ganzzahliges Ergebnis einer ohne Rest lösbaren Division durch Multiplikation mit dem positiven Divisor und Vergleich mit dem ursprünglichen Dividenden. Alle beteiligten Zahlen bleiben bis 100.",
+          "criterion": "Die Kontrollmultiplikation verwendet den unveränderten Divisor und den vermuteten Quotienten. Das richtig berechnete Produkt wird mit dem ursprünglichen Dividenden verglichen: Gleichheit bestätigt die Vermutung, Ungleichheit verwirft sie. Dividend, tatsächlicher und vermuteter Quotient dürfen0 sein; der Divisor ist niemals0. Auch bei einer falschen Vermutung bleiben Dividend, Divisor, beide Quotienten, Kontrollprodukt und alle tatsächlich berechneten Zwischenwerte nichtnegative ganze Zahlen bis 100. Ein richtiges Urteil ohne passende Kontrollrechnung genügt nicht. Keine Pflicht zur Korrektur des falschen Ergebnisses, Restdivision oder Berechnung eines Bruchquotienten.",
+          "status": "Didaktische Konkretisierung des ausdrücklichen Divisionskontrollziels; ohne Rest lösbare Division und begrenzte Ergebnisvermutungen als ausgewählte Voraussetzungen.",
+          "range_max": 100,
+          "scope_status": "derived"
+        }
+      ],
+      "context_source_ids": [
+        "Q-MA-page139_35415"
+      ],
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 100 · didaktisch aus dem übergreifenden Stufenbandziel abgeleitet",
+        "detail": "FSP35447 nennt Divisionskontrolle ohne eigene Obergrenze. Bis100 ist didaktisch aus35415 abgeleitet. GS bis 1 000 ausdrücklich aus187205. Auch Kontrollprodukte falscher Vermutungen müssen innerhalb100 liegen; keine vollständige GS-Zieldeckung.",
+        "max_value": 100,
+        "source_ids": [
+          "Q-MA-page139_35415"
+        ],
+        "planning_rule": "Ohne Rest lösbare Division, positiver Divisor. Dividend, tatsächlicher und vermuteter Quotient können0 sein. Alle Dividenden, Divisoren, tatsächlichen und vermuteten Quotienten, Kontrollprodukte und tatsächlich berechneten Zwischenwerte bleiben nichtnegative ganze Zahlen bis 100. Auch falsche Vermutungen nur wählen, wenn ihr Kontrollprodukt bis100 bleibt; keine Überschreitung mit späterem Ausgleich. Multiplikation als gelernte Umkehroperation voraussetzen. Keine Division durch0, Restdivision, Bruchquotienten oder Einheitenumrechnungen. Keine zusätzliche Korrekturpflicht. Aufgaben und Hilfsmittel bestimmt die Lehrkraft; eigene Entwürfe fachlich prüfen."
+      },
+      "evidence_classification": {
+        "gs": "187217 Unterziel unmittelbar unter187205/Übertragen, Zahlenraum1000 ausdrücklich im Hauptziel.",
+        "fsp": "35447 ausdrückliches Unterziel unter35439/Kennen; nur Divisionskontrolle. Hinweise zu Partner-/Selbstkontrolle oder Taschenrechner bleiben Bemerkung, keine automatische Vorgabe.",
+        "context_only_gs_ids": [
+          "page912_187205"
+        ]
+      },
+      "scope_review": {
+        "batch": "MA-205",
         "decision": "derived",
         "target_limit_explicit": false
       }
