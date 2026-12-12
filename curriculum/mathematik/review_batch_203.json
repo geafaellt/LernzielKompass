@@ -46,13 +46,24 @@
       "check-learning-objects.py",
       "Alle147 Bestandskarten unverändert",
       "check-mathematik-live-ma-203.cjs lokal:MA048/MA148, Scope, Übernahme, Freitexterhalt, Mobil320/390",
-      "check-learning-levels.cjs lokal:461 Karten/922 Seiten"
+      "check-learning-levels.cjs lokal:461 Karten/922 Seiten",
+      "Live: gezielter MA048/MA148-Browserlauf und Lernzielebenen461Karten/922Seiten bestanden; HTML bytegleich"
     ],
     "corrections": "Zahlenraumprüfer erkannte Formulierung zwischen0 und100 nicht; auf von0 bis100 vereinheitlicht. Alle Prüfungen einschließlich gezieltem Browserlauf danach bestanden.",
-    "limits": "Keine UI-Codeänderung; gezielter Browserlauf, kein vollständiger148-Karten-Funktionslauf. Keine neue PDF-Bildprüfung. Live-Nachweis folgt."
+    "limits": "Keine UI-Codeänderung; gezielter Browserlauf lokal/live, kein vollständiger148-Karten-Funktionslauf. Keine neue PDF-Bildprüfung."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.481"
+    "batch": "MA-203",
+    "status": "published_verified",
+    "date": "2026-12-12",
+    "app_version": "1.481",
+    "app_commit": "7d40fc1bf0bfc49607bae4cf64412db674d3847e",
+    "pages_run": 48988591596,
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.481-ma203",
+    "live_sha256": "016013515cd2cb7d9cf9d036e10e46689d8e5d7eb3fe817465b00dc0e4ab06d8",
+    "live_byte_equal": true,
+    "tests": "Daten-, Deutsch-, Mathematik-, Zahlenraum- und Lerngegenstandsprüfungen bestanden. MA048/MA148 gezielt lokal/live einschließlich Quellen, Geltungsbereich Karte/Ziele/Output, Zielübernahme, Lehrkraftentwürfen und Mobil320/390. Lernzielebenen461Karten/922Seiten lokal/live bestanden.",
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger148-Karten-Funktionslauf oder PDF-Bildnachweis.147 Bestandskarten unverändert. Zahlenraumformulierung vor Veröffentlichung vereinheitlicht und danach erneut geprüft.24 Registerfragen bleiben offen; nächster Ausschnitt187214 Teilbarkeitsregeln."
   }
 }
