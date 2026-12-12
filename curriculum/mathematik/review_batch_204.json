@@ -73,13 +73,24 @@
       "check-learning-objects.py",
       "Alle148 Bestandskarten unverändert",
       "check-mathematik-live-ma-204.cjs lokal:MA023/MA149, Scope, Übernahme, Freitexterhalt, Mobil320/390",
-      "check-learning-levels.cjs lokal:462 Karten/924 Seiten"
+      "check-learning-levels.cjs lokal:462 Karten/924 Seiten",
+      "Live: gezielter MA023/MA149-Browserlauf und Lernzielebenen462Karten/924Seiten bestanden; HTML bytegleich"
     ],
     "corrections": "Spätere Nennung der Regel100 anhand Roh-HTML-Überschriften als Klasse7/35744 verifiziert; zunächst angenommene5/6 vor Veröffentlichung korrigiert. Prüfungen danach wiederholt bestanden.",
-    "limits": "Keine UI-Codeänderung; gezielter Browserlauf, kein vollständiger149-Karten-Funktionslauf. Keine neue PDF-Bildprüfung. Live-Nachweis folgt."
+    "limits": "Keine UI-Codeänderung; gezielter Browserlauf lokal/live, kein vollständiger149-Karten-Funktionslauf. Keine neue PDF-Bildprüfung."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.482"
+    "batch": "MA-204",
+    "status": "published_verified",
+    "date": "2026-12-12",
+    "app_version": "1.482",
+    "app_commit": "8e9b1f01690522d922642b38e275c2f7cafdb024",
+    "pages_run": 49003917097,
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.482-ma204",
+    "live_sha256": "546309091b075cef2e982c499ee58844f5f934e7b314a25cf82b4ef1318bc4f9",
+    "live_byte_equal": true,
+    "tests": "Daten-, Deutsch-, Mathematik-, Zahlenraum- und Lerngegenstandsprüfungen bestanden. MA023/MA149 gezielt lokal/live einschließlich Quellen, Geltungsbereich Karte/Ziele/Output, Zielübernahme, Lehrkraftentwürfen und Mobil320/390. Lernzielebenen462Karten/924Seiten lokal/live bestanden.",
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger149-Karten-Funktionslauf oder PDF-Bildnachweis.148 Bestandskarten unverändert. Spätere100-Regel35744 korrekt alsKlasse7 abgegrenzt.24 Registerfragen bleiben offen; nächster Ausschnitt187217 Divisionskontrolle."
   }
 }
