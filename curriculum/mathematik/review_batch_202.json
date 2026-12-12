@@ -41,13 +41,24 @@
       "check-learning-objects.py",
       "Alle146 Bestandskarten unverändert",
       "check-mathematik-live-ma-202.cjs lokal:MA049/MA147, Scope, Übernahme, Freitexterhalt, Mobil320/390",
-      "check-learning-levels.cjs lokal:460 Karten/920 Seiten"
+      "check-learning-levels.cjs lokal:460 Karten/920 Seiten",
+      "Live: gezielter MA049/MA147-Browserlauf und Lernzielebenen460Karten/920Seiten bestanden; HTML bytegleich"
     ],
     "corrections": "Kontextzeilen187205/187207 zunächst im Audit als Deckung zugeordnet; Prüffehler behoben, nur187209 trägtMA147. Kopierter Mobiltest erwartete zunächstKennen aufGS-Seite; auf amtlichesÜbertragen korrigiert, Wiederholung bestanden.",
-    "limits": "Keine UI-Codeänderung; gezielter Browserlauf, kein vollständiger147-Karten-Funktionslauf. Keine neue PDF-Bildprüfung. Live-Nachweis folgt."
+    "limits": "Keine UI-Codeänderung; gezielter Browserlauf lokal/live, kein vollständiger147-Karten-Funktionslauf. Keine neue PDF-Bildprüfung."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.480"
+    "batch": "MA-202",
+    "status": "published_verified",
+    "date": "2026-12-12",
+    "app_version": "1.480",
+    "app_commit": "d92f385117d38a826e69fd3d75dd48ec38ad94c2",
+    "pages_run": 48958480519,
+    "pages_status": "success",
+    "live_url": "https://geafaellt.github.io/LernzielKompass/?v=1.480-ma202",
+    "live_sha256": "a1639a24281c38d1459aa1cbbd468876cae0141179fd64aba20a59bdc653d2f8",
+    "live_byte_equal": true,
+    "tests": "Daten-, Deutsch-, Mathematik-, Zahlenraum- und Lerngegenstandsprüfungen bestanden. MA049/MA147 gezielt lokal/live einschließlich Quellen, Geltungsbereich Karte/Ziele/Output, Zielübernahme, Lehrkraftentwürfen und Mobil320/390. Lernzielebenen460Karten/920Seiten lokal/live bestanden.",
+    "limits": "Keine UI-Codeänderung; kein neuer vollständiger147-Karten-Funktionslauf oder PDF-Bildnachweis.146 Bestandskarten unverändert. Kontextzuordnung und kopierte Mobiltesterwartung vor Veröffentlichung korrigiert, Prüfungen danach bestanden.24 Registerfragen bleiben offen; nächster Ausschnitt187210 Nachbaraufgaben."
   }
 }
