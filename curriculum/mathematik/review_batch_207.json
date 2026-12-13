@@ -1,0 +1,65 @@
+{
+  "id": "MA-207",
+  "date": "2026-12-13",
+  "base_commit": "42de683a42630b188e7c46c5deab7d01ce0d7574",
+  "status": "integrated_with_documented_limits",
+  "scope": "187213 Teilbarkeit einer Zahl auf bestehender KarteMA149",
+  "decision": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187213 nennt Teilbarkeit einer Zahl; GS187214 konkretisiert Regeln2/3/5/9/10/100. Beide stehen unter187207 und Übertragen187205. Von187213 ist ausschließlich die Teilbarkeitsentscheidung für2/5/10 angeschlossen. Die Restklärung am Sachverhalt steht in der GS-Bemerkung zu187213 und ist nicht gedeckt; auch das eigene Ziel203453 Division mit Rest ist nicht angeschlossen. FSP35444 nennt ausdrücklich die Regeln2/5/10 unterKennen35439; gerade/ungerade steht in der Bemerkung. Die drei gemeinsamen Regeln werden didaktisch als bekannte Einerziffernregeln konkretisiert. 2: letzte Ziffer0/2/4/6/8;5:0/5;10:0. Teilbarkeit bedeutet ganzzahliges Teilen ohne Rest. Die Zahl0 ist durch2,5 und10 teilbar; eine Division durch0 ist damit nicht gemeint. GS bis 1 000 ausdrücklich aus187205; FSP bis 100 didaktisch aus dem übergreifenden Operationsziel35415, nicht als eigene Grenze35444. Alle beurteilten Zahlen und tatsächlich berechneten ganzzahligen Quotienten, Zwischen- und Kontrollwerte bleiben im jeweiligen Rahmen. Keine vollständige GS-Zieldeckung: oberhalb100 bis1000 und die Regeln3/9/100 sind nicht eingeschlossen. Für3/9/100 wurde in den beiden untersuchten FSP-Bändern kein hinreichend konkreter Regelbeleg gefunden; allgemeine Lösungsstrategien ersetzen ihn nicht. Die Nennung100 in FSP-Klasse7 (35744) liegt außerhalb dieses Abgleichs. Quersummenherleitung187215 und aktive Fachwortforderung187221 bleiben gesondert offen. Restdeutung187213 und Restdivision203453 sind inMA206 ohne hinreichenden direkten FSP1/2- oder3/4-Anschluss bilanziert; der spätere Restdivisionsbeleg38335 gehört zuFSP5/6. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
+  "source_review": {
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187213",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187205",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35439",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35444",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35415"
+    ],
+    "method": "Amtliche HTML-Zielzeilen und Bemerkungsspalten erneut geprüft; MA206 mit beiden FSP-Bändern herangezogen. Keine neue PDF-Bildprüfung.",
+    "learning_levels": "Übertragen ausGS187205; Kennen ausFSP35439. Entscheiden und Zuordnen sind konkrete Zielhandlungen, keine Ebenen."
+  },
+  "fsp_12_review": {
+    "ids": [
+      "page139_37804",
+      "page139_37816",
+      "page139_37851",
+      "page139_37863",
+      "page139_37885",
+      "page139_37889",
+      "page139_37950",
+      "page139_38021"
+    ],
+    "decision": "Mengenstruktur, additive Wege und allgemeine Strategien liefern keinen konkreten Regelbeleg. Kleinerer Zahlenraum20 allein ist kein Ausschlussgrund. Stufengleicher direkter Regelbeleg35444 bevorzugt."
+  },
+  "limits": {
+    "coverage": "Nur Entscheidungen zur Teilbarkeit durch2/5/10. Keine Restdeutung, kein Restalgorithmus, keine Regeln3/9/100, keine Quersummenherleitung oder zusätzliche Fachwortprüfung.",
+    "numbers": "GS bis1000 ausdrücklich, FSP bis100 didaktisch aus35415;0 ist durch2/5/10 teilbar, Divisor0 bleibt ausgeschlossen. Alle berechneten ganzzahligen Quotienten und Zwischen-/Kontrollwerte innerhalb des jeweiligen Rahmens.",
+    "prerequisites": "Bekannte Regeln und übliche dezimale Ziffernschreibweise. Einerziffernkriterien bleiben didaktische Konkretisierung.",
+    "uncertainty": "Keine vollständige GS-Zieldeckung, auch nicht im kleineren Zahlenraum. Vorhandene Feinziele und Kriterien unverändert; Quellenzuordnung erweitert."
+  },
+  "counts": {
+    "cards": 150,
+    "new_cards": 0,
+    "inventory_rows": 256,
+    "new_inventory_rows": 0,
+    "open_questions": 24,
+    "sources": 338,
+    "target_sources": 336,
+    "context_sources": 2
+  },
+  "continuation": "GS187215 Quersummenherleitung zur Teilbarkeit9 und187221 Fachbegriffe getrennt gegen beide FSP-Bänder prüfen. Keine Regel3/9 oder aktive Fachwortforderung aus35444 erfinden. Danach übrige offene Zeilen des GS3-Blocks187205.187213 ist aufMA149 nur für Teilbarkeitsentscheidung2/5/10 integriert; Restklärung und203453 bleiben ohne hinreichenden direkten Anschluss bilanziert (MA206). Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "update-mathematik.py": "PASS",
+    "prepare-pages.py": "PASS",
+    "check-deutsch.py": "PASS:178 Karten; Deutsch abgeschlossen",
+    "check-mathematik.py": "PASS:150 Karten,338 Quellenanker",
+    "test-mathematik-scope.py": "PASS",
+    "check-learning-objects.py": "PASS",
+    "check-mathematik-live-ma-207.cjs": "PASS lokal:MA023/149, Quellen, Zahlenraum auf Karte/Zielen/Output, Entwürfe erhalten, mobile320/390",
+    "check-learning-levels.cjs": "PASS lokal:463 Karten/926 Seiten",
+    "bestand": "149 andere Mathematikkarten und alle MA149-Feinziele/Kriterien unverändert",
+    "limits": "Keine UI-Logik geändert; gezielte Browserprüfung statt vollständiger Funktionsprüfung sämtlicher Mathematikkarten. Keine neue PDF-Bildprüfung."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.484"
+  }
+}

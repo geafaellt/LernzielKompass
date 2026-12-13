@@ -1,7 +1,7 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-12.3",
-  "checked_on": "2026-12-12",
+  "version": "MA-2026-12-13.1",
+  "checked_on": "2026-12-13",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
   "areas": [
@@ -2132,6 +2132,12 @@
       "title": "FSP Mathematik3/4 · Divisionskontrolle",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35447",
       "version": "2019"
+    },
+    {
+      "id": "Q-MA-page912_187213",
+      "title": "GS Mathematik3 · Teilbarkeit einer Zahl",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187213",
+      "version": "2026"
     }
   ],
   "connections": [
@@ -14309,7 +14315,7 @@
       "theme": "Teilbarkeitsregeln für 2, 5 und 10 in Klasse 3",
       "app_area": "MA-page912_1999",
       "status": "Begrenzter stufengleicher Anschluss · FSP-Zahlenraum didaktisch abgeleitet",
-      "gs_anchor": "GS Mathematik Kl.3 · Zahl und Operation · Teilbarkeitsregeln unter Übertragen bis 1 000",
+      "gs_anchor": "GS Mathematik Kl.3 · Zahl und Operation · Teilbarkeit und Teilbarkeitsregeln unter Übertragen bis 1 000",
       "fsp_anchor": "FSP Lernen Mathematik Kl.3/4 · Einer braucht den anderen · Teilbarkeitsregeln2/5/10 unter Kennen",
       "gs_operator": "Übertragen",
       "fsp_operator": "Kennen",
@@ -14317,6 +14323,7 @@
       "gs_target_ids": [
         "page912_187205",
         "page912_187207",
+        "page912_187213",
         "page912_187214"
       ],
       "fsp_target_ids": [
@@ -14326,6 +14333,7 @@
       "source_ids": [
         "Q-MA-page912_187205",
         "Q-MA-page912_187207",
+        "Q-MA-page912_187213",
         "Q-MA-page912_187214",
         "Q-MA-page139_35439",
         "Q-MA-page139_35444",
@@ -14340,7 +14348,7 @@
         "relation": "same-band"
       },
       "content_review_required": true,
-      "app_review_message": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187214 nennt Regeln2/3/5/9/10/100 unter187207 und Übertragen187205. FSP35444 nennt ausdrücklich die Regeln2/5/10 unterKennen35439; gerade/ungerade steht in der Bemerkung. Die drei gemeinsamen Regeln werden didaktisch als bekannte Einerziffernregeln konkretisiert. 2: letzte Ziffer0/2/4/6/8;5:0/5;10:0. Teilbarkeit bedeutet ganzzahliges Teilen ohne Rest. Die Zahl0 ist durch2,5 und10 teilbar; eine Division durch0 ist damit nicht gemeint. GS bis 1 000 ausdrücklich aus187205; FSP bis 100 didaktisch aus dem übergreifenden Operationsziel35415, nicht als eigene Grenze35444. Alle beurteilten Zahlen und tatsächlich berechneten ganzzahligen Quotienten, Zwischen- und Kontrollwerte bleiben im jeweiligen Rahmen. Keine vollständige GS-Zieldeckung: oberhalb100 bis1000 und die Regeln3/9/100 sind nicht eingeschlossen. Für3/9/100 wurde in den beiden untersuchten FSP-Bändern kein hinreichend konkreter Regelbeleg gefunden; allgemeine Lösungsstrategien ersetzen ihn nicht. Die Nennung100 in FSP-Klasse7 (35744) liegt außerhalb dieses Abgleichs. Die eigenständige Quersummenherleitung187215, Restdeutung187213 und aktive Fachwortforderung187221 sind damit nicht abgeschlossen. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
+      "app_review_message": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187213 nennt Teilbarkeit einer Zahl; GS187214 konkretisiert Regeln2/3/5/9/10/100. Beide stehen unter187207 und Übertragen187205. Von187213 ist ausschließlich die Teilbarkeitsentscheidung für2/5/10 angeschlossen. Die Restklärung am Sachverhalt steht in der GS-Bemerkung zu187213 und ist nicht gedeckt; auch das eigene Ziel203453 Division mit Rest ist nicht angeschlossen. FSP35444 nennt ausdrücklich die Regeln2/5/10 unterKennen35439; gerade/ungerade steht in der Bemerkung. Die drei gemeinsamen Regeln werden didaktisch als bekannte Einerziffernregeln konkretisiert. 2: letzte Ziffer0/2/4/6/8;5:0/5;10:0. Teilbarkeit bedeutet ganzzahliges Teilen ohne Rest. Die Zahl0 ist durch2,5 und10 teilbar; eine Division durch0 ist damit nicht gemeint. GS bis 1 000 ausdrücklich aus187205; FSP bis 100 didaktisch aus dem übergreifenden Operationsziel35415, nicht als eigene Grenze35444. Alle beurteilten Zahlen und tatsächlich berechneten ganzzahligen Quotienten, Zwischen- und Kontrollwerte bleiben im jeweiligen Rahmen. Keine vollständige GS-Zieldeckung: oberhalb100 bis1000 und die Regeln3/9/100 sind nicht eingeschlossen. Für3/9/100 wurde in den beiden untersuchten FSP-Bändern kein hinreichend konkreter Regelbeleg gefunden; allgemeine Lösungsstrategien ersetzen ihn nicht. Die Nennung100 in FSP-Klasse7 (35744) liegt außerhalb dieses Abgleichs. Quersummenherleitung187215 und aktive Fachwortforderung187221 bleiben gesondert offen. Restdeutung187213 und Restdivision203453 sind inMA206 ohne hinreichenden direkten FSP1/2- oder3/4-Anschluss bilanziert; der spätere Restdivisionsbeleg38335 gehört zuFSP5/6. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
       "shared_object_suggestion": "Die Einerziffer einer ganzen Zahl und ihre Teilbarkeit durch 2, 5 oder 10.",
       "fine_goals": [
         {
@@ -14365,7 +14373,7 @@
       "fsp_scope": {
         "status": "derived",
         "summary": "Bis 100 · didaktisch aus dem übergreifenden Stufenbandziel abgeleitet",
-        "detail": "FSP35444 nennt Regeln2/5/10 ohne eigene Zahlenraumobergrenze. Bis100 ist didaktisch aus35415 abgeleitet. GS bis 1 000 ausdrücklich aus187205; GS-Regeln3/9/100 und Zahlen oberhalb100 sind nicht gedeckt.",
+        "detail": "FSP35444 nennt Regeln2/5/10 ohne eigene Zahlenraumobergrenze. Bis100 ist didaktisch aus35415 abgeleitet. GS bis 1 000 ausdrücklich aus187205; GS-Regeln3/9/100 und Zahlen oberhalb100 sind nicht gedeckt. Aus187213 ist nur die Entscheidung zur Teilbarkeit durch2/5/10 gedeckt, keine Restklärung am Sachverhalt.",
         "max_value": 100,
         "source_ids": [
           "Q-MA-page139_35415"
@@ -14373,7 +14381,7 @@
         "planning_rule": "Nichtnegative ganze Zahlen bis 100 in üblicher dezimaler Ziffernschreibweise. Beurteilte Zahlen sowie tatsächlich berechnete ganzzahlige Quotienten, Zwischen- und Kontrollwerte bleiben bis 100.0 erfüllt die Regeln2/5/10,1 keine; Zahl0 und Divisor0 unterscheiden. Divisoren sind ausschließlich2,5,10, niemals0. Keine Pflicht zur Berechnung nichtganzzahliger Quotienten oder Reste, keine Bruchteile, Einheitenumrechnungen, Quersummen oder Herleitungsbeweise. Eigene Entwürfe fachlich prüfen; Aufgaben und Hilfsmittel bestimmt die Lehrkraft."
       },
       "evidence_classification": {
-        "gs": "187214 Unterunterziel unter187207 und Hauptziel187205/Übertragen; Zahlenraum1000 ausdrücklich im Hauptziel. Nur Regeln2/5/10 zugeordnet.",
+        "gs": "187213 Teilbarkeit und187214 Regeln sind Unterunterziele unter187207 und Hauptziel187205/Übertragen. Zahlenraum1000 ausdrücklich im Hauptziel. Nur Teilbarkeitsentscheidung und Regeln2/5/10 zugeordnet. Restklärung ist Bemerkung zu187213 und nicht gedeckt;203453 ist eigenes Ziel, kein Quellenanker dieser Karte.",
         "fsp": "35444 Zielzeile unter35439/Kennen; gerade/ungerade als Bemerkung. Einerziffernkriterien als didaktische Konkretisierung der ausdrücklich genannten Regeln.",
         "context_only_gs_ids": [
           "page912_187205",
@@ -14381,7 +14389,7 @@
         ]
       },
       "scope_review": {
-        "batch": "MA-204",
+        "batch": "MA-207",
         "decision": "derived",
         "target_limit_explicit": false
       }
