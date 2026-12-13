@@ -1,0 +1,109 @@
+{
+  "id": "MA-208",
+  "date": "2026-12-13",
+  "base_commit": "98950ad145bdaf2571e95ec8c2b5057d9e096446",
+  "status": "audit_only",
+  "source_review": {
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139",
+    "method": "Amtliche HTML-Fassungen erneut gelesen; Zielzeilen, Bemerkungen und übergreifende Ziele getrennt. Roh-HTML-Anker und bisherige PaketeMA201/204/206/207 geprüft. Keine neue PDF-Bildprüfung."
+  },
+  "rows": [
+    {
+      "official_learning_level": "Übertragen",
+      "level_source": "page912_187205",
+      "gs_number_range": "bis1000 ausdrücklich im Hauptziel187205",
+      "fsp_12": {
+        "candidate_ids": [
+          "page139_37851",
+          "page139_37863",
+          "page139_37885",
+          "page139_37889",
+          "page139_38021"
+        ],
+        "decision": "Additive Rechenwege und Knobelstrategien unterEinblick gewinnen. Weder Quersumme/Neunerregel noch die drei konkreten Fachwörter als aktive Wortschatzforderung belegt. Kleinerer Zahlenraum20 allein ist kein Ausschlussgrund."
+      },
+      "fsp_34": {
+        "candidate_ids": [
+          "page139_35415",
+          "page139_35439",
+          "page139_35441",
+          "page139_35442",
+          "page139_35444",
+          "page139_35571",
+          "page139_35577",
+          "page139_35578",
+          "page139_35580"
+        ],
+        "decision": "Regeln2/5/10 und verschiedene Lösungswege unterKennen35439; Knobelstrategien unterKennen35571 im Wahlbereich.35415 ist übergreifender Kontext: zunehmendes Verstehen von Fachbegriffen und umgangssprachliches Beschreiben. Daraus keine spezifische aktive GS-Wortforderung oder Neunerregelherleitung ableiten. Wahlbereich bleibt optional und kein allgemeiner Pflichtbeleg."
+      },
+      "number_range_boundary": "Bei35444 keine eigene Obergrenze;100 nur didaktisch aus35415. Es wird keine neue numerische Planung abgeleitet. Fehlender Inhalts-/Verfahrens- bzw. Sprachhandlungsbeleg ist ausschlaggebend, nicht die kleinere Zahlengrenze.",
+      "prerequisites": "Strategie- oder Sprachvoraussetzungen allein begründen keine curricular belegte Zieldeckung; keine Aufgaben, Hilfsmittel oder Lernhandlungen erzeugt.",
+      "uncertainty": "Keine Aussage über didaktische Unmöglichkeit. Entscheidung betrifft den hinreichenden konkreten Beleg für die jeweilige GS-Anforderung im abgegrenzten FSP1/2- und3/4-Vergleich.",
+      "gs_id": "page912_187215",
+      "target": "Quersumme zur Teilbarkeit9 herleiten",
+      "level": 3,
+      "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187215",
+      "decision": "Kein hinreichender direkter Anschluss.35444 beschränkt die benannten Regeln auf2/5/10;35578 Zurückführen auf bekannte Aufgaben belegt keine Herleitung über Quersummen zur9. Die Suche nach Quersumme in der amtlichen FSP-HTML-Fassung ergibt keinen Treffer; entscheidend ist zusätzlich die inhaltliche Begrenzung der Kandidaten.",
+      "remaining_scope": "Gesamte konkrete Quersummenherleitung bleibt außerhalb der belegten App-Deckung."
+    },
+    {
+      "official_learning_level": "Übertragen",
+      "level_source": "page912_187205",
+      "gs_number_range": "bis1000 ausdrücklich im Hauptziel187205",
+      "fsp_12": {
+        "candidate_ids": [
+          "page139_37851",
+          "page139_37863",
+          "page139_37885",
+          "page139_37889",
+          "page139_38021"
+        ],
+        "decision": "Additive Rechenwege und Knobelstrategien unterEinblick gewinnen. Weder Quersumme/Neunerregel noch die drei konkreten Fachwörter als aktive Wortschatzforderung belegt. Kleinerer Zahlenraum20 allein ist kein Ausschlussgrund."
+      },
+      "fsp_34": {
+        "candidate_ids": [
+          "page139_35415",
+          "page139_35439",
+          "page139_35441",
+          "page139_35442",
+          "page139_35444",
+          "page139_35571",
+          "page139_35577",
+          "page139_35578",
+          "page139_35580"
+        ],
+        "decision": "Regeln2/5/10 und verschiedene Lösungswege unterKennen35439; Knobelstrategien unterKennen35571 im Wahlbereich.35415 ist übergreifender Kontext: zunehmendes Verstehen von Fachbegriffen und umgangssprachliches Beschreiben. Daraus keine spezifische aktive GS-Wortforderung oder Neunerregelherleitung ableiten. Wahlbereich bleibt optional und kein allgemeiner Pflichtbeleg."
+      },
+      "number_range_boundary": "Bei35444 keine eigene Obergrenze;100 nur didaktisch aus35415. Es wird keine neue numerische Planung abgeleitet. Fehlender Inhalts-/Verfahrens- bzw. Sprachhandlungsbeleg ist ausschlaggebend, nicht die kleinere Zahlengrenze.",
+      "prerequisites": "Strategie- oder Sprachvoraussetzungen allein begründen keine curricular belegte Zieldeckung; keine Aufgaben, Hilfsmittel oder Lernhandlungen erzeugt.",
+      "uncertainty": "Keine Aussage über didaktische Unmöglichkeit. Entscheidung betrifft den hinreichenden konkreten Beleg für die jeweilige GS-Anforderung im abgegrenzten FSP1/2- und3/4-Vergleich.",
+      "gs_id": "page912_187221",
+      "target": "Verwenden der Fachbegriffe: Quersumme, teilbar, Teilbarkeitsregel",
+      "level": 2,
+      "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187221",
+      "decision": "Kein hinreichender direkter Anschluss für die aktive Fachwortforderung. Quersumme ist nicht konkret belegt. Für teilbar besteht Inhaltsnähe über35444, aber keine gesicherte eigene aktive Wortforderung. Teilbarkeitsregel wird in35444 als Inhalt benannt; die Nennung im Lehrplan ist nicht gleich der geforderten aktiven Verwendung durch das Kind.35415 verlangt zunehmendes Inhaltsverstehen und umgangssprachliches Beschreiben, keine eindeutig zugeordnete aktive Verwendung dieser drei Wörter.",
+      "remaining_scope": "Aktive Verwendung aller drei GS-Wörter bleibt außerhalb der belegten Deckung; inhaltliche Teilbarkeit aufMA149 bleibt erhalten. Kein pauschales Urteil über mathematische Sprachförderung."
+    }
+  ],
+  "counts": {
+    "cards": 150,
+    "sources": 338,
+    "inventory_rows": 256,
+    "new_inventory_rows": 0,
+    "open_questions": 24,
+    "closed_register_questions": 0
+  },
+  "next_step": "GS187208 Multiplikation mit Vielfachen von10 und187212 Zerlegen des Faktors bzw. Dividenden gemeinsam gegen beide FSP-Bänder prüfen; Kernaufgaben, fortgesetzte Addition und allgemeine Lösungsstrategien von einem belegten Stellenwert-/Zerlegungsverfahren trennen. Danach187211 gleichsinniges/gegensinniges Verändern,187216 Bruchteile und restliche offene Zeilen des Blocks187205 einschließlich Multiplikationskontrolle.187215/187221 sind inMA208 ohne hinreichenden direkten Anschluss für Quersummenherleitung bzw. aktive GS-Fachwortforderung bilanziert. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "check-deutsch.py": "PASS:178 Karten,117 Blöcke",
+    "check-mathematik.py": "PASS:150 Karten,338 Quellenanker",
+    "test-mathematik-scope.py": "PASS",
+    "browser": "Nicht erneut ausgeführt: keine App-/UI-Änderung. MA207-Live-Nachweise bleiben maßgeblich."
+  },
+  "publication": {
+    "status": "pending",
+    "app_changed": false
+  },
+  "existing_cards_review": "MA149 enthält Teilbarkeitsentscheidung2/5/10, keine Quersummenherleitung oder zusätzliche Fachwortprüfung. Feinziele, Erfolgskriterien, Zahlenraumstatus und Planungsgrenzen bleiben unverändert. Keine neue App-Version."
+}
