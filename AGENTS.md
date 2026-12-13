@@ -869,3 +869,10 @@ GS187208 für den ausdrücklich belegten Sonderfall Faktor10 ausFSP35442/35443 i
 MA152 integriert ausschließlich Faktor10 mit weiterem Faktor1..10 als begrenzten stufengleichen Anschluss. GS Übertragen/FSP Kennen, GS1000 ausdrücklich und gemeinsamer Ausschnitt100 gewählt, FSP100 didaktisch.152 Karten,118 stufengleich,34 stufenübergreifend,340 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.486.
 
 GS187211 gleichsinniges/gegensinniges Verändern zusammen mit187219 strukturierten Aufgabenformaten gegen beide FSP-Bänder prüfen; konstantes Produkt und konstanter Quotient getrennt behandeln. Allgemeine Lösungsstrategien oder additive Veränderungsbelege nicht pauschal übertragen. Danach187216 Bruchteile,187218/187220 Muster sowie Multiplikationskontrolle187217.187208 ist aufMA152 nur für Faktor10 begrenzt integriert, keine allgemeine Zehneranalogie. Deutsch bleibt abgeschlossen.
+
+
+## MA-212 · Produkt- und Quotientenkonstanz
+
+MA212 trennt Produkt- und Quotientenkonstanz: kein hinreichender konkreter FSP1/2- oder3/4-Beleg für die inGS187211 beschriebenen Transformationen. Der entsprechende Bemerkungsaspekt von187219 ist ebenfalls nicht gedeckt; die ganze Formatzeile bleibt wegen anderer Kandidaten wieVierergruppen offen.152 Karten,340 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.486 unverändert.
+
+GS187216 Bruchteile gegen beide FSP-Bänder prüfen; Hälfte, Viertel und drei Viertel sowie Mengen-/Flächenbezug getrennt bilanzieren. Danach187218/187219/187220 Muster und strukturierte Aufgabenformate zusammen prüfen: FSP35442 Vierergruppen als eigenen positiven Formatkandidaten berücksichtigen, nicht mit unbelegtem gegensinnigem Verändern gleichsetzen.187211 ist inMA212 ohne hinreichenden direkten Transformationsbeleg bilanziert;187219 bleibt für andere belegte Formatstrukturen offen. Multiplikationskontrolle187217 weiterhin gesondert offen. Deutsch bleibt abgeschlossen.

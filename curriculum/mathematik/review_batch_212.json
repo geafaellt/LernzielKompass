@@ -1,0 +1,111 @@
+{
+  "id": "MA-212",
+  "date": "2026-12-13",
+  "base_commit": "0b9416b8e7c9ecc657d58cd299a05508c13fcad2",
+  "status": "audit_only",
+  "source_review": {
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139",
+    "method": "Amtliche HTML-Zielzeilen und Bemerkungen erneut gelesen; Roh-HTML-Anker35437/35441/35442/35485/35571/35578/37816/37885/38021 kontrolliert. MA201 und aktuelle Bestandsgrenzen berücksichtigt. Keine neue PDF-Bildprüfung."
+  },
+  "rows": [
+    {
+      "official_learning_level": "Übertragen",
+      "level_source": "page912_187205",
+      "gs_number_range": "bis1000 ausdrücklich im Hauptziel187205",
+      "fsp_12": {
+        "candidate_ids": [
+          "page139_37804",
+          "page139_37816",
+          "page139_37851",
+          "page139_37885",
+          "page139_38021"
+        ],
+        "decision": "Mengeninvarianz bei Umordnung ist kein Beleg für rechnerische Veränderung beider Operanden. Additive Nachbar-/Umkehrbeziehungen und allgemeines Knobeln begründen keine Produkt-/Quotientenkonstanztransformation. Kleinerer Zahlenraum20 allein ist kein Ausschlussgrund."
+      },
+      "fsp_34": {
+        "candidate_ids": [
+          "page139_35435",
+          "page139_35437",
+          "page139_35439",
+          "page139_35441",
+          "page139_35442",
+          "page139_35443",
+          "page139_35479",
+          "page139_35485",
+          "page139_35571",
+          "page139_35578"
+        ],
+        "decision": "Verdoppeln/Halbieren35437 steht unterEinblick gewinnen35435, Rechenwege35442 unterKennen35439. Eine Zahl verdoppeln oder halbieren ist nicht dieselbe Beziehung wie zwei Faktoren gegensinnig verändern. Die Nachbaraufgabe verändert einen Faktor und das Produkt; Vertauschen permutiert Faktoren und ist kein Skalieren. Umkehrfamilien wechseln die Operation, statt Dividend und Divisor gleichsinnig zu skalieren.35485 ist additiver Kontext unterÜbertragen35479. Allgemeines Zurückführen im Wahlbereich35571/35578 liefert keinen konkreten Transformationsbeleg."
+      },
+      "number_range_boundary": "FSP-Kandidaten35437/35442 ohne eigene Obergrenze;100 wäre didaktisch aus35415 abzuleiten. Der Ausschluss beruht auf fehlendem konkretem Verfahrensbeleg, nicht auf100 gegenüber1000. Keine neue Feinzielgrenze erfunden.",
+      "prerequisites": "Für eine künftig belegte Transformation wären ursprüngliche und veränderte Operanden, Transformationsfaktor, Produkt/Quotient und alle tatsächlichen Zwischenwerte zu begrenzen. Division nur mit von0 verschiedenem Divisor, Halbieren bei Ganzzahligkeitsanforderung nur passend teilbarer Zahl. Dies sind Prüfbedingungen, keine neu eingetragenen Feinziele.",
+      "uncertainty": "Keine Aussage über didaktische Unmöglichkeit. Die Kombination allgemeiner Einzelkenntnisse ist für diesen konkreten curricularen Verfahrensanschluss nicht hinreichend belegt.",
+      "gs_id": "page912_187211",
+      "level": 3,
+      "target": "gleichsinniges und gegensinniges Verändern",
+      "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187211",
+      "decision": "Beide Verfahren getrennt ohne hinreichenden direkten Anschluss bilanziert: gleichsinnige Skalierung von Dividend und Divisor bei konstantem Quotienten sowie gegensinnige Skalierung zweier Faktoren bei konstantem Produkt. GS-Beispiele135:5=270:10 und24·25=6·100 stehen in der Bemerkung; die Zielhandlung Verändern ersetzt nicht Übertragen als Lernzielebene.",
+      "remaining_scope": "Keine Karte für diese Transformationen; konkrete GS-Anforderung nicht gedeckt."
+    },
+    {
+      "official_learning_level": "Übertragen",
+      "level_source": "page912_187205",
+      "gs_number_range": "bis1000 ausdrücklich im Hauptziel187205",
+      "fsp_12": {
+        "candidate_ids": [
+          "page139_37804",
+          "page139_37816",
+          "page139_37851",
+          "page139_37885",
+          "page139_38021"
+        ],
+        "decision": "Mengeninvarianz bei Umordnung ist kein Beleg für rechnerische Veränderung beider Operanden. Additive Nachbar-/Umkehrbeziehungen und allgemeines Knobeln begründen keine Produkt-/Quotientenkonstanztransformation. Kleinerer Zahlenraum20 allein ist kein Ausschlussgrund."
+      },
+      "fsp_34": {
+        "candidate_ids": [
+          "page139_35435",
+          "page139_35437",
+          "page139_35439",
+          "page139_35441",
+          "page139_35442",
+          "page139_35443",
+          "page139_35479",
+          "page139_35485",
+          "page139_35571",
+          "page139_35578"
+        ],
+        "decision": "Verdoppeln/Halbieren35437 steht unterEinblick gewinnen35435, Rechenwege35442 unterKennen35439. Eine Zahl verdoppeln oder halbieren ist nicht dieselbe Beziehung wie zwei Faktoren gegensinnig verändern. Die Nachbaraufgabe verändert einen Faktor und das Produkt; Vertauschen permutiert Faktoren und ist kein Skalieren. Umkehrfamilien wechseln die Operation, statt Dividend und Divisor gleichsinnig zu skalieren.35485 ist additiver Kontext unterÜbertragen35479. Allgemeines Zurückführen im Wahlbereich35571/35578 liefert keinen konkreten Transformationsbeleg."
+      },
+      "number_range_boundary": "FSP-Kandidaten35437/35442 ohne eigene Obergrenze;100 wäre didaktisch aus35415 abzuleiten. Der Ausschluss beruht auf fehlendem konkretem Verfahrensbeleg, nicht auf100 gegenüber1000. Keine neue Feinzielgrenze erfunden.",
+      "prerequisites": "Für eine künftig belegte Transformation wären ursprüngliche und veränderte Operanden, Transformationsfaktor, Produkt/Quotient und alle tatsächlichen Zwischenwerte zu begrenzen. Division nur mit von0 verschiedenem Divisor, Halbieren bei Ganzzahligkeitsanforderung nur passend teilbarer Zahl. Dies sind Prüfbedingungen, keine neu eingetragenen Feinziele.",
+      "uncertainty": "Keine Aussage über didaktische Unmöglichkeit. Die Kombination allgemeiner Einzelkenntnisse ist für diesen konkreten curricularen Verfahrensanschluss nicht hinreichend belegt.",
+      "gs_id": "page912_187219",
+      "level": 3,
+      "target": "strukturierte Aufgabenformate",
+      "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187219",
+      "decision": "GS-Bemerkung25·16→50·8→100·4 veranschaulicht Produktkonstanz bei Verdoppeln/Halbieren. Für genau diesen Zusammenhang kein hinreichender konkreter FSP-Beleg. Die Bemerkung darf nicht zur ausschließlichen Definition der gesamten Formatzeile werden: Vierergruppen inFSP35442 sind ein gesonderter positiver Formatkandidat.",
+      "remaining_scope": "Offen: weitere konkrete Strukturanschlüsse, insbesondere Vierergruppen, gemeinsam mit187218/187220 prüfen; nicht allein aus äußerer Tabellen-/Päckchenform zuordnen. Kein ganzer Zeilen-Nichtanschluss."
+    }
+  ],
+  "existing_cards_review": "MA044 Grundvorstellung Verdoppeln/Halbieren, MA047 Kernproduktableitung, MA147 Aufgabenfamilien und MA148 Nachbarbeziehungen werden nicht auf skalierende Produkt-/Quotientenkonstanz erweitert. Alle Karten und Lehrkraftentwürfe unverändert.",
+  "counts": {
+    "cards": 152,
+    "sources": 340,
+    "inventory_rows": 256,
+    "new_inventory_rows": 0,
+    "open_questions": 24,
+    "closed_register_questions": 0
+  },
+  "next_step": "GS187216 Bruchteile gegen beide FSP-Bänder prüfen; Hälfte, Viertel und drei Viertel sowie Mengen-/Flächenbezug getrennt bilanzieren. Danach187218/187219/187220 Muster und strukturierte Aufgabenformate zusammen prüfen: FSP35442 Vierergruppen als eigenen positiven Formatkandidaten berücksichtigen, nicht mit unbelegtem gegensinnigem Verändern gleichsetzen.187211 ist inMA212 ohne hinreichenden direkten Transformationsbeleg bilanziert;187219 bleibt für andere belegte Formatstrukturen offen. Multiplikationskontrolle187217 weiterhin gesondert offen. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "check-deutsch.py": "PASS:178 Karten,117 Blöcke",
+    "check-mathematik.py": "PASS:152 Karten,340 Quellenanker",
+    "test-mathematik-scope.py": "PASS",
+    "browser": "Nicht erneut ausgeführt: keine App-/UI-Änderung. MA211-Live-Nachweise bleiben maßgeblich."
+  },
+  "publication": {
+    "status": "pending",
+    "app_changed": false
+  }
+}

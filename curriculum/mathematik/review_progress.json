@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-211",
+  "last_batch": "MA-212",
   "complete": false,
   "counts": {
     "cards": 152,
@@ -4337,8 +4337,8 @@
       "remarks": ""
     }
   },
-  "next_id": "page912_187211",
-  "next_step": "GS187211 gleichsinniges/gegensinniges Verändern zusammen mit187219 strukturierten Aufgabenformaten gegen beide FSP-Bänder prüfen; konstantes Produkt und konstanter Quotient getrennt behandeln. Allgemeine Lösungsstrategien oder additive Veränderungsbelege nicht pauschal übertragen. Danach187216 Bruchteile,187218/187220 Muster sowie Multiplikationskontrolle187217.187208 ist aufMA152 nur für Faktor10 begrenzt integriert, keine allgemeine Zehneranalogie. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187216",
+  "next_step": "GS187216 Bruchteile gegen beide FSP-Bänder prüfen; Hälfte, Viertel und drei Viertel sowie Mengen-/Flächenbezug getrennt bilanzieren. Danach187218/187219/187220 Muster und strukturierte Aufgabenformate zusammen prüfen: FSP35442 Vierergruppen als eigenen positiven Formatkandidaten berücksichtigen, nicht mit unbelegtem gegensinnigem Verändern gleichsetzen.187211 ist inMA212 ohne hinreichenden direkten Transformationsbeleg bilanziert;187219 bleibt für andere belegte Formatstrukturen offen. Multiplikationskontrolle187217 weiterhin gesondert offen. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4713,7 +4713,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_211.json",
+  "last_review_file": "review_batch_212.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -5242,7 +5242,7 @@
       "scope": "Multiplikation/Division GS3:17 Zielzeilen einschließlich Aufgabenfamilien, Nachbarbeziehungen, Teilbarkeit, Bruchteile und Muster.",
       "status": "offen",
       "recorded_by": "MA-201",
-      "reason": "187208 für Faktor10 aufMA152 begrenzt integriert; allgemeine Vielfachenmultiplikation nicht gedeckt. Übrige Blockaspekte offen.",
+      "reason": "MA212 trennt Produkt- und Quotientenkonstanz: kein hinreichender konkreter FSP1/2- oder3/4-Beleg für die inGS187211 beschriebenen Transformationen. Der entsprechende Bemerkungsaspekt von187219 ist ebenfalls nicht gedeckt; die ganze Formatzeile bleibt wegen anderer Kandidaten wieVierergruppen offen.152 Karten,340 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.486 unverändert.",
       "candidate_ids": [
         "page139_35435",
         "page139_35437",
@@ -5254,8 +5254,8 @@
         "page139_35444",
         "page139_35447"
       ],
-      "follow_up": "GS187211 gleichsinniges/gegensinniges Verändern zusammen mit187219 strukturierten Aufgabenformaten gegen beide FSP-Bänder prüfen; konstantes Produkt und konstanter Quotient getrennt behandeln. Allgemeine Lösungsstrategien oder additive Veränderungsbelege nicht pauschal übertragen. Danach187216 Bruchteile,187218/187220 Muster sowie Multiplikationskontrolle187217.187208 ist aufMA152 nur für Faktor10 begrenzt integriert, keine allgemeine Zehneranalogie. Deutsch bleibt abgeschlossen.",
-      "last_review": "MA-211",
+      "follow_up": "GS187216 Bruchteile gegen beide FSP-Bänder prüfen; Hälfte, Viertel und drei Viertel sowie Mengen-/Flächenbezug getrennt bilanzieren. Danach187218/187219/187220 Muster und strukturierte Aufgabenformate zusammen prüfen: FSP35442 Vierergruppen als eigenen positiven Formatkandidaten berücksichtigen, nicht mit unbelegtem gegensinnigem Verändern gleichsetzen.187211 ist inMA212 ohne hinreichenden direkten Transformationsbeleg bilanziert;187219 bleibt für andere belegte Formatstrukturen offen. Multiplikationskontrolle187217 weiterhin gesondert offen. Deutsch bleibt abgeschlossen.",
+      "last_review": "MA-212",
       "limited_connection": "MA-147;MA-148;MA-149;MA-150;MA-151;MA-152"
     }
   ],
@@ -6275,7 +6275,8 @@
     "page912_187196",
     "page912_203453",
     "page912_187215",
-    "page912_187221"
+    "page912_187221",
+    "page912_187211"
   ],
   "inventory_scope": {
     "gs_blocks": [
@@ -8294,25 +8295,14 @@
     }
   },
   "latest_audit_publication": {
-    "batch": "MA-209",
-    "status": "published_verified",
-    "commit": "04455c163507eaff9e9effb567a59d0cb63da34b",
-    "pages_run": 49119384370,
-    "pages_conclusion": "success",
+    "batch": "MA-212",
+    "status": "pending",
     "app_changed": false,
-    "app_version": "1.484",
-    "live_sha256": "2642a0ebca6b3430f9bb6a9606434f7402901234e6a6098238accc09aa805fb1",
-    "live_check": "HTTP-Abruf bytegleich mit index.html und dist/index.html; keine neue Browserinteraktion bei reinem Audit",
-    "tests": [
-      "check-deutsch.py PASS",
-      "check-mathematik.py PASS",
-      "test-mathematik-scope.py PASS"
-    ],
     "previous": {
-      "batch": "MA-208",
+      "batch": "MA-209",
       "status": "published_verified",
-      "commit": "fc510f19a6b8cfe4c8def84c2393c10668cc0e41",
-      "pages_run": 49107963081,
+      "commit": "04455c163507eaff9e9effb567a59d0cb63da34b",
+      "pages_run": 49119384370,
       "pages_conclusion": "success",
       "app_changed": false,
       "app_version": "1.484",
@@ -8324,30 +8314,46 @@
         "test-mathematik-scope.py PASS"
       ],
       "previous": {
-        "batch": "MA-206",
+        "batch": "MA-208",
         "status": "published_verified",
-        "commit": "bf172b7d4b01fba2118cb25ab61ed38530e5e493",
-        "pages_run": 49083795481,
+        "commit": "fc510f19a6b8cfe4c8def84c2393c10668cc0e41",
+        "pages_run": 49107963081,
         "pages_conclusion": "success",
         "app_changed": false,
-        "app_version": "1.483",
-        "live_sha256": "3b1426f1809fa376265ac29dfcfce6f15cb349a845f29cefb09b7d74b77cbaed",
-        "live_check": "HTTP-Abruf bytegleich mit index.html und dist/index.html; keine erneute Browserinteraktion bei reinem Audit",
+        "app_version": "1.484",
+        "live_sha256": "2642a0ebca6b3430f9bb6a9606434f7402901234e6a6098238accc09aa805fb1",
+        "live_check": "HTTP-Abruf bytegleich mit index.html und dist/index.html; keine neue Browserinteraktion bei reinem Audit",
         "tests": [
           "check-deutsch.py PASS",
           "check-mathematik.py PASS",
           "test-mathematik-scope.py PASS"
         ],
         "previous": {
-          "batch": "MA-201",
+          "batch": "MA-206",
           "status": "published_verified",
-          "audit_commit": "514f05145f9ae59c3523bf98df9e6fb2f7f049d8",
-          "pages_run": 48771056000,
-          "pages_status": "success",
+          "commit": "bf172b7d4b01fba2118cb25ab61ed38530e5e493",
+          "pages_run": 49083795481,
+          "pages_conclusion": "success",
           "app_changed": false,
-          "app_version": "1.479",
-          "live_byte_equal": true,
-          "limits": "Reiner Audit ohne neue Browserprüfung; letzter Live-Funktionsnachweis MA200.16 neue Inventurzeilen, keine neue Karte, keine abschließend geklärte Gesamtfrage; Aufgabenfamilienintegration folgt."
+          "app_version": "1.483",
+          "live_sha256": "3b1426f1809fa376265ac29dfcfce6f15cb349a845f29cefb09b7d74b77cbaed",
+          "live_check": "HTTP-Abruf bytegleich mit index.html und dist/index.html; keine erneute Browserinteraktion bei reinem Audit",
+          "tests": [
+            "check-deutsch.py PASS",
+            "check-mathematik.py PASS",
+            "test-mathematik-scope.py PASS"
+          ],
+          "previous": {
+            "batch": "MA-201",
+            "status": "published_verified",
+            "audit_commit": "514f05145f9ae59c3523bf98df9e6fb2f7f049d8",
+            "pages_run": 48771056000,
+            "pages_status": "success",
+            "app_changed": false,
+            "app_version": "1.479",
+            "live_byte_equal": true,
+            "limits": "Reiner Audit ohne neue Browserprüfung; letzter Live-Funktionsnachweis MA200.16 neue Inventurzeilen, keine neue Karte, keine abschließend geklärte Gesamtfrage; Aufgabenfamilienintegration folgt."
+          }
         }
       }
     }
