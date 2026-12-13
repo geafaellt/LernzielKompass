@@ -56,10 +56,18 @@
     "check-mathematik-live-ma-207.cjs": "PASS lokal:MA023/149, Quellen, Zahlenraum auf Karte/Zielen/Output, Entwürfe erhalten, mobile320/390",
     "check-learning-levels.cjs": "PASS lokal:463 Karten/926 Seiten",
     "bestand": "149 andere Mathematikkarten und alle MA149-Feinziele/Kriterien unverändert",
-    "limits": "Keine UI-Logik geändert; gezielte Browserprüfung statt vollständiger Funktionsprüfung sämtlicher Mathematikkarten. Keine neue PDF-Bildprüfung."
+    "limits": "Keine UI-Logik geändert; gezielte Browserprüfung statt vollständiger Funktionsprüfung sämtlicher Mathematikkarten. Keine neue PDF-Bildprüfung.",
+    "live": "PASS: bytegleiche App, targeted MA023/149, Lernzielebenen463Karten/926Seiten"
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.484"
+    "batch": "MA-207",
+    "status": "published_verified",
+    "commit": "b3f64fac333bd92138a65929a3f8d1c25fc4129c",
+    "pages_run": 49088529317,
+    "pages_conclusion": "success",
+    "app_version": "1.484",
+    "live_sha256": "2642a0ebca6b3430f9bb6a9606434f7402901234e6a6098238accc09aa805fb1",
+    "live_check": "Bytegleich mit index.html und dist/index.html; targeted MA023/149 Browserprüfung und463Karten/926Seiten-Lernzielebenenprüfung lokal und live bestanden",
+    "limitations": "Keine vollständige Funktionsprüfung sämtlicher Mathematikkarten; keine UI-Logikänderung und keine neue PDF-Bildprüfung."
   }
 }
