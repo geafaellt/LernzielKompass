@@ -1,0 +1,57 @@
+{
+  "id": "MA-210",
+  "date": "2026-12-13",
+  "base_commit": "5a0cf81b8af05c1182f32be8d6b31f32593cae2b",
+  "status": "integrated_with_documented_limits",
+  "decision": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187212 nennt Zerlegen des Faktors bzw. Dividenden unter187207 und Übertragen187205; gestütztes Kopfrechnen bzw. halbschriftliches Rechnen steht in der Bemerkung. FSP35442 nennt verschiedene Lösungswege unterKennen35439; fortgesetzte Addition und Kernaufgaben der2/5/10 stehen in der Bemerkung. Daraus wird didaktisch ein enger additiver Faktorzerlegungsweg ausgewählt: zwei bekannte Kernprodukte mit demselben zweiten Faktor werden addiert, passend zur Summe ihrer ersten Faktoren. Kein wörtlicher FSP-Algorithmus und kein allgemeiner Distributivgesetzbeweis. Beide gewählten Kernfaktoren sind2 oder5; ihre Summe ist4,7 oder10. Der unveränderte zweite Faktor liegt zwischen1 und10. Die Kernfolge10 gehört zum Quellenkontext, ist bei dieser gewählten positiven Zerlegung mit Faktorsumme höchstens10 aber kein zusätzlicher Summand. GS bis 1 000 ausdrücklich im Hauptziel187205; für diesen Ausschnitt wird didaktisch bis100 gewählt. FSP bis 100 didaktisch aus dem übergreifenden Operationsziel35415, nicht als eigene Grenze35442. Alle Faktoren, Teilprodukte, Summe und tatsächlichen Zwischen-/Kontrollwerte bleiben bis100. Keine vollständige GS-Zieldeckung: oberhalb100 bis1000, freie oder subtraktive Faktorzerlegungen, Nullfälle, Dividendzerlegung und bestimmte halbschriftliche Notationsformen sind nicht enthalten. Dividendzerlegung ist inMA209 ohne hinreichenden konkreten FSP-Verfahrensbeleg bilanziert. MA047 bleibt als GS1/2-Bestandsanschluss unverändert. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
+  "source_review": {
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187212",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35442",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35439",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35415"
+    ],
+    "method": "Amtliche HTML-Zielzeilen erneut geprüft; MA209-Prüfung beider FSP-Bänder übernommen und BestandskarteMA047 abgegrenzt. Keine neue PDF-Bildprüfung."
+  },
+  "fsp_12_review": {
+    "ids": [
+      "page139_37804",
+      "page139_37816",
+      "page139_37851",
+      "page139_37863",
+      "page139_37885",
+      "page139_37950",
+      "page139_38021"
+    ],
+    "decision": "Mengenstruktur, additive Zerlegung und Schrittzählen sind Vorläufer ohne konkreten multiplikativen Kernaufgabenbeleg; kleinerer Zahlenraum20 allein ist kein Ausschlussgrund."
+  },
+  "prerequisites": "Bekannte Teilprodukte, gleicher zweiter Faktor; positive Kernfaktoren2/5 und Faktorsumme höchstens10. Weitere Kernfaktoren, Nullfälle und Differenzwege nicht automatisch ergänzen.",
+  "uncertainty": "FSP-Weg ist didaktische Konkretisierung, keine wörtliche Verfahrensvorgabe. Keine vollständige GS-Zieldeckung.",
+  "counts": {
+    "cards": 151,
+    "new_cards": 1,
+    "same_band": 117,
+    "cross_band": 34,
+    "sources": 339,
+    "inventory_rows": 256,
+    "new_inventory_rows": 0,
+    "open_questions": 24
+  },
+  "next_step": "GS187208 für den ausdrücklich belegten Sonderfall Faktor10 ausFSP35442/35443 integrieren; keine allgemeine Zehneranalogie erfinden. GS Übertragen aus187205/FSP Kennen aus35439, GS1000 ausdrücklich/FSP100 didaktisch. Danach187211 gleichsinniges/gegensinniges Verändern,187216 Bruchteile und übrige offene Blockaspekte einschließlich Multiplikationskontrolle.187212 ist aufMA151 ausschließlich für additive Zerlegung in bekannte Kernprodukte integriert; Dividendzerlegung bleibt gemäßMA209 ohne hinreichenden konkreten Anschluss. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "update-mathematik.py": "PASS",
+    "prepare-pages.py": "PASS",
+    "check-deutsch.py": "PASS:178 Karten; Deutsch abgeschlossen",
+    "check-mathematik.py": "PASS:151 Karten,339 Quellenanker",
+    "test-mathematik-scope.py": "PASS",
+    "check-learning-objects.py": "PASS",
+    "check-mathematik-live-ma-210.cjs": "PASS lokal:MA047/151, Quellen, Zahlenraum auf Karte/Zielen/Output, Entwürfe erhalten, mobile320/390",
+    "check-learning-levels.cjs": "PASS lokal:464 Karten/928 Seiten",
+    "bestand": "150 Bestandskarten unverändert",
+    "limits": "Keine UI-Logikänderung; gezielte Browserprüfung statt vollständiger Funktionsprüfung sämtlicher Mathematikkarten. Keine neue PDF-Bildprüfung."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.485"
+  }
+}

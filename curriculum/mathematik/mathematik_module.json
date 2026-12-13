@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-13.1",
+  "version": "MA-2026-12-13.2",
   "checked_on": "2026-12-13",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2137,6 +2137,12 @@
       "id": "Q-MA-page912_187213",
       "title": "GS Mathematik3 · Teilbarkeit einer Zahl",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187213",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187212",
+      "title": "GS Mathematik3 · Faktor- bzw. Dividendzerlegung",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187212",
       "version": "2026"
     }
   ],
@@ -14470,6 +14476,89 @@
       },
       "scope_review": {
         "batch": "MA-205",
+        "decision": "derived",
+        "target_limit_explicit": false
+      }
+    },
+    {
+      "id": "MA-151",
+      "subject": "Mathematik",
+      "theme": "Einen Faktor additiv in bekannte Kernfaktoren zerlegen · Klasse 3",
+      "app_area": "MA-page912_1999",
+      "status": "Begrenzter stufengleicher Anschluss · FSP-Zahlenraum didaktisch abgeleitet",
+      "gs_anchor": "GS Mathematik Kl.3 · Zahl und Operation · Faktorzerlegung unter Übertragen bis 1 000",
+      "fsp_anchor": "FSP Lernen Mathematik Kl.3/4 · Einer braucht den anderen · Kernaufgaben als Bemerkung unter Kennen",
+      "gs_operator": "Übertragen",
+      "fsp_operator": "Kennen",
+      "operator_relation": "GS: Übertragen aus187205, Kenntnisse in vergleichbaren Kontexten verwenden. FSP: Kennen aus35439, Kenntnisse im gelernten Kontext verfügbar haben. Zerlegen und Ableiten sind Zielhandlungen, keine zusätzlichen Lernzielebenen.",
+      "gs_target_ids": [
+        "page912_187205",
+        "page912_187207",
+        "page912_187212"
+      ],
+      "fsp_target_ids": [
+        "page139_35439",
+        "page139_35442"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187205",
+        "Q-MA-page912_187207",
+        "Q-MA-page912_187212",
+        "Q-MA-page139_35439",
+        "Q-MA-page139_35442",
+        "Q-MA-page139_35415"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "3",
+        "gs_curriculum_band": "3/4",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187212 nennt Zerlegen des Faktors bzw. Dividenden unter187207 und Übertragen187205; gestütztes Kopfrechnen bzw. halbschriftliches Rechnen steht in der Bemerkung. FSP35442 nennt verschiedene Lösungswege unterKennen35439; fortgesetzte Addition und Kernaufgaben der2/5/10 stehen in der Bemerkung. Daraus wird didaktisch ein enger additiver Faktorzerlegungsweg ausgewählt: zwei bekannte Kernprodukte mit demselben zweiten Faktor werden addiert, passend zur Summe ihrer ersten Faktoren. Kein wörtlicher FSP-Algorithmus und kein allgemeiner Distributivgesetzbeweis. Beide gewählten Kernfaktoren sind2 oder5; ihre Summe ist4,7 oder10. Der unveränderte zweite Faktor liegt zwischen1 und10. Die Kernfolge10 gehört zum Quellenkontext, ist bei dieser gewählten positiven Zerlegung mit Faktorsumme höchstens10 aber kein zusätzlicher Summand. GS bis 1 000 ausdrücklich im Hauptziel187205; für diesen Ausschnitt wird didaktisch bis100 gewählt. FSP bis 100 didaktisch aus dem übergreifenden Operationsziel35415, nicht als eigene Grenze35442. Alle Faktoren, Teilprodukte, Summe und tatsächlichen Zwischen-/Kontrollwerte bleiben bis100. Keine vollständige GS-Zieldeckung: oberhalb100 bis1000, freie oder subtraktive Faktorzerlegungen, Nullfälle, Dividendzerlegung und bestimmte halbschriftliche Notationsformen sind nicht enthalten. Dividendzerlegung ist inMA209 ohne hinreichenden konkreten FSP-Verfahrensbeleg bilanziert. MA047 bleibt als GS1/2-Bestandsanschluss unverändert. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
+      "shared_object_suggestion": "Ein Produkt und seine beiden Teilprodukte bei additiver Zerlegung eines Faktors.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind leitet in einem vergleichbaren Kontext ein Produkt durch additive Zerlegung des ersten Faktors in zwei Kernfaktoren aus2 und5 ab. Es verbindet die zwei bekannten Teilprodukte mit gleichem zweitem Faktor; der gewählte Ausschnitt bleibt bis 100.",
+          "criterion": "Der erste Faktor wird als Summe zweier Kernfaktoren aus2 und5 aufgefasst; möglich sind4,7 oder10. Beide Teilprodukte verwenden denselben zweiten Faktor zwischen1 und10 und sind bereits bekannt. Ihre Summe stimmt mit dem gesuchten Produkt überein; die Verbindung der Faktoren wird der Verbindung der Teilprodukte richtig zugeordnet. Alle Faktoren, beide Teilprodukte, ihre Summe sowie sämtliche tatsächlichen Zwischen- und Kontrollwerte bleiben positive ganze Zahlen bis 100. Keine wechselnden zweiten Faktoren, Nullfälle, subtraktive Zerlegung oder Division. Bloßes Nennen des Endprodukts ohne den Zerlegungszusammenhang erfüllt das Kriterium nicht.",
+          "status": "Didaktische Konkretisierung des Kernaufgaben-/Lösungswegebezugs; gewählte Einschränkung auf additive Zerlegung und bekannte Teilprodukte. GS-Lehrplanrahmen bis1000 ausdrücklich, Ausschnitt bis100 didaktisch gewählt.",
+          "range_max": 100
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind leitet im gelernten Kontext ein Produkt durch additive Zerlegung des ersten Faktors in zwei Kernfaktoren aus2 und5 ab. Es verbindet die zwei bekannten Teilprodukte mit gleichem zweitem Faktor; der gewählte Ausschnitt bleibt bis 100.",
+          "criterion": "Der erste Faktor wird als Summe zweier Kernfaktoren aus2 und5 aufgefasst; möglich sind4,7 oder10. Beide Teilprodukte verwenden denselben zweiten Faktor zwischen1 und10 und sind bereits bekannt. Ihre Summe stimmt mit dem gesuchten Produkt überein; die Verbindung der Faktoren wird der Verbindung der Teilprodukte richtig zugeordnet. Alle Faktoren, beide Teilprodukte, ihre Summe sowie sämtliche tatsächlichen Zwischen- und Kontrollwerte bleiben positive ganze Zahlen bis 100. Keine wechselnden zweiten Faktoren, Nullfälle, subtraktive Zerlegung oder Division. Bloßes Nennen des Endprodukts ohne den Zerlegungszusammenhang erfüllt das Kriterium nicht.",
+          "status": "Didaktische Konkretisierung des Kernaufgaben-/Lösungswegebezugs; gewählte Einschränkung auf additive Zerlegung und bekannte Teilprodukte. FSP-Obergrenze bis100 didaktisch aus übergreifendem Ziel35415 abgeleitet.",
+          "range_max": 100,
+          "scope_status": "derived"
+        }
+      ],
+      "context_source_ids": [
+        "Q-MA-page139_35415"
+      ],
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 100 · didaktisch aus dem übergreifenden Stufenbandziel abgeleitet",
+        "detail": "FSP35442 nennt Kernaufgaben und Lösungswege ohne eigene Obergrenze; bis100 didaktisch aus35415. GS bis 1 000 ausdrücklich aus187205; konkreter gemeinsamer Ausschnitt didaktisch bis100. Keine vollständige GS-Zieldeckung.",
+        "max_value": 100,
+        "source_ids": [
+          "Q-MA-page139_35415"
+        ],
+        "planning_rule": "Zwei bekannte Kernprodukte mit demselben zweiten Faktor1 bis10. Die beiden ersten Faktoren sind jeweils2 oder5; ihre Summe ist4,7 oder10. Alle Faktoren, Teilprodukte, Summe sowie tatsächliche Zwischen- und Kontrollwerte bleiben positive ganze Zahlen bis 100. Nur additive Faktorzerlegung, keine Nullfälle, Differenzwege, Dividendzerlegung, Einheitenumrechnungen oder festgelegte halbschriftliche Notation. Aufgaben und Hilfsmittel bestimmt die Lehrkraft; eigene Entwürfe fachlich prüfen."
+      },
+      "evidence_classification": {
+        "gs": "187212 Unterunterziel unter187207 und Hauptziel187205/Übertragen. Nur additive Faktorzerlegung zugeordnet; Dividend bleibt ungedeckt. Zahlenraum1000 ausdrücklich im Hauptziel, engerer gewählter Ausschnitt100 didaktisch.",
+        "fsp": "35442 Zielzeile unter35439/Kennen; Kernaufgaben und fortgesetzte Addition in Bemerkung. Verbindung zweier Kernprodukte als didaktischer Strategieausschnitt, kein wörtlicher Algorithmus.",
+        "context_only_gs_ids": [
+          "page912_187205",
+          "page912_187207"
+        ]
+      },
+      "scope_review": {
+        "batch": "MA-210",
         "decision": "derived",
         "target_limit_explicit": false
       }

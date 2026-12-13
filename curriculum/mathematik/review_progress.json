@@ -1,8 +1,8 @@
 {
-  "last_batch": "MA-209",
+  "last_batch": "MA-210",
   "complete": false,
   "counts": {
-    "cards": 150,
+    "cards": 151,
     "cross_band": 34
   },
   "source_plans": {
@@ -4309,10 +4309,23 @@
       "version": "2026",
       "target": "Teilbarkeit einer Zahl",
       "remarks": "Klärung des Restes am konkreten Sachverhalt"
+    },
+    "page912_187212": {
+      "id": "page912_187212",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "level": 3,
+      "parent_target_id": "page912_187205",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187212",
+      "version": "2026",
+      "target": "Zerlegen des Faktors bzw. Dividenden",
+      "remarks": "gestütztes Kopfrechnen bzw. halbschriftliches Rechnen"
     }
   },
-  "next_id": "page912_187212",
-  "next_step": "Zuerst GS187212 Faktorzerlegung als stufengleichen begrenzten Anschluss an FSP35439/35442 integrieren: Summe zweier bekannter Kernprodukte der2/5/10 bei gleichem zweitem Faktor, alle Faktoren1..10 und beide Teilprodukte sowie Summe bis100; als didaktische Konkretisierung kennzeichnen. GS Übertragen aus187205, FSP Kennen aus35439. MA047 als GS1/2-Bestandskarte unverändert erhalten. Danach GS187208 für den ausdrücklich belegten Sonderfall Faktor10 aus35442/35443 integrieren; keine allgemeine Zehneranalogie erfinden. Dividendzerlegung bleibt mangels konkretem Verfahrensbeleg ungedeckt. Anschließend187211,187216 und übrige Blockaspekte prüfen. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187208",
+  "next_step": "GS187208 für den ausdrücklich belegten Sonderfall Faktor10 ausFSP35442/35443 integrieren; keine allgemeine Zehneranalogie erfinden. GS Übertragen aus187205/FSP Kennen aus35439, GS1000 ausdrücklich/FSP100 didaktisch. Danach187211 gleichsinniges/gegensinniges Verändern,187216 Bruchteile und übrige offene Blockaspekte einschließlich Multiplikationskontrolle.187212 ist aufMA151 ausschließlich für additive Zerlegung in bekannte Kernprodukte integriert; Dividendzerlegung bleibt gemäßMA209 ohne hinreichenden konkreten Anschluss. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4687,7 +4700,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_209.json",
+  "last_review_file": "review_batch_210.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -5216,7 +5229,7 @@
       "scope": "Multiplikation/Division GS3:17 Zielzeilen einschließlich Aufgabenfamilien, Nachbarbeziehungen, Teilbarkeit, Bruchteile und Muster.",
       "status": "offen",
       "recorded_by": "MA-201",
-      "reason": "MA209 prüft187208 und187212 gegen beide FSP-Bänder. Positiv: Faktor10 als enger Teil von Vielfachen10 und additive Faktorzerlegung über bekannte Kernprodukte als didaktischer Strategieausschnitt. Nicht belegt sind daraus eine allgemeine Zehneranalogie oder ein Dividendzerlegungsverfahren. Integration der positiven Ausschnitte ist vorbereitet, noch offen.150 Karten,338 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.484 unverändert.",
+      "reason": "Additive Faktorzerlegung187212 aufMA151 begrenzt integriert; übrige Blockaspekte offen.",
       "candidate_ids": [
         "page139_35435",
         "page139_35437",
@@ -5228,9 +5241,9 @@
         "page139_35444",
         "page139_35447"
       ],
-      "follow_up": "Zuerst GS187212 Faktorzerlegung als stufengleichen begrenzten Anschluss an FSP35439/35442 integrieren: Summe zweier bekannter Kernprodukte der2/5/10 bei gleichem zweitem Faktor, alle Faktoren1..10 und beide Teilprodukte sowie Summe bis100; als didaktische Konkretisierung kennzeichnen. GS Übertragen aus187205, FSP Kennen aus35439. MA047 als GS1/2-Bestandskarte unverändert erhalten. Danach GS187208 für den ausdrücklich belegten Sonderfall Faktor10 aus35442/35443 integrieren; keine allgemeine Zehneranalogie erfinden. Dividendzerlegung bleibt mangels konkretem Verfahrensbeleg ungedeckt. Anschließend187211,187216 und übrige Blockaspekte prüfen. Deutsch bleibt abgeschlossen.",
-      "last_review": "MA-209",
-      "limited_connection": "MA-147;MA-148;MA-149;MA-150"
+      "follow_up": "GS187208 für den ausdrücklich belegten Sonderfall Faktor10 ausFSP35442/35443 integrieren; keine allgemeine Zehneranalogie erfinden. GS Übertragen aus187205/FSP Kennen aus35439, GS1000 ausdrücklich/FSP100 didaktisch. Danach187211 gleichsinniges/gegensinniges Verändern,187216 Bruchteile und übrige offene Blockaspekte einschließlich Multiplikationskontrolle.187212 ist aufMA151 ausschließlich für additive Zerlegung in bekannte Kernprodukte integriert; Dividendzerlegung bleibt gemäßMA209 ohne hinreichenden konkreten Anschluss. Deutsch bleibt abgeschlossen.",
+      "last_review": "MA-210",
+      "limited_connection": "MA-147;MA-148;MA-149;MA-150;MA-151"
     }
   ],
   "remaining_scopes": [
@@ -6282,7 +6295,7 @@
       "page912_187205"
     ],
     "rows": 256,
-    "note": "MA207:256 Inventurzeilen,150 Karten und24 Registerfragen unverändert.187213 Teilbarkeit2/5/10 aufMA149 begrenzt integriert; keine erneute Erstzählung.",
+    "note": "MA210:256 Inventurzeilen unverändert;151 Karten,24 Registerfragen.187212 erstmals integriert, keine neue Inventurzeile.",
     "sampled_gs_blocks": [
       "page912_2267"
     ]

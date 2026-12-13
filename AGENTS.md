@@ -855,3 +855,10 @@ GS187208 Multiplikation mit Vielfachen von10 und187212 Zerlegen des Faktors bzw.
 MA209 prüft187208 und187212 gegen beide FSP-Bänder. Positiv: Faktor10 als enger Teil von Vielfachen10 und additive Faktorzerlegung über bekannte Kernprodukte als didaktischer Strategieausschnitt. Nicht belegt sind daraus eine allgemeine Zehneranalogie oder ein Dividendzerlegungsverfahren. Integration der positiven Ausschnitte ist vorbereitet, noch offen.150 Karten,338 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.484 unverändert.
 
 Zuerst GS187212 Faktorzerlegung als stufengleichen begrenzten Anschluss an FSP35439/35442 integrieren: Summe zweier bekannter Kernprodukte der2/5/10 bei gleichem zweitem Faktor, alle Faktoren1..10 und beide Teilprodukte sowie Summe bis100; als didaktische Konkretisierung kennzeichnen. GS Übertragen aus187205, FSP Kennen aus35439. MA047 als GS1/2-Bestandskarte unverändert erhalten. Danach GS187208 für den ausdrücklich belegten Sonderfall Faktor10 aus35442/35443 integrieren; keine allgemeine Zehneranalogie erfinden. Dividendzerlegung bleibt mangels konkretem Verfahrensbeleg ungedeckt. Anschließend187211,187216 und übrige Blockaspekte prüfen. Deutsch bleibt abgeschlossen.
+
+
+## MA-210 · Additive Faktorzerlegung Klasse3
+
+MA151 integriert additive Faktorzerlegung mit zwei bekannten Kernprodukten als didaktischen Teilanschluss. GS Übertragen/FSP Kennen; GS1000 ausdrücklich, gemeinsamer Ausschnitt100 gewählt; FSP100 didaktisch.151 Karten,117 stufengleich,34 stufenübergreifend,339 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.485.
+
+GS187208 für den ausdrücklich belegten Sonderfall Faktor10 ausFSP35442/35443 integrieren; keine allgemeine Zehneranalogie erfinden. GS Übertragen aus187205/FSP Kennen aus35439, GS1000 ausdrücklich/FSP100 didaktisch. Danach187211 gleichsinniges/gegensinniges Verändern,187216 Bruchteile und übrige offene Blockaspekte einschließlich Multiplikationskontrolle.187212 ist aufMA151 ausschließlich für additive Zerlegung in bekannte Kernprodukte integriert; Dividendzerlegung bleibt gemäßMA209 ohne hinreichenden konkreten Anschluss. Deutsch bleibt abgeschlossen.
