@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-205",
+  "last_batch": "MA-206",
   "complete": false,
   "counts": {
     "cards": 150,
@@ -4299,7 +4299,7 @@
     }
   },
   "next_id": "page912_187213",
-  "next_step": "GS187213 Teilbarkeit und203453 Division mit Rest gemeinsam gegen beide FSP-Bänder prüfen. Gerecht verteilen35435/35438, Umkehrbeziehung35441, Regeln35444 und Kontrolle35447 in ihren eigenen Ebenen und Grenzen unterscheiden; exakte Division nicht automatisch als Restdivisionsbeleg ausgeben. Danach187215 Quersummenherleitung und187221 Fachbegriffe sowie restliche offene Zeilen des Blocks187205. Divisionskontrolle187217 ist aufMA150 nur für ohne Rest lösbare Divisionen bilanziert; Multiplikationskontrolle bleibt gesondert offen. Deutsch bleibt abgeschlossen.",
+  "next_step": "GS187213: den belegten Ausschnitt Teilbarkeit durch2/5/10 in MA149 integrieren; keine Restklärung oder allgemeine Division mit Rest mitdecken. GS Übertragen aus187205, FSP Kennen aus35439; GS1000 ausdrücklich/FSP100 didaktisch aus35415. Danach187215 Quersummenherleitung und187221 Fachbegriffe sowie übrige offene Zeilen des Blocks187205 prüfen.203453 ist in MA206 ohne hinreichenden direkten Anschluss in FSP1/2 und3/4 bilanziert; späterer Beleg38335 gehört zu5/6. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4674,7 +4674,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_205.json",
+  "last_review_file": "review_batch_206.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -5203,7 +5203,7 @@
       "scope": "Multiplikation/Division GS3:17 Zielzeilen einschließlich Aufgabenfamilien, Nachbarbeziehungen, Teilbarkeit, Bruchteile und Muster.",
       "status": "offen",
       "recorded_by": "MA-201",
-      "reason": "Aufgabenfamilien, Nachbaraufgaben, Regeln2/5/10 und exakte Divisionskontrolle begrenzt integriert. Multiplikationskontrolle187217, Restverständnis und übrige Zeilen weiterhin offen.",
+      "reason": "Teilbarkeit187213 besitzt einen belegten Teilanschluss über Regeln2/5/10; Integration inMA149 noch offen. Für formale Division mit Rest203453 und die Restklärung in der Bemerkung187213 kein hinreichender direkter Beleg inFSP1/2 oder3/4. Der ausdrückliche Beleg38335 liegt inFSP5/6, LB2, und wird nicht vorgezogen. Keine neue Karte, App1.483 unverändert;150 Karten,256 Inventurzeilen,24 offene Registerfragen.",
       "candidate_ids": [
         "page139_35435",
         "page139_35437",
@@ -5215,8 +5215,8 @@
         "page139_35444",
         "page139_35447"
       ],
-      "follow_up": "GS187213 Teilbarkeit und203453 Division mit Rest gemeinsam gegen beide FSP-Bänder prüfen. Gerecht verteilen35435/35438, Umkehrbeziehung35441, Regeln35444 und Kontrolle35447 in ihren eigenen Ebenen und Grenzen unterscheiden; exakte Division nicht automatisch als Restdivisionsbeleg ausgeben. Danach187215 Quersummenherleitung und187221 Fachbegriffe sowie restliche offene Zeilen des Blocks187205. Divisionskontrolle187217 ist aufMA150 nur für ohne Rest lösbare Divisionen bilanziert; Multiplikationskontrolle bleibt gesondert offen. Deutsch bleibt abgeschlossen.",
-      "last_review": "MA-205",
+      "follow_up": "GS187213: den belegten Ausschnitt Teilbarkeit durch2/5/10 in MA149 integrieren; keine Restklärung oder allgemeine Division mit Rest mitdecken. GS Übertragen aus187205, FSP Kennen aus35439; GS1000 ausdrücklich/FSP100 didaktisch aus35415. Danach187215 Quersummenherleitung und187221 Fachbegriffe sowie übrige offene Zeilen des Blocks187205 prüfen.203453 ist in MA206 ohne hinreichenden direkten Anschluss in FSP1/2 und3/4 bilanziert; späterer Beleg38335 gehört zu5/6. Deutsch bleibt abgeschlossen.",
+      "last_review": "MA-206",
       "limited_connection": "MA-147;MA-148;MA-149;MA-150"
     }
   ],
@@ -6233,7 +6233,8 @@
     "page912_2033",
     "page912_187180",
     "page912_187190",
-    "page912_187196"
+    "page912_187196",
+    "page912_203453"
   ],
   "inventory_scope": {
     "gs_blocks": [
@@ -8219,15 +8220,20 @@
     }
   },
   "latest_audit_publication": {
-    "batch": "MA-201",
-    "status": "published_verified",
-    "audit_commit": "514f05145f9ae59c3523bf98df9e6fb2f7f049d8",
-    "pages_run": 48771056000,
-    "pages_status": "success",
+    "batch": "MA-206",
+    "status": "pending",
     "app_changed": false,
-    "app_version": "1.479",
-    "live_byte_equal": true,
-    "limits": "Reiner Audit ohne neue Browserprüfung; letzter Live-Funktionsnachweis MA200.16 neue Inventurzeilen, keine neue Karte, keine abschließend geklärte Gesamtfrage; Aufgabenfamilienintegration folgt."
+    "previous": {
+      "batch": "MA-201",
+      "status": "published_verified",
+      "audit_commit": "514f05145f9ae59c3523bf98df9e6fb2f7f049d8",
+      "pages_run": 48771056000,
+      "pages_status": "success",
+      "app_changed": false,
+      "app_version": "1.479",
+      "live_byte_equal": true,
+      "limits": "Reiner Audit ohne neue Browserprüfung; letzter Live-Funktionsnachweis MA200.16 neue Inventurzeilen, keine neue Karte, keine abschließend geklärte Gesamtfrage; Aufgabenfamilienintegration folgt."
+    }
   },
   "continuation_correction": {
     "batch": "MA-067",

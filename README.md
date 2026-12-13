@@ -1066,3 +1066,10 @@ GS187217 Kontrolle durch Umkehroperation als stufengleichen Teilanschluss an FSP
 MA150 verbindetGS187217 unterÜbertragen187205 mitFSP35447 unterKennen35439. Exakte Division, positiver Divisor, Nullfälle und falsche Vermutungen mit begrenzten Kontrollprodukten. GS1000 ausdrücklich/FSP100 didaktisch.150 Karten,116 stufengleich,34 stufenübergreifend,256 Inventurzeilen,24 Registerfragen. App1.483.
 
 GS187213 Teilbarkeit und203453 Division mit Rest gemeinsam gegen beide FSP-Bänder prüfen. Gerecht verteilen35435/35438, Umkehrbeziehung35441, Regeln35444 und Kontrolle35447 in ihren eigenen Ebenen und Grenzen unterscheiden; exakte Division nicht automatisch als Restdivisionsbeleg ausgeben. Danach187215 Quersummenherleitung und187221 Fachbegriffe sowie restliche offene Zeilen des Blocks187205. Divisionskontrolle187217 ist aufMA150 nur für ohne Rest lösbare Divisionen bilanziert; Multiplikationskontrolle bleibt gesondert offen. Deutsch bleibt abgeschlossen.
+
+
+## MA-206 · Teilbarkeit und Restdivision abgegrenzt
+
+Teilbarkeit187213 besitzt einen belegten Teilanschluss über Regeln2/5/10; Integration inMA149 noch offen. Für formale Division mit Rest203453 und die Restklärung in der Bemerkung187213 kein hinreichender direkter Beleg inFSP1/2 oder3/4. Der ausdrückliche Beleg38335 liegt inFSP5/6, LB2, und wird nicht vorgezogen. Keine neue Karte, App1.483 unverändert;150 Karten,256 Inventurzeilen,24 offene Registerfragen.
+
+GS187213: den belegten Ausschnitt Teilbarkeit durch2/5/10 in MA149 integrieren; keine Restklärung oder allgemeine Division mit Rest mitdecken. GS Übertragen aus187205, FSP Kennen aus35439; GS1000 ausdrücklich/FSP100 didaktisch aus35415. Danach187215 Quersummenherleitung und187221 Fachbegriffe sowie übrige offene Zeilen des Blocks187205 prüfen.203453 ist in MA206 ohne hinreichenden direkten Anschluss in FSP1/2 und3/4 bilanziert; späterer Beleg38335 gehört zu5/6. Deutsch bleibt abgeschlossen.

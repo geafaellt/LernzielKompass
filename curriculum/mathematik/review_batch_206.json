@@ -1,0 +1,135 @@
+{
+  "id": "MA-206",
+  "date": "2026-12-13",
+  "base_commit": "b05c6c313f89a1c936646f4d6043ef564af0e5de",
+  "status": "audit_only",
+  "scope": "GS3 Teilbarkeit und Division mit Rest; beide FSP-Bänder geprüft",
+  "source_review": {
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139",
+    "method": "Amtliche HTML-Fassung, Zielzeilenhierarchie und Bemerkungsspalte; keine neue PDF-Bildprüfung."
+  },
+  "rows": [
+    {
+      "official_learning_level": "Übertragen",
+      "level_source": "page912_187205",
+      "gs_number_range": "bis1000 ausdrücklich im Hauptziel187205",
+      "fsp_34_number_range": "bis100 didaktisch aus übergreifendem Ziel35415; keine eigene Obergrenze der geprüften Inhaltszeilen",
+      "fsp_12_review": {
+        "candidate_ids": [
+          "page139_37804",
+          "page139_37816",
+          "page139_37851",
+          "page139_37863",
+          "page139_37885",
+          "page139_37889",
+          "page139_37950",
+          "page139_38021"
+        ],
+        "decision": "Mengenstruktur, additive Rechenhandlungen, Schrittzählen und allgemeines Problemlösen belegen weder Teilbarkeitsregeln noch formale Restdivision. Zahlenraum20 allein ist kein Ausschlussgrund."
+      },
+      "fsp_34_review": {
+        "candidate_ids": [
+          "page139_35435",
+          "page139_35438",
+          "page139_35439",
+          "page139_35441",
+          "page139_35442",
+          "page139_35443",
+          "page139_35444",
+          "page139_35447",
+          "page139_35504",
+          "page139_35509",
+          "page139_35510",
+          "page139_35571"
+        ],
+        "decision": "Gerechtes Verteilen35435/35438: Einblick gewinnen; Rechenhandlungen35439 mit35441–35447: Kennen. Die übrigen Zielhandlungen ersetzen diese Ebenen nicht. Teilen, Umkehrbeziehung, Sachproblemlösen und Kontrolle begründen keine automatische Deckung formaler Restdivision."
+      },
+      "prerequisites": "Positive ganzzahlige Divisoren; begrenzte Teilbarkeitsentscheidung darf keinen vollständigen Restalgorithmus voraussetzen. Bei künftiger Konkretisierung sämtliche Ausgangs-, Zwischen- und Endwerte begrenzen. Keine neuen Feinziele oder Aufgaben in diesem Audit.",
+      "uncertainty": "Fehlende ausdrückliche Nennung allein ist kein allgemeines didaktisches Verbot. Geprüfte Zielinhalte und Bemerkungen tragen jedoch keinen hinreichend konkreten curricularen Restanschluss; allgemeine Strategien sind kein Ersatzbeleg.",
+      "gs_id": "page912_187213",
+      "target": "Teilbarkeit einer Zahl",
+      "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187213",
+      "decision": "Positiver begrenzter Anschluss an35444 für2/5/10. Restklärung ist nur GS-Bemerkung und durch diesen Regelanschluss nicht gedeckt.",
+      "remaining_scope": "Integration des Regelaspekts inMA149 offen; Restklärung ohne hinreichenden direkten Anschluss bilanziert."
+    },
+    {
+      "official_learning_level": "Übertragen",
+      "level_source": "page912_187205",
+      "gs_number_range": "bis1000 ausdrücklich im Hauptziel187205",
+      "fsp_34_number_range": "bis100 didaktisch aus übergreifendem Ziel35415; keine eigene Obergrenze der geprüften Inhaltszeilen",
+      "fsp_12_review": {
+        "candidate_ids": [
+          "page139_37804",
+          "page139_37816",
+          "page139_37851",
+          "page139_37863",
+          "page139_37885",
+          "page139_37889",
+          "page139_37950",
+          "page139_38021"
+        ],
+        "decision": "Mengenstruktur, additive Rechenhandlungen, Schrittzählen und allgemeines Problemlösen belegen weder Teilbarkeitsregeln noch formale Restdivision. Zahlenraum20 allein ist kein Ausschlussgrund."
+      },
+      "fsp_34_review": {
+        "candidate_ids": [
+          "page139_35435",
+          "page139_35438",
+          "page139_35439",
+          "page139_35441",
+          "page139_35442",
+          "page139_35443",
+          "page139_35444",
+          "page139_35447",
+          "page139_35504",
+          "page139_35509",
+          "page139_35510",
+          "page139_35571"
+        ],
+        "decision": "Gerechtes Verteilen35435/35438: Einblick gewinnen; Rechenhandlungen35439 mit35441–35447: Kennen. Die übrigen Zielhandlungen ersetzen diese Ebenen nicht. Teilen, Umkehrbeziehung, Sachproblemlösen und Kontrolle begründen keine automatische Deckung formaler Restdivision."
+      },
+      "prerequisites": "Positive ganzzahlige Divisoren; begrenzte Teilbarkeitsentscheidung darf keinen vollständigen Restalgorithmus voraussetzen. Bei künftiger Konkretisierung sämtliche Ausgangs-, Zwischen- und Endwerte begrenzen. Keine neuen Feinziele oder Aufgaben in diesem Audit.",
+      "uncertainty": "Fehlende ausdrückliche Nennung allein ist kein allgemeines didaktisches Verbot. Geprüfte Zielinhalte und Bemerkungen tragen jedoch keinen hinreichend konkreten curricularen Restanschluss; allgemeine Strategien sind kein Ersatzbeleg.",
+      "gs_id": "page912_203453",
+      "target": "Division mit Rest",
+      "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_203453",
+      "decision": "Kein hinreichender direkter Anschluss inFSP1/2 oder3/4. Formaler Rest und dessen Bedingung sind durch exakte Umkehrgleichungen nicht gesichert.",
+      "remaining_scope": "Keine Karte für Restdivision; gesamte GS-Zeile bleibt außerhalb der belegten App-Deckung."
+    }
+  ],
+  "counts_unchanged": {
+    "cards": 150,
+    "cross_band": 34
+  },
+  "next_step": "GS187213: den belegten Ausschnitt Teilbarkeit durch2/5/10 in MA149 integrieren; keine Restklärung oder allgemeine Division mit Rest mitdecken. GS Übertragen aus187205, FSP Kennen aus35439; GS1000 ausdrücklich/FSP100 didaktisch aus35415. Danach187215 Quersummenherleitung und187221 Fachbegriffe sowie übrige offene Zeilen des Blocks187205 prüfen.203453 ist in MA206 ohne hinreichenden direkten Anschluss in FSP1/2 und3/4 bilanziert; späterer Beleg38335 gehört zu5/6. Deutsch bleibt abgeschlossen.",
+  "validation": {
+    "check-deutsch.py": "PASS:178 Karten,117 Blockentscheidungen",
+    "check-mathematik.py": "PASS:150 Karten,337 Quellenanker; index/dist synchron",
+    "test-mathematik-scope.py": "PASS",
+    "browser": "Nicht erneut ausgeführt: keine App- oder UI-Änderung; MA205-Nachweise bleiben maßgeblich",
+    "pdf": "Keine neue PDF-Bildprüfung"
+  },
+  "publication": {
+    "status": "pending",
+    "app_changed": false
+  },
+  "later_band_evidence": {
+    "id": "page139_38335",
+    "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38335",
+    "band": "5/6",
+    "area": "Lernbereich2: Haushalten, Wohnen und Freizeit gestalten",
+    "target": "Grundaufgaben der Division mit Rest",
+    "remark": "neues Verfahren; einstelliger Divisor",
+    "decision": "Außerhalb des Vergleichsumfangs. Kein Anschluss anFSP1/2 oder3/4 daraus abgeleitet.38149 nennt in5/6 LB1 schriftliche Division ohne Rest."
+  },
+  "existing_cards_review": {
+    "ids": [
+      "MA-044",
+      "MA-045",
+      "MA-147",
+      "MA-149",
+      "MA-150"
+    ],
+    "decision": "Vorhandene Grenzen bleiben erhalten. MA045 deckt Verteilung ohne Rest bei bekannter Gruppenanzahl; MA147 exakte Aufgabenfamilien; MA149 Regeln2/5/10; MA150 exakte Divisionskontrolle. Keine implizite Restdeckung. Frage187075 bleibt wegen gesondertem Aufteilen bei bekannter Gruppengröße offen."
+  }
+}
