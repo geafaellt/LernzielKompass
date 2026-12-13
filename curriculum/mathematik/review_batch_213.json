@@ -1,0 +1,110 @@
+{
+  "id": "MA-213",
+  "date": "2026-12-13",
+  "base_commit": "1f660622ac4ad17afd18ecf128826cbc458be2c7",
+  "status": "bounded_candidate_review_integration_pending",
+  "gs_row": {
+    "id": "page912_187216",
+    "target": "Bilden von Bruchteilen",
+    "level": 3,
+    "main": "page912_187205",
+    "official_learning_level": "Übertragen",
+    "remark": "Hälfte, Viertel, drei Viertel; flächige Darstellung und Verweis Raum und Form. Bemerkung getrennt von Zielzeile.",
+    "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187216"
+  },
+  "source_review": {
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139",
+    "method": "Amtliche HTML-Quellen erneut gelesen; Roh-HTML-Zeilen und Klassenüberschriften zu37995/38168/38338/38470/38472 geprüft. MA201 sowieMA098/MA116 verglichen. Keine neue PDF-Bildprüfung."
+  },
+  "aspects": [
+    {
+      "scope": "Hälfte einer Anzahl",
+      "fsp_ids": [
+        "page139_35435",
+        "page139_35437"
+      ],
+      "band": "3/4",
+      "official_learning_level": "Einblick gewinnen",
+      "decision": "Direkter Inhaltsanschluss: Halbieren im Kontext gerechten Verteilens. Didaktisch zunächst gerade positive Anzahlen und ganzzahlige Hälften wählen.",
+      "number_range": "GS1000 ausdrücklich im Hauptziel187205; FSP100 didaktisch aus übergreifendem35415, nicht eigene Obergrenze35437. Ganze Anzahl, beide Teilanzahlen und sämtliche Zwischen-/Kontrollwerte begrenzen.",
+      "prerequisites": "Eindeutig bestimmte Gesamtanzahl, zwei gleich große Teile, Beziehung jedes Teils zum Ganzen; keine Restaufteilung.",
+      "remaining": "Integration offen. Ungerade Anzahlen, nichtganzzahlige Hälften, Nullfälle, symbolische Bruchschreibweise und Einheiten nicht automatisch einschließen."
+    },
+    {
+      "scope": "Hälfte einer Fläche",
+      "fsp_ids": [
+        "page139_35432",
+        "page139_35434"
+      ],
+      "band": "3/4",
+      "official_learning_level": "Kennen",
+      "decision": "Positiver geometrischer Sonderfall durch Finden einer Spiegelachse. Vertrautes Rechteck und zwei deckungsgleiche Teilrechtecke sind didaktische Eingrenzung wieMA098; keine allgemeine Flächenbruchrechnung.",
+      "number_range": "Fachspezifischer nichtnumerischer Geltungsbereich; keine erfundene Messzahlobergrenze und kein Übertragen von100 auf Flächen. GS-Hauptziel nennt1000 für das Rechnen, nicht als Flächenmaßgrenze.",
+      "prerequisites": "Bestimmtes Ganzes; echte Spiegelachse parallel zu einem Seitenpaar; lückenlose Zerlegung ohne Überlappung der Innenbereiche, gleicher Flächeninhalt.",
+      "remaining": "Eigene GS-Übertragen-Ebene187205 gesondert integrieren; MA098 hat andere GS-Ziele und Einblick gewinnen. Beliebige Figuren, Viertel, Bruchnotation und Wechsel Fläche↔Anzahl bleiben ungedeckt."
+    },
+    {
+      "scope": "Viertel und drei Viertel",
+      "fsp_ids": [
+        "page139_35437",
+        "page139_35438",
+        "page139_35441",
+        "page139_35443",
+        "page139_37995"
+      ],
+      "decision": "Kein hinreichender konkreter Anschluss für diese Bruchteile inFSP1/2 oder3/4 belegt. Zweimaliges Halbieren und Zusammenfassen von drei Teilstücken wäre eine zusätzliche didaktische Konstruktion, nicht automatisch mit dem direkten Halbierungsbeleg gedeckt. Allgemeines Teilen oder exakte Division allein sichert keine Viertelvorstellung am Ganzen.",
+      "remaining": "Nicht in die geplanten Halbierungskarten aufnehmen; keine ganze GS-Zeile negativ.",
+      "uncertainty": "Keine Aussage über didaktische Unmöglichkeit. Ein späterer konkreter Beleg könnte eine erneute Prüfung begründen."
+    }
+  ],
+  "fsp_12_review": {
+    "ids": [
+      "page139_37804",
+      "page139_37816",
+      "page139_37851",
+      "page139_37885",
+      "page139_37995",
+      "page139_38021"
+    ],
+    "decision": "Mengenstruktur, additives Zerlegen und Knobeln keine spezifischen Bruchteilbelege.37995 nennt halb/viertel/dreiviertel als umgangssprachliche Differenzierung beim Uhrablesen, keine allgemeine Mengen- oder Flächenbruchbildung. Zahlenraum20 allein kein Ausschlussgrund."
+  },
+  "later_band_evidence": {
+    "band": "5/6",
+    "ids": [
+      "page139_38168",
+      "page139_38338",
+      "page139_38470",
+      "page139_38472"
+    ],
+    "decision": "Gebräuchliche Brüche, Bilden vonBruchteilen und gerechtes Teilen sind dort expliziter. Klassenüberschriften geprüft: nicht in1/2 oder3/4 vorziehen."
+  },
+  "existing_cards_review": "MA116 verbindet Beherrschen ausGS187182 mit Einblick gewinnen35435/35437; für187216 gilt Übertragen187205. MA098 verbindet geometrische Ziele unterGS-Einblick gewinnen2027 mitFSP-Kennen35432/35434. Bestehende Ebenen und Karten unverändert; Quellen nicht pauschal anhängen.",
+  "counts": {
+    "cards": 152,
+    "sources": 340,
+    "inventory_rows": 256,
+    "new_inventory_rows": 0,
+    "open_questions": 24,
+    "closed_register_questions": 0
+  },
+  "next_step": "GS187216 zunächst für die Hälfte einer geraden positiven Anzahl stufengleich anFSP35435/35437 integrieren: GS Übertragen aus187205 bis1000 ausdrücklich/FSP Einblick gewinnen,100 didaktisch aus35415. Ganze Anzahl, beide gleichen Teilanzahlen und alle Zwischen-/Kontrollwerte begrenzen; keine Bruchnotation, Viertel oder drei Viertel automatisch übernehmen. MA116 bleibt Beherrschen187182 und darf nicht mit dieser GS-Ebene vermischt werden. Flächige Hälfte über35432/35434 danach gesondert integrieren, ohne Zahlenraum100 auf Flächen zu übertragen und ohne MA098 zu überschreiben. Anschließend187218/187219/187220 und Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "scripts/check-deutsch.py",
+      "scripts/check-mathematik.py",
+      "scripts/test-mathematik-scope.py"
+    ],
+    "unchanged_verified": [
+      "index.html",
+      "dist/index.html",
+      "curriculum/mathematik/mathematik_module.json"
+    ],
+    "browser": "Keine UI-/App-Änderung; keine neue Browserprüfung. Letzter App-Nachweis MA-211."
+  },
+  "publication": {
+    "status": "pending",
+    "app_changed": false
+  }
+}
