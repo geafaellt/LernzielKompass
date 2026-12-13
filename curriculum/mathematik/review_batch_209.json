@@ -1,0 +1,114 @@
+{
+  "id": "MA-209",
+  "date": "2026-12-13",
+  "base_commit": "e43e06200bb8b67df0fbaab5077ec7a89104ce41",
+  "status": "bounded_candidate_review_integration_pending",
+  "source_review": {
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139",
+    "method": "Amtliche HTML-Zielzeilen und Bemerkungsspalten erneut geprüft, Roh-HTML-Anker35440/35442/35443/35485/37816/37950 kontrolliert; MA201 und BestandskartenMA047/MA148 gelesen. Keine neue PDF-Bildprüfung."
+  },
+  "rows": [
+    {
+      "official_learning_level": "Übertragen",
+      "level_source": "page912_187205",
+      "gs_number_range": "bis1000 ausdrücklich im Hauptziel187205, nicht in der Einzelzeile",
+      "fsp_12": {
+        "candidate_ids": [
+          "page139_37804",
+          "page139_37816",
+          "page139_37851",
+          "page139_37863",
+          "page139_37885",
+          "page139_37950",
+          "page139_38021"
+        ],
+        "decision": "Mengenstruktur, additive Zerlegung, Schrittzählen und Knobeln sind Vorläufer. Kein konkreter multiplikativer Kernaufgaben- oder Dividendzerlegungsbeleg. Kleinerer Zahlenraum20 allein ist kein Ausschlussgrund."
+      },
+      "fsp_34": {
+        "candidate_ids": [
+          "page139_35439",
+          "page139_35440",
+          "page139_35441",
+          "page139_35442",
+          "page139_35443",
+          "page139_35479",
+          "page139_35485",
+          "page139_35571",
+          "page139_35578"
+        ],
+        "decision": "Multiplikative Lösungswege35442 stehen unterKennen35439; Kernaufgaben und Nachbarbeziehungen in der Bemerkung.35440 nennt gleiche Summanden.35485 steht dagegen im additiven Kontext unterÜbertragen35479 und ist kein unabhängiger multiplikativer Zerlegungsbeleg. Allgemeines Zurückführen im Wahlbereich35571/35578 ersetzt keinen konkreten Verfahrensbeleg."
+      },
+      "fsp_number_range": "Bis100 didaktisch aus übergreifendem Ziel35415;35440/35442/35443 nennen keine eigene Obergrenze. Nicht als ausdrücklich belegte Feinzielgrenze ausgeben.",
+      "uncertainty": "Positive Ausschnitte sind Teilanschlüsse, keine vollständige GS-Zieldeckung. Konkrete Rechenwege didaktisch benennen; weder bloße mathematische Ableitbarkeit noch eine fehlende Karte ersetzt Quellenprüfung.",
+      "gs_id": "page912_187208",
+      "level": 3,
+      "target": "Multiplikation mit Vielfachen von10",
+      "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187208",
+      "decision": "10 selbst ist ein Vielfaches von10. Der Sonderfall eines Faktors10 ist über die Kernaufgabenfolge10 in35442 und kleines Einmaleins35443 direkt inhaltlich belegt. Keine Forderung nach beliebigen Vielfachen20/30/... oder einem Stellenwertverfahren daraus ableiten.",
+      "prerequisites": "Bekannte Kernaufgabenfolge10; für erste Integration anderer Faktor1..10 als didaktische Einschränkung, Produkte10..100. Alle tatsächlichen Zwischen-/Kontrollwerte bis100. Nullfälle nicht ungeprüft ergänzen.",
+      "remaining_scope": "Integration des engen Faktor10-Anschlusses offen. Breitere Vielfachenmultiplikation und Zehneranalogie durch diese Quellen nicht vollständig gedeckt; spätere Erweiterung nur mit konkretem Beleg."
+    },
+    {
+      "official_learning_level": "Übertragen",
+      "level_source": "page912_187205",
+      "gs_number_range": "bis1000 ausdrücklich im Hauptziel187205, nicht in der Einzelzeile",
+      "fsp_12": {
+        "candidate_ids": [
+          "page139_37804",
+          "page139_37816",
+          "page139_37851",
+          "page139_37863",
+          "page139_37885",
+          "page139_37950",
+          "page139_38021"
+        ],
+        "decision": "Mengenstruktur, additive Zerlegung, Schrittzählen und Knobeln sind Vorläufer. Kein konkreter multiplikativer Kernaufgaben- oder Dividendzerlegungsbeleg. Kleinerer Zahlenraum20 allein ist kein Ausschlussgrund."
+      },
+      "fsp_34": {
+        "candidate_ids": [
+          "page139_35439",
+          "page139_35440",
+          "page139_35441",
+          "page139_35442",
+          "page139_35443",
+          "page139_35479",
+          "page139_35485",
+          "page139_35571",
+          "page139_35578"
+        ],
+        "decision": "Multiplikative Lösungswege35442 stehen unterKennen35439; Kernaufgaben und Nachbarbeziehungen in der Bemerkung.35440 nennt gleiche Summanden.35485 steht dagegen im additiven Kontext unterÜbertragen35479 und ist kein unabhängiger multiplikativer Zerlegungsbeleg. Allgemeines Zurückführen im Wahlbereich35571/35578 ersetzt keinen konkreten Verfahrensbeleg."
+      },
+      "fsp_number_range": "Bis100 didaktisch aus übergreifendem Ziel35415;35440/35442/35443 nennen keine eigene Obergrenze. Nicht als ausdrücklich belegte Feinzielgrenze ausgeben.",
+      "uncertainty": "Positive Ausschnitte sind Teilanschlüsse, keine vollständige GS-Zieldeckung. Konkrete Rechenwege didaktisch benennen; weder bloße mathematische Ableitbarkeit noch eine fehlende Karte ersetzt Quellenprüfung.",
+      "gs_id": "page912_187212",
+      "level": 3,
+      "target": "Zerlegen des Faktors bzw. Dividenden",
+      "remark": "gestütztes Kopfrechnen bzw. halbschriftliches Rechnen",
+      "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187212",
+      "decision": "Faktor und Dividend getrennt bilanziert. Faktor: begrenzter additiver Strategieausschnitt aus35442 (Kernaufgaben und Lösungswege), gestützt durch35440 gleiche Summanden. Zwei bekannte Kernprodukte mit gleichem zweitem Faktor zu verbinden ist didaktische Konkretisierung, kein wörtlicher FSP-Algorithmus. Dieselbe Begründungsart ist bereits aufMA047 fürGS1/2 dokumentiert. Dividend: weder exakte Umkehrfamilien35441/35442/35443 noch additive Teilschritte35485 belegen unmittelbar eine Zerlegung des Dividenden in separat dividierte Summanden; kein hinreichender konkreter Anschluss für diesen Verfahrensaspekt.",
+      "prerequisites": "Faktorzerlegung zunächst nur als Summe zweier positiver Kernfaktoren aus2/5/10, deren Summe höchstens10; unveränderter zweiter Faktor1..10. Beide Kernprodukte müssen bekannt sein. Faktoren, Teilprodukte, Summe und tatsächliche Zwischen-/Kontrollwerte bis100. Keine subtraktive Zerlegung, Nullfälle oder beliebige Faktorwahl ungeprüft ergänzen.",
+      "remaining_scope": "Stufengleiche Integration der additiven Faktorzerlegung offen. Dividendzerlegung als Verfahrensaspekt ohne hinreichenden direkten Beleg bilanziert. Keine ganze Zeile negativ; freie Zerlegungen, Stellenwertzerlegung, Differenzwege und halbschriftliche Notationsformen nicht automatisch gedeckt."
+    }
+  ],
+  "counts": {
+    "cards": 150,
+    "sources": 338,
+    "inventory_rows": 256,
+    "new_inventory_rows": 0,
+    "open_questions": 24,
+    "closed_register_questions": 0
+  },
+  "next_step": "Zuerst GS187212 Faktorzerlegung als stufengleichen begrenzten Anschluss an FSP35439/35442 integrieren: Summe zweier bekannter Kernprodukte der2/5/10 bei gleichem zweitem Faktor, alle Faktoren1..10 und beide Teilprodukte sowie Summe bis100; als didaktische Konkretisierung kennzeichnen. GS Übertragen aus187205, FSP Kennen aus35439. MA047 als GS1/2-Bestandskarte unverändert erhalten. Danach GS187208 für den ausdrücklich belegten Sonderfall Faktor10 aus35442/35443 integrieren; keine allgemeine Zehneranalogie erfinden. Dividendzerlegung bleibt mangels konkretem Verfahrensbeleg ungedeckt. Anschließend187211,187216 und übrige Blockaspekte prüfen. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "check-deutsch.py": "PASS:178 Karten,117 Blöcke",
+    "check-mathematik.py": "PASS:150 Karten,338 Quellenanker",
+    "test-mathematik-scope.py": "PASS",
+    "browser": "Nicht erneut ausgeführt: keine App-/UI-Änderung. MA207-Live-Nachweise bleiben maßgeblich."
+  },
+  "publication": {
+    "status": "pending",
+    "app_changed": false
+  },
+  "existing_cards_review": "MA047 erhält GS1/2, Kennen und bisherigen Umfang; nicht durch GS3 ersetzen. MA148 bleibt Nachbarbeziehung und erhält keine pauschale Zerlegungsdeckung. Keine Karten- oder Feinzieländerung in diesem Audit."
+}
