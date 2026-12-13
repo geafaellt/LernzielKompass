@@ -8221,8 +8221,19 @@
   },
   "latest_audit_publication": {
     "batch": "MA-206",
-    "status": "pending",
+    "status": "published_verified",
+    "commit": "bf172b7d4b01fba2118cb25ab61ed38530e5e493",
+    "pages_run": 49083795481,
+    "pages_conclusion": "success",
     "app_changed": false,
+    "app_version": "1.483",
+    "live_sha256": "3b1426f1809fa376265ac29dfcfce6f15cb349a845f29cefb09b7d74b77cbaed",
+    "live_check": "HTTP-Abruf bytegleich mit index.html und dist/index.html; keine erneute Browserinteraktion bei reinem Audit",
+    "tests": [
+      "check-deutsch.py PASS",
+      "check-mathematik.py PASS",
+      "test-mathematik-scope.py PASS"
+    ],
     "previous": {
       "batch": "MA-201",
       "status": "published_verified",
