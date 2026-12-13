@@ -1,0 +1,59 @@
+{
+  "id": "MA-211",
+  "date": "2026-12-13",
+  "base_commit": "713bfe7094d3467613a7570733fbf6d8c5d49737",
+  "status": "integrated_with_documented_limits",
+  "decision": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187208 nennt Multiplikation mit Vielfachen von10 unter187207 und Übertragen187205.10 selbst ist ein Vielfaches von10; angeschlossen ist ausschließlich dieser enge Sonderfall. FSP35442 nennt die Kernfolge10 in der Bemerkung unterKennen35439;35443 nennt die Grundaufgaben des kleinen Einmaleins. Ein Faktor ist genau10, der andere eine ganze Zahl von1 bis10. Diese Auswahl ist didaktische Eingrenzung, keine vollständige GS-Vielfachenmultiplikation. GS bis 1 000 ausdrücklich im Hauptziel187205, für diesen Ausschnitt didaktisch bis100 gewählt. FSP bis 100 didaktisch aus dem übergreifenden Operationsziel35415, nicht als eigene Grenze35442/35443. Alle Faktoren, Produkte und tatsächlichen Zwischen-/Kontrollwerte bleiben bis100. Keine vollständige GS-Zieldeckung: beliebige Vielfache20/30/... als Faktor, Zahlen oberhalb100 bis1000, allgemeine Zehner-/Stellenwertanalogie, Nullfälle und Division sind nicht umfasst. Die Orientierung der Faktoren darf wechseln; kein bestimmter Lösungsweg oder bloßes Anhängen einer Null wird vorgegeben. Die erfolgreiche Multiplikation im jeweiligen Kontext genügt; keine zusätzliche Schnelligkeits- oder Automatisierungsforderung. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
+  "source_review": {
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187208",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187205",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35439",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35442",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35443",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35415"
+    ],
+    "method": "Amtliche HTML-Zielzeilen erneut geprüft; MA209-Prüfung beider FSP-Bänder herangezogen. Keine neue PDF-Bildprüfung."
+  },
+  "fsp_12_review": {
+    "ids": [
+      "page139_37804",
+      "page139_37816",
+      "page139_37851",
+      "page139_37863",
+      "page139_37885",
+      "page139_37950",
+      "page139_38021"
+    ],
+    "decision": "Mengenstruktur, additive Wege und Schrittzählen sind Vorläufer ohne konkreten multiplikativen Kernfolge10-Beleg; kleinerer Zahlenraum20 allein ist kein Ausschlussgrund."
+  },
+  "prerequisites": "Bekannte Kernfolge10; positiver ganzzahliger zweiter Faktor1..10. Keine bestimmte Notation, kein zusätzlicher Automatisierungsanspruch.",
+  "uncertainty": "Enger curricularer Inhaltsausschnitt; keine vollständige GS-Vielfachenmultiplikation, auch nicht im kleineren Zahlenraum.",
+  "counts": {
+    "cards": 152,
+    "new_cards": 1,
+    "same_band": 118,
+    "cross_band": 34,
+    "sources": 340,
+    "inventory_rows": 256,
+    "new_inventory_rows": 0,
+    "open_questions": 24
+  },
+  "next_step": "GS187211 gleichsinniges/gegensinniges Verändern zusammen mit187219 strukturierten Aufgabenformaten gegen beide FSP-Bänder prüfen; konstantes Produkt und konstanter Quotient getrennt behandeln. Allgemeine Lösungsstrategien oder additive Veränderungsbelege nicht pauschal übertragen. Danach187216 Bruchteile,187218/187220 Muster sowie Multiplikationskontrolle187217.187208 ist aufMA152 nur für Faktor10 begrenzt integriert, keine allgemeine Zehneranalogie. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "update-mathematik.py": "PASS",
+    "prepare-pages.py": "PASS",
+    "check-deutsch.py": "PASS:178 Karten; Deutsch abgeschlossen",
+    "check-mathematik.py": "PASS:152 Karten,340 Quellenanker",
+    "test-mathematik-scope.py": "PASS",
+    "check-learning-objects.py": "PASS",
+    "check-mathematik-live-ma-211.cjs": "PASS lokal:MA047/152, Quellen, Zahlenraum auf Karte/Zielen/Output, Entwürfe erhalten, mobile320/390",
+    "check-learning-levels.cjs": "PASS lokal:465 Karten/930 Seiten",
+    "bestand": "151 Bestandskarten unverändert",
+    "limits": "Keine UI-Logikänderung; gezielte Browserprüfung statt vollständiger Funktionsprüfung sämtlicher Mathematikkarten. Keine neue PDF-Bildprüfung."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.486"
+  }
+}

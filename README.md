@@ -1101,3 +1101,10 @@ Zuerst GS187212 Faktorzerlegung als stufengleichen begrenzten Anschluss an FSP35
 MA151 integriert additive Faktorzerlegung mit zwei bekannten Kernprodukten als didaktischen Teilanschluss. GS Übertragen/FSP Kennen; GS1000 ausdrücklich, gemeinsamer Ausschnitt100 gewählt; FSP100 didaktisch.151 Karten,117 stufengleich,34 stufenübergreifend,339 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.485.
 
 GS187208 für den ausdrücklich belegten Sonderfall Faktor10 ausFSP35442/35443 integrieren; keine allgemeine Zehneranalogie erfinden. GS Übertragen aus187205/FSP Kennen aus35439, GS1000 ausdrücklich/FSP100 didaktisch. Danach187211 gleichsinniges/gegensinniges Verändern,187216 Bruchteile und übrige offene Blockaspekte einschließlich Multiplikationskontrolle.187212 ist aufMA151 ausschließlich für additive Zerlegung in bekannte Kernprodukte integriert; Dividendzerlegung bleibt gemäßMA209 ohne hinreichenden konkreten Anschluss. Deutsch bleibt abgeschlossen.
+
+
+## MA-211 · Faktor10 als Teilanschluss
+
+MA152 integriert ausschließlich Faktor10 mit weiterem Faktor1..10 als begrenzten stufengleichen Anschluss. GS Übertragen/FSP Kennen, GS1000 ausdrücklich und gemeinsamer Ausschnitt100 gewählt, FSP100 didaktisch.152 Karten,118 stufengleich,34 stufenübergreifend,340 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.486.
+
+GS187211 gleichsinniges/gegensinniges Verändern zusammen mit187219 strukturierten Aufgabenformaten gegen beide FSP-Bänder prüfen; konstantes Produkt und konstanter Quotient getrennt behandeln. Allgemeine Lösungsstrategien oder additive Veränderungsbelege nicht pauschal übertragen. Danach187216 Bruchteile,187218/187220 Muster sowie Multiplikationskontrolle187217.187208 ist aufMA152 nur für Faktor10 begrenzt integriert, keine allgemeine Zehneranalogie. Deutsch bleibt abgeschlossen.

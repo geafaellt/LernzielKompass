@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-13.2",
+  "version": "MA-2026-12-13.3",
   "checked_on": "2026-12-13",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2143,6 +2143,12 @@
       "id": "Q-MA-page912_187212",
       "title": "GS Mathematik3 · Faktor- bzw. Dividendzerlegung",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187212",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187208",
+      "title": "GS Mathematik3 · Multiplikation mit Vielfachen10",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187208",
       "version": "2026"
     }
   ],
@@ -14559,6 +14565,91 @@
       },
       "scope_review": {
         "batch": "MA-210",
+        "decision": "derived",
+        "target_limit_explicit": false
+      }
+    },
+    {
+      "id": "MA-152",
+      "subject": "Mathematik",
+      "theme": "Multiplikation mit Faktor10 · begrenzter Anschluss Klasse3",
+      "app_area": "MA-page912_1999",
+      "status": "Begrenzter stufengleicher Anschluss · FSP-Zahlenraum didaktisch abgeleitet",
+      "gs_anchor": "GS Mathematik Kl.3 · Zahl und Operation · Multiplikation mit Vielfachen10 unter Übertragen bis1 000",
+      "fsp_anchor": "FSP Lernen Mathematik Kl.3/4 · Einer braucht den anderen · Kernfolge10 und kleines Einmaleins unter Kennen",
+      "gs_operator": "Übertragen",
+      "fsp_operator": "Kennen",
+      "operator_relation": "GS: Übertragen aus187205, Kenntnisse in vergleichbaren Kontexten verwenden. FSP: Kennen aus35439, Kenntnisse im gelernten Kontext verfügbar haben. Multiplizieren und Zuordnen sind Zielhandlungen, keine zusätzlichen Lernzielebenen. Beherrschen aus dem benachbarten GS-Hauptziel2089 wird nicht übernommen.",
+      "gs_target_ids": [
+        "page912_187205",
+        "page912_187207",
+        "page912_187208"
+      ],
+      "fsp_target_ids": [
+        "page139_35439",
+        "page139_35442",
+        "page139_35443"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187205",
+        "Q-MA-page912_187207",
+        "Q-MA-page912_187208",
+        "Q-MA-page139_35439",
+        "Q-MA-page139_35442",
+        "Q-MA-page139_35443",
+        "Q-MA-page139_35415"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "3",
+        "gs_curriculum_band": "3/4",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187208 nennt Multiplikation mit Vielfachen von10 unter187207 und Übertragen187205.10 selbst ist ein Vielfaches von10; angeschlossen ist ausschließlich dieser enge Sonderfall. FSP35442 nennt die Kernfolge10 in der Bemerkung unterKennen35439;35443 nennt die Grundaufgaben des kleinen Einmaleins. Ein Faktor ist genau10, der andere eine ganze Zahl von1 bis10. Diese Auswahl ist didaktische Eingrenzung, keine vollständige GS-Vielfachenmultiplikation. GS bis 1 000 ausdrücklich im Hauptziel187205, für diesen Ausschnitt didaktisch bis100 gewählt. FSP bis 100 didaktisch aus dem übergreifenden Operationsziel35415, nicht als eigene Grenze35442/35443. Alle Faktoren, Produkte und tatsächlichen Zwischen-/Kontrollwerte bleiben bis100. Keine vollständige GS-Zieldeckung: beliebige Vielfache20/30/... als Faktor, Zahlen oberhalb100 bis1000, allgemeine Zehner-/Stellenwertanalogie, Nullfälle und Division sind nicht umfasst. Die Orientierung der Faktoren darf wechseln; kein bestimmter Lösungsweg oder bloßes Anhängen einer Null wird vorgegeben. Die erfolgreiche Multiplikation im jeweiligen Kontext genügt; keine zusätzliche Schnelligkeits- oder Automatisierungsforderung. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
+      "shared_object_suggestion": "Der Faktor10 und das zugehörige Produkt innerhalb der Zehnerreihe.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind bestimmt in einem vergleichbaren Kontext das Produkt einer Multiplikation mit einem Faktor10 und einem weiteren ganzzahligen Faktor von1 bis10; der gewählte Ausschnitt bleibt bis 100.",
+          "criterion": "Ein vorgegebener Faktor ist10; der andere liegt als ganze Zahl zwischen1 und10. Auch10 mal10 ist eingeschlossen. Das zugeordnete Produkt ist richtig und liegt in der Zehnerreihe von10 bis100. Bei vertauschter Reihenfolge bleibt das Produkt gleich. Alle Faktoren, Ergebnisse und sämtliche tatsächlich berechneten Zwischen- und Kontrollwerte bleiben positive ganze Zahlen bis 100. Keine Faktoren20/30/... statt des festgelegten Faktors10, keine Nullfälle oder Division; keine zusätzliche Anforderung an Rechengeschwindigkeit oder einen bestimmten Rechenweg.",
+          "status": "Didaktische Konkretisierung des ausdrücklich belegten Kernfolge-/Einmaleinsbezugs; gewählte Beschränkung auf Faktor10 und positive Faktoren. GS-Lehrplanrahmen bis1000 ausdrücklich; Ausschnitt100 didaktisch gewählt.",
+          "range_max": 100
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind bestimmt im gelernten Kontext das Produkt einer Multiplikation mit einem Faktor10 und einem weiteren ganzzahligen Faktor von1 bis10; der gewählte Ausschnitt bleibt bis 100.",
+          "criterion": "Ein vorgegebener Faktor ist10; der andere liegt als ganze Zahl zwischen1 und10. Auch10 mal10 ist eingeschlossen. Das zugeordnete Produkt ist richtig und liegt in der Zehnerreihe von10 bis100. Bei vertauschter Reihenfolge bleibt das Produkt gleich. Alle Faktoren, Ergebnisse und sämtliche tatsächlich berechneten Zwischen- und Kontrollwerte bleiben positive ganze Zahlen bis 100. Keine Faktoren20/30/... statt des festgelegten Faktors10, keine Nullfälle oder Division; keine zusätzliche Anforderung an Rechengeschwindigkeit oder einen bestimmten Rechenweg.",
+          "status": "Didaktische Konkretisierung des ausdrücklich belegten Kernfolge-/Einmaleinsbezugs; gewählte Beschränkung auf Faktor10 und positive Faktoren. FSP-Obergrenze100 didaktisch aus35415 abgeleitet.",
+          "range_max": 100,
+          "scope_status": "derived"
+        }
+      ],
+      "context_source_ids": [
+        "Q-MA-page139_35415"
+      ],
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 100 · didaktisch aus dem übergreifenden Stufenbandziel abgeleitet",
+        "detail": "FSP35442/35443 nennen Kernfolge10 und kleines Einmaleins ohne eigene Obergrenze; bis100 didaktisch aus35415. GS bis1 000 ausdrücklich aus187205, hier enger Ausschnitt100 gewählt. Keine vollständige GS-Vielfachenmultiplikation.",
+        "max_value": 100,
+        "source_ids": [
+          "Q-MA-page139_35415"
+        ],
+        "planning_rule": "Ein Faktor genau10, weiterer Faktor als ganze Zahl1 bis10;10 mal10 zulässig. Faktorposition darf wechseln. Alle Faktoren, Produkte und tatsächlich berechneten Zwischen-/Kontrollwerte bleiben positive ganze Zahlen bis 100. Keine Nullfälle, anderen Zehnervielfachen als festgelegter Faktor, Division oder Einheitenumrechnungen. Kein vorgeschriebener Rechenweg, keine zusätzliche Automatisierungsforderung. Aufgaben und Hilfsmittel bestimmt die Lehrkraft; eigene Entwürfe fachlich prüfen."
+      },
+      "evidence_classification": {
+        "gs": "187208 Unterunterziel unter187207 und Hauptziel187205/Übertragen. Nur Sonderfall Faktor10 zugeordnet. Zahlenraum1000 ausdrücklich im Hauptziel, gewählter Ausschnitt100 didaktisch.",
+        "fsp": "35442 Zielzeile unter35439/Kennen, Kernfolge10 in Bemerkung;35443 kleines Einmaleins als Zielinhalt. Kein allgemeines Zehneranalogieverfahren daraus abgeleitet.",
+        "context_only_gs_ids": [
+          "page912_187205",
+          "page912_187207"
+        ]
+      },
+      "scope_review": {
+        "batch": "MA-211",
         "decision": "derived",
         "target_limit_explicit": false
       }

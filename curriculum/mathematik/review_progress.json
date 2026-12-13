@@ -1,8 +1,8 @@
 {
-  "last_batch": "MA-210",
+  "last_batch": "MA-211",
   "complete": false,
   "counts": {
-    "cards": 151,
+    "cards": 152,
     "cross_band": 34
   },
   "source_plans": {
@@ -4322,10 +4322,23 @@
       "version": "2026",
       "target": "Zerlegen des Faktors bzw. Dividenden",
       "remarks": "gestütztes Kopfrechnen bzw. halbschriftliches Rechnen"
+    },
+    "page912_187208": {
+      "id": "page912_187208",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "level": 3,
+      "parent_target_id": "page912_187205",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187208",
+      "version": "2026",
+      "target": "Multiplikation mit Vielfachen von 10",
+      "remarks": ""
     }
   },
-  "next_id": "page912_187208",
-  "next_step": "GS187208 für den ausdrücklich belegten Sonderfall Faktor10 ausFSP35442/35443 integrieren; keine allgemeine Zehneranalogie erfinden. GS Übertragen aus187205/FSP Kennen aus35439, GS1000 ausdrücklich/FSP100 didaktisch. Danach187211 gleichsinniges/gegensinniges Verändern,187216 Bruchteile und übrige offene Blockaspekte einschließlich Multiplikationskontrolle.187212 ist aufMA151 ausschließlich für additive Zerlegung in bekannte Kernprodukte integriert; Dividendzerlegung bleibt gemäßMA209 ohne hinreichenden konkreten Anschluss. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187211",
+  "next_step": "GS187211 gleichsinniges/gegensinniges Verändern zusammen mit187219 strukturierten Aufgabenformaten gegen beide FSP-Bänder prüfen; konstantes Produkt und konstanter Quotient getrennt behandeln. Allgemeine Lösungsstrategien oder additive Veränderungsbelege nicht pauschal übertragen. Danach187216 Bruchteile,187218/187220 Muster sowie Multiplikationskontrolle187217.187208 ist aufMA152 nur für Faktor10 begrenzt integriert, keine allgemeine Zehneranalogie. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4700,7 +4713,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_210.json",
+  "last_review_file": "review_batch_211.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -5229,7 +5242,7 @@
       "scope": "Multiplikation/Division GS3:17 Zielzeilen einschließlich Aufgabenfamilien, Nachbarbeziehungen, Teilbarkeit, Bruchteile und Muster.",
       "status": "offen",
       "recorded_by": "MA-201",
-      "reason": "Additive Faktorzerlegung187212 aufMA151 begrenzt integriert; übrige Blockaspekte offen.",
+      "reason": "187208 für Faktor10 aufMA152 begrenzt integriert; allgemeine Vielfachenmultiplikation nicht gedeckt. Übrige Blockaspekte offen.",
       "candidate_ids": [
         "page139_35435",
         "page139_35437",
@@ -5241,9 +5254,9 @@
         "page139_35444",
         "page139_35447"
       ],
-      "follow_up": "GS187208 für den ausdrücklich belegten Sonderfall Faktor10 ausFSP35442/35443 integrieren; keine allgemeine Zehneranalogie erfinden. GS Übertragen aus187205/FSP Kennen aus35439, GS1000 ausdrücklich/FSP100 didaktisch. Danach187211 gleichsinniges/gegensinniges Verändern,187216 Bruchteile und übrige offene Blockaspekte einschließlich Multiplikationskontrolle.187212 ist aufMA151 ausschließlich für additive Zerlegung in bekannte Kernprodukte integriert; Dividendzerlegung bleibt gemäßMA209 ohne hinreichenden konkreten Anschluss. Deutsch bleibt abgeschlossen.",
-      "last_review": "MA-210",
-      "limited_connection": "MA-147;MA-148;MA-149;MA-150;MA-151"
+      "follow_up": "GS187211 gleichsinniges/gegensinniges Verändern zusammen mit187219 strukturierten Aufgabenformaten gegen beide FSP-Bänder prüfen; konstantes Produkt und konstanter Quotient getrennt behandeln. Allgemeine Lösungsstrategien oder additive Veränderungsbelege nicht pauschal übertragen. Danach187216 Bruchteile,187218/187220 Muster sowie Multiplikationskontrolle187217.187208 ist aufMA152 nur für Faktor10 begrenzt integriert, keine allgemeine Zehneranalogie. Deutsch bleibt abgeschlossen.",
+      "last_review": "MA-211",
+      "limited_connection": "MA-147;MA-148;MA-149;MA-150;MA-151;MA-152"
     }
   ],
   "remaining_scopes": [
@@ -6295,7 +6308,7 @@
       "page912_187205"
     ],
     "rows": 256,
-    "note": "MA210:256 Inventurzeilen unverändert;151 Karten,24 Registerfragen.187212 erstmals integriert, keine neue Inventurzeile.",
+    "note": "MA211:256 Inventurzeilen unverändert;152 Karten,24 Registerfragen.187208 erstmals integriert, keine neue Inventurzeile.",
     "sampled_gs_blocks": [
       "page912_2267"
     ]
