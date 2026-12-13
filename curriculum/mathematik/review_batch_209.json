@@ -107,8 +107,20 @@
     "browser": "Nicht erneut ausgeführt: keine App-/UI-Änderung. MA207-Live-Nachweise bleiben maßgeblich."
   },
   "publication": {
-    "status": "pending",
-    "app_changed": false
+    "batch": "MA-209",
+    "status": "published_verified",
+    "commit": "04455c163507eaff9e9effb567a59d0cb63da34b",
+    "pages_run": 49119384370,
+    "pages_conclusion": "success",
+    "app_changed": false,
+    "app_version": "1.484",
+    "live_sha256": "2642a0ebca6b3430f9bb6a9606434f7402901234e6a6098238accc09aa805fb1",
+    "live_check": "HTTP-Abruf bytegleich mit index.html und dist/index.html; keine neue Browserinteraktion bei reinem Audit",
+    "tests": [
+      "check-deutsch.py PASS",
+      "check-mathematik.py PASS",
+      "test-mathematik-scope.py PASS"
+    ]
   },
   "existing_cards_review": "MA047 erhält GS1/2, Kennen und bisherigen Umfang; nicht durch GS3 ersetzen. MA148 bleibt Nachbarbeziehung und erhält keine pauschale Zerlegungsdeckung. Keine Karten- oder Feinzieländerung in diesem Audit."
 }
