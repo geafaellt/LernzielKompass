@@ -102,8 +102,20 @@
     "browser": "Nicht erneut ausgeführt: keine App-/UI-Änderung. MA207-Live-Nachweise bleiben maßgeblich."
   },
   "publication": {
-    "status": "pending",
-    "app_changed": false
+    "batch": "MA-208",
+    "status": "published_verified",
+    "commit": "fc510f19a6b8cfe4c8def84c2393c10668cc0e41",
+    "pages_run": 49107963081,
+    "pages_conclusion": "success",
+    "app_changed": false,
+    "app_version": "1.484",
+    "live_sha256": "2642a0ebca6b3430f9bb6a9606434f7402901234e6a6098238accc09aa805fb1",
+    "live_check": "HTTP-Abruf bytegleich mit index.html und dist/index.html; keine neue Browserinteraktion bei reinem Audit",
+    "tests": [
+      "check-deutsch.py PASS",
+      "check-mathematik.py PASS",
+      "test-mathematik-scope.py PASS"
+    ]
   },
   "existing_cards_review": "MA149 enthält Teilbarkeitsentscheidung2/5/10, keine Quersummenherleitung oder zusätzliche Fachwortprüfung. Feinziele, Erfolgskriterien, Zahlenraumstatus und Planungsgrenzen bleiben unverändert. Keine neue App-Version."
 }
