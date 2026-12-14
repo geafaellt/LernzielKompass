@@ -1164,3 +1164,10 @@ GS187218 eigene Anforderungen getrennt prüfen: Beschreiben eines bekannten mult
 MA219 prüft187218 getrennt: sprachlicher Nachbarbezug über übergreifendes35415 und konkretes35442 positiv; bekannte Kernfolgen weiterer begrenzter Kandidat. Wahlbereich35580 und freie Regelentdeckung nicht pauschal übernehmen.154 Karten,344 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.490 unverändert.
 
 GS187218 zunächst für das umgangssprachliche Beschreiben des bekannten lokalen Nachbarzusammenhangs aufMA148 integrieren. FSP-Lernzielebene bleibt Kennen aus35439; Sprachdimension ausdrücklich als didaktische Konkretisierung des übergreifenden35415 kennzeichnen, keine erfundene Ebene Beschreiben und kein stiller Wahlbereich35580. Unveränderten Faktor, Veränderung um1 und entsprechende Produktänderung zusammenhängend erfassen, keine Fachwort-/Schreibpflicht. Zahlen- und NullfallgrenzenMA148 erhalten. Danach begrenzte Fortsetzung bekannter Kernfolgen2/5/10 gesondert integrieren; freie Regelentdeckung bleibt getrennt. Anschließend Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.
+
+
+## MA-220 · Nachbarzusammenhang beschreiben
+
+MA220 ergänzt aufMA148 das Beschreiben des bekannten Nachbarzusammenhangs. GS Übertragen/FSP Kennen; FSP-Sprachdimension ausdrücklich didaktisch aus übergreifendem35415. Zahlen- und Nullfallgrenzen erhalten.154 Karten,344 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.491.
+
+GS187218 für begrenzte Vorwärtsfortsetzung bekannter Kernfolgen2/5/10 integrieren: FSP35442/35443 unterKennen35439; bekannter Start und bekannte Regel, didaktisch festgelegte endliche Länge, Multiplikatoren1..10 als gewählter Ausschnitt, alle Faktoren/Produkte/Zwischenwerte bis100. Keine erfundene amtliche Folgenlänge. Freie Regelentdeckung und begrenzte Regelauswahl danach getrennt prüfen; anschließend Multiplikationskontrolle187217. MA148 deckt187218 nur für das Beschreiben des bekannten lokalen Nachbarzusammenhangs, keine gesamte Musterzeile. Deutsch bleibt abgeschlossen.

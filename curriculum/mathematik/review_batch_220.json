@@ -1,0 +1,61 @@
+{
+  "id": "MA-220",
+  "date": "2026-12-14",
+  "base_commit": "1c4ee59ef8ccd60551c4e07fb9cbddeb629efd59",
+  "status": "integrated_with_documented_limits",
+  "decision": "Ergänzung MA220: Das Kind beschreibt den bekannten lokalen Nachbarzusammenhang in eigenen Worten. FSP35415 nennt umgangssprachliches Beschreiben eigener Rechenwege und mathematischer Sachverhalte als übergreifendes Stufenbandziel. Seine Verbindung mit dem konkreten Nachbarbeleg35442 ist eine didaktische Konkretisierung, kein zusätzlicher Unterpunkt35442. Die amtliche FSP-Lernzielebene bleibt Kennen aus35439; Beschreiben ist eine Zielhandlung. Der gesonderte Wahlbereich35580 wird nicht als Pflichtziel übernommen. Keine zusätzliche Fachwort-, Schreib-, Wortzahl- oder allgemeine Beweispflicht. Fortsetzen längerer Folgen und freie Regelentdeckung bleiben gesondert offen.",
+  "source_review": {
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187218",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187205",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35415",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35442",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35439"
+    ],
+    "method": "Amtliche HTML-Quellen erneut gelesen; MA219-Prüfung beider FSP-Bänder übernommen. Keine neue PDF-Bildprüfung."
+  },
+  "fsp_12_review": {
+    "ids": [
+      "page139_37816",
+      "page139_37885",
+      "page139_37950",
+      "page139_38021",
+      "page139_38022",
+      "page139_38035"
+    ],
+    "decision": "Schrittzählen2/5 und unterstütztes sprachliches Begleiten sind Vorläufer, aber ohne konkreten multiplikativen Nachbar-/Kernfolgenbeleg kein bevorzugter gleichwertiger Anschluss. Allgemeines Knobeln keine unbeschränkte Regelentdeckung. Zahlenraum20 allein kein Ausschlussgrund."
+  },
+  "prerequisites": "Bekanntes Ausgangsprodukt; genau ein erster Faktor wird um1 erhöht oder verringert, zweiter Faktor bleibt unverändert. Bei Verringerung erster Faktor mindestens1. Alle ursprünglichen und veränderten Faktoren, beide Produkte, hinzugefügten/abgezogenen Beträge sowie tatsächlich berechneten Zwischen-/Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100. Null und Eins zulässig; zweiter Faktor0 ergibt vor und nach dem Schritt Produkt0. Auch bei Produkt0 darf ein veränderter Faktor nicht über100 liegen. Keine vorübergehende Überschreitung mit späterem Ausgleich, negativen Zahlen, Bruchteile, Division oder Einheitenumrechnungen. Verringerung ausdrücklich didaktisch aus der Nachbarbeziehung abgeleitet. Aufgaben und Hilfsmittel bestimmt die Lehrkraft; eigene Entwürfe fachlich prüfen. Die sprachliche Beschreibung bleibt auf denselben bekannten Nachbarschritt und dieselben begrenzten Werte bezogen; keine erfundene Wortzahl, Fachwort- oder Schreibpflicht.",
+  "uncertainty": "Sprachdimension übergreifend belegt und didaktisch mit dem konkreten Inhalt verknüpft; keine eigene FSP-Unterzielzeile und keine volle Musterdeckung.",
+  "counts": {
+    "cards": 154,
+    "new_cards": 0,
+    "same_band": 120,
+    "cross_band": 34,
+    "sources": 344,
+    "inventory_rows": 256,
+    "new_inventory_rows": 0,
+    "open_questions": 24
+  },
+  "next_step": "GS187218 für begrenzte Vorwärtsfortsetzung bekannter Kernfolgen2/5/10 integrieren: FSP35442/35443 unterKennen35439; bekannter Start und bekannte Regel, didaktisch festgelegte endliche Länge, Multiplikatoren1..10 als gewählter Ausschnitt, alle Faktoren/Produkte/Zwischenwerte bis100. Keine erfundene amtliche Folgenlänge. Freie Regelentdeckung und begrenzte Regelauswahl danach getrennt prüfen; anschließend Multiplikationskontrolle187217. MA148 deckt187218 nur für das Beschreiben des bekannten lokalen Nachbarzusammenhangs, keine gesamte Musterzeile. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "update-mathematik.py",
+      "prepare-pages.py",
+      "check-deutsch.py",
+      "check-mathematik.py (über scope-Test)",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "check-mathematik-live-ma-220.cjs (lokal)",
+      "check-learning-levels.cjs (467 Karten/934 Seiten)"
+    ],
+    "preservation": "153 andere Karten unverändert; Zahlen- und NullfallgrenzenMA148 erhalten.",
+    "corrected": "Erster Auditcheck verlangte kleingeschriebenes offen; Statusformulierung korrigiert, erneuter Test bestanden.",
+    "limits": "Keine UI-Logikänderung; gezielte Browserprüfung MA049/148, keine neue PDF-Bildprüfung. Live-Prüfung ausstehend."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.491"
+  }
+}
