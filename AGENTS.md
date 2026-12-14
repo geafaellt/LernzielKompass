@@ -939,3 +939,10 @@ GS187218 für begrenzte Vorwärtsfortsetzung bekannter Kernfolgen2/5/10 integrie
 MA221 integriert aufMA155 bekannte Kernfolgen2/5/10 vorwärts als begrenzten didaktischen Anschluss. GS Übertragen/FSP Kennen; GS1000 ausdrücklich/FSP100 didaktisch.155 Karten,121 stufengleich,34 stufenübergreifend,344 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.492.
 
 GS187218 begrenzte Regelauswahl aus einer vorgegebenen endlichen Menge bekannter Regeln gesondert gegen beide FSP-Bänder und Wahlbereichsvoraussetzungen prüfen. Eine passende Regel, alle passenden Regeln und Eindeutigkeitsbeweis unterscheiden; freie eindeutige Rekonstruktion bleibt unbelegt. Danach Multiplikationskontrolle187217. MA155 deckt nur bekannte endliche Kernfolgen2/5/10 vorwärts mit Multiplikatoren1..10, MA148 nur bekannten lokalen Nachbarzusammenhang einschließlich Beschreibung. Keine ganze Musterdeckung. Deutsch bleibt abgeschlossen.
+
+
+## MA-222 · Begrenzte Multiplikationsregelauswahl
+
+MA222 grenzt bekannte Multiplikationsregelauswahl als didaktischen Kandidaten im FSP3/4-Wahlbereich2 ab; keine freie eindeutige Regelrekonstruktion.155 Karten,344 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.492 unverändert.
+
+GS187218 für eine passende Regel aus vorgegebenen bekannten festen Multiplikationsregeln integrieren: FSP3/4 Wahlbereich2 unterKennen35571 mit35577/35578/35580; Recheninhalt35439/35443. Alle Ausgangsglieder außer dem letzten und alle angebotenen Faktoren ganzzahlig1..10; sämtliche Kandidatenprodukte und Zwischen-/Kontrollwerte bis100. Mindestens eine angebotene Regel passt zum gesamten endlichen Ausschnitt. Keine Forderung nach allen Regeln oder Eindeutigkeitsbeweis; keine freie Regelentdeckung. Eigene Karte mit expliziter Wahlbereichsvoraussetzung, MA133 undMA155 unverändert. Danach Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.

@@ -1,0 +1,99 @@
+{
+  "id": "MA-222",
+  "date": "2026-12-14",
+  "base_commit": "e55621b449f6bab90efabe1da93f8cb7adbf562f",
+  "status": "bounded_candidate_review_integration_pending",
+  "gs_row": {
+    "id": "page912_187218",
+    "level": 2,
+    "official_learning_level": "Übertragen",
+    "level_source": "page912_187205",
+    "scope": "Erkennen eines multiplikativen Musters im ausdrücklich begrenzten Regelraum; keine ganze Musterdeckung."
+  },
+  "source_review": {
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139",
+    "anchors": [
+      "page912_187205",
+      "page912_187218",
+      "page139_35415",
+      "page139_35439",
+      "page139_35441",
+      "page139_35442",
+      "page139_35443",
+      "page139_35571",
+      "page139_35577",
+      "page139_35578",
+      "page139_35580",
+      "page139_38021",
+      "page139_38022",
+      "page139_38035"
+    ],
+    "method": "Amtliche HTML-Pläne erneut aufgerufen, konkrete Roh-HTML-Zeilen und Wahlbereichshierarchien gelesen; Definition Kennen/Übertragen sowie MA149/219/221 berücksichtigt. Keine neue PDF-Bildprüfung."
+  },
+  "fsp_34_review": {
+    "decision": "Positiver begrenzter didaktischer Kandidat: gelernte Strategie im gewählten Wahlbereich2 unterKennen35571, Probieren35577/Zurückführen35578 und Beschreibung35580. Bekannte Multiplikationsbeziehungen werden durch35439/35443 inhaltlich gestützt. Keine amtlich genannte allgemeine Regelauswahlprozedur behaupten.",
+    "prerequisites": "Wahlbereich2 Zahlenzauberei gewählt; Strategie und sämtliche angebotenen festen Regeln bereits bekannt. Eine überschaubare endliche Regelmenge und ein endlicher gegebener Folgenausschnitt mit mindestens einem Übergang werden vorab festgelegt. Mindestens eine angebotene Regel passt zu jedem gegebenen Übergang. Anzahl der Regeln und Glieder didaktisch, keine erfundene amtliche Höchstzahl.",
+    "learning_level": "Kennen aus35571 für Strategie; Kennen aus35439 für Recheninhalt. Probieren, Auswählen und Beschreiben bleiben konkrete Zielhandlungen."
+  },
+  "fsp_12_review": {
+    "ids": [
+      "page139_38021",
+      "page139_38022",
+      "page139_38035",
+      "page139_37885",
+      "page139_37950"
+    ],
+    "decision": "Einblick gewinnen38021 im Wahlbereich4 trägt vorbereitendes Probieren, aber keinen hinreichend konkreten multiplikativen Regelinhalt. Additive Rechenwege37885 und Schrittzählen37950 sind Vorläufer und nicht dieselbe wiederholte Multiplikation. Kein Ausschluss allein wegen Zahlenraum20. Stufengleicher3/4-Strategieanschluss mit eigenem konkretem Rechenbeleg bevorzugt; keine Übernahme benachbarten Anwenden38017."
+  },
+  "proof_requirements": [
+    {
+      "claim": "Eine passende angebotene Regel",
+      "decision": "Begrenzter positiver Kandidat; Passung an allen gegebenen Übergängen und Beschreibung des eigenen Wegs. Nur erster Übergang reicht bei mehreren nicht."
+    },
+    {
+      "claim": "Alle passenden Regeln",
+      "decision": "Nicht als zusätzliche Erfolgspflicht aus den allgemeinen Strategiezeilen ableiten. Vollständigkeit gesondert vom Finden eines Kandidaten halten."
+    },
+    {
+      "claim": "Einzig mögliche Regel überhaupt",
+      "decision": "Aus einem endlichen Ausschnitt ohne vorgegebene Regelklasse nicht ableitbar. Auch eine eindeutige Auswahl innerhalb der angebotenen Klasse beweist keine allgemeine Eindeutigkeit. Kein hinreichender konkreter Anschluss für diese unbeschränkte Forderung."
+    }
+  ],
+  "scope": "GS bis1000 ausdrücklich aus187205, für diesen Ausschnitt bis100 didaktisch gewählt. FSP bis100 didaktisch aus übergreifendem35415, nicht als Grenze des Wahlbereichsziels35571 ausgeben. Positive ganze Ausgangsglieder1..10 (alle außer letztem), angebotene feste Faktoren1..10; jedes Kandidatenprodukt einschließlich verworfener Kandidaten und alle tatsächlich berechneten Zwischen-/Kontrollwerte bis100. Letztes Folgenglied darf bis100 reichen, wird aber nicht ohne erneute Bereichsprüfung zum Eingang einer weiteren Multiplikation. Nullfälle, Division, wechselnde Faktoren und freie Fortsetzung bleiben außerhalb.",
+  "distinction": "MA133 bleibt feste Plus-/Minusregelauswahl zu187200 unter2064. MA155 bleibt bekannte Kernfolge n mal festen Faktor mit schrittweise um1 wachsendem Multiplikator. Hier hingegen feste Übergangsregel: nächstes Glied = vorheriges Glied mal Faktor. Diese verschiedenen Muster dürfen nicht als dieselbe Fortsetzung ausgegeben werden. MA148 behält lokalen Nachbarbezug. Bestehende Karten einschließlich Lernzielebenen und Geltungsbereichen unverändert.",
+  "remaining": "Integration des begrenzten Wahlbereichsanschlusses offen. Divisionsregeln, gemischte Regelklassen, freie Rekonstruktion und allgemeine Vollständigkeits-/Eindeutigkeitsbeweise sind damit nicht gedeckt; keine pauschale negative Entscheidung zur gesamten GS-Zeile. Danach187217 Multiplikationskontrolle.",
+  "counts": {
+    "cards": 155,
+    "same_band": 121,
+    "cross_band": 34,
+    "sources": 344,
+    "inventory_rows": 256,
+    "new_cards": 0,
+    "new_inventory_rows": 0,
+    "open_questions": 24,
+    "closed_register_questions": 0
+  },
+  "next_step": "GS187218 für eine passende Regel aus vorgegebenen bekannten festen Multiplikationsregeln integrieren: FSP3/4 Wahlbereich2 unterKennen35571 mit35577/35578/35580; Recheninhalt35439/35443. Alle Ausgangsglieder außer dem letzten und alle angebotenen Faktoren ganzzahlig1..10; sämtliche Kandidatenprodukte und Zwischen-/Kontrollwerte bis100. Mindestens eine angebotene Regel passt zum gesamten endlichen Ausschnitt. Keine Forderung nach allen Regeln oder Eindeutigkeitsbeweis; keine freie Regelentdeckung. Eigene Karte mit expliziter Wahlbereichsvoraussetzung, MA133 undMA155 unverändert. Danach Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py"
+    ],
+    "unchanged_verified": [
+      "index.html",
+      "dist/index.html",
+      "mathematik_module.json",
+      "learning_levels.json",
+      "Deutsch-Abschlussdateien"
+    ],
+    "limits": "Reine Auditänderung; keine neue Browserprüfung. Letzter lokaler und Live-Browsernachweis MA221. Keine neue PDF-Bildprüfung."
+  },
+  "publication": {
+    "status": "pending",
+    "app_changed": false,
+    "app_version": "1.492"
+  }
+}
