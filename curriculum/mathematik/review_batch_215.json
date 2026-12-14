@@ -44,13 +44,22 @@
       "test-mathematik-scope.py",
       "check-learning-objects.py",
       "check-mathematik-live-ma-215.cjs (lokal)",
-      "check-learning-levels.cjs (467 Karten/934 Seiten)"
+      "check-learning-levels.cjs (467 Karten/934 Seiten)",
+      "check-mathematik-live-ma-215.cjs (live)",
+      "check-learning-levels.cjs (live)"
     ],
     "preservation": "Alle153 bisherigen Mathematikkarten unverändert; Deutsch abgeschlossen.",
-    "limits": "Keine UI-Logikänderung; gezielte Browserprüfung MA098/154 einschließlich Geltungsbereich in Karte/Zielen/Output, Lehrkraftentwürfen und mobilen Breiten. Keine neue PDF-Bildprüfung; Live-Prüfung nach Veröffentlichung ausstehend."
+    "limits": "Keine UI-Logikänderung; gezielte Browserprüfung der betroffenen und verwandten Karten, keine vollständige Funktionsprüfung sämtlicher154 Mathematikkarten. Keine neue PDF-Bildprüfung."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.488"
+    "batch": "MA-215",
+    "status": "published",
+    "app_version": "1.488",
+    "commit": "f1571fed3f2fed295ce47d2eab35da08d087ca82",
+    "pages_run": "https://github.com/geafaellt/LernzielKompass/actions/runs/49250725845",
+    "pages_status": "success",
+    "live_sha256": "19b8adde8caf5cf3d5fab8f8c44cea57f8070c669c7fff9c4381e35eea829774",
+    "live_comparison": "Byte-identisch mit index.html und dist/index.html",
+    "live_browser": "MA098/154 einschließlich Geltungsbereich in Karten/Zielen/Output, Quellen, Entwurfserhalt, leeren Aufgaben-/Hilfsmittelfeldern und mobilen Breiten320/390 bestanden. Lernzielebenenprüfung467 Karten/934 Seiten lokal und live bestanden."
   }
 }
