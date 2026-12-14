@@ -1122,3 +1122,10 @@ GS187216 Bruchteile gegen beide FSP-Bänder prüfen; Hälfte, Viertel und drei V
 MA213 differenziert187216: halbe Anzahlen über35435/35437 und geometrische Hälften über35432/35434 sind positive, unterschiedlich begründete Teilanschlüsse; Integration offen. Viertel/drei Viertel nicht aus Uhrsprache oder späteren FSP5/6-Bruchzielen übernehmen.152 Karten,340 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.486 unverändert.
 
 GS187216 zunächst für die Hälfte einer geraden positiven Anzahl stufengleich anFSP35435/35437 integrieren: GS Übertragen aus187205 bis1000 ausdrücklich/FSP Einblick gewinnen,100 didaktisch aus35415. Ganze Anzahl, beide gleichen Teilanzahlen und alle Zwischen-/Kontrollwerte begrenzen; keine Bruchnotation, Viertel oder drei Viertel automatisch übernehmen. MA116 bleibt Beherrschen187182 und darf nicht mit dieser GS-Ebene vermischt werden. Flächige Hälfte über35432/35434 danach gesondert integrieren, ohne Zahlenraum100 auf Flächen zu übertragen und ohne MA098 zu überschreiben. Anschließend187218/187219/187220 und Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.
+
+
+## MA-214 · Hälfte einer Anzahl
+
+MA153 integriert die Hälfte einer geraden positiven Anzahl. GS Übertragen/FSP Einblick gewinnen; GS1000 ausdrücklich, gemeinsamer Ausschnitt100 gewählt, FSP100 didaktisch.153 Karten,119 stufengleich,34 stufenübergreifend,341 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.487. MA116 bleibt unverändert.
+
+GS187216 flächige Hälfte über FSP35432/35434 gesondert integrieren: GS Übertragen187205/FSP Kennen35432; vertrautes Rechteck mit echter Spiegelachse parallel zu einem Seitenpaar und zwei deckungsgleichen Teilrechtecken. Fachspezifischer nichtnumerischer Geltungsbereich, keine Zahlenraumgrenze100 auf Flächen übertragen. MA098 mit GS-Einblick-Zielen unverändert bewahren. Anzahlhälfte aufMA153 begrenzt integriert; Viertel/drei Viertel bleiben gemäßMA213 ohne hinreichenden konkreten Beleg. Danach187218/187219/187220 Muster/Formatstrukturen und Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.

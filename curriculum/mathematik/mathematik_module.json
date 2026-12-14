@@ -1,7 +1,7 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-13.3",
-  "checked_on": "2026-12-13",
+  "version": "MA-2026-12-14.1",
+  "checked_on": "2026-12-14",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
   "areas": [
@@ -2149,6 +2149,12 @@
       "id": "Q-MA-page912_187208",
       "title": "GS Mathematik3 · Multiplikation mit Vielfachen10",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187208",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187216",
+      "title": "GS Mathematik3 · Bilden von Bruchteilen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187216",
       "version": "2026"
     }
   ],
@@ -14650,6 +14656,89 @@
       },
       "scope_review": {
         "batch": "MA-211",
+        "decision": "derived",
+        "target_limit_explicit": false
+      }
+    },
+    {
+      "id": "MA-153",
+      "subject": "Mathematik",
+      "theme": "Die Hälfte einer geraden Anzahl · Klasse 3",
+      "app_area": "MA-page912_1999",
+      "status": "Begrenzter stufengleicher Anschluss · FSP-Zahlenraum didaktisch abgeleitet",
+      "gs_anchor": "GS Mathematik Kl.3 · Bilden von Bruchteilen187216 unter Übertragen187205 bis1 000",
+      "fsp_anchor": "FSP Lernen Kl.3/4 · Halbieren35437 unter Einblick gewinnen in gerechtes Verteilen35435",
+      "gs_operator": "Übertragen",
+      "fsp_operator": "Einblick gewinnen",
+      "operator_relation": "GS: Übertragen aus187205, Kenntnisse in vergleichbaren Kontexten verwenden. FSP: Einblick gewinnen aus35435, grundlegende Orientierung im Zusammenhang gerechten Verteilens. Bilden von Bruchteilen und Halbieren sind konkrete Zielhandlungen, keine zusätzlichen Lernzielebenen. Beherrschen aus187182 aufMA116 wird nicht übernommen.",
+      "gs_target_ids": [
+        "page912_187205",
+        "page912_187207",
+        "page912_187216"
+      ],
+      "fsp_target_ids": [
+        "page139_35435",
+        "page139_35437"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187205",
+        "Q-MA-page912_187207",
+        "Q-MA-page912_187216",
+        "Q-MA-page139_35435",
+        "Q-MA-page139_35437",
+        "Q-MA-page139_35415"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "3",
+        "gs_curriculum_band": "3/4",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher begrenzter Anschluss GS3 → FSP3/4. GS187216 nennt Bilden von Bruchteilen unter187207 und Übertragen187205; die Hälfte ist ein Bemerkungsbeispiel. FSP35437 nennt Halbieren unter Einblick gewinnen35435. Gewählt ist die Hälfte einer geraden positiven Gesamtanzahl im vertrauten Zusammenhang gerechten Verteilens; beide Teile sind gleich groß und ganzzahlig. Diese Auswahl ist didaktische Konkretisierung. GS bis 1 000 ausdrücklich im Hauptziel187205, hier gemeinsamer Ausschnitt bis100 gewählt. FSP bis 100 didaktisch aus dem übergreifenden Operationsziel35415 abgeleitet;35435/35437 haben keine eigene Obergrenze. Alle Gesamt-, Teil-, Zwischen-, Ergebnis- und Kontrollanzahlen bleiben bis100. Keine vollständige GS-Zieldeckung: Zahlen oberhalb100 bis1000, Viertel, drei Viertel, ungerade Gesamtanzahlen, nichtganzzahlige Hälften, Nullfälle, symbolische Bruchschreibweise, Einheiten und flächige Bruchteile sind nicht umfasst. Die begrenzte grundlegende Einsicht in zwei gleich große Teile belegt keine routinierte Beherrschung sämtlicher Halbierungsbeziehungen. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
+      "shared_object_suggestion": "Eine ganze Anzahl und ihre zwei gleich großen Hälften.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind bestimmt in einem vergleichbaren Kontext die Hälfte einer geraden positiven Gesamtanzahl im gewählten Ausschnitt bis 100.",
+          "criterion": "Die Gesamtanzahl ist positiv und gerade. Jede der zwei gleich großen Teilanzahlen ist die Hälfte des Ganzen; zusammen ergeben beide Teile genau die Gesamtanzahl. Das Kind ordnet die halbe Anzahl diesem Ganzen zutreffend zu. Gesamtanzahl, beide Teilanzahlen und alle tatsächlich verwendeten Zwischen-, Ergebnis- und Kontrollanzahlen bleiben ganze Zahlen bis 100. Keine zusätzliche Schnelligkeits-, Bruchschreib- oder Verfahrensforderung; keine Viertel, Flächenhälften, Einheiten, Nullfälle oder ungeraden Gesamtanzahlen.",
+          "status": "Didaktische Konkretisierung: positive gerade Gesamtanzahl und ganzzahlige Hälften. GS-Lehrplanrahmen bis1000 ausdrücklich; gemeinsamer Ausschnitt100 gewählt.",
+          "range_max": 100
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind gewinnt im vertrauten Zusammenhang gerechten Verteilens Einblick in die Hälfte als einen von zwei gleich großen Teilen einer geraden positiven Gesamtanzahl bis 100.",
+          "criterion": "Die Gesamtanzahl ist positiv und gerade. Jede der zwei gleich großen Teilanzahlen ist die Hälfte des Ganzen; zusammen ergeben beide Teile genau die Gesamtanzahl. Das Kind ordnet die halbe Anzahl diesem Ganzen zutreffend zu. Gesamtanzahl, beide Teilanzahlen und alle tatsächlich verwendeten Zwischen-, Ergebnis- und Kontrollanzahlen bleiben ganze Zahlen bis 100. Keine zusätzliche Schnelligkeits-, Bruchschreib- oder Verfahrensforderung; keine Viertel, Flächenhälften, Einheiten, Nullfälle oder ungeraden Gesamtanzahlen.",
+          "status": "Didaktische Konkretisierung: positive gerade Gesamtanzahl und ganzzahlige Hälften. FSP-Obergrenze100 didaktisch aus35415 abgeleitet; grundlegende Einsicht, kein Beherrschen.",
+          "range_max": 100,
+          "scope_status": "derived"
+        }
+      ],
+      "context_source_ids": [
+        "Q-MA-page139_35415"
+      ],
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 100 · didaktisch aus dem übergreifenden Stufenbandziel abgeleitet",
+        "detail": "FSP35435/35437 nennen gerechtes Verteilen und Halbieren ohne eigene Zahlenobergrenze; bis100 didaktisch aus35415. GS bis1 000 ausdrücklich aus187205, hier gemeinsamer Ausschnitt100 gewählt. Keine vollständige GS-Bruchteilbildung.",
+        "max_value": 100,
+        "source_ids": [
+          "Q-MA-page139_35415"
+        ],
+        "planning_rule": "Nur positive gerade Gesamtanzahlen mit zwei gleichen ganzzahligen Hälften. Das Ganze, beide Teile und alle tatsächlich verwendeten Zwischen-, Ergebnis- und Kontrollanzahlen bleiben bis 100. Keine Viertel, drei Viertel, ungeraden Anzahlen, Nullfälle, Bruchnotation, Flächen oder Einheiten. Keine vorgeschriebene Aufgabe, Lernhandlung oder Hilfe; eigene Lehrkraftentwürfe erhalten und gesondert fachlich prüfen."
+      },
+      "evidence_classification": {
+        "gs": "187216 Unterunterziel unter187207 und Hauptziel187205/Übertragen. Die Hälfte ist Bemerkungsbeispiel. Zahlenraum1000 ausdrücklich im Hauptziel, gewählter Ausschnitt100 didaktisch.",
+        "fsp": "35437 verbindlicher Unterpunkt unter35435/Einblick gewinnen; Darstellungsformen in Bemerkung. Keine eigene Zielzeilengrenze,100 aus übergreifendem35415 didaktisch abgeleitet.",
+        "context_only_gs_ids": [
+          "page912_187205",
+          "page912_187207"
+        ]
+      },
+      "scope_review": {
+        "batch": "MA-214",
         "decision": "derived",
         "target_limit_explicit": false
       }

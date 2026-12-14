@@ -1,0 +1,60 @@
+{
+  "id": "MA-214",
+  "date": "2026-12-14",
+  "base_commit": "14f500328a6d89f30412762afb89ef99c80139f4",
+  "status": "integrated_with_documented_limits",
+  "decision": "Stufengleicher begrenzter Anschluss GS3 → FSP3/4. GS187216 nennt Bilden von Bruchteilen unter187207 und Übertragen187205; die Hälfte ist ein Bemerkungsbeispiel. FSP35437 nennt Halbieren unter Einblick gewinnen35435. Gewählt ist die Hälfte einer geraden positiven Gesamtanzahl im vertrauten Zusammenhang gerechten Verteilens; beide Teile sind gleich groß und ganzzahlig. Diese Auswahl ist didaktische Konkretisierung. GS bis 1 000 ausdrücklich im Hauptziel187205, hier gemeinsamer Ausschnitt bis100 gewählt. FSP bis 100 didaktisch aus dem übergreifenden Operationsziel35415 abgeleitet;35435/35437 haben keine eigene Obergrenze. Alle Gesamt-, Teil-, Zwischen-, Ergebnis- und Kontrollanzahlen bleiben bis100. Keine vollständige GS-Zieldeckung: Zahlen oberhalb100 bis1000, Viertel, drei Viertel, ungerade Gesamtanzahlen, nichtganzzahlige Hälften, Nullfälle, symbolische Bruchschreibweise, Einheiten und flächige Bruchteile sind nicht umfasst. Die begrenzte grundlegende Einsicht in zwei gleich große Teile belegt keine routinierte Beherrschung sämtlicher Halbierungsbeziehungen. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
+  "source_review": {
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187216",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187205",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35435",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35437",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35415"
+    ],
+    "method": "Amtliche HTML-Quellen und Zielzeilen erneut gelesen, MA213-Prüfung beider FSP-Bänder herangezogen. Keine neue PDF-Bildprüfung."
+  },
+  "fsp_12_review": {
+    "ids": [
+      "page139_37804",
+      "page139_37816",
+      "page139_37851",
+      "page139_37885",
+      "page139_37995",
+      "page139_38021"
+    ],
+    "decision": "Mengenstruktur, additive Wege und Knobeln ergeben keinen konkreten Halbierungsanschluss; Uhrsprache ist keine allgemeine Bruchteilbildung. Zahlenraum20 allein kein Ausschlussgrund."
+  },
+  "prerequisites": "Bekanntes Ganzes als positive gerade Anzahl; zwei gleich große ganzzahlige Teile im gerechten Verteilungskontext. Zusammenhang Teil/Ganzes, keine Restaufteilung.",
+  "uncertainty": "Didaktisch begrenzte Anzahlhälfte, keine vollständige Bruchvorstellung oder GS-Zieldeckung. Geometrischer Anschluss gesondert offen.",
+  "counts": {
+    "cards": 153,
+    "new_cards": 1,
+    "same_band": 119,
+    "cross_band": 34,
+    "sources": 341,
+    "inventory_rows": 256,
+    "new_inventory_rows": 0,
+    "open_questions": 24
+  },
+  "next_step": "GS187216 flächige Hälfte über FSP35432/35434 gesondert integrieren: GS Übertragen187205/FSP Kennen35432; vertrautes Rechteck mit echter Spiegelachse parallel zu einem Seitenpaar und zwei deckungsgleichen Teilrechtecken. Fachspezifischer nichtnumerischer Geltungsbereich, keine Zahlenraumgrenze100 auf Flächen übertragen. MA098 mit GS-Einblick-Zielen unverändert bewahren. Anzahlhälfte aufMA153 begrenzt integriert; Viertel/drei Viertel bleiben gemäßMA213 ohne hinreichenden konkreten Beleg. Danach187218/187219/187220 Muster/Formatstrukturen und Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "update-mathematik.py",
+      "prepare-pages.py",
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "check-mathematik-live-ma-214.cjs (lokal)",
+      "check-learning-levels.cjs (466 Karten/932 Seiten)"
+    ],
+    "preservation": "Alle152 bisherigen Mathematikkarten unverändert; Deutsch abgeschlossen.",
+    "limits": "Keine UI-Logikänderung; gezielte Browserprüfung MA116/153 einschließlich Geltungsbereich in Karte/Zielen/Output, Lehrkraftentwürfen und mobilen Breiten. Keine neue PDF-Bildprüfung; Live-Prüfung nach Veröffentlichung ausstehend."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.487"
+  }
+}

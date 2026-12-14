@@ -1,8 +1,8 @@
 {
-  "last_batch": "MA-213",
+  "last_batch": "MA-214",
   "complete": false,
   "counts": {
-    "cards": 152,
+    "cards": 153,
     "cross_band": 34
   },
   "source_plans": {
@@ -4335,10 +4335,23 @@
       "version": "2026",
       "target": "Multiplikation mit Vielfachen von 10",
       "remarks": ""
+    },
+    "page912_187216": {
+      "id": "page912_187216",
+      "grade": "3",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "level": 3,
+      "parent_target_id": "page912_187205",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187216",
+      "version": "2026",
+      "target": "Bilden von Bruchteilen",
+      "remarks": "die Hälfte, ein Viertel, drei Viertel von …, handlungsorientiert, flächige Darstellung; LB Raum und Form"
     }
   },
   "next_id": "page912_187216",
-  "next_step": "GS187216 zunächst für die Hälfte einer geraden positiven Anzahl stufengleich anFSP35435/35437 integrieren: GS Übertragen aus187205 bis1000 ausdrücklich/FSP Einblick gewinnen,100 didaktisch aus35415. Ganze Anzahl, beide gleichen Teilanzahlen und alle Zwischen-/Kontrollwerte begrenzen; keine Bruchnotation, Viertel oder drei Viertel automatisch übernehmen. MA116 bleibt Beherrschen187182 und darf nicht mit dieser GS-Ebene vermischt werden. Flächige Hälfte über35432/35434 danach gesondert integrieren, ohne Zahlenraum100 auf Flächen zu übertragen und ohne MA098 zu überschreiben. Anschließend187218/187219/187220 und Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.",
+  "next_step": "GS187216 flächige Hälfte über FSP35432/35434 gesondert integrieren: GS Übertragen187205/FSP Kennen35432; vertrautes Rechteck mit echter Spiegelachse parallel zu einem Seitenpaar und zwei deckungsgleichen Teilrechtecken. Fachspezifischer nichtnumerischer Geltungsbereich, keine Zahlenraumgrenze100 auf Flächen übertragen. MA098 mit GS-Einblick-Zielen unverändert bewahren. Anzahlhälfte aufMA153 begrenzt integriert; Viertel/drei Viertel bleiben gemäßMA213 ohne hinreichenden konkreten Beleg. Danach187218/187219/187220 Muster/Formatstrukturen und Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4713,7 +4726,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_213.json",
+  "last_review_file": "review_batch_214.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -5242,7 +5255,7 @@
       "scope": "Multiplikation/Division GS3:17 Zielzeilen einschließlich Aufgabenfamilien, Nachbarbeziehungen, Teilbarkeit, Bruchteile und Muster.",
       "status": "offen",
       "recorded_by": "MA-201",
-      "reason": "MA213 differenziert187216: halbe Anzahlen über35435/35437 und geometrische Hälften über35432/35434 sind positive, unterschiedlich begründete Teilanschlüsse; Integration offen. Viertel/drei Viertel nicht aus Uhrsprache oder späteren FSP5/6-Bruchzielen übernehmen.152 Karten,340 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.486 unverändert.",
+      "reason": "187216 aufMA153 für die Hälfte einer geraden positiven Anzahl integriert. Flächige Hälfte und übrige Blockaspekte offen.",
       "candidate_ids": [
         "page139_35435",
         "page139_35437",
@@ -5254,9 +5267,9 @@
         "page139_35444",
         "page139_35447"
       ],
-      "follow_up": "GS187216 zunächst für die Hälfte einer geraden positiven Anzahl stufengleich anFSP35435/35437 integrieren: GS Übertragen aus187205 bis1000 ausdrücklich/FSP Einblick gewinnen,100 didaktisch aus35415. Ganze Anzahl, beide gleichen Teilanzahlen und alle Zwischen-/Kontrollwerte begrenzen; keine Bruchnotation, Viertel oder drei Viertel automatisch übernehmen. MA116 bleibt Beherrschen187182 und darf nicht mit dieser GS-Ebene vermischt werden. Flächige Hälfte über35432/35434 danach gesondert integrieren, ohne Zahlenraum100 auf Flächen zu übertragen und ohne MA098 zu überschreiben. Anschließend187218/187219/187220 und Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.",
-      "last_review": "MA-213",
-      "limited_connection": "MA-147;MA-148;MA-149;MA-150;MA-151;MA-152"
+      "follow_up": "GS187216 flächige Hälfte über FSP35432/35434 gesondert integrieren: GS Übertragen187205/FSP Kennen35432; vertrautes Rechteck mit echter Spiegelachse parallel zu einem Seitenpaar und zwei deckungsgleichen Teilrechtecken. Fachspezifischer nichtnumerischer Geltungsbereich, keine Zahlenraumgrenze100 auf Flächen übertragen. MA098 mit GS-Einblick-Zielen unverändert bewahren. Anzahlhälfte aufMA153 begrenzt integriert; Viertel/drei Viertel bleiben gemäßMA213 ohne hinreichenden konkreten Beleg. Danach187218/187219/187220 Muster/Formatstrukturen und Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.",
+      "last_review": "MA-214",
+      "limited_connection": "MA-147;MA-148;MA-149;MA-150;MA-151;MA-152;MA-153"
     }
   ],
   "remaining_scopes": [
@@ -6309,7 +6322,7 @@
       "page912_187205"
     ],
     "rows": 256,
-    "note": "MA211:256 Inventurzeilen unverändert;152 Karten,24 Registerfragen.187208 erstmals integriert, keine neue Inventurzeile.",
+    "note": "MA214:256 Inventurzeilen unverändert;153 Karten,24 Registerfragen.187216 erstmals begrenzt integriert, keine neue Inventurzeile.",
     "sampled_gs_blocks": [
       "page912_2267"
     ]
