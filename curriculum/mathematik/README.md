@@ -1,10 +1,10 @@
-# Mathematik-Abgleich · MA-214
+# Mathematik-Abgleich · MA-215
 
-**Aktueller Fortsetzungspunkt MA-214:** GS187216 flächige Hälfte über FSP35432/35434 gesondert integrieren: GS Übertragen187205/FSP Kennen35432; vertrautes Rechteck mit echter Spiegelachse parallel zu einem Seitenpaar und zwei deckungsgleichen Teilrechtecken. Fachspezifischer nichtnumerischer Geltungsbereich, keine Zahlenraumgrenze100 auf Flächen übertragen. MA098 mit GS-Einblick-Zielen unverändert bewahren. Anzahlhälfte aufMA153 begrenzt integriert; Viertel/drei Viertel bleiben gemäßMA213 ohne hinreichenden konkreten Beleg. Danach187218/187219/187220 Muster/Formatstrukturen und Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-215:** GS187218/187219/187220 Muster und strukturierte Aufgabenformate gemeinsam gegen beide FSP-Bänder prüfen. FSP35442 Vierergruppen als eigenen positiven Formatkandidaten berücksichtigen; nicht mit unbelegter Produktkonstanz oder allgemeiner Musterfortsetzung gleichsetzen. Danach Multiplikationskontrolle187217.187216 ist aufMA153 für Anzahlhälften undMA154 für spiegelbildliche Rechteckhälften begrenzt integriert; Viertel/drei Viertel gemäßMA213 ohne hinreichenden konkreten Beleg, keine vollständige Bruchteildeckung. Deutsch bleibt abgeschlossen.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
-Einhundertdreiundfünfzig Karten dokumentieren begrenzte Anschlüsse. Einhundertneunzehn liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143 und MA-144 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
+Einhundertvierundfünfzig Karten dokumentieren begrenzte Anschlüsse. Einhundertzwanzig liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143 und MA-144 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
 
 | Karten | Geprüfte Ausschnitte |
 | --- | --- |
@@ -2677,3 +2677,10 @@ GS187216 zunächst für die Hälfte einer geraden positiven Anzahl stufengleich 
 MA153 integriert die Hälfte einer geraden positiven Anzahl. GS Übertragen/FSP Einblick gewinnen; GS1000 ausdrücklich, gemeinsamer Ausschnitt100 gewählt, FSP100 didaktisch.153 Karten,119 stufengleich,34 stufenübergreifend,341 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.487. MA116 bleibt unverändert.
 
 GS187216 flächige Hälfte über FSP35432/35434 gesondert integrieren: GS Übertragen187205/FSP Kennen35432; vertrautes Rechteck mit echter Spiegelachse parallel zu einem Seitenpaar und zwei deckungsgleichen Teilrechtecken. Fachspezifischer nichtnumerischer Geltungsbereich, keine Zahlenraumgrenze100 auf Flächen übertragen. MA098 mit GS-Einblick-Zielen unverändert bewahren. Anzahlhälfte aufMA153 begrenzt integriert; Viertel/drei Viertel bleiben gemäßMA213 ohne hinreichenden konkreten Beleg. Danach187218/187219/187220 Muster/Formatstrukturen und Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.
+
+
+## MA-215 · Hälfte einer Rechteckfläche
+
+MA154 integriert die Hälfte einer vertrauten Rechteckfläche als qualitativen Spiegelhalbierungsfall. GS Übertragen/FSP Kennen, fachspezifischer Geltungsbereich ohne erfundene Zahlenobergrenze.154 Karten,120 stufengleich,34 stufenübergreifend,341 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.488. MA098 undMA153 unverändert.
+
+GS187218/187219/187220 Muster und strukturierte Aufgabenformate gemeinsam gegen beide FSP-Bänder prüfen. FSP35442 Vierergruppen als eigenen positiven Formatkandidaten berücksichtigen; nicht mit unbelegter Produktkonstanz oder allgemeiner Musterfortsetzung gleichsetzen. Danach Multiplikationskontrolle187217.187216 ist aufMA153 für Anzahlhälften undMA154 für spiegelbildliche Rechteckhälften begrenzt integriert; Viertel/drei Viertel gemäßMA213 ohne hinreichenden konkreten Beleg, keine vollständige Bruchteildeckung. Deutsch bleibt abgeschlossen.

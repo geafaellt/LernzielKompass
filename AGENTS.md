@@ -890,3 +890,10 @@ GS187216 zunächst für die Hälfte einer geraden positiven Anzahl stufengleich 
 MA153 integriert die Hälfte einer geraden positiven Anzahl. GS Übertragen/FSP Einblick gewinnen; GS1000 ausdrücklich, gemeinsamer Ausschnitt100 gewählt, FSP100 didaktisch.153 Karten,119 stufengleich,34 stufenübergreifend,341 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.487. MA116 bleibt unverändert.
 
 GS187216 flächige Hälfte über FSP35432/35434 gesondert integrieren: GS Übertragen187205/FSP Kennen35432; vertrautes Rechteck mit echter Spiegelachse parallel zu einem Seitenpaar und zwei deckungsgleichen Teilrechtecken. Fachspezifischer nichtnumerischer Geltungsbereich, keine Zahlenraumgrenze100 auf Flächen übertragen. MA098 mit GS-Einblick-Zielen unverändert bewahren. Anzahlhälfte aufMA153 begrenzt integriert; Viertel/drei Viertel bleiben gemäßMA213 ohne hinreichenden konkreten Beleg. Danach187218/187219/187220 Muster/Formatstrukturen und Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.
+
+
+## MA-215 · Hälfte einer Rechteckfläche
+
+MA154 integriert die Hälfte einer vertrauten Rechteckfläche als qualitativen Spiegelhalbierungsfall. GS Übertragen/FSP Kennen, fachspezifischer Geltungsbereich ohne erfundene Zahlenobergrenze.154 Karten,120 stufengleich,34 stufenübergreifend,341 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.488. MA098 undMA153 unverändert.
+
+GS187218/187219/187220 Muster und strukturierte Aufgabenformate gemeinsam gegen beide FSP-Bänder prüfen. FSP35442 Vierergruppen als eigenen positiven Formatkandidaten berücksichtigen; nicht mit unbelegter Produktkonstanz oder allgemeiner Musterfortsetzung gleichsetzen. Danach Multiplikationskontrolle187217.187216 ist aufMA153 für Anzahlhälften undMA154 für spiegelbildliche Rechteckhälften begrenzt integriert; Viertel/drei Viertel gemäßMA213 ohne hinreichenden konkreten Beleg, keine vollständige Bruchteildeckung. Deutsch bleibt abgeschlossen.

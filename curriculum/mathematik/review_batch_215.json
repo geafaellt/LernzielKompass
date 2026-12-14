@@ -1,0 +1,56 @@
+{
+  "id": "MA-215",
+  "date": "2026-12-14",
+  "base_commit": "56df0a4183f9a0ad0a25edc3b7efaa51214ad7cc",
+  "status": "integrated_with_documented_limits",
+  "decision": "Stufengleicher begrenzter Anschluss GS3 → FSP3/4. GS187216 nennt Bilden von Bruchteilen unter187207 und Übertragen187205; Hälfte und flächige Darstellung stehen in der Bemerkung. FSP35434 nennt Halbieren durch Finden der Spiegelachse unter Kennen35432. Gewählt ist eine vertraute Rechteckfläche als Ganzes mit einer zu einem Seitenpaar parallelen Spiegelachse. Diese bestimmt zwei deckungsgleiche, flächengleiche Teilrechtecke; jeder Teil ist eine Hälfte des Ganzen. Rechteckauswahl und qualitative Teil-Ganzes-Beziehung sind didaktische Konkretisierungen. GS187205 nennt bis1 000 für das Rechnen, nicht als Flächenmaßgrenze. FSP35432/35434 nennen keine Zahlenobergrenze; für diesen qualitativen geometrischen Ausschnitt ist ein numerischer Zahlenraum nicht maßgeblich. Keine Grenze100 aus arithmetischen Bandzielen auf Flächen übertragen. Keine vollständige GS-Zieldeckung: Viertel, drei Viertel, andere Figuren, allgemeine Bruchrechnung, Bruchnotation, Messzahlen, Einheiten, Flächenberechnung und der Wechsel zwischen Anzahl- und Flächenhälften sind nicht umfasst. Die ganze GS-Zeile bleibt trotz dieser Grenzen positiv teilweise angeschlossen. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
+  "source_review": {
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187216",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187205",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35432",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35434"
+    ],
+    "method": "Amtliche HTML-Quellen und konkrete Zielzeilen erneut gelesen; MA213 sowie BestandskarteMA098 herangezogen. Keine neue PDF-Bildprüfung."
+  },
+  "fsp_12_review": {
+    "ids": [
+      "page139_37827",
+      "page139_37836",
+      "page139_37995"
+    ],
+    "decision": "Figurenmerkmale und Sortieren sind kein hinreichender konkreter Spiegelhalbierungsbeleg; Uhrsprache kein allgemeiner Flächenbruchbeleg. Keine Ablehnung wegen Zahlenraum20."
+  },
+  "prerequisites": "Vertraute eindeutig bestimmte Rechteckfläche, echte Spiegelachse parallel zu einem Seitenpaar, zwei kongruente Teilrechtecke; lückenlose Zusammensetzung und nicht überlappende Innenbereiche. Keine vorgeschriebene Falt- oder Zeichenmethode.",
+  "uncertainty": "Enger qualitativer Sonderfall; keine vollständige Bruchvorstellung, beliebige Figuren, Viertel oder Messverfahren. MA098 mit anderen GS-Zielen unverändert.",
+  "counts": {
+    "cards": 154,
+    "new_cards": 1,
+    "same_band": 120,
+    "cross_band": 34,
+    "sources": 341,
+    "inventory_rows": 256,
+    "new_inventory_rows": 0,
+    "open_questions": 24
+  },
+  "next_step": "GS187218/187219/187220 Muster und strukturierte Aufgabenformate gemeinsam gegen beide FSP-Bänder prüfen. FSP35442 Vierergruppen als eigenen positiven Formatkandidaten berücksichtigen; nicht mit unbelegter Produktkonstanz oder allgemeiner Musterfortsetzung gleichsetzen. Danach Multiplikationskontrolle187217.187216 ist aufMA153 für Anzahlhälften undMA154 für spiegelbildliche Rechteckhälften begrenzt integriert; Viertel/drei Viertel gemäßMA213 ohne hinreichenden konkreten Beleg, keine vollständige Bruchteildeckung. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "update-mathematik.py",
+      "prepare-pages.py",
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "check-mathematik-live-ma-215.cjs (lokal)",
+      "check-learning-levels.cjs (467 Karten/934 Seiten)"
+    ],
+    "preservation": "Alle153 bisherigen Mathematikkarten unverändert; Deutsch abgeschlossen.",
+    "limits": "Keine UI-Logikänderung; gezielte Browserprüfung MA098/154 einschließlich Geltungsbereich in Karte/Zielen/Output, Lehrkraftentwürfen und mobilen Breiten. Keine neue PDF-Bildprüfung; Live-Prüfung nach Veröffentlichung ausstehend."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.488"
+  }
+}
