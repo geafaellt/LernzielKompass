@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-14.2",
+  "version": "MA-2026-12-14.3",
   "checked_on": "2026-12-14",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2155,6 +2155,18 @@
       "id": "Q-MA-page912_187216",
       "title": "GS Mathematik3 · Bilden von Bruchteilen",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187216",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187218",
+      "title": "GS Mathematik3 · Erkennen, Beschreiben und Fortsetzen von arithmetischen Mustern",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187218",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187219",
+      "title": "GS Mathematik3 · strukturierte Aufgabenformate",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187219",
       "version": "2026"
     }
   ],
@@ -14163,7 +14175,7 @@
       "theme": "Aufgabenfamilien aus Multiplikation und Division in Klasse 3",
       "app_area": "MA-page912_1999",
       "status": "Begrenzter stufengleicher Anschluss · FSP-Zahlenraum didaktisch abgeleitet",
-      "gs_anchor": "GS Mathematik Kl.3 · Zahl und Operation · Beziehung zwischen Multiplikation und Division unter Übertragen bis 1 000",
+      "gs_anchor": "GS Mathematik Kl.3 · Zahl und Operation · Beziehung zwischen Multiplikation und Division unter Übertragen bis 1 000; strukturierte Aufgabenformate187219 als begrenzter Vierergruppen-Ausschnitt,187218 nur Kontext",
       "fsp_anchor": "FSP Lernen Mathematik Kl.3/4 · Einer braucht den anderen · Umkehrbeziehung und Vierergruppen unter Kennen",
       "gs_operator": "Übertragen",
       "fsp_operator": "Kennen",
@@ -14171,7 +14183,9 @@
       "gs_target_ids": [
         "page912_187205",
         "page912_187207",
-        "page912_187209"
+        "page912_187209",
+        "page912_187218",
+        "page912_187219"
       ],
       "fsp_target_ids": [
         "page139_35439",
@@ -14187,7 +14201,9 @@
         "Q-MA-page139_35441",
         "Q-MA-page139_35442",
         "Q-MA-page139_35443",
-        "Q-MA-page139_35415"
+        "Q-MA-page139_35415",
+        "Q-MA-page912_187218",
+        "Q-MA-page912_187219"
       ],
       "stage_alignment": {
         "gs_anchor_grade": "3",
@@ -14198,7 +14214,7 @@
         "relation": "same-band"
       },
       "content_review_required": true,
-      "app_review_message": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187209 nennt die Beziehung zwischen Multiplikation und Division unter187207 und Übertragen187205; Aufgabenfamilien stehen in der Bemerkung. FSP35441 nennt die Umkehrbeziehung, die Bemerkung35442 Vierergruppen und das Vertauschen der Faktoren;35443 ergänzt die Zuordnung zur Umkehroperation im kleinen Einmaleins. Die Auswahl einer bekannten Multiplikation mit positiven ganzen Faktoren ist didaktisch; sie verlangt keinen neuen Algorithmus zum Berechnen beliebiger Produkte. Aus ihr werden vertauschte Multiplikation und zwei restfreie Divisionen verknüpft. Gleiche Faktoren und der Faktor1 sind zulässig; bei gleichen Faktoren fallen Gleichungen zusammen, vier verschiedene Gleichungen werden dann nicht verlangt. GS bis 1 000 ist ausdrücklich durch187205 belegt. FSP bis 100 wird didaktisch aus dem übergreifenden Operationsziel35415 abgeleitet;35439/35441/35442 nennen keine eigene Obergrenze. Beide Faktoren, Produkt, Dividenden, Divisoren, Quotienten und alle Zwischen-/Kontrollwerte müssen im jeweiligen Rahmen bleiben. Keine vollständige GS-Zieldeckung: oberhalb100 bis1000, Nullfälle, Restdivision, Bruchquotienten, sämtliche Sachdeutungen und freie Strategiewahl sind nicht gedeckt. Der Zahlenraum allein ist kein Nichtanschlussgrund. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; eigene Freitexte sind nicht automatisch fachlich validiert.",
+      "app_review_message": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187209 nennt die Beziehung zwischen Multiplikation und Division unter187207 und Übertragen187205; Aufgabenfamilien stehen in der Bemerkung. FSP35441 nennt die Umkehrbeziehung, die Bemerkung35442 Vierergruppen und das Vertauschen der Faktoren;35443 ergänzt die Zuordnung zur Umkehroperation im kleinen Einmaleins. Die Auswahl einer bekannten Multiplikation mit positiven ganzen Faktoren ist didaktisch; sie verlangt keinen neuen Algorithmus zum Berechnen beliebiger Produkte. Aus ihr werden vertauschte Multiplikation und zwei restfreie Divisionen verknüpft. Gleiche Faktoren und der Faktor1 sind zulässig; bei gleichen Faktoren fallen Gleichungen zusammen, vier verschiedene Gleichungen werden dann nicht verlangt. GS bis 1 000 ist ausdrücklich durch187205 belegt. FSP bis 100 wird didaktisch aus dem übergreifenden Operationsziel35415 abgeleitet;35439/35441/35442 nennen keine eigene Obergrenze. Beide Faktoren, Produkt, Dividenden, Divisoren, Quotienten und alle Zwischen-/Kontrollwerte müssen im jeweiligen Rahmen bleiben. Keine vollständige GS-Zieldeckung: oberhalb100 bis1000, Nullfälle, Restdivision, Bruchquotienten, sämtliche Sachdeutungen und freie Strategiewahl sind nicht gedeckt. Der Zahlenraum allein ist kein Nichtanschlussgrund. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; eigene Freitexte sind nicht automatisch fachlich validiert. Ergänzung MA217: GS187219 strukturierte Aufgabenformate ist ausschließlich für die bekannte endliche Aufgabenfamilie als Vierergruppe angeschlossen.187218 ist übergeordneter Musterkontext, keine vollständig geprüfte eigene Zuordnung. Die Vierergruppe ausFSP35442 ist Bemerkungsbeleg unterKennen35439; ihre bekannte Umkehr-/Vertauschungsstruktur entspricht dem bestehenden mathematischen Feinziel. Kein Vorschlag einer konkreten Aufgabe, Lernhandlung oder eines Hilfsmittels. Keine vollständige GS-Formatdeckung: Produktkonstanz durch gegensinniges Verändern aus der GS-Bemerkung bleibt gemäßMA212 ohne hinreichenden direkten Beleg; freie Musterentdeckung, eigenständige Beschreibung und beliebiges Fortsetzen bleiben offen. Alle bisherigen Grenzen einschließlich positiver Faktoren, Faktor1, zusammenfallender Gleichungen und sämtlicher Zwischen-/Kontrollwerte bleiben erhalten.",
       "shared_object_suggestion": "Zwei positive Faktoren und ihr Produkt als zusammengehörige Multiplikations- und Divisionsbeziehungen.",
       "fine_goals": [
         {
@@ -14231,15 +14247,16 @@
         "planning_rule": "Bekannte Multiplikation mit positiven ganzen Faktoren als didaktische Voraussetzung. Faktoren, Produkt, Dividenden, Divisoren, Quotienten sowie alle tatsächlich berechneten Zwischen- und Kontrollwerte bleiben bis 100. Keine zeitweilige Überschreitung mit späterem Ausgleich. Faktor1 und gleiche Faktoren zulässig; zusammenfallende Gleichungen nicht doppelt als verschieden zählen. Division nur exakt und durch einen positiven Faktor, nie durch null. Keine Pflicht zu vier verschiedenen Gleichungen, kein freies Berechnen beliebiger Produkte, keine Restdivision, Bruchquotienten oder Einheitenumrechnungen. Aufgaben und Hilfsmittel bestimmt die Lehrkraft; eigene Entwürfe fachlich prüfen."
       },
       "evidence_classification": {
-        "gs": "187209 Unterunterziel unter187207 und Hauptziel187205/Übertragen; Aufgabenfamilien als Bemerkung. Zahlenraum1000 ausdrücklich im Hauptziel.",
+        "gs": "187209 Unterunterziel unter187207 und Hauptziel187205/Übertragen; Aufgabenfamilien als Bemerkung. Zahlenraum1000 ausdrücklich im Hauptziel. Zusätzlich187219 als Unterunterziel unter187218/187205 begrenzt zugeordnet;187218 nur Musterkontext. Die endliche Vierergruppe ist didaktischer Format-Ausschnitt, kein Beleg vollständiger Musterfortsetzung.",
         "fsp": "35441 Zielzeile, Vierergruppen/Vertauschen in Bemerkung35442, Zuordnung zur Umkehroperation in Bemerkung35443; gemeinsames Hauptziel35439/Kennen.",
         "context_only_gs_ids": [
           "page912_187205",
-          "page912_187207"
+          "page912_187207",
+          "page912_187218"
         ]
       },
       "scope_review": {
-        "batch": "MA-202",
+        "batch": "MA-217",
         "decision": "derived",
         "target_limit_explicit": false
       }

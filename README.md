@@ -1143,3 +1143,10 @@ GS187218/187219/187220 Muster und strukturierte Aufgabenformate gemeinsam gegen 
 MA216 trennt Musterziel187218, Formatzeile187219 und Entdeckerpäckchen187220. Vierergruppe und lokaler Nachbarbezug sind begrenzte positive Kandidaten aufMA147/148; Beschreiben, längere Fortsetzung und freie Regelentdeckung bleiben gesondert offen.154 Karten,341 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.488 unverändert.
 
 Zuerst GS187219 strukturierte Aufgabenformate als begrenzten Vierergruppen-Anschluss auf bestehenderMA147 integrieren.187218 bleibt übergeordnetes Musterziel als Kontext, nicht pauschal vollständig zugeordnet. GS Übertragen187205/FSP Kennen35439, GS1000 ausdrücklich/FSP100 didaktisch aus35415; bestehende positive Faktoren und sämtliche Zwischen-/Kontrollgrenzen erhalten. Danach GS187220 für den bekannten lokalen Nachbarbezug aufMA148 prüfen und integrieren, ohne Entdeckerpäckchen als Aufgabe vorzuschlagen. Eigenständiges Beschreiben, längere Fortsetzungen, Regelentdeckung und Wahlbereichsvoraussetzungen187218 bleiben gesondert offen; anschließend Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.
+
+
+## MA-217 · Vierergruppen als Strukturanschluss
+
+MA217 ergänzt aufMA147 den begrenzten GS-Formatanschluss187219 für bekannte Vierergruppen;187218 bleibt Kontext. Keine neue Karte, Feinziele und Grenzen unverändert.154 Karten,120 stufengleich,34 stufenübergreifend,343 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.489.
+
+GS187220 für den bekannten lokalen Nachbarbezug auf bestehenderMA148 fachlich integrieren; keine neue Karte allein für Entdeckerpäckchen und keine Aufgaben/Lernhandlungen automatisch vorschlagen. Eigenständiges Beschreiben, längere Fortsetzungen, Regelentdeckung und Wahlbereichsvoraussetzungen187218 bleiben gesondert offen; danach Multiplikationskontrolle187217.187219 ist aufMA147 ausschließlich für eine bekannte endliche Vierergruppe integriert,187218 nur Kontext; Produktkonstanz gemäßMA212 nicht gedeckt. Deutsch bleibt abgeschlossen.

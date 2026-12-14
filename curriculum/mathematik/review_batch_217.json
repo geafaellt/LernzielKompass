@@ -1,0 +1,61 @@
+{
+  "id": "MA-217",
+  "date": "2026-12-14",
+  "base_commit": "287cb10d32819bd426fc6c1b16e9d604bb40f842",
+  "status": "integrated_with_documented_limits",
+  "decision": "Ergänzung MA217: GS187219 strukturierte Aufgabenformate ist ausschließlich für die bekannte endliche Aufgabenfamilie als Vierergruppe angeschlossen.187218 ist übergeordneter Musterkontext, keine vollständig geprüfte eigene Zuordnung. Die Vierergruppe ausFSP35442 ist Bemerkungsbeleg unterKennen35439; ihre bekannte Umkehr-/Vertauschungsstruktur entspricht dem bestehenden mathematischen Feinziel. Kein Vorschlag einer konkreten Aufgabe, Lernhandlung oder eines Hilfsmittels. Keine vollständige GS-Formatdeckung: Produktkonstanz durch gegensinniges Verändern aus der GS-Bemerkung bleibt gemäßMA212 ohne hinreichenden direkten Beleg; freie Musterentdeckung, eigenständige Beschreibung und beliebiges Fortsetzen bleiben offen. Alle bisherigen Grenzen einschließlich positiver Faktoren, Faktor1, zusammenfallender Gleichungen und sämtlicher Zwischen-/Kontrollwerte bleiben erhalten.",
+  "source_review": {
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187219",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187218",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187205",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35442",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35441",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35443"
+    ],
+    "method": "Amtliche HTML-Zielzeilen erneut geprüft; MA216-Prüfung beider FSP-Bänder und MA212-Abgrenzung übernommen. Keine neue PDF-Bildprüfung."
+  },
+  "fsp_12_review": {
+    "ids": [
+      "page139_37816",
+      "page139_37885",
+      "page139_37950",
+      "page139_38021",
+      "page139_38022",
+      "page139_38035"
+    ],
+    "decision": "Mengenstruktur, additive Wege, Schrittzählen und allgemeines Knobeln ergeben keinen konkreten multiplikativen Vierergruppenbeleg. Kleinerer Zahlenraum20 allein kein Ausschlussgrund."
+  },
+  "prerequisites": "Bekannte Multiplikation mit positiven ganzen Faktoren als didaktische Voraussetzung. Faktoren, Produkt, Dividenden, Divisoren, Quotienten sowie alle tatsächlich berechneten Zwischen- und Kontrollwerte bleiben bis 100. Keine zeitweilige Überschreitung mit späterem Ausgleich. Faktor1 und gleiche Faktoren zulässig; zusammenfallende Gleichungen nicht doppelt als verschieden zählen. Division nur exakt und durch einen positiven Faktor, nie durch null. Keine Pflicht zu vier verschiedenen Gleichungen, kein freies Berechnen beliebiger Produkte, keine Restdivision, Bruchquotienten oder Einheitenumrechnungen. Aufgaben und Hilfsmittel bestimmt die Lehrkraft; eigene Entwürfe fachlich prüfen.",
+  "uncertainty": "Eine bekannte endliche Familie trägt nur den begrenzten Strukturanschluss; Beschreiben, beliebiges Fortsetzen und freies Forschen nicht mitgedeckt.",
+  "counts": {
+    "cards": 154,
+    "new_cards": 0,
+    "same_band": 120,
+    "cross_band": 34,
+    "sources": 343,
+    "inventory_rows": 256,
+    "new_inventory_rows": 0,
+    "open_questions": 24
+  },
+  "next_step": "GS187220 für den bekannten lokalen Nachbarbezug auf bestehenderMA148 fachlich integrieren; keine neue Karte allein für Entdeckerpäckchen und keine Aufgaben/Lernhandlungen automatisch vorschlagen. Eigenständiges Beschreiben, längere Fortsetzungen, Regelentdeckung und Wahlbereichsvoraussetzungen187218 bleiben gesondert offen; danach Multiplikationskontrolle187217.187219 ist aufMA147 ausschließlich für eine bekannte endliche Vierergruppe integriert,187218 nur Kontext; Produktkonstanz gemäßMA212 nicht gedeckt. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "update-mathematik.py",
+      "prepare-pages.py",
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "check-mathematik-live-ma-217.cjs (lokal)",
+      "check-learning-levels.cjs (467 Karten/934 Seiten)"
+    ],
+    "preservation": "153 andere Karten unverändert; MA147-Feinziele und Geltungsbereich unverändert.",
+    "limits": "Keine UI-Logikänderung; gezielte Browserprüfung MA049/147, keine neue PDF-Bildprüfung. Live-Prüfung ausstehend."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.489"
+  }
+}
