@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-14.3",
+  "version": "MA-2026-12-14.4",
   "checked_on": "2026-12-14",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2167,6 +2167,12 @@
       "id": "Q-MA-page912_187219",
       "title": "GS Mathematik3 · strukturierte Aufgabenformate",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187219",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187220",
+      "title": "GS Mathematik3 · Entdeckerpäckchen und multiplikative Aufgaben",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187220",
       "version": "2026"
     }
   ],
@@ -14267,7 +14273,7 @@
       "theme": "Multiplikative Nachbaraufgaben in Klasse 3",
       "app_area": "MA-page912_1999",
       "status": "Begrenzter stufengleicher Anschluss · FSP-Zahlenraum didaktisch abgeleitet",
-      "gs_anchor": "GS Mathematik Kl.3 · Zahl und Operation · Nachbaraufgaben unter Übertragen bis 1 000",
+      "gs_anchor": "GS Mathematik Kl.3 · Zahl und Operation · Nachbaraufgaben unter Übertragen bis 1 000;187220 als begrenzter lokaler Strukturbezug,187218 nur Kontext",
       "fsp_anchor": "FSP Lernen Mathematik Kl.3/4 · Einer braucht den anderen · Multiplikative Nachbaraufgaben als Bemerkung unter Kennen",
       "gs_operator": "Übertragen",
       "fsp_operator": "Kennen",
@@ -14275,7 +14281,9 @@
       "gs_target_ids": [
         "page912_187205",
         "page912_187207",
-        "page912_187210"
+        "page912_187210",
+        "page912_187218",
+        "page912_187220"
       ],
       "fsp_target_ids": [
         "page139_35439",
@@ -14287,7 +14295,9 @@
         "Q-MA-page912_187210",
         "Q-MA-page139_35439",
         "Q-MA-page139_35442",
-        "Q-MA-page139_35415"
+        "Q-MA-page139_35415",
+        "Q-MA-page912_187218",
+        "Q-MA-page912_187220"
       ],
       "stage_alignment": {
         "gs_anchor_grade": "3",
@@ -14298,7 +14308,7 @@
         "relation": "same-band"
       },
       "content_review_required": true,
-      "app_review_message": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187210 ist ein Unterunterziel unter187207 und Übertragen187205; die Bemerkung zeigt den Übergang von10·8 zu11·8. FSP35442 unterKennen35439 belegt Nachbaraufgaben in der Bemerkung am Übergang von5·8 zu6·8. Der gemeinsame Kern ist ein um genau eins erhöhter Faktor bei unverändertem zweiten Faktor; das bekannte Produkt wächst um diesen zweiten Faktor. Die entsprechende Verringerung um eins ist als didaktische Umkehrung dieser Nachbarbeziehung aufgenommen, kein zusätzlicher ausdrücklicher FSP-Zieltext. Ausgangsprodukt und Beziehung müssen bekannt sein; FSP im gelernten, GS im vergleichbaren Kontext. Es werden keine beliebigen unbekannten Produkte oder allgemeinen Rechengesetzbeweise verlangt. GS bis 1 000 ausdrücklich aus187205; FSP bis 100 didaktisch aus dem übergreifenden Operationsziel35415, nicht als eigene Grenze35442. Alle ursprünglichen und veränderten Faktoren, Ausgangs-/Zielprodukte, Additions-/Subtraktionsbeträge und tatsächlichen Zwischen-/Kontrollwerte bleiben im jeweiligen Rahmen. Nichtnegative ganze Zahlen; bei Verringerung erster Faktor mindestens1. Null und Eins sind zulässig; bei zweitem Faktor0 bleibt das Produkt0. Keine vollständige GS-Zieldeckung oberhalb100 bis1000, keine gleichzeitige Veränderung beider Faktoren, freien Strategiesammlungen oder Division. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
+      "app_review_message": "Stufengleicher Teilanschluss GS3 → FSP3/4. GS187210 ist ein Unterunterziel unter187207 und Übertragen187205; die Bemerkung zeigt den Übergang von10·8 zu11·8. FSP35442 unterKennen35439 belegt Nachbaraufgaben in der Bemerkung am Übergang von5·8 zu6·8. Der gemeinsame Kern ist ein um genau eins erhöhter Faktor bei unverändertem zweiten Faktor; das bekannte Produkt wächst um diesen zweiten Faktor. Die entsprechende Verringerung um eins ist als didaktische Umkehrung dieser Nachbarbeziehung aufgenommen, kein zusätzlicher ausdrücklicher FSP-Zieltext. Ausgangsprodukt und Beziehung müssen bekannt sein; FSP im gelernten, GS im vergleichbaren Kontext. Es werden keine beliebigen unbekannten Produkte oder allgemeinen Rechengesetzbeweise verlangt. GS bis 1 000 ausdrücklich aus187205; FSP bis 100 didaktisch aus dem übergreifenden Operationsziel35415, nicht als eigene Grenze35442. Alle ursprünglichen und veränderten Faktoren, Ausgangs-/Zielprodukte, Additions-/Subtraktionsbeträge und tatsächlichen Zwischen-/Kontrollwerte bleiben im jeweiligen Rahmen. Nichtnegative ganze Zahlen; bei Verringerung erster Faktor mindestens1. Null und Eins sind zulässig; bei zweitem Faktor0 bleibt das Produkt0. Keine vollständige GS-Zieldeckung oberhalb100 bis1000, keine gleichzeitige Veränderung beider Faktoren, freien Strategiesammlungen oder Division. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert. Ergänzung MA218: GS187220 Nutzen von Entdeckerpäckchen zum Lösen multiplikativer Aufgaben ist ausschließlich für den bekannten lokalen Nachbarzusammenhang angeschlossen.187218 bleibt übergeordneter Musterkontext, keine vollständig geprüfte eigene Zuordnung. FSP35442 belegt Nachbaraufgaben in der Bemerkung unterKennen35439. Ein bekannter Nachbarschritt kann den mathematischen Zusammenhang innerhalb einer von der Lehrkraft gewählten Struktur bilden; der Formatname allein reicht nicht. Bloßes isoliertes Neuberechnen genügt weiterhin nicht. Kein Vorschlag einer konkreten Aufgabe, Lernhandlung oder eines Hilfsmittels. Keine vollständige GS-Zieldeckung: freies Forschen, unbekannte Regeln, längere Folgen, Produktkonstanz und gleichzeitiges Verändern beider Faktoren bleiben ungedeckt. Erhöhung um1 ist ausdrücklich als Beispiel belegt; Verringerung bleibt didaktische Umkehrung. Alle bisherigen Grenzen einschließlich Nullfällen, unverändertem zweitem Faktor und sämtlichen Zwischen-/Kontrollwerten bleiben erhalten.",
       "shared_object_suggestion": "Ein benachbarter Faktor und die dadurch veränderte Anzahl gleich großer Gruppen.",
       "fine_goals": [
         {
@@ -14331,15 +14341,16 @@
         "planning_rule": "Bekanntes Ausgangsprodukt; genau ein erster Faktor wird um1 erhöht oder verringert, zweiter Faktor bleibt unverändert. Bei Verringerung erster Faktor mindestens1. Alle ursprünglichen und veränderten Faktoren, beide Produkte, hinzugefügten/abgezogenen Beträge sowie tatsächlich berechneten Zwischen-/Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100. Null und Eins zulässig; zweiter Faktor0 ergibt vor und nach dem Schritt Produkt0. Auch bei Produkt0 darf ein veränderter Faktor nicht über100 liegen. Keine vorübergehende Überschreitung mit späterem Ausgleich, negativen Zahlen, Bruchteile, Division oder Einheitenumrechnungen. Verringerung ausdrücklich didaktisch aus der Nachbarbeziehung abgeleitet. Aufgaben und Hilfsmittel bestimmt die Lehrkraft; eigene Entwürfe fachlich prüfen."
       },
       "evidence_classification": {
-        "gs": "187210 Unterunterziel unter187207 und Hauptziel187205/Übertragen; konkreter positiver Nachbarschritt in der Bemerkung. Zahlenraum1000 ausdrücklich im Hauptziel.",
+        "gs": "187210 Unterunterziel unter187207 und Hauptziel187205/Übertragen; konkreter positiver Nachbarschritt in der Bemerkung. Zahlenraum1000 ausdrücklich im Hauptziel. Zusätzlich187220 unter187218/187205 ausschließlich für die Nutzung des bekannten lokalen Nachbarzusammenhangs zugeordnet;187218 nur Kontext. Keine allgemeine Entdeckungs- oder Forschungsleistung.",
         "fsp": "35442 Zielzeile zu Lösungswegen unter35439/Kennen; multiplikative Nachbaraufgabe in Bemerkung. Negativer Nachbarschritt didaktische Umkehrung, kein wörtlicher Unterzieltext.",
         "context_only_gs_ids": [
           "page912_187205",
-          "page912_187207"
+          "page912_187207",
+          "page912_187218"
         ]
       },
       "scope_review": {
-        "batch": "MA-203",
+        "batch": "MA-218",
         "decision": "derived",
         "target_limit_explicit": false
       }

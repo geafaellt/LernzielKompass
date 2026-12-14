@@ -911,3 +911,10 @@ Zuerst GS187219 strukturierte Aufgabenformate als begrenzten Vierergruppen-Ansch
 MA217 ergänzt aufMA147 den begrenzten GS-Formatanschluss187219 für bekannte Vierergruppen;187218 bleibt Kontext. Keine neue Karte, Feinziele und Grenzen unverändert.154 Karten,120 stufengleich,34 stufenübergreifend,343 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.489.
 
 GS187220 für den bekannten lokalen Nachbarbezug auf bestehenderMA148 fachlich integrieren; keine neue Karte allein für Entdeckerpäckchen und keine Aufgaben/Lernhandlungen automatisch vorschlagen. Eigenständiges Beschreiben, längere Fortsetzungen, Regelentdeckung und Wahlbereichsvoraussetzungen187218 bleiben gesondert offen; danach Multiplikationskontrolle187217.187219 ist aufMA147 ausschließlich für eine bekannte endliche Vierergruppe integriert,187218 nur Kontext; Produktkonstanz gemäßMA212 nicht gedeckt. Deutsch bleibt abgeschlossen.
+
+
+## MA-218 · Lokaler Nachbarzusammenhang
+
+MA218 ergänzt aufMA148 den begrenzten GS-Anschluss187220 für den bekannten lokalen Nachbarzusammenhang;187218 bleibt Kontext. Keine neue Karte, Feinziele und Grenzen unverändert.154 Karten,120 stufengleich,34 stufenübergreifend,344 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.490.
+
+GS187218 eigene Anforderungen getrennt prüfen: Beschreiben eines bekannten multiplikativen Zusammenhangs, längere endliche Fortsetzung und Regelentdeckung. FSP35415 Sprachziel,35442 Kernfolgen/Nachbarbezug sowie35571/35578/35580 Knobel-Wahlbereich mit eigenen Voraussetzungen unterscheiden; beide Bänder prüfen. Keine ganze Musterdeckung ausMA147/148 ableiten. Danach Multiplikationskontrolle187217.187220 ist aufMA148 nur für den bekannten lokalen Nachbarzusammenhang integriert. Deutsch bleibt abgeschlossen.

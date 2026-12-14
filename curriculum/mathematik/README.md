@@ -1,6 +1,6 @@
-# Mathematik-Abgleich · MA-217
+# Mathematik-Abgleich · MA-218
 
-**Aktueller Fortsetzungspunkt MA-217:** GS187220 für den bekannten lokalen Nachbarbezug auf bestehenderMA148 fachlich integrieren; keine neue Karte allein für Entdeckerpäckchen und keine Aufgaben/Lernhandlungen automatisch vorschlagen. Eigenständiges Beschreiben, längere Fortsetzungen, Regelentdeckung und Wahlbereichsvoraussetzungen187218 bleiben gesondert offen; danach Multiplikationskontrolle187217.187219 ist aufMA147 ausschließlich für eine bekannte endliche Vierergruppe integriert,187218 nur Kontext; Produktkonstanz gemäßMA212 nicht gedeckt. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-218:** GS187218 eigene Anforderungen getrennt prüfen: Beschreiben eines bekannten multiplikativen Zusammenhangs, längere endliche Fortsetzung und Regelentdeckung. FSP35415 Sprachziel,35442 Kernfolgen/Nachbarbezug sowie35571/35578/35580 Knobel-Wahlbereich mit eigenen Voraussetzungen unterscheiden; beide Bänder prüfen. Keine ganze Musterdeckung ausMA147/148 ableiten. Danach Multiplikationskontrolle187217.187220 ist aufMA148 nur für den bekannten lokalen Nachbarzusammenhang integriert. Deutsch bleibt abgeschlossen.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
@@ -2698,3 +2698,10 @@ Zuerst GS187219 strukturierte Aufgabenformate als begrenzten Vierergruppen-Ansch
 MA217 ergänzt aufMA147 den begrenzten GS-Formatanschluss187219 für bekannte Vierergruppen;187218 bleibt Kontext. Keine neue Karte, Feinziele und Grenzen unverändert.154 Karten,120 stufengleich,34 stufenübergreifend,343 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.489.
 
 GS187220 für den bekannten lokalen Nachbarbezug auf bestehenderMA148 fachlich integrieren; keine neue Karte allein für Entdeckerpäckchen und keine Aufgaben/Lernhandlungen automatisch vorschlagen. Eigenständiges Beschreiben, längere Fortsetzungen, Regelentdeckung und Wahlbereichsvoraussetzungen187218 bleiben gesondert offen; danach Multiplikationskontrolle187217.187219 ist aufMA147 ausschließlich für eine bekannte endliche Vierergruppe integriert,187218 nur Kontext; Produktkonstanz gemäßMA212 nicht gedeckt. Deutsch bleibt abgeschlossen.
+
+
+## MA-218 · Lokaler Nachbarzusammenhang
+
+MA218 ergänzt aufMA148 den begrenzten GS-Anschluss187220 für den bekannten lokalen Nachbarzusammenhang;187218 bleibt Kontext. Keine neue Karte, Feinziele und Grenzen unverändert.154 Karten,120 stufengleich,34 stufenübergreifend,344 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.490.
+
+GS187218 eigene Anforderungen getrennt prüfen: Beschreiben eines bekannten multiplikativen Zusammenhangs, längere endliche Fortsetzung und Regelentdeckung. FSP35415 Sprachziel,35442 Kernfolgen/Nachbarbezug sowie35571/35578/35580 Knobel-Wahlbereich mit eigenen Voraussetzungen unterscheiden; beide Bänder prüfen. Keine ganze Musterdeckung ausMA147/148 ableiten. Danach Multiplikationskontrolle187217.187220 ist aufMA148 nur für den bekannten lokalen Nachbarzusammenhang integriert. Deutsch bleibt abgeschlossen.

@@ -1,0 +1,61 @@
+{
+  "id": "MA-218",
+  "date": "2026-12-14",
+  "base_commit": "8883f6dc9b7358fdeb021de365354e7142fa571a",
+  "status": "integrated_with_documented_limits",
+  "decision": "Ergänzung MA218: GS187220 Nutzen von Entdeckerpäckchen zum Lösen multiplikativer Aufgaben ist ausschließlich für den bekannten lokalen Nachbarzusammenhang angeschlossen.187218 bleibt übergeordneter Musterkontext, keine vollständig geprüfte eigene Zuordnung. FSP35442 belegt Nachbaraufgaben in der Bemerkung unterKennen35439. Ein bekannter Nachbarschritt kann den mathematischen Zusammenhang innerhalb einer von der Lehrkraft gewählten Struktur bilden; der Formatname allein reicht nicht. Bloßes isoliertes Neuberechnen genügt weiterhin nicht. Kein Vorschlag einer konkreten Aufgabe, Lernhandlung oder eines Hilfsmittels. Keine vollständige GS-Zieldeckung: freies Forschen, unbekannte Regeln, längere Folgen, Produktkonstanz und gleichzeitiges Verändern beider Faktoren bleiben ungedeckt. Erhöhung um1 ist ausdrücklich als Beispiel belegt; Verringerung bleibt didaktische Umkehrung. Alle bisherigen Grenzen einschließlich Nullfällen, unverändertem zweitem Faktor und sämtlichen Zwischen-/Kontrollwerten bleiben erhalten.",
+  "source_review": {
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187220",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187218",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187205",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35442",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35439",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35415"
+    ],
+    "method": "Amtliche HTML-Zielzeilen erneut geprüft; MA216-Prüfung beider FSP-Bänder und MA203-Nachbargrenzen herangezogen. Keine neue PDF-Bildprüfung."
+  },
+  "fsp_12_review": {
+    "ids": [
+      "page139_37816",
+      "page139_37885",
+      "page139_37950",
+      "page139_38021",
+      "page139_38022",
+      "page139_38035"
+    ],
+    "decision": "Mengenstruktur, additive Wege, Schrittzählen und allgemeines Knobeln ergeben keinen konkreten multiplikativen Nachbarbeleg. Kleinerer Zahlenraum20 allein kein Ausschlussgrund."
+  },
+  "prerequisites": "Bekanntes Ausgangsprodukt; genau ein erster Faktor wird um1 erhöht oder verringert, zweiter Faktor bleibt unverändert. Bei Verringerung erster Faktor mindestens1. Alle ursprünglichen und veränderten Faktoren, beide Produkte, hinzugefügten/abgezogenen Beträge sowie tatsächlich berechneten Zwischen-/Kontrollwerte bleiben nichtnegative ganze Zahlen bis 100. Null und Eins zulässig; zweiter Faktor0 ergibt vor und nach dem Schritt Produkt0. Auch bei Produkt0 darf ein veränderter Faktor nicht über100 liegen. Keine vorübergehende Überschreitung mit späterem Ausgleich, negativen Zahlen, Bruchteile, Division oder Einheitenumrechnungen. Verringerung ausdrücklich didaktisch aus der Nachbarbeziehung abgeleitet. Aufgaben und Hilfsmittel bestimmt die Lehrkraft; eigene Entwürfe fachlich prüfen.",
+  "uncertainty": "Nur bekannte lokale Beziehung, keine generelle Gleichsetzung von Nachbaraufgabe und Entdeckerpäckchen. Beziehung muss innerhalb des gewählten Zusammenhangs genutzt werden.",
+  "counts": {
+    "cards": 154,
+    "new_cards": 0,
+    "same_band": 120,
+    "cross_band": 34,
+    "sources": 344,
+    "inventory_rows": 256,
+    "new_inventory_rows": 0,
+    "open_questions": 24
+  },
+  "next_step": "GS187218 eigene Anforderungen getrennt prüfen: Beschreiben eines bekannten multiplikativen Zusammenhangs, längere endliche Fortsetzung und Regelentdeckung. FSP35415 Sprachziel,35442 Kernfolgen/Nachbarbezug sowie35571/35578/35580 Knobel-Wahlbereich mit eigenen Voraussetzungen unterscheiden; beide Bänder prüfen. Keine ganze Musterdeckung ausMA147/148 ableiten. Danach Multiplikationskontrolle187217.187220 ist aufMA148 nur für den bekannten lokalen Nachbarzusammenhang integriert. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "update-mathematik.py",
+      "prepare-pages.py",
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "check-mathematik-live-ma-218.cjs (lokal)",
+      "check-learning-levels.cjs (467 Karten/934 Seiten)"
+    ],
+    "preservation": "153 andere Karten unverändert; MA148-Feinziele und Geltungsbereich unverändert.",
+    "limits": "Keine UI-Logikänderung; gezielte Browserprüfung MA049/148, keine neue PDF-Bildprüfung. Live-Prüfung ausstehend."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.490"
+  }
+}
