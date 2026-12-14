@@ -1,6 +1,6 @@
-# Mathematik-Abgleich · MA-215
+# Mathematik-Abgleich · MA-216
 
-**Aktueller Fortsetzungspunkt MA-215:** GS187218/187219/187220 Muster und strukturierte Aufgabenformate gemeinsam gegen beide FSP-Bänder prüfen. FSP35442 Vierergruppen als eigenen positiven Formatkandidaten berücksichtigen; nicht mit unbelegter Produktkonstanz oder allgemeiner Musterfortsetzung gleichsetzen. Danach Multiplikationskontrolle187217.187216 ist aufMA153 für Anzahlhälften undMA154 für spiegelbildliche Rechteckhälften begrenzt integriert; Viertel/drei Viertel gemäßMA213 ohne hinreichenden konkreten Beleg, keine vollständige Bruchteildeckung. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-216:** Zuerst GS187219 strukturierte Aufgabenformate als begrenzten Vierergruppen-Anschluss auf bestehenderMA147 integrieren.187218 bleibt übergeordnetes Musterziel als Kontext, nicht pauschal vollständig zugeordnet. GS Übertragen187205/FSP Kennen35439, GS1000 ausdrücklich/FSP100 didaktisch aus35415; bestehende positive Faktoren und sämtliche Zwischen-/Kontrollgrenzen erhalten. Danach GS187220 für den bekannten lokalen Nachbarbezug aufMA148 prüfen und integrieren, ohne Entdeckerpäckchen als Aufgabe vorzuschlagen. Eigenständiges Beschreiben, längere Fortsetzungen, Regelentdeckung und Wahlbereichsvoraussetzungen187218 bleiben gesondert offen; anschließend Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
@@ -2684,3 +2684,10 @@ GS187216 flächige Hälfte über FSP35432/35434 gesondert integrieren: GS Übert
 MA154 integriert die Hälfte einer vertrauten Rechteckfläche als qualitativen Spiegelhalbierungsfall. GS Übertragen/FSP Kennen, fachspezifischer Geltungsbereich ohne erfundene Zahlenobergrenze.154 Karten,120 stufengleich,34 stufenübergreifend,341 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.488. MA098 undMA153 unverändert.
 
 GS187218/187219/187220 Muster und strukturierte Aufgabenformate gemeinsam gegen beide FSP-Bänder prüfen. FSP35442 Vierergruppen als eigenen positiven Formatkandidaten berücksichtigen; nicht mit unbelegter Produktkonstanz oder allgemeiner Musterfortsetzung gleichsetzen. Danach Multiplikationskontrolle187217.187216 ist aufMA153 für Anzahlhälften undMA154 für spiegelbildliche Rechteckhälften begrenzt integriert; Viertel/drei Viertel gemäßMA213 ohne hinreichenden konkreten Beleg, keine vollständige Bruchteildeckung. Deutsch bleibt abgeschlossen.
+
+
+## MA-216 · Muster und Formate getrennt
+
+MA216 trennt Musterziel187218, Formatzeile187219 und Entdeckerpäckchen187220. Vierergruppe und lokaler Nachbarbezug sind begrenzte positive Kandidaten aufMA147/148; Beschreiben, längere Fortsetzung und freie Regelentdeckung bleiben gesondert offen.154 Karten,341 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.488 unverändert.
+
+Zuerst GS187219 strukturierte Aufgabenformate als begrenzten Vierergruppen-Anschluss auf bestehenderMA147 integrieren.187218 bleibt übergeordnetes Musterziel als Kontext, nicht pauschal vollständig zugeordnet. GS Übertragen187205/FSP Kennen35439, GS1000 ausdrücklich/FSP100 didaktisch aus35415; bestehende positive Faktoren und sämtliche Zwischen-/Kontrollgrenzen erhalten. Danach GS187220 für den bekannten lokalen Nachbarbezug aufMA148 prüfen und integrieren, ohne Entdeckerpäckchen als Aufgabe vorzuschlagen. Eigenständiges Beschreiben, längere Fortsetzungen, Regelentdeckung und Wahlbereichsvoraussetzungen187218 bleiben gesondert offen; anschließend Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.
