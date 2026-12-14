@@ -92,8 +92,14 @@
     "limits": "Reine Auditänderung; keine neue Browserprüfung. Letzter lokaler und Live-Browsernachweis MA221. Keine neue PDF-Bildprüfung."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-222",
+    "status": "published",
     "app_changed": false,
-    "app_version": "1.492"
+    "app_version": "1.492",
+    "commit": "53cdbefb1ee9e7d7406f1687d048d90270f22ee8",
+    "pages_run": "https://github.com/geafaellt/LernzielKompass/actions/runs/49364697692",
+    "pages_status": "success",
+    "live_sha256": "d37539041661dcc06d9948c66d96ae5e4ea7c186c09b47124b9a9d742d902594",
+    "live_comparison": "Byte-identisch mit index.html und dist/index.html; keine neue Browserprüfung bei reiner Auditänderung. Letzter Live-Browsernachweis MA221."
   }
 }
