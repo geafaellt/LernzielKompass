@@ -1,0 +1,195 @@
+{
+  "id": "MA-223",
+  "date": "2026-12-14",
+  "base_commit": "efeefdbab49ab9521dc4faa68b196ff7c5bcae10",
+  "status": "block_resolved_with_documented_limits",
+  "source_review": {
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139",
+    "method": "Beide amtlichen HTML-Pläne gelesen, GS vollständig frisch geladen und alle489 eindeutigen Zielzeilen erfasst. FSP35441/35443 und ausdrücklich nur Divisionskontrolle35447 getrennt geprüft; Definitionen und Elternziele wie MA222. Keine neue PDF-Bildprüfung."
+  },
+  "new_cards": [
+    "MA-156",
+    "MA-157"
+  ],
+  "fsp_12_review": "38021/38022/38035 vorbereitende Strategien imWahlbereich4,37889 additive Kontrolle. Keine konkrete multiplikative Regel-/Kontrolldeckung allein daraus. Kein Ausschluss nur wegen Zahlenraum20. Stufengleiche3/4-Belege bevorzugt.",
+  "rule_selection": "GS bis1000 ausdrücklich aus187205, für diesen Ausschnitt bis100 didaktisch gewählt. FSP bis100 didaktisch aus übergreifendem35415, nicht als Grenze des Wahlbereichsziels35571 ausgeben. Positive ganze Ausgangsglieder1..10 (alle außer letztem), angebotene feste Faktoren1..10; jedes Kandidatenprodukt einschließlich verworfener Kandidaten und alle tatsächlich berechneten Zwischen-/Kontrollwerte bis100. Letztes Folgenglied darf bis100 reichen, wird aber nicht ohne erneute Bereichsprüfung zum Eingang einer weiteren Multiplikation. Nullfälle, Division, wechselnde Faktoren und freie Fortsetzung bleiben außerhalb.",
+  "multiplication_control": "GS187217 Kontrolle von Lösungen durch Umkehroperation unterÜbertragen187205 erhält einen weiteren begrenzten stufengleichen Anschluss. FSP35441 nennt die Beziehung zwischen Multiplikation und Division, mit Rückgängigmachen multiplikativer Handlungen in der Bemerkung;35443 nennt die Zuordnung zur jeweiligen Umkehroperation in der Bemerkung. Beide unterKennen35439. Die Nutzung dieser Beziehung als Multiplikationskontrolle ist ausdrücklich didaktisch konkretisiert, keine wörtliche FSP-Kontrollzielzeile.35447 gilt ausdrücklich nur für Divisionskontrolle und wird nicht umetikettiert. GS bis1 000 ausdrücklich; gewählter Ausschnitt100. FSP bis100 didaktisch aus übergreifendem35415, keine eigene Obergrenze35441/35443. Zwei bekannte positive ganzzahlige Faktoren von1 bis10. Kontrolliert wird ein vermutetes positives Produkt bis100 durch Division durch einen unveränderten Faktor. Die Vermutung muss durch diesen Faktor ohne Rest teilbar sein; der Kontrollquotient liegt von1 bis10. Auch falsche Vermutungen sind zulässig, wenn diese Voraussetzungen erfüllt sind. Alle Faktoren, das tatsächliche und das vermutete Produkt, Kontrollquotienten und sämtliche Zwischenwerte bleiben positive ganze Zahlen bis 100. Keine Nullfaktoren, Division durch0, Rest- oder Bruchquotienten. Keine zusätzliche Pflicht zur Fehlerkorrektur. Keine vollständige GS-Zieldeckung: Zahlen oberhalb100, Nullfälle und Vermutungen mit nichtganzzahligem Kontrollquotienten bleiben außerhalb. FSP1/2-Kontrolle37889 steht im additiven Kontext und trägt diesen multiplikativen Anschluss nicht; Zahlenraum20 allein ist kein Ausschlussgrund. Aufgaben, Lernhandlungen und Hilfsmittel entscheidet die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
+  "block_decisions": [
+    {
+      "gs_id": "page912_187205",
+      "cards": "",
+      "decision": "MA-202: Aufgabenfamilien187209 im dokumentierten Umfang integriert. GS Übertragen aus187205/FSP Kennen35439; GS1000 ausdrücklich/FSP100 didaktisch. Positive Faktoren, bekannte Ausgangsmultiplikation, exakte Division; Faktor1 und gleiche Faktoren zulässig. Keine vollständige GS-Zieldeckung. Haupt-/Unterzielrahmen weiterhin offen. Nur Kontext, keine Deckungszuordnung aufMA147. MA-203: Nachbarbezug187210 aufMA148; dieser Rahmen bleibt offen und nur Kontext. MA-204: Regeln2/5/10 aufMA149; Rahmen weiterhin offen und nur Kontext. MA-205: Divisionskontrolle aufMA150; Hauptziel weiterhin offen, nur Kontext. MA-223: Abschlussentscheidung im dokumentierten Umfang; frühere offene Rahmenvermerke sind durch die Blockbilanz ersetzt. Grenzen der Zieldeckung sind keine neuen Prüfaufträge."
+    },
+    {
+      "gs_id": "page912_187207",
+      "cards": "",
+      "decision": "MA-202: Aufgabenfamilien187209 im dokumentierten Umfang integriert. GS Übertragen aus187205/FSP Kennen35439; GS1000 ausdrücklich/FSP100 didaktisch. Positive Faktoren, bekannte Ausgangsmultiplikation, exakte Division; Faktor1 und gleiche Faktoren zulässig. Keine vollständige GS-Zieldeckung. Haupt-/Unterzielrahmen weiterhin offen. Nur Kontext, keine Deckungszuordnung aufMA147. MA-203: Nachbarbezug187210 aufMA148; dieser Rahmen bleibt offen und nur Kontext. MA-204: Regeln2/5/10 aufMA149; Rahmen weiterhin offen und nur Kontext. MA-223: Abschlussentscheidung im dokumentierten Umfang; frühere offene Rahmenvermerke sind durch die Blockbilanz ersetzt. Grenzen der Zieldeckung sind keine neuen Prüfaufträge."
+    },
+    {
+      "gs_id": "page912_187208",
+      "cards": "MA-152",
+      "decision": "MA-211: Faktor10 als enger Sonderfall stufengleich aufMA152 integriert. Weiterer Faktor1..10, Produkte bis100, einschließlich10mal10. GS Übertragen1000 ausdrücklich, Ausschnitt100 gewählt; FSP Kennen100 didaktisch aus35415. Keine vollständige Vielfachenmultiplikation, Zehneranalogie, Nullfälle oder Division. Beide Bänder geprüft; review_batch_211.json. MA-223: Abschlussentscheidung im dokumentierten Umfang; frühere offene Rahmenvermerke sind durch die Blockbilanz ersetzt. Grenzen der Zieldeckung sind keine neuen Prüfaufträge."
+    },
+    {
+      "gs_id": "page912_187209",
+      "cards": "MA-147",
+      "decision": "MA-202: Aufgabenfamilien187209 im dokumentierten Umfang integriert. GS Übertragen aus187205/FSP Kennen35439; GS1000 ausdrücklich/FSP100 didaktisch. Positive Faktoren, bekannte Ausgangsmultiplikation, exakte Division; Faktor1 und gleiche Faktoren zulässig. Keine vollständige GS-Zieldeckung. Grenzen siehe review_batch_202.json; keine erneute Erstzählung. MA-223: Abschlussentscheidung im dokumentierten Umfang; frühere offene Rahmenvermerke sind durch die Blockbilanz ersetzt. Grenzen der Zieldeckung sind keine neuen Prüfaufträge."
+    },
+    {
+      "gs_id": "page912_187210",
+      "cards": "MA-148",
+      "decision": "MA-203: begrenzter stufengleicher Anschluss integriert. GSÜbertragen187205/FSPKennen35439. Erhöhter Faktor als Bemerkungsbeleg35442, verringerter Faktor didaktische Umkehrung. GS1000 ausdrücklich/FSP100 didaktisch, alle Faktoren, Produkte und tatsächlichen Zwischen-/Kontrollwerte begrenzt. Keine vollständige GS-Zieldeckung; Grenzen im Prüfpaket. MA-223: Abschlussentscheidung im dokumentierten Umfang; frühere offene Rahmenvermerke sind durch die Blockbilanz ersetzt. Grenzen der Zieldeckung sind keine neuen Prüfaufträge."
+    },
+    {
+      "gs_id": "page912_187211",
+      "cards": "",
+      "decision": "MA-212: Produktkonstanz durch gegensinnige Faktorveränderung und Quotientenkonstanz durch gleichsinnige Dividend-/Divisorveränderung getrennt ohne hinreichenden direkten FSP1/2- oder3/4-Beleg bilanziert. Verdoppeln/Halbieren einzelner Zahlen, Vertauschen, Nachbar- und Umkehrbeziehungen nicht gleichsetzen. Keine Karte. Details review_batch_212.json. MA-223: Abschlussentscheidung im dokumentierten Umfang; frühere offene Rahmenvermerke sind durch die Blockbilanz ersetzt. Grenzen der Zieldeckung sind keine neuen Prüfaufträge."
+    },
+    {
+      "gs_id": "page912_187212",
+      "cards": "MA-151",
+      "decision": "MA-210: additive Faktorzerlegung aufMA151 stufengleich begrenzt integriert. Zwei bekannte Kernprodukte, erste Faktoren2/5, gleicher zweiter Faktor1..10, Summe4/7/10; alle Werte bis100. GS Übertragen1000 ausdrücklich, gewählter Ausschnitt100 didaktisch; FSP Kennen100 didaktisch aus35415. Keine ganze GS-Deckung; Dividendzerlegung gemäßMA209 ohne hinreichenden Verfahrensbeleg. MA047 unverändert. MA-223: Abschlussentscheidung im dokumentierten Umfang; frühere offene Rahmenvermerke sind durch die Blockbilanz ersetzt. Grenzen der Zieldeckung sind keine neuen Prüfaufträge."
+    },
+    {
+      "gs_id": "page912_187213",
+      "cards": "MA-149",
+      "decision": "MA-207: begrenzter stufengleicher Anschluss aufMA149: Teilbarkeitsentscheidung durch2/5/10. GS Übertragen aus187205, FSP Kennen aus35439/35444. GS1000 ausdrücklich/FSP100 didaktisch aus35415; sämtliche berechneten Zwischen- und Kontrollwerte begrenzt. Keine vollständige GS-Deckung. Restklärung inGS-Bemerkung und203453 nicht gedeckt; MA206-Nichtanschlussbegründung bleibt erhalten. MA-223: Abschlussentscheidung im dokumentierten Umfang; frühere offene Rahmenvermerke sind durch die Blockbilanz ersetzt. Grenzen der Zieldeckung sind keine neuen Prüfaufträge."
+    },
+    {
+      "gs_id": "page912_203453",
+      "cards": "",
+      "decision": "MA-206: kein hinreichender direkter Anschluss für formale Division mit Rest inFSP1/2 und3/4. Teilen, exakte Umkehrbeziehung und Kontrolle nicht als Restverfahren ausgeben. Ausdrücklicher Beleg38335 gehört zuFSP5/6 und bleibt außerhalb. Keine Karte; keine GS-Zieldeckung. Details review_batch_206.json. MA-223: Abschlussentscheidung im dokumentierten Umfang; frühere offene Rahmenvermerke sind durch die Blockbilanz ersetzt. Grenzen der Zieldeckung sind keine neuen Prüfaufträge."
+    },
+    {
+      "gs_id": "page912_187214",
+      "cards": "MA-149",
+      "decision": "MA-204: Regeln2/5/10 stufengleich aufMA149 integriert. GSÜbertragen187205/FSPKennen35439; GS1000 ausdrücklich/FSP100 didaktisch.3/9/100 in beiden FSP-Bändern ohne hinreichend konkreten direkten Regelbeleg;100 erst im außerhalb liegenden Klasse7 genannt. Keine ganze Zeile negativ; keine Deckung eigenständiger Quersummen-/Rest-/Fachwortziele. MA-223: Abschlussentscheidung im dokumentierten Umfang; frühere offene Rahmenvermerke sind durch die Blockbilanz ersetzt. Grenzen der Zieldeckung sind keine neuen Prüfaufträge."
+    },
+    {
+      "gs_id": "page912_187215",
+      "cards": "",
+      "decision": "MA-208: ohne hinreichenden direkten Anschluss inFSP1/2 und3/4 bilanziert. Regeln2/5/10 und allgemeines Zurückführen/Knobeln belegen keine Quersummenherleitung zur9. GS Übertragen aus187205; Herleiten ist Zielhandlung. Keine Karte, keine Deckung dieser Zeile. Details review_batch_208.json. MA-223: Abschlussentscheidung im dokumentierten Umfang; frühere offene Rahmenvermerke sind durch die Blockbilanz ersetzt. Grenzen der Zieldeckung sind keine neuen Prüfaufträge."
+    },
+    {
+      "gs_id": "page912_187216",
+      "cards": "MA-153;MA-154",
+      "decision": "MA-215: begrenzte Anschlüsse getrennt integriert: AnzahlhälfteMA153 (GS Übertragen/FSP Einblick gewinnen, FSP100 didaktisch) und spiegelbildliche RechteckhälfteMA154 (GS Übertragen/FSP Kennen, fachspezifisch ohne numerische Grenze). Keine volle Bruchteildeckung; Viertel/drei Viertel gemäßMA213 ohne hinreichenden konkreten Beleg. Kein allgemeiner Darstellungswechsel. Beide Bänder geprüft; review_batch_215.json. MA-223: Abschlussentscheidung im dokumentierten Umfang; frühere offene Rahmenvermerke sind durch die Blockbilanz ersetzt. Grenzen der Zieldeckung sind keine neuen Prüfaufträge."
+    },
+    {
+      "gs_id": "page912_187217",
+      "cards": "MA-150;MA-157",
+      "decision": "MA-223: Divisionskontrolle aufMA150 ausdrücklich, Multiplikationskontrolle aufMA157 aus35441/35443 didaktisch begrenzt integriert. Positive Faktoren und exakter Kontrollquotient1..10, Werte bis100; keine Null-/Rest-/Bruchfälle aufMA157. GS Übertragen/FSP Kennen. Im dokumentierten Umfang abgeschlossen."
+    },
+    {
+      "gs_id": "page912_187218",
+      "cards": "MA-148;MA-155;MA-156",
+      "decision": "MA-223: bekannter Nachbarbezug mit BeschreibungMA148, bekannte KernfolgenMA155 und bedingte bekannte MultiplikationsregelauswahlMA156 integriert. Freie Rekonstruktion, vollständige Regelklassifikation, weitere Regelklassen und allgemeine Eindeutigkeit sind nicht belegt; keine ganze Zieldeckung. Im dokumentierten Umfang abgeschlossen."
+    },
+    {
+      "gs_id": "page912_187219",
+      "cards": "MA-147",
+      "decision": "MA-217: bekannte endliche Vierergruppe als begrenzter Formatanschluss aufMA147 integriert. GS Übertragen1000 ausdrücklich/FSP Kennen100 didaktisch aus35415. Feinziele und Grenzen unverändert; keine vollständige Muster-/Formatdeckung. Produktkonstanz gemäßMA212 ohne hinreichenden Beleg. Beide Bänder geprüft; review_batch_217.json. MA-223: Abschlussentscheidung im dokumentierten Umfang; frühere offene Rahmenvermerke sind durch die Blockbilanz ersetzt. Grenzen der Zieldeckung sind keine neuen Prüfaufträge."
+    },
+    {
+      "gs_id": "page912_187220",
+      "cards": "MA-148",
+      "decision": "MA-218: bekannter lokaler Nachbarzusammenhang aufMA148 begrenzt integriert. GS Übertragen1000 ausdrücklich/FSP Kennen100 didaktisch aus35415. Feinziele und Grenzen unverändert; Formatname allein genügt nicht. Kein freies Forschen, keine unbekannte Regel, längere Folge, Produktkonstanz oder gleichzeitige Faktoränderung. Beide Bänder geprüft; review_batch_218.json. MA-223: Abschlussentscheidung im dokumentierten Umfang; frühere offene Rahmenvermerke sind durch die Blockbilanz ersetzt. Grenzen der Zieldeckung sind keine neuen Prüfaufträge."
+    },
+    {
+      "gs_id": "page912_187221",
+      "cards": "",
+      "decision": "MA-208: aktive Fachwortforderung Quersumme/teilbar/Teilbarkeitsregel einzeln ohne hinreichenden direkten FSP1/2- oder3/4-Beleg bilanziert.35444 als Inhaltsnennung und35415 als übergreifendes Verstehen/umgangssprachliches Beschreiben reichen nicht für diese aktive Wortforderung. Inhaltlicher TeilanschlussMA149 bleibt bestehen; keine ganze Teilbarkeit negativ. Details review_batch_208.json. MA-223: Abschlussentscheidung im dokumentierten Umfang; frühere offene Rahmenvermerke sind durch die Blockbilanz ersetzt. Grenzen der Zieldeckung sind keine neuen Prüfaufträge."
+    }
+  ],
+  "closure_policy": "Eine eindeutige fachliche Anschlussentscheidung mit dokumentierten Grenzen gilt als abgeschlossen, auch wenn sie keine vollständige GS-Zieldeckung ergibt. Neue konkrete amtliche Belege können eine Wiederprüfung begründen; generische Vollabdeckungslücken nicht. Keine Frage nur zur Senkung des Zählers schließen.",
+  "counts": {
+    "cards": 157,
+    "same_band": 123,
+    "cross_band": 34,
+    "sources": 344,
+    "inventory_rows_reviewed": 256,
+    "source_inventory_rows": 489,
+    "new_cards": 2,
+    "new_first_reviews": 0,
+    "closed_register_questions": 1,
+    "open_questions": 23
+  },
+  "next_step": "Zuerst offene Einzelentscheidung page912_1837 (sprachliches Verwenden von das Doppelte/die Hälfte) abschließen; vorhandene Karten und übergreifende Sprachziele beider FSP-Bänder prüfen und Entscheidung samt Integration im selben Paket sichern. Danach weitere Registerfragen in GS-Reihenfolge. Maßgeblicher vollständiger Zeilenzähler: individual_review_inventory.json. Alte Restumfänge erst fachlich als echte offene Entscheidung oder dokumentierte Grenze einordnen; keine Wiederöffnung allein wegen fehlender vollständiger GS-Deckung. Deutsch abgeschlossen.",
+  "tests": {
+    "status": "local_passed",
+    "checks": [
+      "update-mathematik.py",
+      "prepare-pages.py",
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "check-mathematik-inventory.py",
+      "check-mathematik-live-ma-223.cjs (local)",
+      "check-learning-levels.cjs (local)"
+    ],
+    "integrity": "155 Bestandskarten, alle344 Quellen und Deutsch-Abschlussdateien unverändert. Root/Dist byte-identisch.",
+    "corrections": "Vor Veröffentlichung fehlenden wörtlichen Zahlenraumhinweis korrigiert und Recheninhalt35439/35443 als Voraussetzung statt als zweites Strategie-Hauptziel gruppiert. Nach Korrektur alle Checks bestanden.",
+    "local_browser": "MA156/157 einschließlich Quellen, Zahlengrenzen in Karte/Zielen/Output, Wahlbereich, Entwurfserhalt, leeren Aufgaben/Hilfsmitteln; mobile320/390. Ebenen470 Karten/940 Seiten bestanden.",
+    "limits": "Keine UI-Logikänderung; gezielte Funktionsprüfung, keine vollständige Funktionsprüfung aller Mathematikkarten. Keine neue PDF-Bildprüfung."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.493"
+  },
+  "individual_review_counts_before": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 56,
+    "closure_review_required": 176,
+    "open_connection_decision": 24,
+    "pending_row_decisions": 433,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 24,
+        "closure_review_required": 108,
+        "open_connection_decision": 20
+      },
+      "3": {
+        "closure_review_required": 66,
+        "open_connection_decision": 4,
+        "decided_with_limits": 30,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "individual_review_counts_after": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 60,
+    "closure_review_required": 173,
+    "open_connection_decision": 23,
+    "pending_row_decisions": 429,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 24,
+        "closure_review_required": 108,
+        "open_connection_decision": 20
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  }
+}

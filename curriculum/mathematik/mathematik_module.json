@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-14.6",
+  "version": "MA-2026-12-14.7",
   "checked_on": "2026-12-14",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -14926,6 +14926,190 @@
       },
       "scope_review": {
         "batch": "MA-221",
+        "decision": "derived",
+        "target_limit_explicit": false
+      }
+    },
+    {
+      "id": "MA-156",
+      "subject": "Mathematik",
+      "theme": "Passende bekannte Multiplikationsregel · FSP-Wahlbereich",
+      "app_area": "MA-page912_1999",
+      "status": "Bedingter Teilanschluss · gelernte Knobelstrategie",
+      "gs_anchor": "GS Kl.3 · Muster187218 unter Übertragen187205 bis1 000",
+      "fsp_anchor": "FSP Lernen Mathematik Stufenband3/4 · Knobelstrategien35577/35578/35580 unterKennen35571. Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei.",
+      "gs_operator": "Übertragen",
+      "fsp_operator": "Kennen",
+      "operator_relation": "GS Übertragen aus187205: bekannte Kenntnisse in vergleichbaren Kontexten verwenden. FSP Kennen aus35571 für die gelernte Strategie, Kennen aus35439 für den Recheninhalt. Auswählen, Probieren und Beschreiben sind Zielhandlungen, keine zusätzlichen Lernzielebenen.",
+      "gs_target_ids": [
+        "page912_187205",
+        "page912_187218"
+      ],
+      "fsp_target_ids": [
+        "page139_35571",
+        "page139_35577",
+        "page139_35578",
+        "page139_35580"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "3",
+        "gs_curriculum_band": "3/4",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Begrenzter stufengleicher didaktischer Anschluss anGS187218. FSP35577/35578/35580 unterKennen35571 belegen gelernte Strategien und die Beschreibung des eigenen Lösungswegs im Wahlbereich2.35443 unter35439 sichert den Einmaleinsinhalt; die endliche Regelauswahl selbst ist eine didaktische Konkretisierung. GS bis1 000 ausdrücklich aus187205, gewählter Ausschnitt100; FSP bis100 didaktisch aus übergreifendem35415, keine eigene Grenze des Wahlbereichsziels. Keine vollständige GS-Zieldeckung: freie Regelrekonstruktion, andere Regelklassen und Zahlen oberhalb100 bis1000 sind nicht umfasst. Die Regel lautet nächstes Glied = vorheriges Glied mal Faktor; nicht mit der Kernfolge n mal Faktor aufMA155 gleichsetzen. Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Vorgegebene endliche Auswahl bekannter fester Multiplikationsregeln und vorgegebener endlicher Folgenausschnitt mit mindestens einem Übergang. Jede Regel multipliziert das vorherige Glied stets mit demselben bekannten Faktor. Alle Eingangsgrößen (Folgenglieder außer dem letzten) und alle angebotenen Faktoren sind ganze Zahlen von1 bis10. Sämtliche Produkte, auch bei verworfenen Kandidaten, sowie alle tatsächlichen Zwischen-/Kontrollwerte bleiben positive ganze Zahlen bis 100. Mindestens eine angebotene Regel passt zu allen Übergängen. Das letzte Glied darf bis100 reichen, ist aber kein ungeprüfter Eingang einer weiteren Multiplikation. Anzahl der Regeln und Glieder didaktisch festlegen, keine amtliche Höchstzahl erfinden. Keine Nullfälle, Division, wechselnden Faktoren oder freie Fortsetzung. Eine passende Regel genügt; keine Vollständigkeits- oder Eindeutigkeitsforderung. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft. Freitexte sind nicht automatisch fachlich validiert. GS bis 1 000 ausdrücklich aus187205, gewählter Ausschnitt100; FSP bis 100 didaktisch aus35415. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Die Passung einer bekannten festen Multiplikationsregel zu allen Übergängen eines endlichen Folgenausschnitts.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind wählt in einem vergleichbaren Kontext mit einer bekannten Strategie eine zum gesamten gegebenen endlichen Folgenausschnitt passende Regel aus vorgegebenen bekannten festen Multiplikationsregeln aus und beschreibt den eigenen Weg. Eingangsgrößen und Faktoren liegen von1 bis10, alle Werte bis 100.",
+          "criterion": "Die ausgewählte Regel passt zu jedem gegebenen Übergang; nur der erste Übergang genügt bei mehreren nicht. Die Beschreibung macht die bekannte Strategie und den Bezug zwischen Regel und Übergängen erkennbar. Eine zufällig passende Wahl allein genügt nicht. Alle Eingangsgrößen und angebotenen Faktoren sind ganze Zahlen von1 bis10; alle Folgenglieder, Kandidatenprodukte einschließlich verworfener Kandidaten und sämtliche Zwischen-/Kontrollwerte bleiben positive ganze Zahlen bis 100. Eine passende Regel genügt, keine Pflicht alle Regeln oder Eindeutigkeit zu beweisen. Keine Nullfälle, Division oder freie Fortsetzung. Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei.",
+          "status": "Didaktische Konkretisierung der endlichen bekannten Regelauswahl; Länge und Faktorenbereich didaktisch gewählt. GS1000 ausdrücklich, Ausschnitt100 gewählt.",
+          "range_max": 100
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind wählt im gelernten Knobelkontext bei gewähltem Wahlbereich2 mit einer bekannten Strategie eine zum gesamten gegebenen endlichen Folgenausschnitt passende Regel aus vorgegebenen bekannten festen Multiplikationsregeln aus und beschreibt den eigenen Weg. Eingangsgrößen und Faktoren liegen von1 bis10, alle Werte bis 100.",
+          "criterion": "Die ausgewählte Regel passt zu jedem gegebenen Übergang; nur der erste Übergang genügt bei mehreren nicht. Die Beschreibung macht die bekannte Strategie und den Bezug zwischen Regel und Übergängen erkennbar. Eine zufällig passende Wahl allein genügt nicht. Alle Eingangsgrößen und angebotenen Faktoren sind ganze Zahlen von1 bis10; alle Folgenglieder, Kandidatenprodukte einschließlich verworfener Kandidaten und sämtliche Zwischen-/Kontrollwerte bleiben positive ganze Zahlen bis 100. Eine passende Regel genügt, keine Pflicht alle Regeln oder Eindeutigkeit zu beweisen. Keine Nullfälle, Division oder freie Fortsetzung. Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei.",
+          "status": "Didaktische Konkretisierung der endlichen bekannten Regelauswahl; Länge und Faktorenbereich didaktisch gewählt. FSP100 didaktisch aus35415, kein unbekannter Transfer vorausgesetzt.",
+          "scope_status": "derived",
+          "range_max": 100
+        }
+      ],
+      "number_range_alignment": {
+        "relation": "reduced-fsp",
+        "gs_max": 1000,
+        "fsp_max": 100,
+        "gs_source_id": "page912_187205",
+        "fsp_source_id": "page139_35415",
+        "fsp_basis": "stage_goal_context",
+        "notice": "GS bis 1 000 ausdrücklich aus187205, gewählter Ausschnitt100; FSP bis 100 didaktisch aus35415. Keine vollständige GS-Zieldeckung.",
+        "full_gs_goal_covered": false
+      },
+      "evidence_classification": {
+        "gs": "187218 Unterziel des Hauptziels187205/Übertragen. Endliche bekannte Regelauswahl als didaktischer Muster-Ausschnitt.",
+        "fsp": "35571/Kennen mit35577/35578/35580 im Wahlbereich2;35439/Kennen mit35443 trägt den Recheninhalt. Kein amtlich vorgeschriebenes Regelauswahlformat.",
+        "context_only_gs_ids": [
+          "page912_187205"
+        ]
+      },
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 100 · didaktisch aus übergreifendem Bandziel abgeleitet. Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei.",
+        "detail": "Bis100 didaktisch aus übergreifendem35415;35571 nennt keine eigene Obergrenze.35443 Einmaleinsinhalt; Eingangsgrößen/Faktoren1..10 als didaktische Eingrenzung. GS1000 ausdrücklich aus187205, hier100 gewählt.",
+        "max_value": 100,
+        "source_ids": [
+          "Q-MA-page139_35571",
+          "Q-MA-page139_35415"
+        ],
+        "planning_rule": "Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Vorgegebene endliche Auswahl bekannter fester Multiplikationsregeln und vorgegebener endlicher Folgenausschnitt mit mindestens einem Übergang. Jede Regel multipliziert das vorherige Glied stets mit demselben bekannten Faktor. Alle Eingangsgrößen (Folgenglieder außer dem letzten) und alle angebotenen Faktoren sind ganze Zahlen von1 bis10. Sämtliche Produkte, auch bei verworfenen Kandidaten, sowie alle tatsächlichen Zwischen-/Kontrollwerte bleiben positive ganze Zahlen bis 100. Mindestens eine angebotene Regel passt zu allen Übergängen. Das letzte Glied darf bis100 reichen, ist aber kein ungeprüfter Eingang einer weiteren Multiplikation. Anzahl der Regeln und Glieder didaktisch festlegen, keine amtliche Höchstzahl erfinden. Keine Nullfälle, Division, wechselnden Faktoren oder freie Fortsetzung. Eine passende Regel genügt; keine Vollständigkeits- oder Eindeutigkeitsforderung. Aufgaben und Hilfsmittel bestimmt die Lehrkraft; eigene Entwürfe fachlich prüfen."
+      },
+      "fsp_elective_requirement": {
+        "required": true,
+        "area_id": "MA-page139_35421",
+        "label": "Wahlbereich 2: Zahlenzauberei",
+        "notice": "Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei."
+      },
+      "context_source_ids": [
+        "Q-MA-page139_35415"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187205",
+        "Q-MA-page912_187218",
+        "Q-MA-page139_35571",
+        "Q-MA-page139_35577",
+        "Q-MA-page139_35578",
+        "Q-MA-page139_35580",
+        "Q-MA-page139_35439",
+        "Q-MA-page139_35443",
+        "Q-MA-page139_35415"
+      ],
+      "prerequisite_source_ids": [
+        "Q-MA-page139_35439",
+        "Q-MA-page139_35443"
+      ]
+    },
+    {
+      "id": "MA-157",
+      "subject": "Mathematik",
+      "theme": "Multiplikationsresultate durch exakte Division kontrollieren",
+      "app_area": "MA-page912_1999",
+      "status": "Begrenzter stufengleicher Anschluss · FSP-Zahlenraum didaktisch abgeleitet",
+      "gs_anchor": "GS Mathematik Kl.3 · Zahl und Operation · Kontrolle durch Umkehroperation unter Übertragen bis 1 000",
+      "fsp_anchor": "FSP Lernen Kl.3/4 · Umkehrbeziehung35441/35443 unter Kennen35439; Kontrolle didaktisch konkretisiert",
+      "gs_operator": "Übertragen",
+      "fsp_operator": "Kennen",
+      "operator_relation": "GS: Übertragen aus187205, Kenntnisse in vergleichbaren Kontexten verwenden. FSP: Kennen aus35439, Kenntnisse im gelernten Kontext verfügbar haben. Kontrollieren und Vergleichen sind Zielhandlungen, keine zusätzlichen Lernzielebenen.",
+      "gs_target_ids": [
+        "page912_187205",
+        "page912_187217"
+      ],
+      "fsp_target_ids": [
+        "page139_35439",
+        "page139_35441",
+        "page139_35443"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187205",
+        "Q-MA-page912_187217",
+        "Q-MA-page139_35439",
+        "Q-MA-page139_35441",
+        "Q-MA-page139_35443",
+        "Q-MA-page139_35415"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "3",
+        "gs_curriculum_band": "3/4",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "GS187217 Kontrolle von Lösungen durch Umkehroperation unterÜbertragen187205 erhält einen weiteren begrenzten stufengleichen Anschluss. FSP35441 nennt die Beziehung zwischen Multiplikation und Division, mit Rückgängigmachen multiplikativer Handlungen in der Bemerkung;35443 nennt die Zuordnung zur jeweiligen Umkehroperation in der Bemerkung. Beide unterKennen35439. Die Nutzung dieser Beziehung als Multiplikationskontrolle ist ausdrücklich didaktisch konkretisiert, keine wörtliche FSP-Kontrollzielzeile.35447 gilt ausdrücklich nur für Divisionskontrolle und wird nicht umetikettiert. GS bis1 000 ausdrücklich; gewählter Ausschnitt100. FSP bis100 didaktisch aus übergreifendem35415, keine eigene Obergrenze35441/35443. Zwei bekannte positive ganzzahlige Faktoren von1 bis10. Kontrolliert wird ein vermutetes positives Produkt bis100 durch Division durch einen unveränderten Faktor. Die Vermutung muss durch diesen Faktor ohne Rest teilbar sein; der Kontrollquotient liegt von1 bis10. Auch falsche Vermutungen sind zulässig, wenn diese Voraussetzungen erfüllt sind. Alle Faktoren, das tatsächliche und das vermutete Produkt, Kontrollquotienten und sämtliche Zwischenwerte bleiben positive ganze Zahlen bis 100. Keine Nullfaktoren, Division durch0, Rest- oder Bruchquotienten. Keine zusätzliche Pflicht zur Fehlerkorrektur. Keine vollständige GS-Zieldeckung: Zahlen oberhalb100, Nullfälle und Vermutungen mit nichtganzzahligem Kontrollquotienten bleiben außerhalb. FSP1/2-Kontrolle37889 steht im additiven Kontext und trägt diesen multiplikativen Anschluss nicht; Zahlenraum20 allein ist kein Ausschlussgrund. Aufgaben, Lernhandlungen und Hilfsmittel entscheidet die Lehrkraft; Freitexte sind nicht automatisch fachlich validiert.",
+      "shared_object_suggestion": "Das vermutete Produkt ergibt nach Division durch einen Faktor den anderen Faktor oder einen abweichenden Kontrollquotienten.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind kontrolliert in einem vergleichbaren Kontext ein vermutetes positives Multiplikationsergebnis durch exakte Division durch einen unveränderten Faktor und Vergleich mit dem anderen Faktor. Faktoren und Kontrollquotient liegen von1 bis10; alle Werte bleiben bis 100.",
+          "criterion": "Die Kontrollrechnung teilt das vermutete Produkt durch einen unveränderten positiven Faktor. Der richtig berechnete ganzzahlige Quotient wird mit dem anderen ursprünglichen Faktor verglichen: Gleichheit bestätigt, Ungleichheit widerlegt die Vermutung. Beide Faktoren und der Kontrollquotient liegen von1 bis10. Tatsächliches und vermutetes Produkt sowie sämtliche Zwischen-/Kontrollwerte bleiben positive ganze Zahlen bis 100. Auch falsche Vermutungen müssen ohne Rest teilbar sein. Ein Urteil ohne passende Kontrollrechnung genügt nicht. Keine Nullfälle, Rest- oder Bruchquotienten und keine zusätzliche Korrekturpflicht.",
+          "status": "Didaktische Konkretisierung der belegten Umkehrbeziehung35441/35443; keine ausdrückliche FSP-Multiplikationskontrollzeile. GS1000 ausdrücklich, Ausschnitt100 gewählt; FSP100 didaktisch aus35415.",
+          "range_max": 100
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind kontrolliert im gelernten Kontext ein vermutetes positives Multiplikationsergebnis durch exakte Division durch einen unveränderten Faktor und Vergleich mit dem anderen Faktor. Faktoren und Kontrollquotient liegen von1 bis10; alle Werte bleiben bis 100.",
+          "criterion": "Die Kontrollrechnung teilt das vermutete Produkt durch einen unveränderten positiven Faktor. Der richtig berechnete ganzzahlige Quotient wird mit dem anderen ursprünglichen Faktor verglichen: Gleichheit bestätigt, Ungleichheit widerlegt die Vermutung. Beide Faktoren und der Kontrollquotient liegen von1 bis10. Tatsächliches und vermutetes Produkt sowie sämtliche Zwischen-/Kontrollwerte bleiben positive ganze Zahlen bis 100. Auch falsche Vermutungen müssen ohne Rest teilbar sein. Ein Urteil ohne passende Kontrollrechnung genügt nicht. Keine Nullfälle, Rest- oder Bruchquotienten und keine zusätzliche Korrekturpflicht.",
+          "status": "Didaktische Konkretisierung der belegten Umkehrbeziehung35441/35443; keine ausdrückliche FSP-Multiplikationskontrollzeile. GS1000 ausdrücklich, Ausschnitt100 gewählt; FSP100 didaktisch aus35415.",
+          "range_max": 100,
+          "scope_status": "derived"
+        }
+      ],
+      "context_source_ids": [
+        "Q-MA-page139_35415"
+      ],
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 100 · didaktisch aus dem übergreifenden Stufenbandziel abgeleitet",
+        "detail": "35441/35443 belegen Umkehrbeziehung und Zuordnung zur Umkehroperation, nicht ausdrücklich Multiplikationskontrolle. Diese wird didaktisch konkretisiert. Bis100 aus übergreifendem35415 abgeleitet; GS1000 ausdrücklich, hier100 gewählt.",
+        "max_value": 100,
+        "source_ids": [
+          "Q-MA-page139_35415"
+        ],
+        "planning_rule": "Zwei bekannte positive ganzzahlige Faktoren von1 bis10. Kontrolliert wird ein vermutetes positives Produkt bis100 durch Division durch einen unveränderten Faktor. Die Vermutung muss durch diesen Faktor ohne Rest teilbar sein; der Kontrollquotient liegt von1 bis10. Auch falsche Vermutungen sind zulässig, wenn diese Voraussetzungen erfüllt sind. Alle Faktoren, das tatsächliche und das vermutete Produkt, Kontrollquotienten und sämtliche Zwischenwerte bleiben positive ganze Zahlen bis 100. Keine Nullfaktoren, Division durch0, Rest- oder Bruchquotienten. Keine zusätzliche Pflicht zur Fehlerkorrektur. Aufgaben und Hilfsmittel bestimmt die Lehrkraft; eigene Entwürfe fachlich prüfen."
+      },
+      "evidence_classification": {
+        "gs": "187217 Unterziel unmittelbar unter187205/Übertragen, Zahlenraum1000 ausdrücklich im Hauptziel.",
+        "fsp": "35441 Zielinhalt und35443 Einmaleins unter35439/Kennen; Rückgängigmachen/Zuordnung zur Umkehroperation in Bemerkungen. Multiplikationskontrolle didaktisch;35447 nicht übertragen.",
+        "context_only_gs_ids": [
+          "page912_187205"
+        ]
+      },
+      "scope_review": {
+        "batch": "MA-223",
         "decision": "derived",
         "target_limit_explicit": false
       }

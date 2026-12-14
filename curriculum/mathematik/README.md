@@ -1,10 +1,14 @@
-# Mathematik-Abgleich · MA-222
+# Mathematik-Abgleich · MA-223
 
-**Aktueller Fortsetzungspunkt MA-222:** GS187218 für eine passende Regel aus vorgegebenen bekannten festen Multiplikationsregeln integrieren: FSP3/4 Wahlbereich2 unterKennen35571 mit35577/35578/35580; Recheninhalt35439/35443. Alle Ausgangsglieder außer dem letzten und alle angebotenen Faktoren ganzzahlig1..10; sämtliche Kandidatenprodukte und Zwischen-/Kontrollwerte bis100. Mindestens eine angebotene Regel passt zum gesamten endlichen Ausschnitt. Keine Forderung nach allen Regeln oder Eindeutigkeitsbeweis; keine freie Regelentdeckung. Eigene Karte mit expliziter Wahlbereichsvoraussetzung, MA133 undMA155 unverändert. Danach Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-223:** Zuerst offene Einzelentscheidung page912_1837 (sprachliches Verwenden von das Doppelte/die Hälfte) abschließen; vorhandene Karten und übergreifende Sprachziele beider FSP-Bänder prüfen und Entscheidung samt Integration im selben Paket sichern. Danach weitere Registerfragen in GS-Reihenfolge. Maßgeblicher vollständiger Zeilenzähler: individual_review_inventory.json. Alte Restumfänge erst fachlich als echte offene Entscheidung oder dokumentierte Grenze einordnen; keine Wiederöffnung allein wegen fehlender vollständiger GS-Deckung. Deutsch abgeschlossen.
+
+MA223 schließt den Multiplikationsblock187205 mit17 Zielzeilen ab.157 Karten,23 Registerfragen. Vollbestand489 GS-Zielzeilen; 429 ausstehende Zeilenentscheidungen, davon 233 ohne Einzelzeilenaudit, 23 konkrete Registerentscheidungen und 173 zu klärende Abschlussstatus im Altbestand. Kein Vollabdeckungsanspruch. App1.493.
+
+[Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
-Einhundertfünfundfünfzig Karten dokumentieren begrenzte Anschlüsse. Einhunderteinundzwanzig liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143 und MA-144 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
+Einhundertsiebenundfünfzig Karten dokumentieren begrenzte Anschlüsse. Einhundertdreiundzwanzig liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143 und MA-144 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
 
 | Karten | Geprüfte Ausschnitte |
 | --- | --- |
@@ -2733,3 +2737,10 @@ GS187218 begrenzte Regelauswahl aus einer vorgegebenen endlichen Menge bekannter
 MA222 grenzt bekannte Multiplikationsregelauswahl als didaktischen Kandidaten im FSP3/4-Wahlbereich2 ab; keine freie eindeutige Regelrekonstruktion.155 Karten,344 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.492 unverändert.
 
 GS187218 für eine passende Regel aus vorgegebenen bekannten festen Multiplikationsregeln integrieren: FSP3/4 Wahlbereich2 unterKennen35571 mit35577/35578/35580; Recheninhalt35439/35443. Alle Ausgangsglieder außer dem letzten und alle angebotenen Faktoren ganzzahlig1..10; sämtliche Kandidatenprodukte und Zwischen-/Kontrollwerte bis100. Mindestens eine angebotene Regel passt zum gesamten endlichen Ausschnitt. Keine Forderung nach allen Regeln oder Eindeutigkeitsbeweis; keine freie Regelentdeckung. Eigene Karte mit expliziter Wahlbereichsvoraussetzung, MA133 undMA155 unverändert. Danach Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.
+
+
+## MA-223 · Blockabschluss und vollständiger Einzelzeilenzähler
+
+MA223 schließt den Multiplikationsblock187205 mit17 Zielzeilen ab.157 Karten,23 Registerfragen. Vollbestand489 GS-Zielzeilen; 429 ausstehende Zeilenentscheidungen, davon 233 ohne Einzelzeilenaudit, 23 konkrete Registerentscheidungen und 173 zu klärende Abschlussstatus im Altbestand. Kein Vollabdeckungsanspruch. App1.493.
+
+Zuerst offene Einzelentscheidung page912_1837 (sprachliches Verwenden von das Doppelte/die Hälfte) abschließen; vorhandene Karten und übergreifende Sprachziele beider FSP-Bänder prüfen und Entscheidung samt Integration im selben Paket sichern. Danach weitere Registerfragen in GS-Reihenfolge. Maßgeblicher vollständiger Zeilenzähler: individual_review_inventory.json. Alte Restumfänge erst fachlich als echte offene Entscheidung oder dokumentierte Grenze einordnen; keine Wiederöffnung allein wegen fehlender vollständiger GS-Deckung. Deutsch abgeschlossen.

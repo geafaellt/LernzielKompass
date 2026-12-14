@@ -946,3 +946,10 @@ GS187218 begrenzte Regelauswahl aus einer vorgegebenen endlichen Menge bekannter
 MA222 grenzt bekannte Multiplikationsregelauswahl als didaktischen Kandidaten im FSP3/4-Wahlbereich2 ab; keine freie eindeutige Regelrekonstruktion.155 Karten,344 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.492 unverändert.
 
 GS187218 für eine passende Regel aus vorgegebenen bekannten festen Multiplikationsregeln integrieren: FSP3/4 Wahlbereich2 unterKennen35571 mit35577/35578/35580; Recheninhalt35439/35443. Alle Ausgangsglieder außer dem letzten und alle angebotenen Faktoren ganzzahlig1..10; sämtliche Kandidatenprodukte und Zwischen-/Kontrollwerte bis100. Mindestens eine angebotene Regel passt zum gesamten endlichen Ausschnitt. Keine Forderung nach allen Regeln oder Eindeutigkeitsbeweis; keine freie Regelentdeckung. Eigene Karte mit expliziter Wahlbereichsvoraussetzung, MA133 undMA155 unverändert. Danach Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.
+
+
+## MA-223 · Blockabschluss und vollständiger Einzelzeilenzähler
+
+MA223 schließt den Multiplikationsblock187205 mit17 Zielzeilen ab.157 Karten,23 Registerfragen. Vollbestand489 GS-Zielzeilen; 429 ausstehende Zeilenentscheidungen, davon 233 ohne Einzelzeilenaudit, 23 konkrete Registerentscheidungen und 173 zu klärende Abschlussstatus im Altbestand. Kein Vollabdeckungsanspruch. App1.493.
+
+Zuerst offene Einzelentscheidung page912_1837 (sprachliches Verwenden von das Doppelte/die Hälfte) abschließen; vorhandene Karten und übergreifende Sprachziele beider FSP-Bänder prüfen und Entscheidung samt Integration im selben Paket sichern. Danach weitere Registerfragen in GS-Reihenfolge. Maßgeblicher vollständiger Zeilenzähler: individual_review_inventory.json. Alte Restumfänge erst fachlich als echte offene Entscheidung oder dokumentierte Grenze einordnen; keine Wiederöffnung allein wegen fehlender vollständiger GS-Deckung. Deutsch abgeschlossen.

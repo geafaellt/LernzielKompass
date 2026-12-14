@@ -1,8 +1,8 @@
 {
-  "last_batch": "MA-222",
+  "last_batch": "MA-223",
   "complete": false,
   "counts": {
-    "cards": 155,
+    "cards": 157,
     "cross_band": 34
   },
   "source_plans": {
@@ -4389,8 +4389,8 @@
       "remarks": "Mittel zum Forschen verwenden"
     }
   },
-  "next_id": "page912_187218",
-  "next_step": "GS187218 für eine passende Regel aus vorgegebenen bekannten festen Multiplikationsregeln integrieren: FSP3/4 Wahlbereich2 unterKennen35571 mit35577/35578/35580; Recheninhalt35439/35443. Alle Ausgangsglieder außer dem letzten und alle angebotenen Faktoren ganzzahlig1..10; sämtliche Kandidatenprodukte und Zwischen-/Kontrollwerte bis100. Mindestens eine angebotene Regel passt zum gesamten endlichen Ausschnitt. Keine Forderung nach allen Regeln oder Eindeutigkeitsbeweis; keine freie Regelentdeckung. Eigene Karte mit expliziter Wahlbereichsvoraussetzung, MA133 undMA155 unverändert. Danach Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_1837",
+  "next_step": "Zuerst offene Einzelentscheidung page912_1837 (sprachliches Verwenden von das Doppelte/die Hälfte) abschließen; vorhandene Karten und übergreifende Sprachziele beider FSP-Bänder prüfen und Entscheidung samt Integration im selben Paket sichern. Danach weitere Registerfragen in GS-Reihenfolge. Maßgeblicher vollständiger Zeilenzähler: individual_review_inventory.json. Alte Restumfänge erst fachlich als echte offene Entscheidung oder dokumentierte Grenze einordnen; keine Wiederöffnung allein wegen fehlender vollständiger GS-Deckung. Deutsch abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4765,7 +4765,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_222.json",
+  "last_review_file": "review_batch_223.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -5288,27 +5288,6 @@
       ],
       "follow_up": "Den Darstellungsbezug gegenüber der Wegwahl gesondert prüfen; beide FSP-Bänder, übergreifende Sprach-/Darstellungsziele und tatsächliche Lernzielebenen berücksichtigen. Keine feste Notation vorschnell normieren.",
       "recorded_by": "MA-128"
-    },
-    {
-      "gs_id": "page912_187205",
-      "scope": "Multiplikation/Division GS3:17 Zielzeilen einschließlich Aufgabenfamilien, Nachbarbeziehungen, Teilbarkeit, Bruchteile und Muster.",
-      "status": "offen",
-      "recorded_by": "MA-201",
-      "reason": "Begrenzte bekannte Multiplikationsregelauswahl im FSP3/4-Wahlbereich positiv vorbereitet; Integration und Multiplikationskontrolle offen.",
-      "candidate_ids": [
-        "page139_35435",
-        "page139_35437",
-        "page139_35438",
-        "page139_35439",
-        "page139_35441",
-        "page139_35442",
-        "page139_35443",
-        "page139_35444",
-        "page139_35447"
-      ],
-      "follow_up": "GS187218 für eine passende Regel aus vorgegebenen bekannten festen Multiplikationsregeln integrieren: FSP3/4 Wahlbereich2 unterKennen35571 mit35577/35578/35580; Recheninhalt35439/35443. Alle Ausgangsglieder außer dem letzten und alle angebotenen Faktoren ganzzahlig1..10; sämtliche Kandidatenprodukte und Zwischen-/Kontrollwerte bis100. Mindestens eine angebotene Regel passt zum gesamten endlichen Ausschnitt. Keine Forderung nach allen Regeln oder Eindeutigkeitsbeweis; keine freie Regelentdeckung. Eigene Karte mit expliziter Wahlbereichsvoraussetzung, MA133 undMA155 unverändert. Danach Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.",
-      "last_review": "MA-222",
-      "limited_connection": "MA-147;MA-148;MA-149;MA-150;MA-151;MA-152;MA-153;MA-154"
     }
   ],
   "remaining_scopes": [
@@ -6361,7 +6340,7 @@
       "page912_187205"
     ],
     "rows": 256,
-    "note": "MA221:256 Inventurzeilen,155 Karten,24 Registerfragen;187218 begrenzt aufMA148 undMA155, keine neue Erstzählung.",
+    "note": "256 bereits einzeln auditierte Zeilen; vollständiger Quellenbestand489 separat inventarisiert, nicht als489 fachlich geprüft zählen. MA223 schließt Block187205 mit17 Zeilen ab.",
     "sampled_gs_blocks": [
       "page912_2267"
     ]
@@ -9185,6 +9164,28 @@
         "MA-136",
         "MA-144"
       ]
+    },
+    {
+      "gs_id": "page912_187205",
+      "scope": "Multiplikation/Division GS3:17 Zielzeilen einschließlich Aufgabenfamilien, Nachbarbeziehungen, Teilbarkeit, Bruchteile und Muster.",
+      "status": "resolved_with_documented_limits",
+      "recorded_by": "MA-201",
+      "reason": "Begrenzte bekannte Multiplikationsregelauswahl im FSP3/4-Wahlbereich positiv vorbereitet; Integration und Multiplikationskontrolle offen.",
+      "candidate_ids": [
+        "page139_35435",
+        "page139_35437",
+        "page139_35438",
+        "page139_35439",
+        "page139_35441",
+        "page139_35442",
+        "page139_35443",
+        "page139_35444",
+        "page139_35447"
+      ],
+      "follow_up": "Keine offene Blockfrage187205; Grenzen und Quellenentscheidungen in review_batch_223.json.",
+      "last_review": "MA-223",
+      "limited_connection": "MA-147;MA-148;MA-149;MA-150;MA-151;MA-152;MA-153;MA-154",
+      "resolution": "Alle17 Zielzeilen im Block bilanziert; MA147–157 tragen begrenzte Anschlüsse, MA206/208/209/212/213 dokumentieren unbelegte Restaspekte. MA156/157 integriert. Keine vollständige GS-Zieldeckung, keine Wiederöffnung allein wegen verbleibender Inhalts-/Zahlenraumgrenzen."
     }
   ],
   "learning_level_reviews": {
@@ -9584,5 +9585,36 @@
     ],
     "last_review": "MA-170",
     "completed_on": "2026-12-03"
+  },
+  "individual_review_inventory": {
+    "file": "individual_review_inventory.json",
+    "counts": {
+      "total": 489,
+      "not_individually_audited": 233,
+      "decided_with_limits": 60,
+      "closure_review_required": 173,
+      "open_connection_decision": 23,
+      "pending_row_decisions": 429,
+      "by_grade": {
+        "1/2": {
+          "not_individually_audited": 43,
+          "decided_with_limits": 24,
+          "closure_review_required": 108,
+          "open_connection_decision": 20
+        },
+        "3": {
+          "closure_review_required": 63,
+          "open_connection_decision": 3,
+          "decided_with_limits": 34,
+          "not_individually_audited": 74
+        },
+        "4": {
+          "not_individually_audited": 116,
+          "closure_review_required": 2,
+          "decided_with_limits": 2
+        }
+      }
+    },
+    "policy": "Einzelzeilen dedupliziert. Ausstehende Abschlussprüfung ist keine behauptete neue Inhaltslücke. Inventarisieren allein ist kein fachlicher Prüfabschluss."
   }
 }
