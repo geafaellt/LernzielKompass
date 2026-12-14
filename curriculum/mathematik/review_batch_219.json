@@ -97,8 +97,14 @@
     "limits": "Reine Auditänderung ohne neue Browserprüfung. Letzter Live-App-Nachweis MA218. Keine neue PDF-Bildprüfung."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-219",
+    "status": "published",
     "app_changed": false,
-    "app_version": "1.490"
+    "app_version": "1.490",
+    "commit": "f1af96e66bda3376bf53df9c2d68e4ec649cf0e3",
+    "pages_run": "https://github.com/geafaellt/LernzielKompass/actions/runs/49326921178",
+    "pages_status": "success",
+    "live_sha256": "7a110ae36fe44c0b9480494de8695a63e79f573a8ce63bebfaa42232561c9940",
+    "live_comparison": "Byte-identisch mit index.html und dist/index.html; keine neue Browserprüfung bei reiner Auditänderung."
   }
 }
