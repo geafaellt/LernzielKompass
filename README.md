@@ -1157,3 +1157,10 @@ GS187220 für den bekannten lokalen Nachbarbezug auf bestehenderMA148 fachlich i
 MA218 ergänzt aufMA148 den begrenzten GS-Anschluss187220 für den bekannten lokalen Nachbarzusammenhang;187218 bleibt Kontext. Keine neue Karte, Feinziele und Grenzen unverändert.154 Karten,120 stufengleich,34 stufenübergreifend,344 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.490.
 
 GS187218 eigene Anforderungen getrennt prüfen: Beschreiben eines bekannten multiplikativen Zusammenhangs, längere endliche Fortsetzung und Regelentdeckung. FSP35415 Sprachziel,35442 Kernfolgen/Nachbarbezug sowie35571/35578/35580 Knobel-Wahlbereich mit eigenen Voraussetzungen unterscheiden; beide Bänder prüfen. Keine ganze Musterdeckung ausMA147/148 ableiten. Danach Multiplikationskontrolle187217.187220 ist aufMA148 nur für den bekannten lokalen Nachbarzusammenhang integriert. Deutsch bleibt abgeschlossen.
+
+
+## MA-219 · Sprache und Musterfortsetzung
+
+MA219 prüft187218 getrennt: sprachlicher Nachbarbezug über übergreifendes35415 und konkretes35442 positiv; bekannte Kernfolgen weiterer begrenzter Kandidat. Wahlbereich35580 und freie Regelentdeckung nicht pauschal übernehmen.154 Karten,344 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.490 unverändert.
+
+GS187218 zunächst für das umgangssprachliche Beschreiben des bekannten lokalen Nachbarzusammenhangs aufMA148 integrieren. FSP-Lernzielebene bleibt Kennen aus35439; Sprachdimension ausdrücklich als didaktische Konkretisierung des übergreifenden35415 kennzeichnen, keine erfundene Ebene Beschreiben und kein stiller Wahlbereich35580. Unveränderten Faktor, Veränderung um1 und entsprechende Produktänderung zusammenhängend erfassen, keine Fachwort-/Schreibpflicht. Zahlen- und NullfallgrenzenMA148 erhalten. Danach begrenzte Fortsetzung bekannter Kernfolgen2/5/10 gesondert integrieren; freie Regelentdeckung bleibt getrennt. Anschließend Multiplikationskontrolle187217. Deutsch bleibt abgeschlossen.
