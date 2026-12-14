@@ -49,13 +49,21 @@
       "test-mathematik-scope.py",
       "check-learning-objects.py",
       "check-mathematik-live-ma-221.cjs (local)",
-      "check-learning-levels.cjs (local)"
+      "check-learning-levels.cjs (local)",
+      "check-mathematik-live-ma-221.cjs (live)"
     ],
     "unchanged_verified": "154 Bestandskarten, sämtliche Quellen, Deutsch-Abschlussdateien unverändert. Root/Dist synchron.",
     "limits": "Keine UI-Logikänderung; gezielte Browserprüfung MA047/155 und operatorlose MA084, keine vollständige Funktionsprüfung sämtlicher Mathematikkarten. Keine neue PDF-Bildprüfung."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.492"
+    "batch": "MA-221",
+    "status": "published",
+    "app_version": "1.492",
+    "commit": "6248643a0a083e67ac0fc1233957fcecde9cffc6",
+    "pages_run": "https://github.com/geafaellt/LernzielKompass/actions/runs/49355305934",
+    "pages_status": "success",
+    "live_sha256": "d37539041661dcc06d9948c66d96ae5e4ea7c186c09b47124b9a9d742d902594",
+    "live_comparison": "Byte-identisch mit index.html und dist/index.html",
+    "live_browser": "MA047/155: Geltungsbereich in Karten/Zielen/Output, Quellen, Entwurfserhalt, leere Aufgaben-/Hilfsmittelfelder und mobile Breiten320/390 lokal und live bestanden. Lernzielebenenprüfung468 Karten/936 Seiten lokal bestanden."
   }
 }
