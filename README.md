@@ -1171,3 +1171,10 @@ GS187218 zunächst für das umgangssprachliche Beschreiben des bekannten lokalen
 MA220 ergänzt aufMA148 das Beschreiben des bekannten Nachbarzusammenhangs. GS Übertragen/FSP Kennen; FSP-Sprachdimension ausdrücklich didaktisch aus übergreifendem35415. Zahlen- und Nullfallgrenzen erhalten.154 Karten,344 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.491.
 
 GS187218 für begrenzte Vorwärtsfortsetzung bekannter Kernfolgen2/5/10 integrieren: FSP35442/35443 unterKennen35439; bekannter Start und bekannte Regel, didaktisch festgelegte endliche Länge, Multiplikatoren1..10 als gewählter Ausschnitt, alle Faktoren/Produkte/Zwischenwerte bis100. Keine erfundene amtliche Folgenlänge. Freie Regelentdeckung und begrenzte Regelauswahl danach getrennt prüfen; anschließend Multiplikationskontrolle187217. MA148 deckt187218 nur für das Beschreiben des bekannten lokalen Nachbarzusammenhangs, keine gesamte Musterzeile. Deutsch bleibt abgeschlossen.
+
+
+## MA-221 · Bekannte Kernfolgen vorwärts
+
+MA221 integriert aufMA155 bekannte Kernfolgen2/5/10 vorwärts als begrenzten didaktischen Anschluss. GS Übertragen/FSP Kennen; GS1000 ausdrücklich/FSP100 didaktisch.155 Karten,121 stufengleich,34 stufenübergreifend,344 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.492.
+
+GS187218 begrenzte Regelauswahl aus einer vorgegebenen endlichen Menge bekannter Regeln gesondert gegen beide FSP-Bänder und Wahlbereichsvoraussetzungen prüfen. Eine passende Regel, alle passenden Regeln und Eindeutigkeitsbeweis unterscheiden; freie eindeutige Rekonstruktion bleibt unbelegt. Danach Multiplikationskontrolle187217. MA155 deckt nur bekannte endliche Kernfolgen2/5/10 vorwärts mit Multiplikatoren1..10, MA148 nur bekannten lokalen Nachbarzusammenhang einschließlich Beschreibung. Keine ganze Musterdeckung. Deutsch bleibt abgeschlossen.

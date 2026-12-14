@@ -1,8 +1,8 @@
 {
-  "last_batch": "MA-220",
+  "last_batch": "MA-221",
   "complete": false,
   "counts": {
-    "cards": 154,
+    "cards": 155,
     "cross_band": 34
   },
   "source_plans": {
@@ -4390,7 +4390,7 @@
     }
   },
   "next_id": "page912_187218",
-  "next_step": "GS187218 für begrenzte Vorwärtsfortsetzung bekannter Kernfolgen2/5/10 integrieren: FSP35442/35443 unterKennen35439; bekannter Start und bekannte Regel, didaktisch festgelegte endliche Länge, Multiplikatoren1..10 als gewählter Ausschnitt, alle Faktoren/Produkte/Zwischenwerte bis100. Keine erfundene amtliche Folgenlänge. Freie Regelentdeckung und begrenzte Regelauswahl danach getrennt prüfen; anschließend Multiplikationskontrolle187217. MA148 deckt187218 nur für das Beschreiben des bekannten lokalen Nachbarzusammenhangs, keine gesamte Musterzeile. Deutsch bleibt abgeschlossen.",
+  "next_step": "GS187218 begrenzte Regelauswahl aus einer vorgegebenen endlichen Menge bekannter Regeln gesondert gegen beide FSP-Bänder und Wahlbereichsvoraussetzungen prüfen. Eine passende Regel, alle passenden Regeln und Eindeutigkeitsbeweis unterscheiden; freie eindeutige Rekonstruktion bleibt unbelegt. Danach Multiplikationskontrolle187217. MA155 deckt nur bekannte endliche Kernfolgen2/5/10 vorwärts mit Multiplikatoren1..10, MA148 nur bekannten lokalen Nachbarzusammenhang einschließlich Beschreibung. Keine ganze Musterdeckung. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4765,7 +4765,7 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_220.json",
+  "last_review_file": "review_batch_221.json",
   "open_questions": [
     {
       "gs_id": "page912_1837",
@@ -5294,7 +5294,7 @@
       "scope": "Multiplikation/Division GS3:17 Zielzeilen einschließlich Aufgabenfamilien, Nachbarbeziehungen, Teilbarkeit, Bruchteile und Muster.",
       "status": "offen",
       "recorded_by": "MA-201",
-      "reason": "187218 aufMA148 für sprachlichen bekannten Nachbarzusammenhang begrenzt integriert; Fortsetzung, Regelauswahl und Multiplikationskontrolle bleiben offen.",
+      "reason": "Bekannte Kernfolgenfortsetzung aufMA155 begrenzt integriert; Regelauswahl und Multiplikationskontrolle bleiben offen.",
       "candidate_ids": [
         "page139_35435",
         "page139_35437",
@@ -5306,8 +5306,8 @@
         "page139_35444",
         "page139_35447"
       ],
-      "follow_up": "GS187218 für begrenzte Vorwärtsfortsetzung bekannter Kernfolgen2/5/10 integrieren: FSP35442/35443 unterKennen35439; bekannter Start und bekannte Regel, didaktisch festgelegte endliche Länge, Multiplikatoren1..10 als gewählter Ausschnitt, alle Faktoren/Produkte/Zwischenwerte bis100. Keine erfundene amtliche Folgenlänge. Freie Regelentdeckung und begrenzte Regelauswahl danach getrennt prüfen; anschließend Multiplikationskontrolle187217. MA148 deckt187218 nur für das Beschreiben des bekannten lokalen Nachbarzusammenhangs, keine gesamte Musterzeile. Deutsch bleibt abgeschlossen.",
-      "last_review": "MA-220",
+      "follow_up": "GS187218 begrenzte Regelauswahl aus einer vorgegebenen endlichen Menge bekannter Regeln gesondert gegen beide FSP-Bänder und Wahlbereichsvoraussetzungen prüfen. Eine passende Regel, alle passenden Regeln und Eindeutigkeitsbeweis unterscheiden; freie eindeutige Rekonstruktion bleibt unbelegt. Danach Multiplikationskontrolle187217. MA155 deckt nur bekannte endliche Kernfolgen2/5/10 vorwärts mit Multiplikatoren1..10, MA148 nur bekannten lokalen Nachbarzusammenhang einschließlich Beschreibung. Keine ganze Musterdeckung. Deutsch bleibt abgeschlossen.",
+      "last_review": "MA-221",
       "limited_connection": "MA-147;MA-148;MA-149;MA-150;MA-151;MA-152;MA-153;MA-154"
     }
   ],
@@ -6361,7 +6361,7 @@
       "page912_187205"
     ],
     "rows": 256,
-    "note": "MA218:256 Inventurzeilen,154 Karten,24 Registerfragen unverändert; Quellenanschluss187220 ergänzt,187218 nur Kontext.",
+    "note": "MA221:256 Inventurzeilen,155 Karten,24 Registerfragen;187218 begrenzt aufMA148 undMA155, keine neue Erstzählung.",
     "sampled_gs_blocks": [
       "page912_2267"
     ]

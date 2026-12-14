@@ -1,10 +1,10 @@
-# Mathematik-Abgleich · MA-220
+# Mathematik-Abgleich · MA-221
 
-**Aktueller Fortsetzungspunkt MA-220:** GS187218 für begrenzte Vorwärtsfortsetzung bekannter Kernfolgen2/5/10 integrieren: FSP35442/35443 unterKennen35439; bekannter Start und bekannte Regel, didaktisch festgelegte endliche Länge, Multiplikatoren1..10 als gewählter Ausschnitt, alle Faktoren/Produkte/Zwischenwerte bis100. Keine erfundene amtliche Folgenlänge. Freie Regelentdeckung und begrenzte Regelauswahl danach getrennt prüfen; anschließend Multiplikationskontrolle187217. MA148 deckt187218 nur für das Beschreiben des bekannten lokalen Nachbarzusammenhangs, keine gesamte Musterzeile. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-221:** GS187218 begrenzte Regelauswahl aus einer vorgegebenen endlichen Menge bekannter Regeln gesondert gegen beide FSP-Bänder und Wahlbereichsvoraussetzungen prüfen. Eine passende Regel, alle passenden Regeln und Eindeutigkeitsbeweis unterscheiden; freie eindeutige Rekonstruktion bleibt unbelegt. Danach Multiplikationskontrolle187217. MA155 deckt nur bekannte endliche Kernfolgen2/5/10 vorwärts mit Multiplikatoren1..10, MA148 nur bekannten lokalen Nachbarzusammenhang einschließlich Beschreibung. Keine ganze Musterdeckung. Deutsch bleibt abgeschlossen.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
-Einhundertvierundfünfzig Karten dokumentieren begrenzte Anschlüsse. Einhundertzwanzig liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143 und MA-144 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
+Einhundertfünfundfünfzig Karten dokumentieren begrenzte Anschlüsse. Einhunderteinundzwanzig liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143 und MA-144 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
 
 | Karten | Geprüfte Ausschnitte |
 | --- | --- |
@@ -2719,3 +2719,10 @@ GS187218 zunächst für das umgangssprachliche Beschreiben des bekannten lokalen
 MA220 ergänzt aufMA148 das Beschreiben des bekannten Nachbarzusammenhangs. GS Übertragen/FSP Kennen; FSP-Sprachdimension ausdrücklich didaktisch aus übergreifendem35415. Zahlen- und Nullfallgrenzen erhalten.154 Karten,344 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.491.
 
 GS187218 für begrenzte Vorwärtsfortsetzung bekannter Kernfolgen2/5/10 integrieren: FSP35442/35443 unterKennen35439; bekannter Start und bekannte Regel, didaktisch festgelegte endliche Länge, Multiplikatoren1..10 als gewählter Ausschnitt, alle Faktoren/Produkte/Zwischenwerte bis100. Keine erfundene amtliche Folgenlänge. Freie Regelentdeckung und begrenzte Regelauswahl danach getrennt prüfen; anschließend Multiplikationskontrolle187217. MA148 deckt187218 nur für das Beschreiben des bekannten lokalen Nachbarzusammenhangs, keine gesamte Musterzeile. Deutsch bleibt abgeschlossen.
+
+
+## MA-221 · Bekannte Kernfolgen vorwärts
+
+MA221 integriert aufMA155 bekannte Kernfolgen2/5/10 vorwärts als begrenzten didaktischen Anschluss. GS Übertragen/FSP Kennen; GS1000 ausdrücklich/FSP100 didaktisch.155 Karten,121 stufengleich,34 stufenübergreifend,344 Quellenanker,256 Inventurzeilen,24 Registerfragen; App1.492.
+
+GS187218 begrenzte Regelauswahl aus einer vorgegebenen endlichen Menge bekannter Regeln gesondert gegen beide FSP-Bänder und Wahlbereichsvoraussetzungen prüfen. Eine passende Regel, alle passenden Regeln und Eindeutigkeitsbeweis unterscheiden; freie eindeutige Rekonstruktion bleibt unbelegt. Danach Multiplikationskontrolle187217. MA155 deckt nur bekannte endliche Kernfolgen2/5/10 vorwärts mit Multiplikatoren1..10, MA148 nur bekannten lokalen Nachbarzusammenhang einschließlich Beschreibung. Keine ganze Musterdeckung. Deutsch bleibt abgeschlossen.

@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-14.5",
+  "version": "MA-2026-12-14.6",
   "checked_on": "2026-12-14",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -14845,6 +14845,88 @@
       "scope_review": {
         "batch": "MA-215",
         "decision": "domain_specific",
+        "target_limit_explicit": false
+      }
+    },
+    {
+      "id": "MA-155",
+      "subject": "Mathematik",
+      "theme": "Bekannte Kernfolgen 2, 5 und 10 vorwärts fortsetzen",
+      "app_area": "MA-page912_1999",
+      "status": "Begrenzter stufengleicher Anschluss · FSP-Zahlenraum didaktisch abgeleitet",
+      "gs_anchor": "GS Mathematik Kl.3 · Zahl und Operation · Fortsetzen arithmetischer Muster unter Übertragen bis 1 000",
+      "fsp_anchor": "FSP Lernen Mathematik Kl.3/4 · Einer braucht den anderen · Kernfolgen 2, 5 und 10 unter Kennen",
+      "gs_operator": "Übertragen",
+      "fsp_operator": "Kennen",
+      "operator_relation": "GS Übertragen aus Hauptziel187205: bekannte Kenntnisse in vergleichbaren Kontexten verwenden. FSP Kennen aus35439: Kenntnisse im gelernten Kontext verfügbar haben. Fortsetzen und Zuordnen sind Zielhandlungen, keine Lernzielebenen. Die Unterzielzeilen haben keine eigene abweichende Lernzielebene.",
+      "gs_target_ids": [
+        "page912_187205",
+        "page912_187218"
+      ],
+      "fsp_target_ids": [
+        "page139_35439",
+        "page139_35442",
+        "page139_35443"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187205",
+        "Q-MA-page912_187218",
+        "Q-MA-page139_35439",
+        "Q-MA-page139_35442",
+        "Q-MA-page139_35443",
+        "Q-MA-page139_35415"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "3",
+        "gs_curriculum_band": "3/4",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher begrenzter Anschluss GS3 → FSP3/4. GS187218 nennt Fortsetzen arithmetischer Muster unter Übertragen187205. FSP35442 nennt Folgen der 2, 5 und 10 als Kernaufgaben in der Bemerkung zur Zielzeile Entdecken und Nutzen verschiedener Lösungswege;35443 nennt Grundaufgaben des kleinen Einmaleins, beide unter Kennen35439. Die endliche Vorwärtsfortsetzung bei bekanntem Start und bekannter Regel wird didaktisch konkretisiert; keine amtlich vorgeschriebene Folgenlänge. GS bis 1 000 ausdrücklich im Hauptziel187205, hier bis100 didaktisch gewählt. FSP bis 100 didaktisch aus dem übergreifenden35415, keine eigene Obergrenze35442/35443. Keine vollständige GS-Zieldeckung: Zahlen oberhalb100 bis1000, andere Faktoren, unbekannte Regeln und beliebige Muster bleiben außerhalb. Die multiplikative Zuordnung muss sichtbar werden; bloßes additives Schrittzählen allein genügt nicht. Kein bestimmter Lösungsweg oder Schreibformat vorgeschrieben. Bekannter fester Faktor 2, 5 oder 10; bekannte Zuordnung n → n mal Faktor. Die Lehrkraft legt Start und Ende eines endlichen Ausschnitts vorab fest: ganze Multiplikatoren von 1 bis 10, mindestens ein Vorwärtsschritt, je Schritt Zunahme um 1, kein Schritt über 10 hinaus. Alle Faktoren, Produkte, Zuwächse und sämtliche tatsächlich berechneten Zwischen- und Kontrollwerte bleiben positive ganze Zahlen bis 100. Länge und Multiplikatorenbereich sind didaktisch gewählt, keine amtliche Folgenlänge. Keine Nullfälle, Rückwärtsrichtung, freie Regelentdeckung, Einheiten oder allgemeine Fortsetzung beliebiger Folgen. Aufgaben und Hilfsmittel bestimmt die Lehrkraft; eigene Entwürfe fachlich prüfen. Freitexte sind nicht automatisch fachlich validiert.",
+      "shared_object_suggestion": "Die Zuordnung aufeinanderfolgender Multiplikatoren zu Produkten eines festen Faktors 2, 5 oder 10.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind setzt in einem vergleichbaren Kontext einen vorab begrenzten Ausschnitt einer bekannten Kernfolge mit festem Faktor 2, 5 oder 10 vorwärts fort und ordnet die Produkte den aufeinanderfolgenden Multiplikatoren von 1 bis 10 zu; alle Werte bleiben bis 100.",
+          "criterion": "Alle im festgelegten Ausschnitt folgenden Produkte sind dem jeweiligen Multiplikator richtig zugeordnet. Der feste Faktor bleibt 2, 5 oder 10; der Multiplikator steigt jeweils um 1 und bleibt zwischen 1 und 10. Das Produkt wächst je Schritt um den festen Faktor. Die Zuordnung von Multiplikator, festem Faktor und Produkt ist erkennbar; bloßes Aufsagen einer Zahlenreihe genügt nicht. Mindestens ein Schritt und das vorab festgelegte Ende werden eingehalten. Alle Faktoren, Produkte, Zuwächse sowie Zwischen- und Kontrollwerte bleiben positive ganze Zahlen bis 100. Keine zusätzliche Anforderung an Tempo, Schriftform, freie Regelentdeckung oder Rückwärtsfortsetzung.",
+          "status": "Didaktische Konkretisierung des Kernfolgen-/Einmaleinsbezugs: bekannter Start, bekannte Regel, vorab festgelegte endliche Länge und Multiplikatoren 1 bis 10. GS-Rahmen bis1000 ausdrücklich; Ausschnitt100 didaktisch gewählt.",
+          "range_max": 100
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind setzt im gelernten Kontext einen vorab begrenzten Ausschnitt einer bekannten Kernfolge mit festem Faktor 2, 5 oder 10 vorwärts fort und ordnet die Produkte den aufeinanderfolgenden Multiplikatoren von 1 bis 10 zu; alle Werte bleiben bis 100.",
+          "criterion": "Alle im festgelegten Ausschnitt folgenden Produkte sind dem jeweiligen Multiplikator richtig zugeordnet. Der feste Faktor bleibt 2, 5 oder 10; der Multiplikator steigt jeweils um 1 und bleibt zwischen 1 und 10. Das Produkt wächst je Schritt um den festen Faktor. Die Zuordnung von Multiplikator, festem Faktor und Produkt ist erkennbar; bloßes Aufsagen einer Zahlenreihe genügt nicht. Mindestens ein Schritt und das vorab festgelegte Ende werden eingehalten. Alle Faktoren, Produkte, Zuwächse sowie Zwischen- und Kontrollwerte bleiben positive ganze Zahlen bis 100. Keine zusätzliche Anforderung an Tempo, Schriftform, freie Regelentdeckung oder Rückwärtsfortsetzung.",
+          "status": "Didaktische Konkretisierung des Kernfolgen-/Einmaleinsbezugs: bekannter Start, bekannte Regel, vorab festgelegte endliche Länge und Multiplikatoren 1 bis 10. FSP-Obergrenze100 didaktisch aus übergreifendem35415 abgeleitet.",
+          "range_max": 100,
+          "scope_status": "derived"
+        }
+      ],
+      "context_source_ids": [
+        "Q-MA-page139_35415"
+      ],
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 100 · didaktisch aus dem übergreifenden Stufenbandziel abgeleitet",
+        "detail": "FSP35442 nennt Kernfolgen 2/5/10 in der Bemerkung,35443 das kleine Einmaleins ohne eigene Obergrenze. Bis100 ist didaktisch aus35415 abgeleitet. GS bis1 000 ausdrücklich aus187205, hier Ausschnitt100 didaktisch gewählt. Keine vollständige GS-Musterdeckung.",
+        "max_value": 100,
+        "source_ids": [
+          "Q-MA-page139_35415"
+        ],
+        "planning_rule": "Bekannter fester Faktor 2, 5 oder 10; bekannte Zuordnung n → n mal Faktor. Die Lehrkraft legt Start und Ende eines endlichen Ausschnitts vorab fest: ganze Multiplikatoren von 1 bis 10, mindestens ein Vorwärtsschritt, je Schritt Zunahme um 1, kein Schritt über 10 hinaus. Alle Faktoren, Produkte, Zuwächse und sämtliche tatsächlich berechneten Zwischen- und Kontrollwerte bleiben positive ganze Zahlen bis 100. Länge und Multiplikatorenbereich sind didaktisch gewählt, keine amtliche Folgenlänge. Keine Nullfälle, Rückwärtsrichtung, freie Regelentdeckung, Einheiten oder allgemeine Fortsetzung beliebiger Folgen. Aufgaben und Hilfsmittel bestimmt die Lehrkraft; eigene Entwürfe fachlich prüfen."
+      },
+      "evidence_classification": {
+        "gs": "187218 Unterziel unter Hauptziel187205/Übertragen; nur bekannte endliche Kernfolge vorwärts, keine volle Musterdeckung.",
+        "fsp": "35442 Zielzeile unter35439/Kennen; Kernfolgen2/5/10 sind Bemerkungsbeleg.35443 kleines Einmaleins ist Zielinhalt. Länge und konkrete Vorwärtsfolge sind didaktische Konkretisierung.35415 übergreifender Zahlenraumkontext.",
+        "context_only_gs_ids": [
+          "page912_187205"
+        ]
+      },
+      "scope_review": {
+        "batch": "MA-221",
+        "decision": "derived",
         "target_limit_explicit": false
       }
     }

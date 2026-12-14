@@ -1,0 +1,61 @@
+{
+  "id": "MA-221",
+  "date": "2026-12-14",
+  "base_commit": "2157c115fd249e0dd2d6aec3393bd37dd3663e9e",
+  "status": "integrated_with_documented_limits",
+  "decision": "Stufengleicher begrenzter Anschluss GS3 → FSP3/4. GS187218 nennt Fortsetzen arithmetischer Muster unter Übertragen187205. FSP35442 nennt Folgen der 2, 5 und 10 als Kernaufgaben in der Bemerkung zur Zielzeile Entdecken und Nutzen verschiedener Lösungswege;35443 nennt Grundaufgaben des kleinen Einmaleins, beide unter Kennen35439. Die endliche Vorwärtsfortsetzung bei bekanntem Start und bekannter Regel wird didaktisch konkretisiert; keine amtlich vorgeschriebene Folgenlänge. GS bis 1 000 ausdrücklich im Hauptziel187205, hier bis100 didaktisch gewählt. FSP bis 100 didaktisch aus dem übergreifenden35415, keine eigene Obergrenze35442/35443. Keine vollständige GS-Zieldeckung: Zahlen oberhalb100 bis1000, andere Faktoren, unbekannte Regeln und beliebige Muster bleiben außerhalb. Die multiplikative Zuordnung muss sichtbar werden; bloßes additives Schrittzählen allein genügt nicht. Kein bestimmter Lösungsweg oder Schreibformat vorgeschrieben. Bekannter fester Faktor 2, 5 oder 10; bekannte Zuordnung n → n mal Faktor. Die Lehrkraft legt Start und Ende eines endlichen Ausschnitts vorab fest: ganze Multiplikatoren von 1 bis 10, mindestens ein Vorwärtsschritt, je Schritt Zunahme um 1, kein Schritt über 10 hinaus. Alle Faktoren, Produkte, Zuwächse und sämtliche tatsächlich berechneten Zwischen- und Kontrollwerte bleiben positive ganze Zahlen bis 100. Länge und Multiplikatorenbereich sind didaktisch gewählt, keine amtliche Folgenlänge. Keine Nullfälle, Rückwärtsrichtung, freie Regelentdeckung, Einheiten oder allgemeine Fortsetzung beliebiger Folgen. Aufgaben und Hilfsmittel bestimmt die Lehrkraft; eigene Entwürfe fachlich prüfen. Freitexte sind nicht automatisch fachlich validiert.",
+  "source_review": {
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35415",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35439",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35442",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35443",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187205",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187218"
+    ],
+    "method": "Amtliche HTML-Pläne erneut aufgerufen; konkrete Zeilen und Bemerkungsspalten im Roh-HTML gelesen. Begriffsdefinitionen Übertragen/Kennen und Elternzuordnung geprüft. Keine neue PDF-Bildprüfung."
+  },
+  "fsp_12_review": {
+    "ids": [
+      "page139_37816",
+      "page139_37885",
+      "page139_37950",
+      "page139_38021",
+      "page139_38022",
+      "page139_38035"
+    ],
+    "decision": "Schrittzählen2/5 und unterstütztes sprachliches Begleiten sind Vorläufer, aber ohne konkreten multiplikativen Nachbar-/Kernfolgenbeleg kein bevorzugter gleichwertiger Anschluss. Allgemeines Knobeln keine unbeschränkte Regelentdeckung. Zahlenraum20 allein kein Ausschlussgrund."
+  },
+  "prerequisites": "Bekannter fester Faktor 2, 5 oder 10; bekannte Zuordnung n → n mal Faktor. Die Lehrkraft legt Start und Ende eines endlichen Ausschnitts vorab fest: ganze Multiplikatoren von 1 bis 10, mindestens ein Vorwärtsschritt, je Schritt Zunahme um 1, kein Schritt über 10 hinaus. Alle Faktoren, Produkte, Zuwächse und sämtliche tatsächlich berechneten Zwischen- und Kontrollwerte bleiben positive ganze Zahlen bis 100. Länge und Multiplikatorenbereich sind didaktisch gewählt, keine amtliche Folgenlänge. Keine Nullfälle, Rückwärtsrichtung, freie Regelentdeckung, Einheiten oder allgemeine Fortsetzung beliebiger Folgen. Aufgaben und Hilfsmittel bestimmt die Lehrkraft; eigene Entwürfe fachlich prüfen.",
+  "uncertainty": "Fortsetzung und Länge didaktisch konkretisiert; Bemerkungsbeleg nicht als eigenständige FSP-Zielzeile dargestellt. Schrittzählen1/2 allein kein multiplikativer Beleg, Zahlenraum20 allein kein Ausschlussgrund.",
+  "counts": {
+    "cards": 155,
+    "new_cards": 1,
+    "same_band": 121,
+    "cross_band": 34,
+    "sources": 344,
+    "inventory_rows": 256,
+    "new_inventory_rows": 0,
+    "open_questions": 24
+  },
+  "next_step": "GS187218 begrenzte Regelauswahl aus einer vorgegebenen endlichen Menge bekannter Regeln gesondert gegen beide FSP-Bänder und Wahlbereichsvoraussetzungen prüfen. Eine passende Regel, alle passenden Regeln und Eindeutigkeitsbeweis unterscheiden; freie eindeutige Rekonstruktion bleibt unbelegt. Danach Multiplikationskontrolle187217. MA155 deckt nur bekannte endliche Kernfolgen2/5/10 vorwärts mit Multiplikatoren1..10, MA148 nur bekannten lokalen Nachbarzusammenhang einschließlich Beschreibung. Keine ganze Musterdeckung. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "checks": [
+      "update-mathematik.py",
+      "prepare-pages.py",
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "check-mathematik-live-ma-221.cjs (local)",
+      "check-learning-levels.cjs (local)"
+    ],
+    "unchanged_verified": "154 Bestandskarten, sämtliche Quellen, Deutsch-Abschlussdateien unverändert. Root/Dist synchron.",
+    "limits": "Keine UI-Logikänderung; gezielte Browserprüfung MA047/155 und operatorlose MA084, keine vollständige Funktionsprüfung sämtlicher Mathematikkarten. Keine neue PDF-Bildprüfung."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.492"
+  }
+}
