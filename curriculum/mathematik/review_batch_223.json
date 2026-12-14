@@ -117,7 +117,7 @@
   },
   "next_step": "Zuerst offene Einzelentscheidung page912_1837 (sprachliches Verwenden von das Doppelte/die Hälfte) abschließen; vorhandene Karten und übergreifende Sprachziele beider FSP-Bänder prüfen und Entscheidung samt Integration im selben Paket sichern. Danach weitere Registerfragen in GS-Reihenfolge. Maßgeblicher vollständiger Zeilenzähler: individual_review_inventory.json. Alte Restumfänge erst fachlich als echte offene Entscheidung oder dokumentierte Grenze einordnen; keine Wiederöffnung allein wegen fehlender vollständiger GS-Deckung. Deutsch abgeschlossen.",
   "tests": {
-    "status": "local_passed",
+    "status": "local_and_live_passed",
     "checks": [
       "update-mathematik.py",
       "prepare-pages.py",
@@ -127,7 +127,8 @@
       "check-learning-objects.py",
       "check-mathematik-inventory.py",
       "check-mathematik-live-ma-223.cjs (local)",
-      "check-learning-levels.cjs (local)"
+      "check-learning-levels.cjs (local)",
+      "check-mathematik-live-ma-223.cjs (live)"
     ],
     "integrity": "155 Bestandskarten, alle344 Quellen und Deutsch-Abschlussdateien unverändert. Root/Dist byte-identisch.",
     "corrections": "Vor Veröffentlichung fehlenden wörtlichen Zahlenraumhinweis korrigiert und Recheninhalt35439/35443 als Voraussetzung statt als zweites Strategie-Hauptziel gruppiert. Nach Korrektur alle Checks bestanden.",
@@ -135,8 +136,15 @@
     "limits": "Keine UI-Logikänderung; gezielte Funktionsprüfung, keine vollständige Funktionsprüfung aller Mathematikkarten. Keine neue PDF-Bildprüfung."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.493"
+    "batch": "MA-223",
+    "status": "published",
+    "app_version": "1.493",
+    "commit": "e8b8a7bf7ee8887fdc9722ed6bd2cc12ea9333b1",
+    "pages_run": "https://github.com/geafaellt/LernzielKompass/actions/runs/49368353540",
+    "pages_status": "success",
+    "live_sha256": "0311884f9645c309429c3fcfa3c44fe027494eb6467acb19ad12f2d464fbb053",
+    "live_comparison": "Byte-identisch mit index.html und dist/index.html",
+    "live_browser": "MA156/157 lokal und live bestanden: Quellen, Zahlengrenzen in Karte/Zielen/Output, Wahlbereich, Entwurfserhalt, leere Aufgaben/Hilfsmittel und mobile320/390. Lernzielebenen470 Karten/940 Seiten lokal bestanden."
   },
   "individual_review_counts_before": {
     "total": 489,
@@ -191,5 +199,6 @@
         "decided_with_limits": 2
       }
     }
-  }
+  },
+  "automation": "Bestehende stündliche Automation aktualisiert: gebündelte Fragen im selben Paket abschließen, vollständigen Einzelzeilenzähler fortführen; Zeitplan unverändert ACTIVE."
 }
