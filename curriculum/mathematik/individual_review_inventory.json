@@ -1,5 +1,5 @@
 {
-  "version": "MA-223",
+  "version": "MA-224",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,16 +41,16 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 60,
-    "closure_review_required": 173,
-    "open_connection_decision": 23,
-    "pending_row_decisions": 429,
+    "decided_with_limits": 62,
+    "closure_review_required": 172,
+    "open_connection_decision": 22,
+    "pending_row_decisions": 427,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 24,
-        "closure_review_required": 108,
-        "open_connection_decision": 20
+        "decided_with_limits": 26,
+        "closure_review_required": 107,
+        "open_connection_decision": 19
       },
       "3": {
         "closure_review_required": 63,
@@ -1116,10 +1116,10 @@
       "remarks": "Verdoppeln am Zwanziger- bzw. Hunderterfeld ➔ LB Raum und Form",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187045",
       "status": "decided_with_limits",
-      "reason": "Zeilenspezifischer Auditentscheid vorhanden; kein offener Register- oder Restvermerk. Entscheidung bleibt auf dokumentierten Ausschnitt begrenzt.",
+      "reason": "MA224: Begrenzter mathematischer Anschluss bestätigt; allgemeine Deckungsgrenzen keine offenen Prüfaufträge.",
       "audit_present": true,
       "audit_cards": "MA-011",
-      "audit_evidence": "begrenzter Ausschnitt geprüft; MA-009: FSP-Geltungsbereich der zugeordneten Karte und Feinziele/Kriterien geprüft; bisheriger Restumfang bleibt bestehen",
+      "audit_evidence": "MA-224: bestehender begrenzter MengenanschlussMA011 erneut bestätigt; GS Beherrschen1833/FSP Einblick gewinnen35435. FSP100 didaktisch; doppelte Anzahl und beide Hälften einschließlich Zwischenwerten im Bereich. Bereits abgeschlossene Zeile, keine zusätzliche Erst- oder Abschlusszählung.",
       "remaining_scope": ""
     },
     {
@@ -1147,11 +1147,11 @@
       "target": "Verwenden der Fachbegriffe: „… sind mehr als …“ , „… sind weniger als …“, „… sind gleich viel …“, „… sind das Doppelte …“, „… sind die Hälfte …“",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1837",
-      "status": "open_connection_decision",
-      "reason": "Konkrete offene Anschlussfrage im Register.",
+      "status": "decided_with_limits",
+      "reason": "MA224: Fachwortrest nach Prüfung beider FSP-Bänder entschieden; mathematischer Inhalt getrennt.",
       "audit_present": true,
       "audit_cards": "MA-009",
-      "audit_evidence": "MA-006: mehr als, weniger als und gleich viel begrenzt geprüft; sprachliche Verwendung von das Doppelte und die Hälfte bleibt offene Anschlussfrage; MA-009: FSP-Geltungsbereich der zugeordneten Karte und Feinziele/Kriterien geprüft; bisheriger Restumfang bleibt bestehen",
+      "audit_evidence": "MA-224: abgeschlossen mit TeilanschlussMA009 für mehr als/weniger als/gleich viel. Aktiver Gebrauch der Nominalausdrücke das Doppelte/die Hälfte nach Gegenprüfung beider FSP-Bänder einschließlich Sprachziele nicht hinreichend als eigener Fachwortauftrag belegt.35437 mathematischer Inhalt,35415 Fachwortverstehen/umgangssprachliches Beschreiben; keine automatische Gleichsetzung. Keine ganze Zeile negativ; keine zusätzliche Kartenzuordnung. review_batch_224.json.",
       "remaining_scope": ""
     },
     {
@@ -1243,11 +1243,11 @@
       "target": "das Doppelte, die Hälfte",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1847",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA224: Begrenzter mathematischer Anschluss bestätigt; allgemeine Deckungsgrenzen keine offenen Prüfaufträge.",
       "audit_present": true,
       "audit_cards": "MA-011",
-      "audit_evidence": "MA-012: begrenzter mathematischer Anschluss an bestehende MA-011; GS Beherrschen / FSP3/4 Einblick gewinnen; FSP-Anzahlen sowie Ergebnisse didaktisch bis 100, Halbieren nur mit ganzzahliger Hälfte. Keine neue Karte und keine Erledigung der Sprachfrage 1837; weitere Strukturen/Darstellungen offen.",
+      "audit_evidence": "MA-224: mathematischer TeilanschlussMA011 im dokumentierten Umfang abgeschlossen. GS Beherrschen1842 bis100 ausdrücklich/FSP Einblick gewinnen35435 mit35437, bis100 didaktisch aus35415. Ganzzahlige Mengenhälften und Verdopplung im Verteilungskontext; alle Zwischen-/Endwerte begrenzt. Weitere abstrakte Darstellungen, Bruch- und Flächenbezüge sind Grenzen, keine unbestimmte offene Anschlussfrage. Keine vollständige GS-Deckung.",
       "remaining_scope": "Weitere abstrakte Zahlbeziehungen und Darstellungen jenseits doppelter/halber Anzahlen im Kontext gerechten Verteilens; keine Vollabdeckung des GS-Beherrschens."
     },
     {

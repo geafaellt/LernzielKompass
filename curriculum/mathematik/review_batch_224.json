@@ -1,0 +1,132 @@
+{
+  "id": "MA-224",
+  "date": "2026-12-14",
+  "base_commit": "0715be4cd912ba143396278d0c4c790ec435836b",
+  "status": "resolved_with_documented_limits",
+  "source_review": {
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139",
+    "anchors": [
+      "page912_1833",
+      "page912_1837",
+      "page912_187045",
+      "page912_1842",
+      "page912_1847",
+      "page139_37739",
+      "page139_37804",
+      "page139_37813",
+      "page139_37816",
+      "page139_37851",
+      "page139_37859",
+      "page139_37863",
+      "page139_35415",
+      "page139_35435",
+      "page139_35437"
+    ],
+    "method": "Amtliche HTML-Pläne erneut aufgerufen; konkrete Zeilen und übergreifende Sprachziele gelesen. Hauptziel/Bemerkung/Fachwortforderung getrennt. HistorieMA002/006/009/012 undMA208 berücksichtigt. Keine neue PDF-Bildprüfung."
+  },
+  "language_decision": "MA224: Die eigenständige aktive Verwendung der beiden Nominalausdrücke das Doppelte und die Hälfte ausGS1837 ist in den geprüften FSP-Bändern nicht hinreichend als eigener Fachwortauftrag belegt.35437 sichert den mathematischen Inhalt,35415 das Verstehen von Fachbegriffen und umgangssprachliches Beschreiben; daraus folgt keine Pflicht zu genau diesen Wortformen. Eine didaktische Verwendung dieser Wörter ist möglich, aber keine automatisch gleichwertige amtliche Zieldeckung. Der mathematische Anschluss bleibt erhalten;1837 wird dadurch nicht zusätzlich dieser Karte zugeordnet.",
+  "fsp_12_review": "37739 stützt unterstütztes umgangssprachliches Erklären;37813 nennt die drei Vergleichsformulierungen ausdrücklich.37816/37859/37863 tragen Mengenstruktur/Rechenhandlungen, keinen spezifischen aktiven Doppel-/Halbwortauftrag. Nicht allein wegen Zahlenraum20 ausgeschlossen.",
+  "fsp_34_review": "35437 ist ausdrücklicher mathematischer Unterpunkt unterEinblick gewinnen35435; Sprache in35435-Bemerkung und35415 übergreifend. Inhalt verstehen und beschreiben ist kein Nachweis der selbstständigen Verwendung genau der zwei GS-Nominalformulierungen. Didaktische Wortwahl bleibt möglich, wird aber nicht als amtlicher identischer Pflichtauftrag ausgegeben.",
+  "level_review": "GS1837/187045 unterBeherrschen1833,1847 unterBeherrschen1842. FSP35437 unterEinblick gewinnen35435. Kennen35439 ist benachbart und wird nicht übernommen; Verdoppeln/Halbieren/Verwenden keine Lernzielebenen.",
+  "scope_review": "Ausgangsanzahlen, beide gleichen Teilanzahlen beim Halbieren, doppelte Anzahl und sämtliche relevanten Zwischen- und Endergebnisse bleiben nichtnegative ganze Zahlen bis 100. Beim Verdoppeln muss auch das Ergebnis bis100 bleiben (Ausgangsanzahl daher höchstens50); beim Halbieren ist die ganze Ausgangsanzahl gerade und die Hälfte ganzzahlig. Die Grenze50 ist nur die rechnerische Konsequenz des gewählten Ergebnisrahmens, keine eigene amtliche Lehrplangrenze. Keine Bruchteile ungerader Anzahlen, Einheitenumrechnungen oder geometrischen Flächenhälften aus diesem Mengenbezug ableiten.",
+  "row_decisions": {
+    "page912_1837": "MA-224: abgeschlossen mit TeilanschlussMA009 für mehr als/weniger als/gleich viel. Aktiver Gebrauch der Nominalausdrücke das Doppelte/die Hälfte nach Gegenprüfung beider FSP-Bänder einschließlich Sprachziele nicht hinreichend als eigener Fachwortauftrag belegt.35437 mathematischer Inhalt,35415 Fachwortverstehen/umgangssprachliches Beschreiben; keine automatische Gleichsetzung. Keine ganze Zeile negativ; keine zusätzliche Kartenzuordnung. review_batch_224.json.",
+    "page912_1847": "MA-224: mathematischer TeilanschlussMA011 im dokumentierten Umfang abgeschlossen. GS Beherrschen1842 bis100 ausdrücklich/FSP Einblick gewinnen35435 mit35437, bis100 didaktisch aus35415. Ganzzahlige Mengenhälften und Verdopplung im Verteilungskontext; alle Zwischen-/Endwerte begrenzt. Weitere abstrakte Darstellungen, Bruch- und Flächenbezüge sind Grenzen, keine unbestimmte offene Anschlussfrage. Keine vollständige GS-Deckung.",
+    "page912_187045": "MA-224: bestehender begrenzter MengenanschlussMA011 erneut bestätigt; GS Beherrschen1833/FSP Einblick gewinnen35435. FSP100 didaktisch; doppelte Anzahl und beide Hälften einschließlich Zwischenwerten im Bereich. Bereits abgeschlossene Zeile, keine zusätzliche Erst- oder Abschlusszählung."
+  },
+  "cards_rechecked": [
+    "MA-009",
+    "MA-011"
+  ],
+  "modified_cards": [
+    "MA-011"
+  ],
+  "counts": {
+    "cards": 157,
+    "new_cards": 0,
+    "same_band": 123,
+    "cross_band": 34,
+    "sources": 344,
+    "new_first_reviews": 0,
+    "closed_register_questions": 1,
+    "open_questions": 22,
+    "newly_closed_row_decisions": 2,
+    "already_closed_row_rechecks": 1
+  },
+  "individual_review_counts_before": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 60,
+    "closure_review_required": 173,
+    "open_connection_decision": 23,
+    "pending_row_decisions": 429,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 24,
+        "closure_review_required": 108,
+        "open_connection_decision": 20
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "individual_review_counts_after": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 62,
+    "closure_review_required": 172,
+    "open_connection_decision": 22,
+    "pending_row_decisions": 427,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 26,
+        "closure_review_required": 107,
+        "open_connection_decision": 19
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "next_step": "Offene Einzelentscheidung page912_1849 Nutzen von Analogien der Stellenwerte abschließen. FSP1/2-37871/37885 und FSP3/4-35468/35485 prüfen; MA024/025 und RechenübertragungMA030 nicht mit vollständigem Strukturauftrag gleichsetzen. Quellenentscheidung und nötige Kartenintegration im selben Paket. Danach weitere Registerfragen in GS-Reihenfolge; individual_review_inventory.json fortführen. Deutsch abgeschlossen.",
+  "tests": {
+    "status": "local_passed",
+    "checks": [
+      "update-mathematik.py",
+      "prepare-pages.py",
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "check-mathematik-inventory.py",
+      "check-mathematik-live-ma-224.cjs (local)"
+    ],
+    "integrity": "156 andere Karten, alle Quellen, Lernzielebenendatei und Deutsch-Abschlussdateien unverändert. Root/Dist byte-identisch.",
+    "local_browser": "MA009/011 einschließlich Zahlenraum in Karte/Zielen/Output, Quellen, Lernzielebenen, Entwurfserhalt, leeren Aufgaben-/Hilfsmittelfeldern und mobilen Breiten320/390 bestanden.",
+    "limits": "Keine UI-Logikänderung; gezielte Browserprüfung. Keine neue Gesamtprüfung aller Karten oder PDF-Bildprüfung."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.494"
+  }
+}

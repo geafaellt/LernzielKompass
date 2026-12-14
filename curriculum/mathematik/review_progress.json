@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-223",
+  "last_batch": "MA-224",
   "complete": false,
   "counts": {
     "cards": 157,
@@ -4389,8 +4389,8 @@
       "remarks": "Mittel zum Forschen verwenden"
     }
   },
-  "next_id": "page912_1837",
-  "next_step": "Zuerst offene Einzelentscheidung page912_1837 (sprachliches Verwenden von das Doppelte/die Hälfte) abschließen; vorhandene Karten und übergreifende Sprachziele beider FSP-Bänder prüfen und Entscheidung samt Integration im selben Paket sichern. Danach weitere Registerfragen in GS-Reihenfolge. Maßgeblicher vollständiger Zeilenzähler: individual_review_inventory.json. Alte Restumfänge erst fachlich als echte offene Entscheidung oder dokumentierte Grenze einordnen; keine Wiederöffnung allein wegen fehlender vollständiger GS-Deckung. Deutsch abgeschlossen.",
+  "next_id": "page912_1849",
+  "next_step": "Offene Einzelentscheidung page912_1849 Nutzen von Analogien der Stellenwerte abschließen. FSP1/2-37871/37885 und FSP3/4-35468/35485 prüfen; MA024/025 und RechenübertragungMA030 nicht mit vollständigem Strukturauftrag gleichsetzen. Quellenentscheidung und nötige Kartenintegration im selben Paket. Danach weitere Registerfragen in GS-Reihenfolge; individual_review_inventory.json fortführen. Deutsch abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4765,14 +4765,8 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_223.json",
+  "last_review_file": "review_batch_224.json",
   "open_questions": [
-    {
-      "gs_id": "page912_1837",
-      "scope": "Sprachliches Verwenden von das Doppelte und die Hälfte",
-      "status": "offen",
-      "reason": "FSP3/4 hat den mathematischen Zielanker Verdoppeln und Halbieren. Eine eigenständige Forderung zum Verwenden dieser Nominalformulierungen ist damit noch nicht gesichert. Übergreifende Sprachziele sind bei der Klärung einzubeziehen."
-    },
     {
       "gs_id": "page912_1849",
       "scope": "Direkter Anschluss des Nutzens von Stellenwertanalogien",
@@ -5315,7 +5309,9 @@
     {
       "gs_id": "page912_1847",
       "scope": "Weitere abstrakte Zahlbeziehungen und Darstellungen jenseits doppelter/halber Anzahlen im Kontext gerechten Verteilens; keine Vollabdeckung des GS-Beherrschens.",
-      "status": "offen"
+      "status": "reviewed_with_documented_limits",
+      "last_review": "MA-224",
+      "reason": "Bekannter Mengen-/Zahlbeziehungsanschluss MA011 bestätigt; allgemeinere Darstellungen und Bruchaspekte sind dokumentierte Grenzen, keine unbestimmte offene Anschlussfrage."
     },
     {
       "gs_id": "page912_1848",
@@ -9197,6 +9193,15 @@
       "last_review": "MA-223",
       "limited_connection": "MA-147;MA-148;MA-149;MA-150;MA-151;MA-152;MA-153;MA-154",
       "resolution": "Alle17 Zielzeilen im Block bilanziert; MA147–157 tragen begrenzte Anschlüsse, MA206/208/209/212/213 dokumentieren unbelegte Restaspekte. MA156/157 integriert. Keine vollständige GS-Zieldeckung, keine Wiederöffnung allein wegen verbleibender Inhalts-/Zahlenraumgrenzen."
+    },
+    {
+      "gs_id": "page912_1837",
+      "scope": "Sprachliches Verwenden von das Doppelte und die Hälfte",
+      "status": "resolved_with_documented_limits",
+      "reason": "FSP3/4 hat den mathematischen Zielanker Verdoppeln und Halbieren. Eine eigenständige Forderung zum Verwenden dieser Nominalformulierungen ist damit noch nicht gesichert. Übergreifende Sprachziele sind bei der Klärung einzubeziehen.",
+      "last_review": "MA-224",
+      "resolution": "MA224: Die eigenständige aktive Verwendung der beiden Nominalausdrücke das Doppelte und die Hälfte ausGS1837 ist in den geprüften FSP-Bändern nicht hinreichend als eigener Fachwortauftrag belegt.35437 sichert den mathematischen Inhalt,35415 das Verstehen von Fachbegriffen und umgangssprachliches Beschreiben; daraus folgt keine Pflicht zu genau diesen Wortformen. Eine didaktische Verwendung dieser Wörter ist möglich, aber keine automatisch gleichwertige amtliche Zieldeckung. Der mathematische Anschluss bleibt erhalten;1837 wird dadurch nicht zusätzlich dieser Karte zugeordnet.",
+      "follow_up": "Keine offene Sprachfrage1837 im dokumentierten Umfang. MA009 trägt drei Vergleichsausdrücke; kein zusätzlicher aktiver Doppel-/Halbwortauftrag aufMA011."
     }
   ],
   "learning_level_reviews": {
@@ -9602,16 +9607,16 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 60,
-      "closure_review_required": 173,
-      "open_connection_decision": 23,
-      "pending_row_decisions": 429,
+      "decided_with_limits": 62,
+      "closure_review_required": 172,
+      "open_connection_decision": 22,
+      "pending_row_decisions": 427,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 24,
-          "closure_review_required": 108,
-          "open_connection_decision": 20
+          "decided_with_limits": 26,
+          "closure_review_required": 107,
+          "open_connection_decision": 19
         },
         "3": {
           "closure_review_required": 63,
