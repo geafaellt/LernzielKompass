@@ -1009,3 +1009,10 @@ Halbieren als multiplikative Strategie GS187082 abschließen. GS-Kennen1881 mit 
 MA231 schließt187082 ab: Halbieren vom bekannten Zehnerprodukt zum Fünferprodukt aufMA047, zweiter Faktor unverändert1..10. Didaktischer Teilanschluss, keine gesamte Halbierungsstrategie.158 Karten und348 Quellenanker unverändert.15 Registerfragen;420 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,15 konkrete Fragen,172 Alt-Abschlussstatus). Eine Zeilenentscheidung abgeschlossen. App1.500.
 
 Sprachzeile187086 abschließen:23 multiplikative/divisive Begriffe einzeln gegen beide FSP-Bänder prüfen. Explizite Bemerkungsbegriffe, übergreifendes Fachwortverständnis35415 und Versprachlichen35441 von eigenständiger aktiver Wortpflicht trennen. Begrenzte Sprachanschlüsse einschließlich bestehenderMA158 sowie MA044–051 prüfen und erforderliche Integration im selben Paket abschließen. Deutsch bleibt abgeschlossen.
+
+
+## MA-232 · Multiplikative und divisive Fachbegriffe
+
+MA232 schließt Sprachzeile187086 mit23 Einzelbegriffen ab:15 begrenzte Sprachbezüge auf fünf bestehenden Karten, acht zusätzliche Wortanschlüsse nicht bestätigt.158 Karten,349 Quellenanker. Registerfragen15→14; ausstehende Zeilenentscheidungen420→419 (233 ohne Einzelzeilenaudit,14 konkrete Fragen,172 Alt-Abschlussstatus).70 von489 Zeilen abschließend entschieden.23 Begriffe zählen als eine GS-Zeilenentscheidung. App1.501.
+
+GS1/2-1917 Geldbeträge in der Stellenwerttafel abschließen: Geldhandlungen und Einheiten beider FSP-Bänder mit dekadischer Stellenstruktur und100-Cent-Beziehung getrennt prüfen. Bestehende Karten einbeziehen; eine belegte didaktische Verbindung einschließlich notwendiger Integration im selben Paket abschließen. Deutsch bleibt abgeschlossen.
