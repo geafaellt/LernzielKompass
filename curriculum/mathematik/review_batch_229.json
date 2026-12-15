@@ -403,15 +403,24 @@
       "scripts/test-mathematik-scope.py",
       "scripts/check-mathematik-inventory.py",
       "scripts/check-learning-objects.py",
-      "scripts/check-mathematik-live-ma-229.cjs (local)"
+      "scripts/check-mathematik-live-ma-229.cjs (local)",
+      "scripts/check-mathematik-live-ma-229.cjs (live)"
     ],
     "integrity": "152 nicht betroffene Mathematikkarten unverändert; alle bestehenden IDs und Deutschbestand erhalten. Root und dist identisch. Keine UI-Logikänderung.",
-    "browser": "scripts/check-mathematik-live-ma-229.cjs lokal bestanden: sechs geänderte Karten, Lernzielebenen, Bereiche auf Karte/Zielen/Output, Quellen, Entwurfserhalt, leere Aufgaben/Hilfsmittel, mobile320/390. Keine vollständige158-Karten-Interaktionsprüfung.",
+    "browser": "Gezielte PrüfungMA027/028/033/034/041/158 lokal und live bestanden: Lernzielebenen, Quellen, Bereiche auf Karte/Zielen/Output, Zielübernahme, leere Aufgaben/Hilfsmittel, Erhalt eigener Entwürfe, mobile320/390. Keine Gesamtprüfung aller158 Karten.",
     "resolved_prepublication_issue": "Gezielter Browserlauf fand fehlende Lernzielebenen-Registrierung der neuenMA158. Beide geprüften Kennen-Hauptziele ergänzt; Wiederholung erforderlich."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.498"
+    "batch": "MA-229",
+    "status": "published",
+    "app_version": "1.498",
+    "commit": "ed57687e1efc796ff5f8a0add436dc021e61e2d7",
+    "pages_run": "https://github.com/geafaellt/LernzielKompass/actions/runs/49608903663",
+    "pages_status": "success",
+    "live_sha256": "0418e0aa750aaee6c3b01d20194731819e81cb69942668174b37306a6566cfea",
+    "live_comparison": "Byte-identisch mit index.html und dist/index.html.",
+    "live_browser": "Gezielte PrüfungMA027/028/033/034/041/158 lokal und live bestanden: Lernzielebenen, Quellen, Bereiche auf Karte/Zielen/Output, Zielübernahme, leere Aufgaben/Hilfsmittel, Erhalt eigener Entwürfe, mobile320/390. Keine Gesamtprüfung aller158 Karten.",
+    "checked_date": "2026-12-15"
   },
   "learning_level_review": {
     "MA-158": {
