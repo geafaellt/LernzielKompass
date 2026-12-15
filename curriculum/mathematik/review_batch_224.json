@@ -126,7 +126,15 @@
     "limits": "Keine UI-Logikänderung; gezielte Browserprüfung. Keine neue Gesamtprüfung aller Karten oder PDF-Bildprüfung."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.494"
+    "batch": "MA-224",
+    "status": "published_with_live_browser_limitation",
+    "app_version": "1.494",
+    "commit": "e3a42d7da430f14d0078ebd1bb2b4f5ac7956d79",
+    "pages_run": "https://github.com/geafaellt/LernzielKompass/actions/runs/49416443170",
+    "pages_status": "success",
+    "live_sha256": "af5953aaa14edab20204a46ba76f27a59d8dcbc2a35fd032253647de14e438ca",
+    "live_comparison": "Byte-identisch mit geprüfter index.html und dist/index.html",
+    "live_browser": "Nicht abgeschlossen: zwei Versuche scheiterten bereits bei browser.newPage mit Target crashed, vor Laden der App. Lokale gezielte Browserprüfung vor Veröffentlichung bestanden; kein erfolgreicher Live-Interaktionsnachweis.",
+    "checked_date": "2026-12-15"
   }
 }
