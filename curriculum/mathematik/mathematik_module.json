@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-15.1",
+  "version": "MA-2026-12-15.2",
   "checked_on": "2026-12-15",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -3817,15 +3817,16 @@
       "theme": "Zahlen vergleichen und ordnen · GS 1/2",
       "app_area": "MA-page912_1751",
       "status": "Begrenzter Anschluss · FSP-Zahlenraum aus übergreifendem Ziel",
-      "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 2: Zahl und Operation · Zahlen vergleichen und ordnen im Zahlenraum bis 100",
+      "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 2: Zahl und Operation · Zahlen vergleichen und ordnen im Zahlenraum bis 100; begrenzter Sprachbezug187049",
       "fsp_anchor": "FSP Lernen Mathematik Kl. 1/2 · Lernbereich 3: Natur entdecken und erleben · Zahlen vergleichen und ordnen beim Erkunden der Natur",
       "gs_operator": "Beherrschen",
       "fsp_operator": "Beherrschen",
-      "operator_relation": "GS: Beherrschen · FSP: Beherrschen. Hinweis zum Zahlenraum: GS 1/2 bis 100. Das übergreifende FSP1/2-Ziel nennt den Zahlaufbau bis 20; dieser Rahmen wird für das didaktische Feinziel verwendet. Die ausgewählte FSP-Zielzeile selbst nennt keine eigene Obergrenze. Der Anschluss belegt kein Beherrschen bis 100 im FSP. Vergleichen und Ordnen sind beiderseits verbindliche Unterziele. Die Vergleichszeichen stehen im FSP im Zieltext, in der GS-Bemerkung; diese Konkretisierung ist entsprechend begrenzt.",
+      "operator_relation": "GS: Beherrschen · FSP: Beherrschen. Hinweis zum Zahlenraum: GS 1/2 bis 100. Das übergreifende FSP1/2-Ziel nennt den Zahlaufbau bis 20; dieser Rahmen wird für das didaktische Feinziel verwendet. Die ausgewählte FSP-Zielzeile selbst nennt keine eigene Obergrenze. Der Anschluss belegt kein Beherrschen bis 100 im FSP. Vergleichen und Ordnen sind beiderseits verbindliche Unterziele. Die Vergleichszeichen stehen im FSP im Zieltext, in der GS-Bemerkung; diese Konkretisierung ist entsprechend begrenzt. MA-227: GS187049 wird für die Bedeutung der Formulierungen kleiner als, größer als und gleich begrenzt ergänzt. FSP37956 verlangt die entsprechenden Vergleichszeichen; das übergreifende37739 stützt das sprachliche Begleiten und unterstützte umgangssprachliche Erklären. Die Versprachlichung der Zeichenbedeutung ist eine didaktische Konkretisierung dieser Verbindung, keine wörtliche zusätzliche FSP-Sprachzielzeile. Bedeutung und Bezugsrichtung müssen stimmen; eine exakt gleiche Satzschablone oder selbstständige Verwendung ohne Unterstützung wird im FSP nicht verlangt. Keine vollständige GS-Zieldeckung, insbesondere keine metasprachliche Definition von Zahl/Ziffer/Zahlwort.",
       "gs_target_ids": [
         "page912_1842",
         "page912_1843",
-        "page912_1845"
+        "page912_1845",
+        "page912_187049"
       ],
       "fsp_target_ids": [
         "page139_37931",
@@ -3839,7 +3840,8 @@
         "Q-MA-page139_37931",
         "Q-MA-page139_37937",
         "Q-MA-page139_37956",
-        "Q-MA-page139_37739"
+        "Q-MA-page139_37739",
+        "Q-MA-page912_187049"
       ],
       "stage_alignment": {
         "gs_anchor_grade": "1/2",
@@ -3850,21 +3852,22 @@
         "relation": "same-band"
       },
       "content_review_required": true,
-      "app_review_message": "Hinweis zum Zahlenraum: GS 1/2 bis 100. Das übergreifende FSP1/2-Ziel nennt den Zahlaufbau bis 20; dieser Rahmen wird für das didaktische Feinziel verwendet. Die ausgewählte FSP-Zielzeile selbst nennt keine eigene Obergrenze. Der Anschluss belegt kein Beherrschen bis 100 im FSP. Vergleichen und Ordnen sind beiderseits verbindliche Unterziele. Die Vergleichszeichen stehen im FSP im Zieltext, in der GS-Bemerkung; diese Konkretisierung ist entsprechend begrenzt.",
+      "app_review_message": "Hinweis zum Zahlenraum: GS 1/2 bis 100. Das übergreifende FSP1/2-Ziel nennt den Zahlaufbau bis 20; dieser Rahmen wird für das didaktische Feinziel verwendet. Die ausgewählte FSP-Zielzeile selbst nennt keine eigene Obergrenze. Der Anschluss belegt kein Beherrschen bis 100 im FSP. Vergleichen und Ordnen sind beiderseits verbindliche Unterziele. Die Vergleichszeichen stehen im FSP im Zieltext, in der GS-Bemerkung; diese Konkretisierung ist entsprechend begrenzt. MA-227: GS187049 wird für die Bedeutung der Formulierungen kleiner als, größer als und gleich begrenzt ergänzt. FSP37956 verlangt die entsprechenden Vergleichszeichen; das übergreifende37739 stützt das sprachliche Begleiten und unterstützte umgangssprachliche Erklären. Die Versprachlichung der Zeichenbedeutung ist eine didaktische Konkretisierung dieser Verbindung, keine wörtliche zusätzliche FSP-Sprachzielzeile. Bedeutung und Bezugsrichtung müssen stimmen; eine exakt gleiche Satzschablone oder selbstständige Verwendung ohne Unterstützung wird im FSP nicht verlangt. Keine vollständige GS-Zieldeckung, insbesondere keine metasprachliche Definition von Zahl/Ziffer/Zahlwort.",
       "shared_object_suggestion": "Zahlen beim Erkunden der Natur: kleiner, größer oder gleich und ihre Reihenfolge.",
       "fine_goals": [
         {
           "track": "Grundschule",
-          "goal": "Das Kind vergleicht und ordnet Zahlen sicher bis 100 und bezeichnet Größenbeziehungen mit <, > oder =.",
-          "criterion": "Reihenfolge und Vergleichszeichen entsprechen den Zahlenwerten bis 100."
+          "goal": "Das Kind vergleicht und ordnet Zahlen sicher bis 100 und bezeichnet Größenbeziehungen mit <, > oder =. Es beschreibt die zugehörige Zahlenbeziehung als kleiner, größer oder gleich.",
+          "criterion": "Reihenfolge und Vergleichszeichen entsprechen den Zahlenwerten bis 100. Sprachliche Aussage, Vergleichszeichen und Bezugsrichtung stimmen überein; Gleichheit ist zugelassen. Alle Vergleichszahlen bleiben bis100.",
+          "status": "Didaktische Konkretisierung; sprachlicher Teilanschluss, keine vollständige GS-Deckung."
         },
         {
           "track": "FSP Lernen",
-          "goal": "Das Kind vergleicht und ordnet Zahlen sicher bis 20 im Naturkontext und verwendet <, > oder = passend.",
-          "criterion": "Reihenfolge und Vergleichszeichen entsprechen den Zahlenwerten im didaktisch begrenzten Zahlenraum bis 20.",
+          "goal": "Das Kind vergleicht und ordnet Zahlen sicher bis 20 im Naturkontext und verwendet <, > oder = passend. Es beschreibt die zugehörige Zahlenbeziehung als kleiner, größer oder gleich mit sprachlicher Unterstützung.",
+          "criterion": "Reihenfolge und Vergleichszeichen entsprechen den Zahlenwerten im didaktisch begrenzten Zahlenraum bis 20. Sprachliche Aussage, Vergleichszeichen und Bezugsrichtung stimmen überein; Gleichheit ist zugelassen. Unterstützte umgangssprachliche Formulierungen sind zulässig; keine starre Satzschablone. Alle Vergleichszahlen sowie relevante Zwischen- und Endwerte sind nichtnegative ganze Zahlen bis20.",
           "scope_status": "derived",
           "range_max": 20,
-          "status": "Didaktische Konkretisierung; Geltungsbereich beachten."
+          "status": "Didaktische Konkretisierung; sprachlicher Teilanschluss, keine vollständige GS-Deckung."
         }
       ],
       "context_source_ids": [
@@ -3886,7 +3889,8 @@
         "context_only_gs_ids": [
           "page912_1842",
           "page912_1843"
-        ]
+        ],
+        "language": "GS187049 unter Beherrschen1842. FSP-Sprachergänzung didaktisch, tatsächliche Lernzielebene bleibt Beherrschen aus dem jeweiligen Hauptziel."
       },
       "fsp_scope": {
         "status": "derived",
@@ -3896,7 +3900,7 @@
         "source_ids": [
           "Q-MA-page139_37739"
         ],
-        "planning_rule": "Ausgangszahlen, Anzahlen sowie relevante Zwischen- und Endergebnisse bleiben bis 20."
+        "planning_rule": "Nur nichtnegative ganze Zahlen bis20. Alle verglichenen Zahlen sowie relevante Zwischen- und Endwerte bleiben bis20. Zeichen und unterstützte sprachliche Aussage bezeichnen dieselbe Beziehung in derselben Bezugsrichtung; Gleichheit zulassen. Keine zusätzliche Differenzrechnung oder Fachwortdefinition ableiten."
       }
     },
     {
@@ -3905,15 +3909,16 @@
       "theme": "Nachbarzehner bis 100 · GS 1/2 → FSP 3/4",
       "app_area": "MA-page912_1751",
       "status": "Begrenzter Anschluss · stufenübergreifend · Konkretisierung aus FSP-Bemerkung",
-      "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 2: Zahl und Operation · Nachbarzehner als Teil der Zahlbeziehungen bis 100",
+      "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 2: Zahl und Operation · Nachbarzehner als Teil der Zahlbeziehungen bis 100; begrenzter Sprachbezug187049",
       "fsp_anchor": "FSP Lernen Mathematik Kl. 3/4 · Lernbereich 2: Die Welt um mich herum · Nachbarzehner im Kontext Zählen und Abzählen bis 100; Konkretisierung aus Bemerkung",
       "gs_operator": "Beherrschen",
       "fsp_operator": "Beherrschen",
-      "operator_relation": "GS: Beherrschen · FSP: Beherrschen. Stufenübergreifend von GS 1/2 zu FSP 3/4. Nachbarzehner sind in der FSP-Bemerkung zu Zählen und Abzählen ausdrücklich genannt; die Lernzielebene Beherrschen und der Zahlenraum bis 100 stammen aus dem übergeordneten Ziel 35461. FSP 1/2 belegt unmittelbare Nachbarzahlen, jedoch nicht ausdrücklich Nachbarzehner. Diese Karte umfasst nur die begrenzende Zehnerbeziehung bei nicht durch zehn teilbaren Zahlen. Vorgänger und Nachfolger bleiben auf MA-014; weitere Strukturen und Darstellungen sind nicht abgedeckt.",
+      "operator_relation": "GS: Beherrschen · FSP: Beherrschen. Stufenübergreifend von GS 1/2 zu FSP 3/4. Nachbarzehner sind in der FSP-Bemerkung zu Zählen und Abzählen ausdrücklich genannt; die Lernzielebene Beherrschen und der Zahlenraum bis 100 stammen aus dem übergeordneten Ziel 35461. FSP 1/2 belegt unmittelbare Nachbarzahlen, jedoch nicht ausdrücklich Nachbarzehner. Diese Karte umfasst nur die begrenzende Zehnerbeziehung bei nicht durch zehn teilbaren Zahlen. Vorgänger und Nachfolger bleiben auf MA-014; weitere Strukturen und Darstellungen sind nicht abgedeckt. MA-227: GS187049 ergänzt das Verwenden der Bezeichnung Nachbarzehner für die bereits begrenzte Zahlbeziehung. Der Begriff steht ausdrücklich in FSP-Bemerkung35466; das Benennen der bestimmten unteren und oberen Zehner als Nachbarzehner konkretisiert diesen Inhalt und das übergreifende Beschreiben mathematischer Sachverhalte35415 didaktisch. Kein neuer amtlicher Hauptoperator und keine Forderung zur Definition sämtlicher GS-Begriffe. Keine vollständige GS-Zieldeckung.",
       "gs_target_ids": [
         "page912_1842",
         "page912_1843",
-        "page912_1846"
+        "page912_1846",
+        "page912_187049"
       ],
       "fsp_target_ids": [
         "page139_35461",
@@ -3924,7 +3929,9 @@
         "Q-MA-page912_1843",
         "Q-MA-page912_1846",
         "Q-MA-page139_35461",
-        "Q-MA-page139_35466"
+        "Q-MA-page139_35466",
+        "Q-MA-page912_187049",
+        "Q-MA-page139_35415"
       ],
       "stage_alignment": {
         "gs_anchor_grade": "1/2",
@@ -3935,22 +3942,22 @@
         "relation": "cross-band"
       },
       "content_review_required": true,
-      "app_review_message": "Stufenübergreifend von GS 1/2 zu FSP 3/4. Nachbarzehner sind in der FSP-Bemerkung zu Zählen und Abzählen ausdrücklich genannt; die Lernzielebene Beherrschen und der Zahlenraum bis 100 stammen aus dem übergeordneten Ziel 35461. FSP 1/2 belegt unmittelbare Nachbarzahlen, jedoch nicht ausdrücklich Nachbarzehner. Diese Karte umfasst nur die begrenzende Zehnerbeziehung bei nicht durch zehn teilbaren Zahlen. Vorgänger und Nachfolger bleiben auf MA-014; weitere Strukturen und Darstellungen sind nicht abgedeckt.",
+      "app_review_message": "Stufenübergreifend von GS 1/2 zu FSP 3/4. Nachbarzehner sind in der FSP-Bemerkung zu Zählen und Abzählen ausdrücklich genannt; die Lernzielebene Beherrschen und der Zahlenraum bis 100 stammen aus dem übergeordneten Ziel 35461. FSP 1/2 belegt unmittelbare Nachbarzahlen, jedoch nicht ausdrücklich Nachbarzehner. Diese Karte umfasst nur die begrenzende Zehnerbeziehung bei nicht durch zehn teilbaren Zahlen. Vorgänger und Nachfolger bleiben auf MA-014; weitere Strukturen und Darstellungen sind nicht abgedeckt. MA-227: GS187049 ergänzt das Verwenden der Bezeichnung Nachbarzehner für die bereits begrenzte Zahlbeziehung. Der Begriff steht ausdrücklich in FSP-Bemerkung35466; das Benennen der bestimmten unteren und oberen Zehner als Nachbarzehner konkretisiert diesen Inhalt und das übergreifende Beschreiben mathematischer Sachverhalte35415 didaktisch. Kein neuer amtlicher Hauptoperator und keine Forderung zur Definition sämtlicher GS-Begriffe. Keine vollständige GS-Zieldeckung.",
       "shared_object_suggestion": "Eine Zahl zwischen zwei aufeinanderfolgenden vollen Zehnern.",
       "fine_goals": [
         {
           "track": "Grundschule",
-          "goal": "Das Kind bestimmt sicher die beiden begrenzenden Nachbarzehner einer nicht durch zehn teilbaren Zahl bis 100.",
-          "criterion": "Unterer und oberer Zehner sind aufeinanderfolgende Zehnerzahlen; die Ausgangszahl liegt dazwischen. Ausgangszahl und beide Zehnerzahlen liegen bis 100.",
-          "status": "Didaktische Konkretisierung; begrenzter Ausschnitt."
+          "goal": "Das Kind bestimmt sicher die beiden begrenzenden Nachbarzehner einer nicht durch zehn teilbaren Zahl bis 100. Es bezeichnet diese beiden begrenzenden Zehner als Nachbarzehner.",
+          "criterion": "Unterer und oberer Zehner sind aufeinanderfolgende Zehnerzahlen; die Ausgangszahl liegt dazwischen. Ausgangszahl und beide Zehnerzahlen liegen bis 100. Die Bezeichnung Nachbarzehner wird den beiden begrenzenden Zehnern zugeordnet; keine bloße Benennung beliebiger Zehnerzahlen. Alle relevanten Zwischen- und Endwerte bleiben bis100.",
+          "status": "Didaktische Konkretisierung; begrenzter Inhalt und Sprachbezug."
         },
         {
           "track": "FSP Lernen",
-          "goal": "Das Kind bestimmt sicher die beiden begrenzenden Nachbarzehner einer nicht durch zehn teilbaren Zahl bis 100 im Alltagskontext.",
-          "criterion": "Unterer und oberer Zehner sind aufeinanderfolgende Zehnerzahlen; die Ausgangszahl liegt dazwischen. Ausgangszahl und beide Zehnerzahlen liegen im Zahlenraum bis 100.",
+          "goal": "Das Kind bestimmt sicher die beiden begrenzenden Nachbarzehner einer nicht durch zehn teilbaren Zahl bis 100 im Alltagskontext. Es bezeichnet diese beiden begrenzenden Zehner als Nachbarzehner.",
+          "criterion": "Unterer und oberer Zehner sind aufeinanderfolgende Zehnerzahlen; die Ausgangszahl liegt dazwischen. Ausgangszahl und beide Zehnerzahlen liegen im Zahlenraum bis 100. Die Bezeichnung Nachbarzehner wird den beiden begrenzenden Zehnern zugeordnet; keine bloße Benennung beliebiger Zehnerzahlen. Alle relevanten Zwischen- und Endwerte bleiben bis100.",
           "scope_status": "explicit",
           "range_max": 100,
-          "status": "Didaktische Konkretisierung; Geltungsbereich beachten."
+          "status": "Didaktische Konkretisierung; begrenzter Inhalt und Sprachbezug."
         }
       ],
       "evidence_classification": {
@@ -3960,7 +3967,8 @@
         "context_only_gs_ids": [
           "page912_1842",
           "page912_1843"
-        ]
+        ],
+        "language": "GS187049 unter Beherrschen1842. FSP-Sprachergänzung didaktisch, tatsächliche Lernzielebene bleibt Beherrschen aus dem jeweiligen Hauptziel."
       },
       "fsp_scope": {
         "status": "explicit",
@@ -3971,8 +3979,11 @@
           "Q-MA-page139_35461",
           "Q-MA-page139_35466"
         ],
-        "planning_rule": "Nur nichtnegative ganze Zahlen; Ausgangszahl und beide begrenzenden Zehnerzahlen bleiben bis 100. Keine Erweiterung über 100; genaue Zehnerzahlen sind nicht Bestandteil dieses Feinziels."
-      }
+        "planning_rule": "Nur nichtnegative ganze Zahlen; Ausgangszahl und beide begrenzenden Zehnerzahlen bleiben bis 100. Keine Erweiterung über 100; genaue Zehnerzahlen sind nicht Bestandteil dieses Feinziels. Die Bezeichnung Nachbarzehner nur für diese beiden begrenzenden Zehner verwenden; alle relevanten Zwischen- und Endwerte ebenfalls bis100. Keine zusätzliche Fachwortdefinition."
+      },
+      "context_source_ids": [
+        "Q-MA-page139_35415"
+      ]
     },
     {
       "id": "MA-023",
@@ -3984,7 +3995,7 @@
       "fsp_anchor": "FSP Lernen Mathematik Kl. 3/4 · Lernbereich 1: Einer braucht den anderen · Unterscheidung gerader und ungerader Zahlen im Kontext der Teilbarkeit durch 2; Konkretisierung aus Bemerkung",
       "gs_operator": "Beherrschen",
       "fsp_operator": "Kennen",
-      "operator_relation": "GS: Beherrschen · FSP: Kennen. Stufenübergreifend von GS 1/2 zu FSP 3/4. GS fordert Beherrschen der Zahlbeziehungen bis 100. FSP nennt gerade und ungerade Zahlen in der Bemerkung zur Teilbarkeitsregel der 2, 5 und 10 unter Kennen von Rechenhandlungen. Die Karte beschränkt den Anschluss auf die Unterscheidung anhand der Teilbarkeit durch 2; Teilbarkeit durch 5 und 10 ist hier nicht abgeglichen. Bis 100 ist für das FSP-Feinziel didaktisch aus den übergreifenden Bandzielen abgeleitet, keine eigene Obergrenze der Unterzielzeile. Trotz gleicher gewählter Zahlengrenze besteht keine vollständige GS-Zieldeckung; Lernanforderungen und Darstellungsvielfalt bleiben verschieden. Der zusätzliche GS-Sprachbezug187049 umfasst ausschließlich die Bezeichnungen gerade und ungerade. Diese stehen ausdrücklich in der FSP-Bemerkung35444; ihre Verwendung zur Benennung der Klassifikation ist eine didaktische Konkretisierung des FSP-Kennens, keine eigenständige neue amtliche Sprachzielzeile. Die übrige GS-Begriffsliste bleibt offen.",
+      "operator_relation": "GS: Beherrschen · FSP: Kennen. Stufenübergreifend von GS 1/2 zu FSP 3/4. GS fordert Beherrschen der Zahlbeziehungen bis 100. FSP nennt gerade und ungerade Zahlen in der Bemerkung zur Teilbarkeitsregel der 2, 5 und 10 unter Kennen von Rechenhandlungen. Die Karte beschränkt den Anschluss auf die Unterscheidung anhand der Teilbarkeit durch 2; Teilbarkeit durch 5 und 10 ist hier nicht abgeglichen. Bis 100 ist für das FSP-Feinziel didaktisch aus den übergreifenden Bandzielen abgeleitet, keine eigene Obergrenze der Unterzielzeile. Trotz gleicher gewählter Zahlengrenze besteht keine vollständige GS-Zieldeckung; Lernanforderungen und Darstellungsvielfalt bleiben verschieden. Der zusätzliche GS-Sprachbezug187049 umfasst ausschließlich die Bezeichnungen gerade und ungerade. Diese stehen ausdrücklich in der FSP-Bemerkung35444; ihre Verwendung zur Benennung der Klassifikation ist eine didaktische Konkretisierung des FSP-Kennens, keine eigenständige neue amtliche Sprachzielzeile. Die übrigen Aspekte der GS-Begriffsliste sind seitMA227 gesondert bilanziert: begrenzte Anschlüsse aufMA014/021/022 sowie dokumentierte Grenzen; keine zusätzliche Abdeckung auf dieser Karte.",
       "gs_target_ids": [
         "page912_1842",
         "page912_1843",
@@ -4013,7 +4024,7 @@
         "relation": "cross-band"
       },
       "content_review_required": true,
-      "app_review_message": "Stufenübergreifend von GS 1/2 zu FSP 3/4. GS fordert Beherrschen der Zahlbeziehungen bis 100. FSP nennt gerade und ungerade Zahlen in der Bemerkung zur Teilbarkeitsregel der 2, 5 und 10 unter Kennen von Rechenhandlungen. Die Karte beschränkt den Anschluss auf die Unterscheidung anhand der Teilbarkeit durch 2; Teilbarkeit durch 5 und 10 ist hier nicht abgeglichen. Bis 100 ist für das FSP-Feinziel didaktisch aus den übergreifenden Bandzielen abgeleitet, keine eigene Obergrenze der Unterzielzeile. Trotz gleicher gewählter Zahlengrenze besteht keine vollständige GS-Zieldeckung; Lernanforderungen und Darstellungsvielfalt bleiben verschieden. Der zusätzliche GS-Sprachbezug187049 umfasst ausschließlich die Bezeichnungen gerade und ungerade. Diese stehen ausdrücklich in der FSP-Bemerkung35444; ihre Verwendung zur Benennung der Klassifikation ist eine didaktische Konkretisierung des FSP-Kennens, keine eigenständige neue amtliche Sprachzielzeile. Die übrige GS-Begriffsliste bleibt offen.",
+      "app_review_message": "Stufenübergreifend von GS 1/2 zu FSP 3/4. GS fordert Beherrschen der Zahlbeziehungen bis 100. FSP nennt gerade und ungerade Zahlen in der Bemerkung zur Teilbarkeitsregel der 2, 5 und 10 unter Kennen von Rechenhandlungen. Die Karte beschränkt den Anschluss auf die Unterscheidung anhand der Teilbarkeit durch 2; Teilbarkeit durch 5 und 10 ist hier nicht abgeglichen. Bis 100 ist für das FSP-Feinziel didaktisch aus den übergreifenden Bandzielen abgeleitet, keine eigene Obergrenze der Unterzielzeile. Trotz gleicher gewählter Zahlengrenze besteht keine vollständige GS-Zieldeckung; Lernanforderungen und Darstellungsvielfalt bleiben verschieden. Der zusätzliche GS-Sprachbezug187049 umfasst ausschließlich die Bezeichnungen gerade und ungerade. Diese stehen ausdrücklich in der FSP-Bemerkung35444; ihre Verwendung zur Benennung der Klassifikation ist eine didaktische Konkretisierung des FSP-Kennens, keine eigenständige neue amtliche Sprachzielzeile. Die übrigen Aspekte der GS-Begriffsliste sind seitMA227 gesondert bilanziert: begrenzte Anschlüsse aufMA014/021/022 sowie dokumentierte Grenzen; keine zusätzliche Abdeckung auf dieser Karte.",
       "shared_object_suggestion": "Gerade oder ungerade: Zahlen, die ohne Rest durch zwei teilbar sind, und Zahlen mit Rest eins.",
       "fine_goals": [
         {

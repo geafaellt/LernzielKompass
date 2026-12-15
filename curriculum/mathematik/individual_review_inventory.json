@@ -1,5 +1,5 @@
 {
-  "version": "MA-226",
+  "version": "MA-227",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,16 +41,16 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 64,
+    "decided_with_limits": 65,
     "closure_review_required": 172,
-    "open_connection_decision": 20,
-    "pending_row_decisions": 425,
+    "open_connection_decision": 19,
+    "pending_row_decisions": 424,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 28,
+        "decided_with_limits": 29,
         "closure_review_required": 107,
-        "open_connection_decision": 17
+        "open_connection_decision": 16
       },
       "3": {
         "closure_review_required": 63,
@@ -1355,11 +1355,11 @@
       "target": "Verwenden der Fachbegriffe: Zahlwort, Ziffer, Zahl, Vorgänger, Nachfolger, Nachbarzehner, gerade/ungerade Zahl, „… ist größer als …“, „… ist kleiner als …“, „…ist gleich …“, „… liegt zwischen … und …“",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187049",
-      "status": "open_connection_decision",
-      "reason": "Konkrete offene Anschlussfrage im Register.",
+      "status": "decided_with_limits",
+      "reason": "MA-227: Sprachzeile187049 mit dokumentierten Teilanschlüssen abgeschlossen. MA021 ergänzt die sprachliche Bedeutung von kleiner/größer/gleich zum ausdrücklich belegten Zahlenvergleich37956, didaktisch verbunden mit unterstützter Sprachbegleitung37739. MA022 ergänzt Nachbarzehner als didaktische Benennung der in35466 ausdrücklich bezeichneten Zahlbeziehung, unterstützt durch Sachverhaltsbeschreibung35415. Zwischen-BeziehungMA014 und gerade/ungeradeMA023 bleiben erhalten. Eigenständiges Verwenden der metasprachlichen Begriffe Zahlwort/Ziffer/Zahl sowie der Nominalbegriffe Vorgänger/Nachfolger ist durch Zahlenlesen, Zuordnen und Nachbarzahlenbenennen nicht hinreichend als eigener Fachwortauftrag belegt. Keine gesamte Sprachzieldeckung, keine bloße Ablehnung wegen anderen Wortlauts und kein Verbot didaktischer Wortwahl.",
       "audit_present": true,
-      "audit_cards": "MA-014;MA-023",
-      "audit_evidence": "MA-015: Zwischen-Beziehung im Nachbarzahlkontext (MA-014, FSP1/2 didaktisch bis20) und Bezeichnungen gerade/ungerade (MA-023, FSP3/4 didaktisch bis100) begrenzt geprüft; Beleg jeweils FSP-Bemerkung. Übrige Begriffe/Formulierungen als Anschlussfrage offen; eine GS-Zeile, keine Doppelzählung.",
+      "audit_cards": "MA-014;MA-021;MA-022;MA-023",
+      "audit_evidence": "MA-227: Sprachzeile187049 mit dokumentierten Teilanschlüssen abgeschlossen. MA021 ergänzt die sprachliche Bedeutung von kleiner/größer/gleich zum ausdrücklich belegten Zahlenvergleich37956, didaktisch verbunden mit unterstützter Sprachbegleitung37739. MA022 ergänzt Nachbarzehner als didaktische Benennung der in35466 ausdrücklich bezeichneten Zahlbeziehung, unterstützt durch Sachverhaltsbeschreibung35415. Zwischen-BeziehungMA014 und gerade/ungeradeMA023 bleiben erhalten. Eigenständiges Verwenden der metasprachlichen Begriffe Zahlwort/Ziffer/Zahl sowie der Nominalbegriffe Vorgänger/Nachfolger ist durch Zahlenlesen, Zuordnen und Nachbarzahlenbenennen nicht hinreichend als eigener Fachwortauftrag belegt. Keine gesamte Sprachzieldeckung, keine bloße Ablehnung wegen anderen Wortlauts und kein Verbot didaktischer Wortwahl.",
       "remaining_scope": ""
     },
     {

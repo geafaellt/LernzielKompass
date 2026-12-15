@@ -1,0 +1,122 @@
+{
+  "id": "MA-227",
+  "date": "2026-12-15",
+  "base_commit": "50c8d151a597b2e4a64cd3f82fe0a8a1229bd992",
+  "status": "resolved_with_documented_limits",
+  "decision": "MA-227: Sprachzeile187049 mit dokumentierten Teilanschlüssen abgeschlossen. MA021 ergänzt die sprachliche Bedeutung von kleiner/größer/gleich zum ausdrücklich belegten Zahlenvergleich37956, didaktisch verbunden mit unterstützter Sprachbegleitung37739. MA022 ergänzt Nachbarzehner als didaktische Benennung der in35466 ausdrücklich bezeichneten Zahlbeziehung, unterstützt durch Sachverhaltsbeschreibung35415. Zwischen-BeziehungMA014 und gerade/ungeradeMA023 bleiben erhalten. Eigenständiges Verwenden der metasprachlichen Begriffe Zahlwort/Ziffer/Zahl sowie der Nominalbegriffe Vorgänger/Nachfolger ist durch Zahlenlesen, Zuordnen und Nachbarzahlenbenennen nicht hinreichend als eigener Fachwortauftrag belegt. Keine gesamte Sprachzieldeckung, keine bloße Ablehnung wegen anderen Wortlauts und kein Verbot didaktischer Wortwahl.",
+  "source_review": {
+    "checked_online": true,
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187049",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139",
+    "anchors": [
+      "page139_37739",
+      "page139_37931",
+      "page139_37941",
+      "page139_37947",
+      "page139_37956",
+      "page139_37813",
+      "page139_35415",
+      "page139_35461",
+      "page139_35463",
+      "page139_35466",
+      "page139_35444"
+    ],
+    "method": "Amtliche HTML-Zielzeilen und übergreifende Sprachziele erneut gelesen; MA015 und bestehende Karten geprüft. Keine neue PDF-Bildprüfung."
+  },
+  "term_decisions": {
+    "kleiner/größer/gleich": "Positiver stufengleicher didaktischer Sprachanschluss aus Bedeutung der verbindlichen Vergleichszeichen37956 und Sprachbegleitung37739; kein identischer Wortlaut nötig.3/4-35463/35415 ebenfalls positiver Inhalts-/Sprachbezug, wegen stufengleichem konkretem Zeichenbeleg nicht bevorzugt. Mengenformulierungen37813 allein nicht gleichgesetzt.",
+    "Nachbarzehner": "Explizite Inhaltsbezeichnung35466 plus Sachverhaltsbeschreibung35415 trägt begrenzte didaktische Benennung aufMA022. FSP1/2-Nachbarzahlen37947 enthalten keine Zehnernachbarschaft; kein Ausschluss allein wegen20.",
+    "Vorgänger/Nachfolger": "37947 benennt Nachbarzahlen und vor/nach/zwischen;35466 Nachbarzahlen. Inhalt und relationale Sprache belegt, eigenständige Verwendung der beiden Nominalfachwörter nicht hinreichend. MA014 bleibt erhalten.",
+    "Zahlwort/Ziffer/Zahl": "37941/35463 tragen Zuordnung, Lesen/Schreiben;35499 schriftliche Rechnung. Kein hinreichender eigener metasprachlicher Fachwortauftrag bzw. Unterscheidung der drei Bezeichnungen. Umgangssprache37739/35415 ersetzt diesen nicht. Keine Unterrichtsverbote.",
+    "zwischen,gerade/ungerade": "Bestehende begrenzte AnschlüsseMA014/023 bestätigt."
+  },
+  "level_review": "GS187049 unter Beherrschen1842; MA021 FSP Beherrschen37931, MA022 FSP Beherrschen35461. Sprachhandlung keine neue Ebene; übergreifende Sprachziele nur Kontext.",
+  "scope_review": "MA021 GS100 ausdrücklich, FSP20 didaktisch aus37739; alle Vergleichs-/Zwischen-/Endwerte begrenzt, Gleichheit erlaubt. MA022 beide100 ausdrücklich, nicht durch10 teilbare Ausgangszahl und beide begrenzenden Nachbarzehner bis100. Reine Wörter erhalten keine erfundene Obergrenze; Bindung an den Karteninhalt.",
+  "prerequisites": "Zahlenwerte, Vergleichsrichtung bzw. aufeinanderfolgende Zehner und ihre begrenzende Beziehung bekannt. FSP1/2 unterstützte Sprache zulässig. Keine automatischen Aufgaben/Lernhandlungen/Hilfsmittel.",
+  "modified_cards": [
+    "MA-021",
+    "MA-022",
+    "MA-023"
+  ],
+  "new_cards": [],
+  "counts": {
+    "cards": 157,
+    "sources": 345,
+    "open_questions": 19,
+    "new_first_reviews": 0,
+    "newly_closed_row_decisions": 1
+  },
+  "individual_review_counts_before": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 64,
+    "closure_review_required": 172,
+    "open_connection_decision": 20,
+    "pending_row_decisions": 425,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 28,
+        "closure_review_required": 107,
+        "open_connection_decision": 17
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "individual_review_counts_after": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 65,
+    "closure_review_required": 172,
+    "open_connection_decision": 19,
+    "pending_row_decisions": 424,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 29,
+        "closure_review_required": 107,
+        "open_connection_decision": 16
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "next_step": "Verdoppeln als additive Strategie page912_187057 unter Kennen1857 abschließen. FSP1/2 Rechenwege37885 und FSP3/4 Verdoppeln35437 unter Einblick gewinnen35435 sowie gleiche Summanden35440/Strategien35442/35485 prüfen. MengenverdopplungMA011 nicht als vollständigen Strategieanschluss oder falsche GS-Lernzielebene übernehmen. Belegte didaktische Verbindung einschließlich Zahlen-/Zwischenergebnisgrenzen integrieren; keine offene Frage allein wegen Teildeckung. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "static_passed_browser_blocked",
+    "checks": [
+      "update-mathematik.py",
+      "prepare-pages.py",
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-mathematik-inventory.py",
+      "check-learning-objects.py"
+    ],
+    "integrity": "154 andere Karten, alle Quellen, Lernzielebenendatei und Deutsch-Abschluss unverändert. Root/Dist byte-identisch.",
+    "browser": "check-mathematik-live-ma-227.cjs gestartet; installierter Chromium-Headless-Browser scheitert vor Laden der App mit Timeout30000ms. Kein Interaktionsnachweis. Keine UI-Logikänderung."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.496"
+  }
+}

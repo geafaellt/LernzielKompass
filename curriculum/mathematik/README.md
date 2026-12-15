@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-226
+# Mathematik-Abgleich · MA-227
 
-**Aktueller Fortsetzungspunkt MA-226:** Sprachentscheidung page912_187049 abschließen: Zahlwort/Ziffer/Zahl, Vorgänger/Nachfolger/Nachbarzehner und Zahlenvergleichsformulierungen einzeln prüfen. Für größer/kleiner/gleich nicht nur nach identischem Wortlaut suchen, sondern symbolischen Vergleich37956 und Sprachbegleitung37739 sowie35463/35415 auf einen didaktisch begrenzten sprachlichen Teilanschluss prüfen. Bestehende Zwischen- und ParitätsanschlüsseMA014/023 erhalten. Nötige Kartenintegration im selben Paket; anschließend Verdoppelstrategie187057. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-227:** Verdoppeln als additive Strategie page912_187057 unter Kennen1857 abschließen. FSP1/2 Rechenwege37885 und FSP3/4 Verdoppeln35437 unter Einblick gewinnen35435 sowie gleiche Summanden35440/Strategien35442/35485 prüfen. MengenverdopplungMA011 nicht als vollständigen Strategieanschluss oder falsche GS-Lernzielebene übernehmen. Belegte didaktische Verbindung einschließlich Zahlen-/Zwischenergebnisgrenzen integrieren; keine offene Frage allein wegen Teildeckung. Deutsch bleibt abgeschlossen.
 
-MA226 schließt die Sprachzeile187053 mit dem bestehenden Einer-/Zehner-AnschlussMA024 und dokumentierter Grenze für Hunderter/Stellenwert/Stellenwerttafel ab. Keine zusätzliche amtliche Fachwortpflicht aus einem Darstellungsmittel abgeleitet.157 Karten und App1.495 unverändert.20 Registerfragen;425 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,20 konkrete Fragen,172 Alt-Abschlussstatus).187049 bleibt konkret offen, keine bloße Inventarisierung als Prüfung gezählt.
+MA227 schließt Sprachzeile187049 ab: Vergleichssprache aufMA021 und Bezeichnung Nachbarzehner aufMA022 didaktisch ergänzt; bestehende Zwischen-/Paritätsbezüge erhalten. Keine gesamte Fachwortliste als gedeckt ausgegeben.157 Karten,345 Quellenanker,19 Registerfragen;424 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,19 konkrete Fragen,172 Alt-Abschlussstatus). App1.496.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -2765,3 +2765,10 @@ Offene Sprachentscheidungen page912_187049 (Zahlbezeichnungen und Vergleichsform
 MA226 schließt die Sprachzeile187053 mit dem bestehenden Einer-/Zehner-AnschlussMA024 und dokumentierter Grenze für Hunderter/Stellenwert/Stellenwerttafel ab. Keine zusätzliche amtliche Fachwortpflicht aus einem Darstellungsmittel abgeleitet.157 Karten und App1.495 unverändert.20 Registerfragen;425 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,20 konkrete Fragen,172 Alt-Abschlussstatus).187049 bleibt konkret offen, keine bloße Inventarisierung als Prüfung gezählt.
 
 Sprachentscheidung page912_187049 abschließen: Zahlwort/Ziffer/Zahl, Vorgänger/Nachfolger/Nachbarzehner und Zahlenvergleichsformulierungen einzeln prüfen. Für größer/kleiner/gleich nicht nur nach identischem Wortlaut suchen, sondern symbolischen Vergleich37956 und Sprachbegleitung37739 sowie35463/35415 auf einen didaktisch begrenzten sprachlichen Teilanschluss prüfen. Bestehende Zwischen- und ParitätsanschlüsseMA014/023 erhalten. Nötige Kartenintegration im selben Paket; anschließend Verdoppelstrategie187057. Deutsch bleibt abgeschlossen.
+
+
+## MA-227 · Zahlenvergleichssprache und Nachbarzehner
+
+MA227 schließt Sprachzeile187049 ab: Vergleichssprache aufMA021 und Bezeichnung Nachbarzehner aufMA022 didaktisch ergänzt; bestehende Zwischen-/Paritätsbezüge erhalten. Keine gesamte Fachwortliste als gedeckt ausgegeben.157 Karten,345 Quellenanker,19 Registerfragen;424 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,19 konkrete Fragen,172 Alt-Abschlussstatus). App1.496.
+
+Verdoppeln als additive Strategie page912_187057 unter Kennen1857 abschließen. FSP1/2 Rechenwege37885 und FSP3/4 Verdoppeln35437 unter Einblick gewinnen35435 sowie gleiche Summanden35440/Strategien35442/35485 prüfen. MengenverdopplungMA011 nicht als vollständigen Strategieanschluss oder falsche GS-Lernzielebene übernehmen. Belegte didaktische Verbindung einschließlich Zahlen-/Zwischenergebnisgrenzen integrieren; keine offene Frage allein wegen Teildeckung. Deutsch bleibt abgeschlossen.
