@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-15.3",
+  "version": "MA-2026-12-15.4",
   "checked_on": "2026-12-15",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2186,6 +2186,18 @@
       "title": "GS Mathematik 1/2 · Lernbereich 2: Zahl und Operation",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187057",
       "version": "2026"
+    },
+    {
+      "id": "Q-MA-page139_37866",
+      "title": "FSP Lernen Mathematik 1/2 · Rechenhandlungen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37866",
+      "version": "2019"
+    },
+    {
+      "id": "Q-MA-page139_35440",
+      "title": "FSP Lernen Mathematik 3/4 · Rechenhandlungen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35440",
+      "version": "2019"
     }
   ],
   "connections": [
@@ -4370,20 +4382,22 @@
       "theme": "Addition als Vereinigen von Mengen",
       "app_area": "MA-page912_1751",
       "status": "Begrenzter Anschluss · Operationsvorstellung · unterschiedlicher Zahlenraum",
-      "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 2: Zahl und Operation · Addition als Vereinigen zweier getrennter Mengen im Zahlenraum bis 100",
-      "fsp_anchor": "FSP Lernen Mathematik Kl. 1/2 · Lernbereich 2: Die Welt um mich herum · Vereinigungsmengen und Addition; Operationsvorstellung im didaktischen Rahmen bis 20",
+      "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 2: Zahl und Operation · Addition als Vereinigen zweier getrennter Mengen im Zahlenraum bis 100; Sprachbezug187073: Addition, addieren, plus",
+      "fsp_anchor": "FSP Lernen Mathematik Kl. 1/2 · Lernbereich 2: Die Welt um mich herum · Vereinigungsmengen und Addition; Operationsvorstellung im didaktischen Rahmen bis 20; sprachliche Begleitung nach37739, Zeichen37866; Fachwortzugang didaktisch",
       "gs_operator": "Kennen",
       "fsp_operator": "Einblick gewinnen",
-      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Stufenbandziel zu Mengen und Operationsvorstellungen abgeleitet. Die ausgewählten FSP-Unterzielzeilen nennen keine eigene Obergrenze. Der Teilanschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Anschluss. GS fordert Kennen, FSP Einblick gewinnen. Die FSP-Zielzeilen nennen Vereinigungs- und Differenzmengen sowie Addition und Subtraktion; ihre Verbindung zur jeweiligen Operationsbedeutung ist didaktisch konkretisiert. Situationsbilder und Rechengeschichten stehen in der FSP-Bemerkung und werden nicht als neue Aufgaben vorgeschlagen. MA-015 bleibt bei der Teil-Ganzes-Beziehung auf der anderen GS-Lernzielebene Beherrschen; sie wird hier nicht zusätzlich als Operationskarte gezählt. Rechenstrategien und vollständiger Darstellungswechsel sind nicht Gegenstand dieser Karte. Der ausgewählte Ausschnitt betrifft das Vereinigen zweier disjunkter Mengen. Das dynamische Hinzufügen als eigene Grundvorstellung bleibt gesondert zu prüfen.",
+      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Stufenbandziel zu Mengen und Operationsvorstellungen abgeleitet. Die ausgewählten FSP-Unterzielzeilen nennen keine eigene Obergrenze. Der Teilanschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Anschluss. GS fordert Kennen, FSP Einblick gewinnen. Die FSP-Zielzeilen nennen Vereinigungs- und Differenzmengen sowie Addition und Subtraktion; ihre Verbindung zur jeweiligen Operationsbedeutung ist didaktisch konkretisiert. Situationsbilder und Rechengeschichten stehen in der FSP-Bemerkung und werden nicht als neue Aufgaben vorgeschlagen. MA-015 bleibt bei der Teil-Ganzes-Beziehung auf der anderen GS-Lernzielebene Beherrschen; sie wird hier nicht zusätzlich als Operationskarte gezählt. Rechenstrategien und vollständiger Darstellungswechsel sind nicht Gegenstand dieser Karte. Der ausgewählte Ausschnitt betrifft das Vereinigen zweier disjunkter Mengen. Das dynamische Hinzufügen als eigene Grundvorstellung bleibt gesondert zu prüfen. MA-229: begrenzter Sprachbezug zu GS187073 für Addition, addieren, plus. Die Operation37863, ihre Zeichen37866 und die übergreifende sprachliche Begleitung37739 tragen eine didaktische Verbindung von Operationsbedeutung und Sprache. FSP darf den Zusammenhang mit Unterstützung umgangssprachlich beschreiben; die Fachwörter werden angeboten und in diesem Zusammenhang verstanden, nicht als selbstständig verfügbare amtliche Wortliste verlangt. GS verwendet die ausgewählten Wörter passend. Keine vollständige GS-Fachwortdeckung.",
       "gs_target_ids": [
         "page912_1857",
         "page912_1858",
-        "page912_187054"
+        "page912_187054",
+        "page912_187073"
       ],
       "fsp_target_ids": [
         "page139_37851",
         "page139_37859",
-        "page139_37863"
+        "page139_37863",
+        "page139_37866"
       ],
       "source_ids": [
         "Q-MA-page912_1857",
@@ -4392,7 +4406,9 @@
         "Q-MA-page139_37851",
         "Q-MA-page139_37859",
         "Q-MA-page139_37863",
-        "Q-MA-page139_37739"
+        "Q-MA-page139_37739",
+        "Q-MA-page912_187073",
+        "Q-MA-page139_37866"
       ],
       "stage_alignment": {
         "gs_anchor_grade": "1/2",
@@ -4403,19 +4419,19 @@
         "relation": "same-band"
       },
       "content_review_required": true,
-      "app_review_message": "Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Stufenbandziel zu Mengen und Operationsvorstellungen abgeleitet. Die ausgewählten FSP-Unterzielzeilen nennen keine eigene Obergrenze. Der Teilanschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Anschluss. GS fordert Kennen, FSP Einblick gewinnen. Die FSP-Zielzeilen nennen Vereinigungs- und Differenzmengen sowie Addition und Subtraktion; ihre Verbindung zur jeweiligen Operationsbedeutung ist didaktisch konkretisiert. Situationsbilder und Rechengeschichten stehen in der FSP-Bemerkung und werden nicht als neue Aufgaben vorgeschlagen. MA-015 bleibt bei der Teil-Ganzes-Beziehung auf der anderen GS-Lernzielebene Beherrschen; sie wird hier nicht zusätzlich als Operationskarte gezählt. Rechenstrategien und vollständiger Darstellungswechsel sind nicht Gegenstand dieser Karte. Der ausgewählte Ausschnitt betrifft das Vereinigen zweier disjunkter Mengen. Das dynamische Hinzufügen als eigene Grundvorstellung bleibt gesondert zu prüfen.",
+      "app_review_message": "Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Stufenbandziel zu Mengen und Operationsvorstellungen abgeleitet. Die ausgewählten FSP-Unterzielzeilen nennen keine eigene Obergrenze. Der Teilanschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Anschluss. GS fordert Kennen, FSP Einblick gewinnen. Die FSP-Zielzeilen nennen Vereinigungs- und Differenzmengen sowie Addition und Subtraktion; ihre Verbindung zur jeweiligen Operationsbedeutung ist didaktisch konkretisiert. Situationsbilder und Rechengeschichten stehen in der FSP-Bemerkung und werden nicht als neue Aufgaben vorgeschlagen. MA-015 bleibt bei der Teil-Ganzes-Beziehung auf der anderen GS-Lernzielebene Beherrschen; sie wird hier nicht zusätzlich als Operationskarte gezählt. Rechenstrategien und vollständiger Darstellungswechsel sind nicht Gegenstand dieser Karte. Der ausgewählte Ausschnitt betrifft das Vereinigen zweier disjunkter Mengen. Das dynamische Hinzufügen als eigene Grundvorstellung bleibt gesondert zu prüfen. MA-229: begrenzter Sprachbezug zu GS187073 für Addition, addieren, plus. Die Operation37863, ihre Zeichen37866 und die übergreifende sprachliche Begleitung37739 tragen eine didaktische Verbindung von Operationsbedeutung und Sprache. FSP darf den Zusammenhang mit Unterstützung umgangssprachlich beschreiben; die Fachwörter werden angeboten und in diesem Zusammenhang verstanden, nicht als selbstständig verfügbare amtliche Wortliste verlangt. GS verwendet die ausgewählten Wörter passend. Keine vollständige GS-Fachwortdeckung.",
       "shared_object_suggestion": "Zwei getrennte Mengen werden eine Gesamtmenge – ihre Anzahlen sind durch Addition verbunden.",
       "fine_goals": [
         {
           "track": "Grundschule",
-          "goal": "Das Kind erkennt das Vereinigen zweier getrennter Mengen als Addition und die Gesamtanzahl als Ergebnis im Zahlenraum bis 100.",
-          "criterion": "Beide Teilanzahlen werden zur Gesamtanzahl zusammengefasst; kein Element wird doppelt gezählt. Die Bedeutung der Addition ist passend erkannt. Teilanzahlen, Gesamtanzahl sowie relevante Zwischen- und Endergebnisse bleiben bis 100.",
+          "goal": "Das Kind erkennt das Vereinigen zweier getrennter Mengen als Addition und die Gesamtanzahl als Ergebnis im Zahlenraum bis 100. Es verwendet dabei Addition, addieren, plus passend zur Operation.",
+          "criterion": "Beide Teilanzahlen werden zur Gesamtanzahl zusammengefasst; kein Element wird doppelt gezählt. Die Bedeutung der Addition ist passend erkannt. Teilanzahlen, Gesamtanzahl sowie relevante Zwischen- und Endergebnisse bleiben bis 100. Die Bezeichnungen beziehen sich auf das Zusammenfassen der beiden Teilanzahlen; bloßes Aufsagen der Wörter genügt nicht.",
           "status": "Didaktische Konkretisierung; begrenzter Ausschnitt."
         },
         {
           "track": "FSP Lernen",
-          "goal": "Das Kind erkennt im Zahlenraum bis 20 den Zusammenhang zwischen dem Vereinigen zweier getrennter Mengen und der Addition.",
-          "criterion": "Die beiden Teilanzahlen und ihre Gesamtanzahl passen zusammen; das Vereinigen wird der Addition zugeordnet. Teilanzahlen, Gesamtanzahl sowie relevante Zwischen- und Endergebnisse bleiben bis 20.",
+          "goal": "Das Kind erkennt im Zahlenraum bis 20 den Zusammenhang zwischen dem Vereinigen zweier getrennter Mengen und der Addition. Es beschreibt mit sprachlicher Unterstützung das Zusammenfassen der beiden Teilanzahlen und versteht dazu die angebotenen Bezeichnungen Addition, addieren, plus im konkreten Zusammenhang.",
+          "criterion": "Die beiden Teilanzahlen und ihre Gesamtanzahl passen zusammen; das Vereinigen wird der Addition zugeordnet. Teilanzahlen, Gesamtanzahl sowie relevante Zwischen- und Endergebnisse bleiben bis 20. Die sprachliche Beschreibung passt zur Operation und ihrem Zeichen. Alltagssprache mit Unterstützung ist zulässig; keine selbstständige Verwendung aller Fachwörter und keine zusätzliche Rechtschreib- oder Definitionsprüfung.",
           "status": "Didaktische Konkretisierung; begrenzter Ausschnitt.",
           "scope_status": "derived",
           "range_max": 20
@@ -4450,7 +4466,8 @@
         "context_only_gs_ids": [
           "page912_1857",
           "page912_1858"
-        ]
+        ],
+        "language": "GS187073 verbindliches Verwenden; FSP37863/37866 Inhalts-/Zeichenzeilen,37739 übergreifende sprachliche Begleitung. Angebotener Wortzugang didaktische Konkretisierung, keine eigenständige FSP-Fachwortpflicht."
       }
     },
     {
@@ -4459,20 +4476,22 @@
       "theme": "Subtraktion als Wegnehmen und Restmenge",
       "app_area": "MA-page912_1751",
       "status": "Begrenzter Anschluss · Operationsvorstellung · unterschiedlicher Zahlenraum",
-      "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 2: Zahl und Operation · Subtraktion als Wegnehmen und Bestimmen der Restmenge im Zahlenraum bis 100",
-      "fsp_anchor": "FSP Lernen Mathematik Kl. 1/2 · Lernbereich 2: Die Welt um mich herum · Differenzmengen und Subtraktion; Operationsvorstellung im didaktischen Rahmen bis 20",
+      "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 2: Zahl und Operation · Subtraktion als Wegnehmen und Bestimmen der Restmenge im Zahlenraum bis 100; Sprachbezug187073: Subtraktion, subtrahieren, minus",
+      "fsp_anchor": "FSP Lernen Mathematik Kl. 1/2 · Lernbereich 2: Die Welt um mich herum · Differenzmengen und Subtraktion; Operationsvorstellung im didaktischen Rahmen bis 20; sprachliche Begleitung nach37739, Zeichen37866; Fachwortzugang didaktisch",
       "gs_operator": "Kennen",
       "fsp_operator": "Einblick gewinnen",
-      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Stufenbandziel zu Mengen und Operationsvorstellungen abgeleitet. Die ausgewählten FSP-Unterzielzeilen nennen keine eigene Obergrenze. Der Teilanschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Anschluss. GS fordert Kennen, FSP Einblick gewinnen. Die FSP-Zielzeilen nennen Vereinigungs- und Differenzmengen sowie Addition und Subtraktion; ihre Verbindung zur jeweiligen Operationsbedeutung ist didaktisch konkretisiert. Situationsbilder und Rechengeschichten stehen in der FSP-Bemerkung und werden nicht als neue Aufgaben vorgeschlagen. MA-015 bleibt bei der Teil-Ganzes-Beziehung auf der anderen GS-Lernzielebene Beherrschen; sie wird hier nicht zusätzlich als Operationskarte gezählt. Rechenstrategien und vollständiger Darstellungswechsel sind nicht Gegenstand dieser Karte. Der ausgewählte Ausschnitt betrifft das Wegnehmen einer enthaltenen Teilmenge und die verbleibende Restmenge. Ergänzen und vergleichendes Bestimmen der Differenz sind damit nicht vollständig abgedeckt. Der Hinweis Ergänzen bis 10 und die Beziehung von Addition und Subtraktion aus FSP-Bemerkungen werden nicht ungeprüft mit sämtlichen Subtraktionsvorstellungen gleichgesetzt.",
+      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Stufenbandziel zu Mengen und Operationsvorstellungen abgeleitet. Die ausgewählten FSP-Unterzielzeilen nennen keine eigene Obergrenze. Der Teilanschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Anschluss. GS fordert Kennen, FSP Einblick gewinnen. Die FSP-Zielzeilen nennen Vereinigungs- und Differenzmengen sowie Addition und Subtraktion; ihre Verbindung zur jeweiligen Operationsbedeutung ist didaktisch konkretisiert. Situationsbilder und Rechengeschichten stehen in der FSP-Bemerkung und werden nicht als neue Aufgaben vorgeschlagen. MA-015 bleibt bei der Teil-Ganzes-Beziehung auf der anderen GS-Lernzielebene Beherrschen; sie wird hier nicht zusätzlich als Operationskarte gezählt. Rechenstrategien und vollständiger Darstellungswechsel sind nicht Gegenstand dieser Karte. Der ausgewählte Ausschnitt betrifft das Wegnehmen einer enthaltenen Teilmenge und die verbleibende Restmenge. Ergänzen und vergleichendes Bestimmen der Differenz sind damit nicht vollständig abgedeckt. Der Hinweis Ergänzen bis 10 und die Beziehung von Addition und Subtraktion aus FSP-Bemerkungen werden nicht ungeprüft mit sämtlichen Subtraktionsvorstellungen gleichgesetzt. MA-229: begrenzter Sprachbezug zu GS187073 für Subtraktion, subtrahieren, minus. Die Operation37863, ihre Zeichen37866 und die übergreifende sprachliche Begleitung37739 tragen eine didaktische Verbindung von Operationsbedeutung und Sprache. FSP darf den Zusammenhang mit Unterstützung umgangssprachlich beschreiben; die Fachwörter werden angeboten und in diesem Zusammenhang verstanden, nicht als selbstständig verfügbare amtliche Wortliste verlangt. GS verwendet die ausgewählten Wörter passend. Keine vollständige GS-Fachwortdeckung.",
       "gs_target_ids": [
         "page912_1857",
         "page912_1858",
-        "page912_187055"
+        "page912_187055",
+        "page912_187073"
       ],
       "fsp_target_ids": [
         "page139_37851",
         "page139_37859",
-        "page139_37863"
+        "page139_37863",
+        "page139_37866"
       ],
       "source_ids": [
         "Q-MA-page912_1857",
@@ -4481,7 +4500,9 @@
         "Q-MA-page139_37851",
         "Q-MA-page139_37859",
         "Q-MA-page139_37863",
-        "Q-MA-page139_37739"
+        "Q-MA-page139_37739",
+        "Q-MA-page912_187073",
+        "Q-MA-page139_37866"
       ],
       "stage_alignment": {
         "gs_anchor_grade": "1/2",
@@ -4492,19 +4513,19 @@
         "relation": "same-band"
       },
       "content_review_required": true,
-      "app_review_message": "Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Stufenbandziel zu Mengen und Operationsvorstellungen abgeleitet. Die ausgewählten FSP-Unterzielzeilen nennen keine eigene Obergrenze. Der Teilanschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Anschluss. GS fordert Kennen, FSP Einblick gewinnen. Die FSP-Zielzeilen nennen Vereinigungs- und Differenzmengen sowie Addition und Subtraktion; ihre Verbindung zur jeweiligen Operationsbedeutung ist didaktisch konkretisiert. Situationsbilder und Rechengeschichten stehen in der FSP-Bemerkung und werden nicht als neue Aufgaben vorgeschlagen. MA-015 bleibt bei der Teil-Ganzes-Beziehung auf der anderen GS-Lernzielebene Beherrschen; sie wird hier nicht zusätzlich als Operationskarte gezählt. Rechenstrategien und vollständiger Darstellungswechsel sind nicht Gegenstand dieser Karte. Der ausgewählte Ausschnitt betrifft das Wegnehmen einer enthaltenen Teilmenge und die verbleibende Restmenge. Ergänzen und vergleichendes Bestimmen der Differenz sind damit nicht vollständig abgedeckt. Der Hinweis Ergänzen bis 10 und die Beziehung von Addition und Subtraktion aus FSP-Bemerkungen werden nicht ungeprüft mit sämtlichen Subtraktionsvorstellungen gleichgesetzt.",
+      "app_review_message": "Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Stufenbandziel zu Mengen und Operationsvorstellungen abgeleitet. Die ausgewählten FSP-Unterzielzeilen nennen keine eigene Obergrenze. Der Teilanschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Anschluss. GS fordert Kennen, FSP Einblick gewinnen. Die FSP-Zielzeilen nennen Vereinigungs- und Differenzmengen sowie Addition und Subtraktion; ihre Verbindung zur jeweiligen Operationsbedeutung ist didaktisch konkretisiert. Situationsbilder und Rechengeschichten stehen in der FSP-Bemerkung und werden nicht als neue Aufgaben vorgeschlagen. MA-015 bleibt bei der Teil-Ganzes-Beziehung auf der anderen GS-Lernzielebene Beherrschen; sie wird hier nicht zusätzlich als Operationskarte gezählt. Rechenstrategien und vollständiger Darstellungswechsel sind nicht Gegenstand dieser Karte. Der ausgewählte Ausschnitt betrifft das Wegnehmen einer enthaltenen Teilmenge und die verbleibende Restmenge. Ergänzen und vergleichendes Bestimmen der Differenz sind damit nicht vollständig abgedeckt. Der Hinweis Ergänzen bis 10 und die Beziehung von Addition und Subtraktion aus FSP-Bemerkungen werden nicht ungeprüft mit sämtlichen Subtraktionsvorstellungen gleichgesetzt. MA-229: begrenzter Sprachbezug zu GS187073 für Subtraktion, subtrahieren, minus. Die Operation37863, ihre Zeichen37866 und die übergreifende sprachliche Begleitung37739 tragen eine didaktische Verbindung von Operationsbedeutung und Sprache. FSP darf den Zusammenhang mit Unterstützung umgangssprachlich beschreiben; die Fachwörter werden angeboten und in diesem Zusammenhang verstanden, nicht als selbstständig verfügbare amtliche Wortliste verlangt. GS verwendet die ausgewählten Wörter passend. Keine vollständige GS-Fachwortdeckung.",
       "shared_object_suggestion": "Von einer Menge geht ein Teil weg – Ausgangsanzahl, weggenommene Anzahl und Rest gehören zusammen.",
       "fine_goals": [
         {
           "track": "Grundschule",
-          "goal": "Das Kind erkennt das Wegnehmen einer enthaltenen Teilmenge als Subtraktion und die verbleibende Anzahl als Ergebnis im Zahlenraum bis 100.",
-          "criterion": "Ausgangsanzahl, weggenommene Anzahl und Restanzahl passen zusammen; die Bedeutung der Subtraktion ist passend erkannt. Die weggenommene Anzahl überschreitet die Ausgangsanzahl nicht. Alle Anzahlen sowie relevante Zwischen- und Endergebnisse bleiben bis 100.",
+          "goal": "Das Kind erkennt das Wegnehmen einer enthaltenen Teilmenge als Subtraktion und die verbleibende Anzahl als Ergebnis im Zahlenraum bis 100. Es verwendet dabei Subtraktion, subtrahieren, minus passend zur Operation.",
+          "criterion": "Ausgangsanzahl, weggenommene Anzahl und Restanzahl passen zusammen; die Bedeutung der Subtraktion ist passend erkannt. Die weggenommene Anzahl überschreitet die Ausgangsanzahl nicht. Alle Anzahlen sowie relevante Zwischen- und Endergebnisse bleiben bis 100. Die Bezeichnungen beziehen sich auf das Wegnehmen einer enthaltenen Teilanzahl; bloßes Aufsagen der Wörter genügt nicht.",
           "status": "Didaktische Konkretisierung; begrenzter Ausschnitt."
         },
         {
           "track": "FSP Lernen",
-          "goal": "Das Kind erkennt im Zahlenraum bis 20 den Zusammenhang zwischen dem Wegnehmen einer enthaltenen Teilmenge, der Restmenge und der Subtraktion.",
-          "criterion": "Ausgangsanzahl, weggenommene Anzahl und Restanzahl passen zusammen; das Wegnehmen wird der Subtraktion zugeordnet. Die weggenommene Anzahl überschreitet die Ausgangsanzahl nicht. Alle Anzahlen sowie relevante Zwischen- und Endergebnisse bleiben bis 20.",
+          "goal": "Das Kind erkennt im Zahlenraum bis 20 den Zusammenhang zwischen dem Wegnehmen einer enthaltenen Teilmenge, der Restmenge und der Subtraktion. Es beschreibt mit sprachlicher Unterstützung das Wegnehmen einer enthaltenen Teilanzahl und versteht dazu die angebotenen Bezeichnungen Subtraktion, subtrahieren, minus im konkreten Zusammenhang.",
+          "criterion": "Ausgangsanzahl, weggenommene Anzahl und Restanzahl passen zusammen; das Wegnehmen wird der Subtraktion zugeordnet. Die weggenommene Anzahl überschreitet die Ausgangsanzahl nicht. Alle Anzahlen sowie relevante Zwischen- und Endergebnisse bleiben bis 20. Die sprachliche Beschreibung passt zur Operation und ihrem Zeichen. Alltagssprache mit Unterstützung ist zulässig; keine selbstständige Verwendung aller Fachwörter und keine zusätzliche Rechtschreib- oder Definitionsprüfung.",
           "status": "Didaktische Konkretisierung; begrenzter Ausschnitt.",
           "scope_status": "derived",
           "range_max": 20
@@ -4539,7 +4560,8 @@
         "context_only_gs_ids": [
           "page912_1857",
           "page912_1858"
-        ]
+        ],
+        "language": "GS187073 verbindliches Verwenden; FSP37863/37866 Inhalts-/Zeichenzeilen,37739 übergreifende sprachliche Begleitung. Angebotener Wortzugang didaktische Konkretisierung, keine eigenständige FSP-Fachwortpflicht."
       }
     },
     {
@@ -4909,15 +4931,16 @@
       "theme": "Summanden vertauschen und die Summe beibehalten",
       "app_area": "MA-page912_1751",
       "status": "Begrenzter Anschluss · Rechenvorteil aus FSP-Bemerkung",
-      "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 2: Zahl und Operation · Tauschaufgaben der Addition als Rechenstrategie bis 100",
+      "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 2: Zahl und Operation · Tauschaufgaben der Addition als Rechenstrategie bis 100; Fachwort187073: Tauschaufgabe",
       "fsp_anchor": "FSP Lernen Mathematik Kl. 1/2 · Lernbereich 2: Die Welt um mich herum · Vertauschen der Summanden als Rechenvorteil bis 20, konkret in der Bemerkung belegt",
       "gs_operator": "Kennen",
       "fsp_operator": "Einblick gewinnen",
-      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP 1/2 bis 20, ausdrücklich in der ausgewählten Unterzielzeile zu Rechenwegen und Rechenvorteilen (37885). Der begrenzte Anschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Teilanschluss. GS verlangt Kennen unter1857; FSP Einblick gewinnen unter37851. Rechenwege und Rechenvorteile bis20 sind FSP-Zieltext37885, die konkrete Strategie steht in der Bemerkung. FSP3/4 nennt in35485 ebenfalls additive Tausch-/Umkehrbeziehungen unter Übertragen35470; der tragfähige stufenbandpassende Anschluss wird bevorzugt. Die Tausch-/Umkehrbeispiele in35442 betreffen dagegen Multiplikation und Division unter Kennen35439 und werden nicht als Beleg für additive Strategien verwendet. Der FSP-Bemerkungsbeleg nennt ausdrücklich das Vertauschen bei einer Addition. Der Anschluss bezieht sich ausschließlich auf die Reihenfolge der Summanden bei unveränderter Summe; die Subtraktion wird nicht als vertauschbar ausgegeben. Offen bleiben: GS-Zahlenraum oberhalb20, flexible selbstständige Auswahl und Kombination verschiedener Strategien sowie die vollständige Deckung des übergeordneten GS-Ziels. Keine Übertragung des Vertauschens auf die Subtraktion.",
+      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP 1/2 bis 20, ausdrücklich in der ausgewählten Unterzielzeile zu Rechenwegen und Rechenvorteilen (37885). Der begrenzte Anschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Teilanschluss. GS verlangt Kennen unter1857; FSP Einblick gewinnen unter37851. Rechenwege und Rechenvorteile bis20 sind FSP-Zieltext37885, die konkrete Strategie steht in der Bemerkung. FSP3/4 nennt in35485 ebenfalls additive Tausch-/Umkehrbeziehungen unter Übertragen35470; der tragfähige stufenbandpassende Anschluss wird bevorzugt. Die Tausch-/Umkehrbeispiele in35442 betreffen dagegen Multiplikation und Division unter Kennen35439 und werden nicht als Beleg für additive Strategien verwendet. Der FSP-Bemerkungsbeleg nennt ausdrücklich das Vertauschen bei einer Addition. Der Anschluss bezieht sich ausschließlich auf die Reihenfolge der Summanden bei unveränderter Summe; die Subtraktion wird nicht als vertauschbar ausgegeben. Offen bleiben: GS-Zahlenraum oberhalb20, flexible selbstständige Auswahl und Kombination verschiedener Strategien sowie die vollständige Deckung des übergeordneten GS-Ziels. Keine Übertragung des Vertauschens auf die Subtraktion. MA-229: GS187073 wird für Tauschaufgabe begrenzt einbezogen. Der Inhalt ist in der Bemerkung37885 belegt; Umkehraufgaben sind dort ausdrücklich benannt, Tauschaufgabe ist hier die didaktische Bezeichnung des beschriebenen Vertauschens. Übergreifende Sprachbegleitung37739 erlaubt einen unterstützten Begriffszugang, keine neue amtliche Pflicht zur selbstständigen aktiven Fachwortverwendung. GS verwendet die Bezeichnung; FSP versteht sie am bekannten Zusammenhang und kann diesen unterstützt umgangssprachlich beschreiben. Kein vollständiger Fachwortlistenanschluss.",
       "gs_target_ids": [
         "page912_1857",
         "page912_1862",
-        "page912_187059"
+        "page912_187059",
+        "page912_187073"
       ],
       "fsp_target_ids": [
         "page139_37851",
@@ -4930,7 +4953,9 @@
         "Q-MA-page912_187059",
         "Q-MA-page139_37851",
         "Q-MA-page139_37863",
-        "Q-MA-page139_37885"
+        "Q-MA-page139_37885",
+        "Q-MA-page912_187073",
+        "Q-MA-page139_37739"
       ],
       "stage_alignment": {
         "gs_anchor_grade": "1/2",
@@ -4941,19 +4966,19 @@
         "relation": "same-band"
       },
       "content_review_required": true,
-      "app_review_message": "Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP 1/2 bis 20, ausdrücklich in der ausgewählten Unterzielzeile zu Rechenwegen und Rechenvorteilen (37885). Der begrenzte Anschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Teilanschluss. GS verlangt Kennen unter1857; FSP Einblick gewinnen unter37851. Rechenwege und Rechenvorteile bis20 sind FSP-Zieltext37885, die konkrete Strategie steht in der Bemerkung. FSP3/4 nennt in35485 ebenfalls additive Tausch-/Umkehrbeziehungen unter Übertragen35470; der tragfähige stufenbandpassende Anschluss wird bevorzugt. Die Tausch-/Umkehrbeispiele in35442 betreffen dagegen Multiplikation und Division unter Kennen35439 und werden nicht als Beleg für additive Strategien verwendet. Der FSP-Bemerkungsbeleg nennt ausdrücklich das Vertauschen bei einer Addition. Der Anschluss bezieht sich ausschließlich auf die Reihenfolge der Summanden bei unveränderter Summe; die Subtraktion wird nicht als vertauschbar ausgegeben. Offen bleiben: GS-Zahlenraum oberhalb20, flexible selbstständige Auswahl und Kombination verschiedener Strategien sowie die vollständige Deckung des übergeordneten GS-Ziels. Keine Übertragung des Vertauschens auf die Subtraktion.",
+      "app_review_message": "Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP 1/2 bis 20, ausdrücklich in der ausgewählten Unterzielzeile zu Rechenwegen und Rechenvorteilen (37885). Der begrenzte Anschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Teilanschluss. GS verlangt Kennen unter1857; FSP Einblick gewinnen unter37851. Rechenwege und Rechenvorteile bis20 sind FSP-Zieltext37885, die konkrete Strategie steht in der Bemerkung. FSP3/4 nennt in35485 ebenfalls additive Tausch-/Umkehrbeziehungen unter Übertragen35470; der tragfähige stufenbandpassende Anschluss wird bevorzugt. Die Tausch-/Umkehrbeispiele in35442 betreffen dagegen Multiplikation und Division unter Kennen35439 und werden nicht als Beleg für additive Strategien verwendet. Der FSP-Bemerkungsbeleg nennt ausdrücklich das Vertauschen bei einer Addition. Der Anschluss bezieht sich ausschließlich auf die Reihenfolge der Summanden bei unveränderter Summe; die Subtraktion wird nicht als vertauschbar ausgegeben. Offen bleiben: GS-Zahlenraum oberhalb20, flexible selbstständige Auswahl und Kombination verschiedener Strategien sowie die vollständige Deckung des übergeordneten GS-Ziels. Keine Übertragung des Vertauschens auf die Subtraktion. MA-229: GS187073 wird für Tauschaufgabe begrenzt einbezogen. Der Inhalt ist in der Bemerkung37885 belegt; Umkehraufgaben sind dort ausdrücklich benannt, Tauschaufgabe ist hier die didaktische Bezeichnung des beschriebenen Vertauschens. Übergreifende Sprachbegleitung37739 erlaubt einen unterstützten Begriffszugang, keine neue amtliche Pflicht zur selbstständigen aktiven Fachwortverwendung. GS verwendet die Bezeichnung; FSP versteht sie am bekannten Zusammenhang und kann diesen unterstützt umgangssprachlich beschreiben. Kein vollständiger Fachwortlistenanschluss.",
       "shared_object_suggestion": "Zwei Summanden in umgekehrter Reihenfolge – dieselbe Summe.",
       "fine_goals": [
         {
           "track": "Grundschule",
-          "goal": "Das Kind erläutert und nutzt bei einer Addition bis 100, dass das Vertauschen der beiden Summanden die Summe unverändert lässt.",
-          "criterion": "Beide Summanden bleiben in ihrem Wert erhalten und wechseln ihre Position. Die Summe bleibt gleich; das Ergebnis wird auf die bekannte Addition bezogen. Alle beteiligten Zahlen sowie relevanten Zwischen- und Endergebnisse bleiben bis 100.",
+          "goal": "Das Kind erläutert und nutzt bei einer Addition bis 100, dass das Vertauschen der beiden Summanden die Summe unverändert lässt. Es verwendet dafür die Bezeichnung Tauschaufgabe passend.",
+          "criterion": "Beide Summanden bleiben in ihrem Wert erhalten und wechseln ihre Position. Die Summe bleibt gleich; das Ergebnis wird auf die bekannte Addition bezogen. Alle beteiligten Zahlen sowie relevanten Zwischen- und Endergebnisse bleiben bis 100. Die Bezeichnung passt zur mathematischen Beziehung; bloßes Wiederholen des Wortes genügt nicht.",
           "status": "Didaktische Konkretisierung; begrenzter Ausschnitt."
         },
         {
           "track": "FSP Lernen",
-          "goal": "Das Kind erkennt bei einer bekannten Addition bis 20 die gleiche Summe nach dem Vertauschen der beiden Summanden und nutzt diese Beziehung.",
-          "criterion": "Beide Summanden bleiben in ihrem Wert erhalten und wechseln ihre Position. Die Summe bleibt gleich; das Ergebnis wird auf die bekannte Addition bezogen. Alle beteiligten Zahlen sowie relevanten Zwischen- und Endergebnisse bleiben bis 20.",
+          "goal": "Das Kind erkennt bei einer bekannten Addition bis 20 die gleiche Summe nach dem Vertauschen der beiden Summanden und nutzt diese Beziehung. Es versteht mit sprachlicher Unterstützung die Bezeichnung Tauschaufgabe am bekannten Zusammenhang.",
+          "criterion": "Beide Summanden bleiben in ihrem Wert erhalten und wechseln ihre Position. Die Summe bleibt gleich; das Ergebnis wird auf die bekannte Addition bezogen. Alle beteiligten Zahlen sowie relevanten Zwischen- und Endergebnisse bleiben bis 20. Die Bezeichnung passt zur mathematischen Beziehung; bloßes Wiederholen des Wortes genügt nicht. Umgangssprachliche Beschreibung mit Unterstützung genügt; die Fachausdrücke für Operanden und Ergebnisse im Kriterienwortlaut sind keine zusätzlich verlangten Schülerwörter.",
           "status": "Didaktische Konkretisierung aus dem Bemerkungsbeleg; keine selbstständige Auswahl zwischen mehreren Verfahren vorausgesetzt.",
           "scope_status": "explicit",
           "range_max": 20
@@ -4986,8 +5011,12 @@
         "context_only_gs_ids": [
           "page912_1857",
           "page912_1862"
-        ]
-      }
+        ],
+        "language": "187073 unter Kennen1857; Bemerkungsinhalt37885 unter Einblick gewinnen37851, Sprachkontext37739. Fachwortzugang didaktisch, keine gleichwertige aktive FSP-Wortliste."
+      },
+      "context_source_ids": [
+        "Q-MA-page139_37739"
+      ]
     },
     {
       "id": "MA-034",
@@ -4995,15 +5024,16 @@
       "theme": "Aus einer Addition eine Umkehraufgabe ableiten",
       "app_area": "MA-page912_1751",
       "status": "Begrenzter Anschluss · Rechenvorteil aus FSP-Bemerkung",
-      "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 2: Zahl und Operation · Aus einer bekannten Addition eine zugehörige Subtraktion als Umkehraufgabe bis 100 ableiten",
+      "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 2: Zahl und Operation · Aus einer bekannten Addition eine zugehörige Subtraktion als Umkehraufgabe bis 100 ableiten; Fachwort187073: Umkehraufgabe",
       "fsp_anchor": "FSP Lernen Mathematik Kl. 1/2 · Lernbereich 2: Die Welt um mich herum · Umkehraufgaben aus bekannten Additionen als Rechenvorteil bis 20, konkret in der Bemerkung belegt",
       "gs_operator": "Kennen",
       "fsp_operator": "Einblick gewinnen",
-      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP 1/2 bis 20, ausdrücklich in der ausgewählten Unterzielzeile zu Rechenwegen und Rechenvorteilen (37885). Der begrenzte Anschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Teilanschluss. GS verlangt Kennen unter1857; FSP Einblick gewinnen unter37851. Rechenwege und Rechenvorteile bis20 sind FSP-Zieltext37885, die konkrete Strategie steht in der Bemerkung. FSP3/4 nennt in35485 ebenfalls additive Tausch-/Umkehrbeziehungen unter Übertragen35470; der tragfähige stufenbandpassende Anschluss wird bevorzugt. Die Tausch-/Umkehrbeispiele in35442 betreffen dagegen Multiplikation und Division unter Kennen35439 und werden nicht als Beleg für additive Strategien verwendet. Die FSP-Bemerkung nennt Umkehraufgaben ausdrücklich als Ableitung einer Subtraktion aus einer bekannten Addition. Hier wird jeweils eine zugehörige Subtraktion didaktisch konkretisiert; das Aufstellen der vollständigen Aufgabenfamilie und der Kontrollzweck bleiben getrennte Prüfgegenstände. Offen bleiben: Die umgekehrte Ableitungsrichtung von Subtraktion zu Addition, vollständige Aufgabenfamilien, selbstständige Strategiewahl und GS-Zahlenraum oberhalb20. Der Kontrollzweck der Umkehroperation in187068 wird hier nicht mitgeprüft.",
+      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP 1/2 bis 20, ausdrücklich in der ausgewählten Unterzielzeile zu Rechenwegen und Rechenvorteilen (37885). Der begrenzte Anschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Teilanschluss. GS verlangt Kennen unter1857; FSP Einblick gewinnen unter37851. Rechenwege und Rechenvorteile bis20 sind FSP-Zieltext37885, die konkrete Strategie steht in der Bemerkung. FSP3/4 nennt in35485 ebenfalls additive Tausch-/Umkehrbeziehungen unter Übertragen35470; der tragfähige stufenbandpassende Anschluss wird bevorzugt. Die Tausch-/Umkehrbeispiele in35442 betreffen dagegen Multiplikation und Division unter Kennen35439 und werden nicht als Beleg für additive Strategien verwendet. Die FSP-Bemerkung nennt Umkehraufgaben ausdrücklich als Ableitung einer Subtraktion aus einer bekannten Addition. Hier wird jeweils eine zugehörige Subtraktion didaktisch konkretisiert; das Aufstellen der vollständigen Aufgabenfamilie und der Kontrollzweck bleiben getrennte Prüfgegenstände. Offen bleiben: Die umgekehrte Ableitungsrichtung von Subtraktion zu Addition, vollständige Aufgabenfamilien, selbstständige Strategiewahl und GS-Zahlenraum oberhalb20. Der Kontrollzweck der Umkehroperation in187068 wird hier nicht mitgeprüft. MA-229: GS187073 wird für Umkehraufgabe begrenzt einbezogen. Der Inhalt ist in der Bemerkung37885 belegt; Umkehraufgaben sind dort ausdrücklich benannt, Tauschaufgabe ist hier die didaktische Bezeichnung des beschriebenen Vertauschens. Übergreifende Sprachbegleitung37739 erlaubt einen unterstützten Begriffszugang, keine neue amtliche Pflicht zur selbstständigen aktiven Fachwortverwendung. GS verwendet die Bezeichnung; FSP versteht sie am bekannten Zusammenhang und kann diesen unterstützt umgangssprachlich beschreiben. Kein vollständiger Fachwortlistenanschluss.",
       "gs_target_ids": [
         "page912_1857",
         "page912_1862",
-        "page912_187060"
+        "page912_187060",
+        "page912_187073"
       ],
       "fsp_target_ids": [
         "page139_37851",
@@ -5016,7 +5046,9 @@
         "Q-MA-page912_187060",
         "Q-MA-page139_37851",
         "Q-MA-page139_37863",
-        "Q-MA-page139_37885"
+        "Q-MA-page139_37885",
+        "Q-MA-page912_187073",
+        "Q-MA-page139_37739"
       ],
       "stage_alignment": {
         "gs_anchor_grade": "1/2",
@@ -5027,19 +5059,19 @@
         "relation": "same-band"
       },
       "content_review_required": true,
-      "app_review_message": "Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP 1/2 bis 20, ausdrücklich in der ausgewählten Unterzielzeile zu Rechenwegen und Rechenvorteilen (37885). Der begrenzte Anschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Teilanschluss. GS verlangt Kennen unter1857; FSP Einblick gewinnen unter37851. Rechenwege und Rechenvorteile bis20 sind FSP-Zieltext37885, die konkrete Strategie steht in der Bemerkung. FSP3/4 nennt in35485 ebenfalls additive Tausch-/Umkehrbeziehungen unter Übertragen35470; der tragfähige stufenbandpassende Anschluss wird bevorzugt. Die Tausch-/Umkehrbeispiele in35442 betreffen dagegen Multiplikation und Division unter Kennen35439 und werden nicht als Beleg für additive Strategien verwendet. Die FSP-Bemerkung nennt Umkehraufgaben ausdrücklich als Ableitung einer Subtraktion aus einer bekannten Addition. Hier wird jeweils eine zugehörige Subtraktion didaktisch konkretisiert; das Aufstellen der vollständigen Aufgabenfamilie und der Kontrollzweck bleiben getrennte Prüfgegenstände. Offen bleiben: Die umgekehrte Ableitungsrichtung von Subtraktion zu Addition, vollständige Aufgabenfamilien, selbstständige Strategiewahl und GS-Zahlenraum oberhalb20. Der Kontrollzweck der Umkehroperation in187068 wird hier nicht mitgeprüft.",
+      "app_review_message": "Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP 1/2 bis 20, ausdrücklich in der ausgewählten Unterzielzeile zu Rechenwegen und Rechenvorteilen (37885). Der begrenzte Anschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Teilanschluss. GS verlangt Kennen unter1857; FSP Einblick gewinnen unter37851. Rechenwege und Rechenvorteile bis20 sind FSP-Zieltext37885, die konkrete Strategie steht in der Bemerkung. FSP3/4 nennt in35485 ebenfalls additive Tausch-/Umkehrbeziehungen unter Übertragen35470; der tragfähige stufenbandpassende Anschluss wird bevorzugt. Die Tausch-/Umkehrbeispiele in35442 betreffen dagegen Multiplikation und Division unter Kennen35439 und werden nicht als Beleg für additive Strategien verwendet. Die FSP-Bemerkung nennt Umkehraufgaben ausdrücklich als Ableitung einer Subtraktion aus einer bekannten Addition. Hier wird jeweils eine zugehörige Subtraktion didaktisch konkretisiert; das Aufstellen der vollständigen Aufgabenfamilie und der Kontrollzweck bleiben getrennte Prüfgegenstände. Offen bleiben: Die umgekehrte Ableitungsrichtung von Subtraktion zu Addition, vollständige Aufgabenfamilien, selbstständige Strategiewahl und GS-Zahlenraum oberhalb20. Der Kontrollzweck der Umkehroperation in187068 wird hier nicht mitgeprüft. MA-229: GS187073 wird für Umkehraufgabe begrenzt einbezogen. Der Inhalt ist in der Bemerkung37885 belegt; Umkehraufgaben sind dort ausdrücklich benannt, Tauschaufgabe ist hier die didaktische Bezeichnung des beschriebenen Vertauschens. Übergreifende Sprachbegleitung37739 erlaubt einen unterstützten Begriffszugang, keine neue amtliche Pflicht zur selbstständigen aktiven Fachwortverwendung. GS verwendet die Bezeichnung; FSP versteht sie am bekannten Zusammenhang und kann diesen unterstützt umgangssprachlich beschreiben. Kein vollständiger Fachwortlistenanschluss.",
       "shared_object_suggestion": "Eine Summe und ihre beiden Summanden – Addition und zugehörige Subtraktion als Umkehrbeziehung.",
       "fine_goals": [
         {
           "track": "Grundschule",
-          "goal": "Das Kind erläutert und nutzt im Zahlenraum bis 100 die Umkehrbeziehung von einer bekannten Addition zu einer zugehörigen Subtraktion.",
-          "criterion": "Die bekannte Summe wird zum Minuenden, einer der beiden Summanden zum Subtrahenden und der andere zur Differenz. Die Beziehung zur bekannten Addition und das Subtraktionsergebnis stimmen. Alle beteiligten Zahlen sowie relevanten Zwischen- und Endergebnisse bleiben bis 100.",
+          "goal": "Das Kind erläutert und nutzt im Zahlenraum bis 100 die Umkehrbeziehung von einer bekannten Addition zu einer zugehörigen Subtraktion. Es verwendet dafür die Bezeichnung Umkehraufgabe passend.",
+          "criterion": "Die bekannte Summe wird zum Minuenden, einer der beiden Summanden zum Subtrahenden und der andere zur Differenz. Die Beziehung zur bekannten Addition und das Subtraktionsergebnis stimmen. Alle beteiligten Zahlen sowie relevanten Zwischen- und Endergebnisse bleiben bis 100. Die Bezeichnung passt zur mathematischen Beziehung; bloßes Wiederholen des Wortes genügt nicht.",
           "status": "Didaktische Konkretisierung; begrenzter Ausschnitt."
         },
         {
           "track": "FSP Lernen",
-          "goal": "Das Kind erkennt und nutzt im Zahlenraum bis 20, dass beim Abziehen eines Summanden von der bekannten Summe der andere Summand verbleibt.",
-          "criterion": "Die bekannte Summe wird zum Minuenden, einer der beiden Summanden zum Subtrahenden und der andere zur Differenz. Die Beziehung zur bekannten Addition und das Subtraktionsergebnis stimmen. Alle beteiligten Zahlen sowie relevanten Zwischen- und Endergebnisse bleiben bis 20.",
+          "goal": "Das Kind erkennt und nutzt im Zahlenraum bis 20, dass beim Abziehen eines Summanden von der bekannten Summe der andere Summand verbleibt. Es versteht mit sprachlicher Unterstützung die Bezeichnung Umkehraufgabe am bekannten Zusammenhang.",
+          "criterion": "Die bekannte Summe wird zum Minuenden, einer der beiden Summanden zum Subtrahenden und der andere zur Differenz. Die Beziehung zur bekannten Addition und das Subtraktionsergebnis stimmen. Alle beteiligten Zahlen sowie relevanten Zwischen- und Endergebnisse bleiben bis 20. Die Bezeichnung passt zur mathematischen Beziehung; bloßes Wiederholen des Wortes genügt nicht. Umgangssprachliche Beschreibung mit Unterstützung genügt; die Fachausdrücke für Operanden und Ergebnisse im Kriterienwortlaut sind keine zusätzlich verlangten Schülerwörter.",
           "status": "Didaktische Konkretisierung aus dem Bemerkungsbeleg; keine selbstständige Auswahl zwischen mehreren Verfahren vorausgesetzt.",
           "scope_status": "explicit",
           "range_max": 20
@@ -5072,8 +5104,12 @@
         "context_only_gs_ids": [
           "page912_1857",
           "page912_1862"
-        ]
-      }
+        ],
+        "language": "187073 unter Kennen1857; Bemerkungsinhalt37885 unter Einblick gewinnen37851, Sprachkontext37739. Fachwortzugang didaktisch, keine gleichwertige aktive FSP-Wortliste."
+      },
+      "context_source_ids": [
+        "Q-MA-page139_37739"
+      ]
     },
     {
       "id": "MA-035",
@@ -5610,7 +5646,7 @@
       "fsp_anchor": "FSP Lernen Mathematik Kl. 1/2 · Lernbereich 2: Die Welt um mich herum · Rechnen mit Geldbeträgen in Sachsituationen. FSP-Bemerkung zur Differenzierung: Begriff Summe im Geldkontext; keine allgemeine Fachwortliste.",
       "gs_operator": "Kennen",
       "fsp_operator": "Einblick gewinnen",
-      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Stufenbandpassender Teilanschluss GS 1/2 → FSP 1/2. FSP-Bemerkung zur Differenzierung: Begriff Summe im Geldkontext; keine allgemeine Fachwortliste. Hinweis zum Zahlenraum: GS bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Ziel 37739 abgeleitet. Nur ganze Geldbeträge in derselben Einheit Euro oder Cent. Die FSP-Zielzeile 37927 nennt keine eigene Obergrenze; 20 Euro bzw. 20 Cent sind keine wörtlichen Lehrplangrenzen. Keine vollständige GS-Zieldeckung. Der Begriff Summe ist in der FSP-Bemerkung zu 37927 ausdrücklich als Differenzierung beim Rechnen mit Geldbeträgen genannt. Die Karte konkretisiert diesen Hinweis didaktisch als Begriffszugang zum Ergebnis einer Addition in einer Geldsachsituation. GS-Kennen stammt aus 1857, FSP-Einblick gewinnen aus 37913. GS verwendet das Fachwort; FSP erschließt seine Bedeutung mit sprachlicher Unterstützung. Der Differenzierungshinweis wird nicht zu einer für alle verbindlichen gleichwertigen Fachwortanforderung erweitert. Offen bleiben: Die übrigen 14 Fachwörter der GS-Zeile, selbstständiges flexibles Verwenden der gesamten Fachwortliste, andere Sachkontexte und GS-Zahlenraum oberhalb 20. Keine vollständige GS-Zieldeckung.",
+      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Stufenbandpassender Teilanschluss GS 1/2 → FSP 1/2. FSP-Bemerkung zur Differenzierung: Begriff Summe im Geldkontext; keine allgemeine Fachwortliste. Hinweis zum Zahlenraum: GS bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Ziel 37739 abgeleitet. Nur ganze Geldbeträge in derselben Einheit Euro oder Cent. Die FSP-Zielzeile 37927 nennt keine eigene Obergrenze; 20 Euro bzw. 20 Cent sind keine wörtlichen Lehrplangrenzen. Keine vollständige GS-Zieldeckung. Der Begriff Summe ist in der FSP-Bemerkung zu 37927 ausdrücklich als Differenzierung beim Rechnen mit Geldbeträgen genannt. Die Karte konkretisiert diesen Hinweis didaktisch als Begriffszugang zum Ergebnis einer Addition in einer Geldsachsituation. GS-Kennen stammt aus 1857, FSP-Einblick gewinnen aus 37913. GS verwendet das Fachwort; FSP erschließt seine Bedeutung mit sprachlicher Unterstützung. Der Differenzierungshinweis wird nicht zu einer für alle verbindlichen gleichwertigen Fachwortanforderung erweitert. MA-229 schließt die übrigen 14 Wortentscheidungen mit begrenzten Sprachanschlüssen aufMA027/028/033/034/158 und begründeten Grenzen ab. Selbstständiges flexibles Verwenden der gesamten Fachwortliste, andere Sachkontexte und GS-Zahlenraum oberhalb20 sind durch diese Summe-Karte nicht gedeckt; dies ist eine dokumentierte Grenze, keine erneut offene Frage. Keine vollständige GS-Zieldeckung.",
       "gs_target_ids": [
         "page912_1857",
         "page912_187073"
@@ -5637,7 +5673,7 @@
         "relation": "same-band"
       },
       "content_review_required": true,
-      "app_review_message": "FSP-Bemerkung zur Differenzierung: Begriff Summe im Geldkontext; keine allgemeine Fachwortliste. Hinweis zum Zahlenraum: GS bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Ziel 37739 abgeleitet. Nur ganze Geldbeträge in derselben Einheit Euro oder Cent. Die FSP-Zielzeile 37927 nennt keine eigene Obergrenze; 20 Euro bzw. 20 Cent sind keine wörtlichen Lehrplangrenzen. Keine vollständige GS-Zieldeckung. Der Begriff Summe ist in der FSP-Bemerkung zu 37927 ausdrücklich als Differenzierung beim Rechnen mit Geldbeträgen genannt. Die Karte konkretisiert diesen Hinweis didaktisch als Begriffszugang zum Ergebnis einer Addition in einer Geldsachsituation. GS-Kennen stammt aus 1857, FSP-Einblick gewinnen aus 37913. GS verwendet das Fachwort; FSP erschließt seine Bedeutung mit sprachlicher Unterstützung. Der Differenzierungshinweis wird nicht zu einer für alle verbindlichen gleichwertigen Fachwortanforderung erweitert. Offen bleiben: Die übrigen 14 Fachwörter der GS-Zeile, selbstständiges flexibles Verwenden der gesamten Fachwortliste, andere Sachkontexte und GS-Zahlenraum oberhalb 20. Keine vollständige GS-Zieldeckung.",
+      "app_review_message": "FSP-Bemerkung zur Differenzierung: Begriff Summe im Geldkontext; keine allgemeine Fachwortliste. Hinweis zum Zahlenraum: GS bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Ziel 37739 abgeleitet. Nur ganze Geldbeträge in derselben Einheit Euro oder Cent. Die FSP-Zielzeile 37927 nennt keine eigene Obergrenze; 20 Euro bzw. 20 Cent sind keine wörtlichen Lehrplangrenzen. Keine vollständige GS-Zieldeckung. Der Begriff Summe ist in der FSP-Bemerkung zu 37927 ausdrücklich als Differenzierung beim Rechnen mit Geldbeträgen genannt. Die Karte konkretisiert diesen Hinweis didaktisch als Begriffszugang zum Ergebnis einer Addition in einer Geldsachsituation. GS-Kennen stammt aus 1857, FSP-Einblick gewinnen aus 37913. GS verwendet das Fachwort; FSP erschließt seine Bedeutung mit sprachlicher Unterstützung. Der Differenzierungshinweis wird nicht zu einer für alle verbindlichen gleichwertigen Fachwortanforderung erweitert. MA-229 schließt die übrigen 14 Wortentscheidungen mit begrenzten Sprachanschlüssen aufMA027/028/033/034/158 und begründeten Grenzen ab. Selbstständiges flexibles Verwenden der gesamten Fachwortliste, andere Sachkontexte und GS-Zahlenraum oberhalb20 sind durch diese Summe-Karte nicht gedeckt; dies ist eine dokumentierte Grenze, keine erneut offene Frage. Keine vollständige GS-Zieldeckung.",
       "shared_object_suggestion": "Einzelne Geldbeträge ergeben zusammen einen Gesamtbetrag – dieses Additionsergebnis heißt Summe.",
       "fine_goals": [
         {
@@ -15164,6 +15200,80 @@
         "batch": "MA-223",
         "decision": "derived",
         "target_limit_explicit": false
+      }
+    },
+    {
+      "id": "MA-158",
+      "subject": "Mathematik",
+      "theme": "Summand im Zusammenhang gleicher Additionszahlen",
+      "app_area": "MA-page912_1751",
+      "status": "Begrenzter stufenübergreifender Anschluss · unterstütztes Fachwortverständnis",
+      "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 2: Zahl und Operation · Fachwort Summand unter Kennen der Addition und Subtraktion bis 100",
+      "fsp_anchor": "FSP Lernen Mathematik Kl. 3/4 · Lernbereich 1: Einer braucht den anderen · gleiche Summanden bei Multiplikation als wiederholter Addition; Fachwortverständnis aus35415 didaktisch konkretisiert",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Kennen",
+      "operator_relation": "GS: Kennen · FSP: Kennen. MA-229: Stufenübergreifender Teilanschluss GS1/2 zu FSP3/4. GS Kennen1857 und FSP Kennen35439 sind die Lernzielebenen.35440 nennt gleiche Summanden im Zusammenhang der Multiplikation als wiederholter Addition;35415 belegt übergreifendes Fachwortverständnis. Daraus wird das unterstützte Zuordnen der Bezeichnung Summand zu den gleichen Additionszahlen didaktisch konkretisiert. Keine selbstständige Verwendung der ganzen GS-Wortliste, keine beliebigen ungleichen Summanden oder vollständige Multiplikationskompetenz. GS bis100 ausdrücklich1857; FSP bis100 didaktisch aus35415 abgeleitet, keine eigene Obergrenze in35440. Gleiche Zahlen und das gesamte Additionsergebnis einschließlich aller Zwischensummen bleiben bis100. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_1857",
+        "page912_187073"
+      ],
+      "fsp_target_ids": [
+        "page139_35439",
+        "page139_35440"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1857",
+        "Q-MA-page912_187073",
+        "Q-MA-page139_35439",
+        "Q-MA-page139_35440",
+        "Q-MA-page139_35415"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "MA-229: Stufenübergreifender Teilanschluss GS1/2 zu FSP3/4. GS Kennen1857 und FSP Kennen35439 sind die Lernzielebenen.35440 nennt gleiche Summanden im Zusammenhang der Multiplikation als wiederholter Addition;35415 belegt übergreifendes Fachwortverständnis. Daraus wird das unterstützte Zuordnen der Bezeichnung Summand zu den gleichen Additionszahlen didaktisch konkretisiert. Keine selbstständige Verwendung der ganzen GS-Wortliste, keine beliebigen ungleichen Summanden oder vollständige Multiplikationskompetenz. GS bis100 ausdrücklich1857; FSP bis100 didaktisch aus35415 abgeleitet, keine eigene Obergrenze in35440. Gleiche Zahlen und das gesamte Additionsergebnis einschließlich aller Zwischensummen bleiben bis100. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Gleiche Additionszahlen werden zusammengezählt; jede dieser Zahlen ist ein Summand, das Ergebnis ist etwas anderes.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind bezeichnet in einer wiederholten Addition gleicher positiver ganzer Zahlen bis 100 jede zu addierende Zahl als Summand.",
+          "criterion": "Summand bezeichnet eine der gleichen Additionszahlen, nicht deren Anzahl oder das Ergebnis. Jede Zahl, alle Zwischensummen und das Endergebnis bleiben bis 100.",
+          "status": "Didaktische Konkretisierung eines Fachworts; Kontext gleicher Summanden ausgewählt."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind versteht mit sprachlicher Unterstützung in einer wiederholten Addition gleicher positiver ganzer Zahlen bis 100 die Bezeichnung Summand.",
+          "criterion": "Die angebotene Bezeichnung wird den gleichen Additionszahlen zugeordnet, nicht der Anzahl dieser Zahlen oder dem Ergebnis. Mindestens zwei gleiche Summanden; jede Zahl, alle Zwischensummen und das gesamte Ergebnis bleiben bis 100. Selbstständige aktive Fachwortverwendung, Definitionen und Rechtschreibung werden nicht zusätzlich verlangt.",
+          "status": "Didaktische Konkretisierung des Inhalts35440 und des übergreifenden Fachwortverständnisses35415; Zahlenrahmen didaktisch abgeleitet.",
+          "scope_status": "derived",
+          "range_max": 100
+        }
+      ],
+      "context_source_ids": [
+        "Q-MA-page139_35415"
+      ],
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 100 · didaktisch aus dem Stufenbandziel3/4 abgeleitet",
+        "detail": "35440 nennt gleiche Summanden ohne eigene Obergrenze.35415 enthält Operationsvorstellungen bis100 sowie Fachwortverständnis. Zahlenrahmen und konkreter Sprachzugang sind didaktische Ableitungen. GS1857 bis100 ausdrücklich.",
+        "max_value": 100,
+        "source_ids": [
+          "Q-MA-page139_35415"
+        ],
+        "planning_rule": "Mindestens zwei gleiche positive ganzzahlige Summanden. Jeder Summand, ihre Anzahl, jede Zwischensumme und das gesamte Additionsergebnis bleiben bis100. Insbesondere Anzahl mal Summand höchstens100; keine Prüfung nur der einzelnen Summanden. Keine Bruchteile, ungleichen Summanden, formale Multiplikationsnotation oder zusätzliche aktive Wortliste voraussetzen. Eigene Lehrkraftentwürfe bleiben fachlich zu prüfen."
+      },
+      "evidence_classification": {
+        "gs": "187073 unter Kennen1857; Ausschnitt Summand im Kontext gleicher Additionszahlen.",
+        "fsp": "35440 verbindlicher Inhalt unter Kennen35439;35415 übergreifendes Fachwortverständnis, didaktisch konkretisiert. Keine eigene aktive Wortliste.",
+        "context_only_gs_ids": [
+          "page912_1857"
+        ]
       }
     }
   ]

@@ -1,9 +1,9 @@
 {
-  "last_batch": "MA-228",
+  "last_batch": "MA-229",
   "complete": false,
   "counts": {
-    "cards": 157,
-    "cross_band": 34
+    "cards": 158,
+    "cross_band": 35
   },
   "source_plans": {
     "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
@@ -4411,10 +4411,36 @@
       "area": "Lernbereich 2: Zahl und Operation",
       "version": "2026",
       "operator": ""
+    },
+    "page139_37866": {
+      "id": "page139_37866",
+      "grade": "1/2",
+      "area_id": "MA-page139_37744",
+      "area": "Lernbereich 2: Die Welt um mich herum",
+      "level": 3,
+      "parent_target_id": "page139_37851",
+      "operator": null,
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37866",
+      "version": "2019",
+      "target": "Verwenden der Zeichen +, – und = in Gleichungen",
+      "remarks": "Addition/Subtraktion mit und ohne Platzhalter"
+    },
+    "page139_35440": {
+      "id": "page139_35440",
+      "grade": "3/4",
+      "area_id": "MA-page139_35416",
+      "area": "Lernbereich 1: Einer braucht den anderen",
+      "level": 2,
+      "parent_target_id": "page139_35439",
+      "operator": null,
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35440",
+      "version": "2019",
+      "target": "Multiplikation als Addition gleicher Summanden",
+      "remarks": "additive Handlungen: 2 + 2 + 2 = 6 ⇒ 3 · 2 = 6"
     }
   },
-  "next_id": "page912_187073",
-  "next_step": "Sprachzeile page912_187073 abschließen: die14 offenen Additions-/Subtraktionsbegriffe einzeln gegen beide FSP-Bänder prüfen; bestehender Summe-Anschluss bleibt erhalten. Explizite Bemerkungsbegriffe, sprachliches Beschreiben von Operationen und eigenständige Fachwortpflicht unterscheiden. Belegte didaktische Teilanschlüsse samt Kartenintegration im selben Paket; anschließend Aufteilen/Rest187075. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187075",
+  "next_step": "Aufteilen und Rest in GS187075 abschließen: bekannte Gruppengröße/gesuchte Gruppenanzahl gegenüber Verteilen trennen; beide FSP-Bänder einschließlich35435/35438/35440/35441 prüfen. MA044/045 bewahren, belegte Teilanschlüsse samt Grenzen integrieren, Restdeutung nicht aus restfreier Division ableiten. Danach weitere Registerfragen in GS-Reihenfolge. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4787,25 +4813,18 @@
         "page139_35485"
       ],
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
-    }
-  },
-  "last_review_file": "review_batch_228.json",
-  "open_questions": [
-    {
-      "gs_id": "page912_187073",
-      "scope": "Verwendung der übrigen 14 Fachwörter: Addition, plus, addieren, Summand, Subtraktion, minus, subtrahieren, Differenz, Minuend, Subtrahend, Tauschaufgabe, Umkehraufgabe, Zahlenfolge, Aufgabenfamilie.",
-      "status": "offen",
-      "reason": "FSP nennt Recheninhalte, Zeichen, Umkehrbeziehungen und übergreifendes Fachwortverständnis. Diese Belege tragen nicht ohne weitere Konkretisierung die selbstständige Verwendung jedes GS-Fachworts. Der ausdrückliche Differenzierungshinweis Summe im Geldkontext bleibt getrennt. Kein pauschaler Nichtanschluss und kein Ausschluss wegen des Zahlenraums.",
-      "candidate_ids": [
+    },
+    "MA-158": {
+      "same_band_candidate_ids": [
         "page139_37863",
         "page139_37866",
-        "page139_37885",
-        "page139_35440",
-        "page139_35479",
-        "page139_35485",
-        "page139_35415"
-      ]
-    },
+        "page139_37885"
+      ],
+      "decision": "1/2 belegt Additionsinhalt und unterstützte Umgangssprache, keine spezifische Benennung der Summanden.3/4 nennt gleiche Summanden35440 und übergreifendes Fachwortverständnis35415. Nur dieser begrenzte rezeptive Wortzugang wird stufenübergreifend gewählt; kein Ausschluss allein wegen Zahlenräumen."
+    }
+  },
+  "last_review_file": "review_batch_229.json",
+  "open_questions": [
     {
       "gs_id": "page912_187075",
       "scope": "Aufteilen bei vorgegebener Gruppengröße und gesuchter Anzahl der Gruppen; Klärung von Resten am konkreten Sachverhalt.",
@@ -5415,8 +5434,9 @@
     },
     {
       "gs_id": "page912_187073",
-      "scope": "Die übrigen 14 Fachwörter der GS-Zeile, selbstständiges flexibles Verwenden der gesamten Fachwortliste, andere Sachkontexte und GS-Zahlenraum oberhalb 20. Keine vollständige GS-Zieldeckung.",
-      "status": "offen"
+      "scope": "Differenz, Minuend, Subtrahend: Differenzmengen und Umkehrbeziehungen belegen mathematische Rollen, aber keine konkret zugeordnete aktive oder rezeptive Fachwortliste dieser drei Rollen; aus35415 allein wird keine beliebige Terminologiepflicht abgeleitet. Zahlenfolge: Zählfolgen1/2 und3/4 sowie Folgen2/5/10 sind Inhaltsbelege, keine gesonderte Benennungsforderung. Aufgabenfamilie: explizite Vierergruppen35442 betreffen Multiplikation/Division, GS187073 Addition/Subtraktion; additive Umkehrbeispiele37885 belegen Beziehungen, keine selbstständige Benennung beliebiger Familien. Für diese fünf Wörter kein zusätzlicher eigenständiger Sprachanschluss hinreichend belegt. Inhalte und zulässige Lehrerwortwahl bleiben erhalten; kein ganzer Zeilen-Nichtanschluss und keine offenen Fragen allein aus Teildeckung.",
+      "status": "documented_limits_not_open",
+      "review_file": "review_batch_229.json"
     },
     {
       "gs_id": "page912_55442",
@@ -9293,6 +9313,23 @@
       "follow_up": "Prüfen, ob der ausdrückliche Verdoppelbeleg einen didaktisch begrenzten additiven Strategiezugang trägt; tatsächliche Hauptoperatoren und Verteilungskontext erhalten. MA-011 nicht ungeprüft mit anderem GS-Hauptoperator wiederverwenden oder doppelt zählen.",
       "last_review": "MA-228",
       "resolution": "MA-228: Verdoppelstrategie187057 aufMA031 stufengleich als begrenzter didaktischer Sonderfall der belegten additiven Nachbarstrategie37885 abgeschlossen: Eine bereits bekannte Verdopplungssumme wird für die Addition mit um eins größerem zweiten Summanden genutzt. Gleiche positive Ausgangssummanden sind die didaktische Auswahl, kein wörtlicher FSP-Verdoppelauftrag. Das bekannte Verdopplungsergebnis ist Voraussetzung, nicht neu behaupteter FSP-Grundfakt. GS Kennen1857 bis100/FSP Einblick gewinnen37851, Rechenwege37885 ausdrücklich bis20. Beide Bänder geprüft; ausdrücklicher Mengenverdoppelbeleg35437 ist kein automatischer Strategiebeleg. Kein vollständiger Verdoppelstrategie-/Subtraktionsanschluss."
+    },
+    {
+      "gs_id": "page912_187073",
+      "scope": "Verwendung der übrigen 14 Fachwörter: Addition, plus, addieren, Summand, Subtraktion, minus, subtrahieren, Differenz, Minuend, Subtrahend, Tauschaufgabe, Umkehraufgabe, Zahlenfolge, Aufgabenfamilie.",
+      "status": "resolved_with_documented_limits",
+      "reason": "FSP nennt Recheninhalte, Zeichen, Umkehrbeziehungen und übergreifendes Fachwortverständnis. Diese Belege tragen nicht ohne weitere Konkretisierung die selbstständige Verwendung jedes GS-Fachworts. Der ausdrückliche Differenzierungshinweis Summe im Geldkontext bleibt getrennt. Kein pauschaler Nichtanschluss und kein Ausschluss wegen des Zahlenraums.",
+      "candidate_ids": [
+        "page139_37863",
+        "page139_37866",
+        "page139_37885",
+        "page139_35440",
+        "page139_35479",
+        "page139_35485",
+        "page139_35415"
+      ],
+      "last_review": "MA-229",
+      "resolution": "MA-229: GS-Sprachzeile187073 nach Einzelentscheidungen für alle15 Begriffe abgeschlossen. SummeMA041 bleibt. Unterstützte didaktische Sprachzugänge für Addition/plus/addieren aufMA027, Subtraktion/minus/subtrahieren aufMA028, TauschaufgabeMA033, UmkehraufgabeMA034; keine selbstständige FSP-Wortlistenpflicht. Summand auf neuer stufenübergreifenderMA158 nur rezeptiv bei gleichen Summanden. Differenz, Minuend, Subtrahend: Differenzmengen und Umkehrbeziehungen belegen mathematische Rollen, aber keine konkret zugeordnete aktive oder rezeptive Fachwortliste dieser drei Rollen; aus35415 allein wird keine beliebige Terminologiepflicht abgeleitet. Zahlenfolge: Zählfolgen1/2 und3/4 sowie Folgen2/5/10 sind Inhaltsbelege, keine gesonderte Benennungsforderung. Aufgabenfamilie: explizite Vierergruppen35442 betreffen Multiplikation/Division, GS187073 Addition/Subtraktion; additive Umkehrbeispiele37885 belegen Beziehungen, keine selbstständige Benennung beliebiger Familien. Für diese fünf Wörter kein zusätzlicher eigenständiger Sprachanschluss hinreichend belegt. Inhalte und zulässige Lehrerwortwahl bleiben erhalten; kein ganzer Zeilen-Nichtanschluss und keine offenen Fragen allein aus Teildeckung."
     }
   ],
   "learning_level_reviews": {
@@ -9669,6 +9706,19 @@
       ],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Sieben begrenzte aktive Fachwortanschlüsse, sechs ohne hinreichenden aktiven Beleg: Figur, Fläche, Vieleck, Mittelpunkt/M, Radius/r, Durchmesser/d. Lehrplanwort oder Gegenstandsnennung allein ist kein aktives Wortschatzziel. Keine zusätzliche Rechtschreib-/Definitionsprüfung; keine ganze Zeile als Nichtanschluss."
+    },
+    "page912_187073": {
+      "review": "MA-229",
+      "cards": [
+        "MA-027",
+        "MA-028",
+        "MA-033",
+        "MA-034",
+        "MA-041",
+        "MA-158"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Differenz, Minuend, Subtrahend: Differenzmengen und Umkehrbeziehungen belegen mathematische Rollen, aber keine konkret zugeordnete aktive oder rezeptive Fachwortliste dieser drei Rollen; aus35415 allein wird keine beliebige Terminologiepflicht abgeleitet. Zahlenfolge: Zählfolgen1/2 und3/4 sowie Folgen2/5/10 sind Inhaltsbelege, keine gesonderte Benennungsforderung. Aufgabenfamilie: explizite Vierergruppen35442 betreffen Multiplikation/Division, GS187073 Addition/Subtraktion; additive Umkehrbeispiele37885 belegen Beziehungen, keine selbstständige Benennung beliebiger Familien. Für diese fünf Wörter kein zusätzlicher eigenständiger Sprachanschluss hinreichend belegt. Inhalte und zulässige Lehrerwortwahl bleiben erhalten; kein ganzer Zeilen-Nichtanschluss und keine offenen Fragen allein aus Teildeckung."
     }
   },
   "user_requested_priority": {
@@ -9698,16 +9748,16 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 66,
+      "decided_with_limits": 67,
       "closure_review_required": 172,
-      "open_connection_decision": 18,
-      "pending_row_decisions": 423,
+      "open_connection_decision": 17,
+      "pending_row_decisions": 422,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 30,
+          "decided_with_limits": 31,
           "closure_review_required": 107,
-          "open_connection_decision": 15
+          "open_connection_decision": 14
         },
         "3": {
           "closure_review_required": 63,

@@ -988,3 +988,10 @@ Verdoppeln als additive Strategie page912_187057 unter Kennen1857 abschließen. 
 MA228 schließt187057 mit bekanntem Verdopplungsergebnis als Start einer Plus-eins-Nachbarableitung aufMA031 ab. Stufengleicher didaktischer Sonderfall, GS100/FSP20 ausdrücklich; keine gesamte Verdoppelstrategie.157 Karten,346 Quellenanker,18 Registerfragen;423 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,18 konkrete Fragen,172 Alt-Abschlussstatus). App1.497.
 
 Sprachzeile page912_187073 abschließen: die14 offenen Additions-/Subtraktionsbegriffe einzeln gegen beide FSP-Bänder prüfen; bestehender Summe-Anschluss bleibt erhalten. Explizite Bemerkungsbegriffe, sprachliches Beschreiben von Operationen und eigenständige Fachwortpflicht unterscheiden. Belegte didaktische Teilanschlüsse samt Kartenintegration im selben Paket; anschließend Aufteilen/Rest187075. Deutsch bleibt abgeschlossen.
+
+
+## MA-229 · Operationsbegriffe und Sprachgrenzen
+
+MA229 schließt187073 mit neun begrenzten neuen Sprachaspekten und fünf begründeten Wortgrenzen ab; Summe-Anschluss bleibt.158 Karten, 348 Quellenanker,17 Registerfragen;422 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,17 konkrete Fragen,172 Alt-Abschlussstatus). Eine Zeilenentscheidung abgeschlossen, nicht14 Zeilen gezählt. App1.498.
+
+Aufteilen und Rest in GS187075 abschließen: bekannte Gruppengröße/gesuchte Gruppenanzahl gegenüber Verteilen trennen; beide FSP-Bänder einschließlich35435/35438/35440/35441 prüfen. MA044/045 bewahren, belegte Teilanschlüsse samt Grenzen integrieren, Restdeutung nicht aus restfreier Division ableiten. Danach weitere Registerfragen in GS-Reihenfolge. Deutsch bleibt abgeschlossen.

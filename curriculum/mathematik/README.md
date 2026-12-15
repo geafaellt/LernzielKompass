@@ -1,14 +1,14 @@
-# Mathematik-Abgleich · MA-228
+# Mathematik-Abgleich · MA-229
 
-**Aktueller Fortsetzungspunkt MA-228:** Sprachzeile page912_187073 abschließen: die14 offenen Additions-/Subtraktionsbegriffe einzeln gegen beide FSP-Bänder prüfen; bestehender Summe-Anschluss bleibt erhalten. Explizite Bemerkungsbegriffe, sprachliches Beschreiben von Operationen und eigenständige Fachwortpflicht unterscheiden. Belegte didaktische Teilanschlüsse samt Kartenintegration im selben Paket; anschließend Aufteilen/Rest187075. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-229:** Aufteilen und Rest in GS187075 abschließen: bekannte Gruppengröße/gesuchte Gruppenanzahl gegenüber Verteilen trennen; beide FSP-Bänder einschließlich35435/35438/35440/35441 prüfen. MA044/045 bewahren, belegte Teilanschlüsse samt Grenzen integrieren, Restdeutung nicht aus restfreier Division ableiten. Danach weitere Registerfragen in GS-Reihenfolge. Deutsch bleibt abgeschlossen.
 
-MA228 schließt187057 mit bekanntem Verdopplungsergebnis als Start einer Plus-eins-Nachbarableitung aufMA031 ab. Stufengleicher didaktischer Sonderfall, GS100/FSP20 ausdrücklich; keine gesamte Verdoppelstrategie.157 Karten,346 Quellenanker,18 Registerfragen;423 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,18 konkrete Fragen,172 Alt-Abschlussstatus). App1.497.
+MA229 schließt187073 mit neun begrenzten neuen Sprachaspekten und fünf begründeten Wortgrenzen ab; Summe-Anschluss bleibt.158 Karten, 348 Quellenanker,17 Registerfragen;422 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,17 konkrete Fragen,172 Alt-Abschlussstatus). Eine Zeilenentscheidung abgeschlossen, nicht14 Zeilen gezählt. App1.498.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
-Einhundertsiebenundfünfzig Karten dokumentieren begrenzte Anschlüsse. Einhundertdreiundzwanzig liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143 und MA-144 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
+Einhundertachtundfünfzig Karten dokumentieren begrenzte Anschlüsse. Einhundertdreiundzwanzig liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143, MA-144 und MA-158 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
 
 | Karten | Geprüfte Ausschnitte |
 | --- | --- |
@@ -2779,3 +2779,10 @@ Verdoppeln als additive Strategie page912_187057 unter Kennen1857 abschließen. 
 MA228 schließt187057 mit bekanntem Verdopplungsergebnis als Start einer Plus-eins-Nachbarableitung aufMA031 ab. Stufengleicher didaktischer Sonderfall, GS100/FSP20 ausdrücklich; keine gesamte Verdoppelstrategie.157 Karten,346 Quellenanker,18 Registerfragen;423 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,18 konkrete Fragen,172 Alt-Abschlussstatus). App1.497.
 
 Sprachzeile page912_187073 abschließen: die14 offenen Additions-/Subtraktionsbegriffe einzeln gegen beide FSP-Bänder prüfen; bestehender Summe-Anschluss bleibt erhalten. Explizite Bemerkungsbegriffe, sprachliches Beschreiben von Operationen und eigenständige Fachwortpflicht unterscheiden. Belegte didaktische Teilanschlüsse samt Kartenintegration im selben Paket; anschließend Aufteilen/Rest187075. Deutsch bleibt abgeschlossen.
+
+
+## MA-229 · Operationsbegriffe und Sprachgrenzen
+
+MA229 schließt187073 mit neun begrenzten neuen Sprachaspekten und fünf begründeten Wortgrenzen ab; Summe-Anschluss bleibt.158 Karten, 348 Quellenanker,17 Registerfragen;422 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,17 konkrete Fragen,172 Alt-Abschlussstatus). Eine Zeilenentscheidung abgeschlossen, nicht14 Zeilen gezählt. App1.498.
+
+Aufteilen und Rest in GS187075 abschließen: bekannte Gruppengröße/gesuchte Gruppenanzahl gegenüber Verteilen trennen; beide FSP-Bänder einschließlich35435/35438/35440/35441 prüfen. MA044/045 bewahren, belegte Teilanschlüsse samt Grenzen integrieren, Restdeutung nicht aus restfreier Division ableiten. Danach weitere Registerfragen in GS-Reihenfolge. Deutsch bleibt abgeschlossen.
