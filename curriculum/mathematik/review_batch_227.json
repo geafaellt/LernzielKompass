@@ -116,7 +116,15 @@
     "browser": "check-mathematik-live-ma-227.cjs gestartet; installierter Chromium-Headless-Browser scheitert vor Laden der App mit Timeout30000ms. Kein Interaktionsnachweis. Keine UI-Logikänderung."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.496"
+    "batch": "MA-227",
+    "status": "published_with_browser_limitation",
+    "app_version": "1.496",
+    "commit": "a55c1e8755e4a12e62e9e8f76843bac0b11c6f7f",
+    "pages_run": "https://github.com/geafaellt/LernzielKompass/actions/runs/49524707180",
+    "pages_status": "success",
+    "live_sha256": "5f705749d4d0d6665ba13b85f18a1dbc12ba5b0fd6b5ffe3f05a75948a0a60a6",
+    "live_comparison": "Byte-identisch mit index.html und dist/index.html; ergänzte Mathematikdaten ausgeliefert.",
+    "live_browser": "Kein erfolgreicher Interaktionsnachweis; Browserstart lokal vor App-Laden mit Timeout30000ms gescheitert. Live-Inhalt durch HTTP-Abruf und vollständigen Bytevergleich geprüft.",
+    "checked_date": "2026-12-15"
   }
 }
