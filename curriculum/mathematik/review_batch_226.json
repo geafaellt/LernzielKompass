@@ -114,8 +114,14 @@
     "browser": "Keine neue Browserprüfung bei reinem Audit. Vorhandene Browser-NachweislückeMA225 bleibt ausdrücklich bestehen."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-226",
+    "status": "published",
     "app_changed": false,
-    "app_version": "1.495"
+    "app_version": "1.495",
+    "commit": "e526c606d78fce1cca7c614def4af49db7993c89",
+    "pages_run": "https://github.com/geafaellt/LernzielKompass/actions/runs/49518541260",
+    "pages_status": "success",
+    "live_sha256": "8a3ef452a5aa50d6465062f8bade795fd4c0ff75efca468b759162b469742561",
+    "live_comparison": "Unveränderte App byte-identisch mit index.html und dist/index.html. Keine neue Browserprüfung bei reinem Audit; NachweislückeMA225 bleibt bestehen."
   }
 }
