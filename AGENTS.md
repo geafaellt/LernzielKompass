@@ -1002,3 +1002,10 @@ Aufteilen und Rest in GS187075 abschließen: bekannte Gruppengröße/gesuchte Gr
 MA230 schließt187075 ab: restfreies Aufteilen mit bekannter Gruppengröße aufMA045 didaktisch ergänzt, Verteilen klar getrennt; nichtverschwindende Reste nicht als gedeckt ausgegeben.158 Karten und348 Quellenanker unverändert.16 Registerfragen;421 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,16 konkrete Fragen,172 Alt-Abschlussstatus). Eine Zeilenentscheidung abgeschlossen. App1.499.
 
 Halbieren als multiplikative Strategie GS187082 abschließen. GS-Kennen1881 mit Strategie1884 und FSP3/4-35437 unterEinblick gewinnen35435 von35440/35442 unterKennen35439 unterscheiden; beide FSP-Bänder prüfen. Bekannte Produktbeziehung, mögliche gerade Faktoren und sämtliche Zwischen-/Endergebnisse explizit abgrenzen. Bestehende MengenhalbierungMA044 nicht als ganzen Strategieanschluss ausgeben; belegte Konkretisierung im selben Paket integrieren. Danach Sprachzeile187086. Deutsch bleibt abgeschlossen.
+
+
+## MA-231 · Halbieren eines bekannten Zehnerprodukts
+
+MA231 schließt187082 ab: Halbieren vom bekannten Zehnerprodukt zum Fünferprodukt aufMA047, zweiter Faktor unverändert1..10. Didaktischer Teilanschluss, keine gesamte Halbierungsstrategie.158 Karten und348 Quellenanker unverändert.15 Registerfragen;420 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,15 konkrete Fragen,172 Alt-Abschlussstatus). Eine Zeilenentscheidung abgeschlossen. App1.500.
+
+Sprachzeile187086 abschließen:23 multiplikative/divisive Begriffe einzeln gegen beide FSP-Bänder prüfen. Explizite Bemerkungsbegriffe, übergreifendes Fachwortverständnis35415 und Versprachlichen35441 von eigenständiger aktiver Wortpflicht trennen. Begrenzte Sprachanschlüsse einschließlich bestehenderMA158 sowie MA044–051 prüfen und erforderliche Integration im selben Paket abschließen. Deutsch bleibt abgeschlossen.

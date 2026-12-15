@@ -1,0 +1,129 @@
+{
+  "id": "MA-231",
+  "date": "2026-12-15",
+  "base_commit": "52fd7908a0a2ba4b539489e583b30b20ebfa13ce",
+  "status": "resolved_with_documented_limits",
+  "decision": "MA-231: GS187082 abgeschlossen mit bisherigem Verdoppelanschluss und ergänzt um Halbieren des bekannten Zehnerprodukts zum Fünferprodukt aufMA047. FSP3/4-35440/35442 unterKennen35439 tragen die didaktische Konkretisierung; beide Bänder geprüft, Grundvorstellung35437 unterEinblick getrennt. GS100 ausdrücklich1884, FSP100 didaktisch aus35415; b1..10, bekanntes10·b bis100, abgeleitetes5·b bis50, alle Zwischen-/Endergebnisse begrenzt. Keine vollständige GS-Zieldeckung: Halbieren beliebiger anderer erster Faktoren oder des zweiten Faktors, Bruchteile, Nullfälle, allgemeine Divisionsstrategien und vollständige flexible Strategiewahl sind nicht bestätigt. Bestehende Verdoppel- und Kernproduktwege bleiben erhalten. Die additive Verdoppelentscheidung187057 ist bereitsMA228 abgeschlossen; kein weiterer offener Rest daraus.",
+  "source_review": {
+    "checked_online": true,
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187082",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35442",
+    "method": "Amtliche HTML-Zielzeilen und Bemerkungen beider Bänder erneut gelesen;MA037 gegengeprüft. Keine neue PDF-Bildprüfung.",
+    "fsp12_candidates": [
+      "page139_37863",
+      "page139_37869",
+      "page139_37885",
+      "page139_37950",
+      "page139_37952",
+      "page139_37896",
+      "page139_38021"
+    ],
+    "fsp34_candidates": [
+      "page139_35435",
+      "page139_35437",
+      "page139_35439",
+      "page139_35440",
+      "page139_35441",
+      "page139_35442",
+      "page139_35443"
+    ],
+    "decision": "MA-231 ergänzt187082 um genau einen didaktischen Halbierungsweg: Aus dem bekannten Produkt10·b wird5·b durch Halbieren des Produkts abgeleitet, bei unverändertem positivem ganzzahligem zweiten Faktor b von1 bis10. Zehn gleich große Gruppen bestehen aus zwei gleich großen Anteilen zu je fünf Gruppen.35440 belegt Multiplikation als Addition gleicher Summanden;35442 nennt Kernaufgaben2/5/10 in der Bemerkung zu Rechenwegen. Dieser Zusammenhang trägt die begrenzte didaktische Verbindung; kein wörtlicher FSP-Halbierungsalgorithmus. GS Kennen1881 und FSP Kennen35439 bleiben die Lernzielebenen. Das bekannte Zehnerprodukt und das Verständnis seiner Halbierung sind Voraussetzungen; das Fünferprodukt muss nicht bereits bekannt sein.35437 unterEinblick gewinnen35435 ist ein getrennter Grundvorstellungsbeleg und wird nicht als Kennen-Strategiezeile übernommen. Keine vollständige GS-Zieldeckung: Halbieren beliebiger anderer erster Faktoren oder des zweiten Faktors, Bruchteile, Nullfälle, allgemeine Divisionsstrategien und vollständige flexible Strategiewahl sind nicht bestätigt. Bestehende Verdoppel- und Kernproduktwege bleiben erhalten. Die additive Verdoppelentscheidung187057 ist bereitsMA228 abgeschlossen; kein weiterer offener Rest daraus. FSP1/2-37863/37869/37885 bleibt additiv;37950/37952 Schrittzählen und37896/38021 allgemeine Strategien tragen keine gleich bestimmte multiplikative Halbierungsverbindung. Nicht allein der Zahlenraum entscheidet."
+  },
+  "prerequisites": "Bekanntes10·b, Verständnis gleicher Gruppen und der Halbierung des geraden Gesamtprodukts.5·b nicht zusätzlich als bekannt verlangen. Keine Aufgaben, Lernhandlungen, Hilfsmittel oder freie Strategiewahl automatisch vorgeben.",
+  "scope_review": {
+    "status": "derived",
+    "summary": "Bis 100 · didaktisch aus dem Stufenbandziel abgeleitet",
+    "detail": "FSP35442 nennt verschiedene Lösungswege unter Kennen35439; Kernaufgaben der 2, 5 und 10 stehen in der Bemerkung, ohne eigene Obergrenze. Bis100 wird didaktisch aus Bandziel35415 zu Operationsvorstellungen abgeleitet. GS nennt bis 100 ausdrücklich in1884. Die Auswahl zweier positiver Kernprodukte mit Faktoren bis 10 begrenzt die Feinziele zusätzlich. Der Verdoppel-Ausschnitt187082 spezialisiert die Summe zweier Kernprodukte didaktisch auf zwei gleiche Produkte; keine neue ausdrückliche FSP-Zahlengrenze. Für den zusätzlichen Halbierungsausschnitt ist35440 der Inhaltsbeleg gleicher Summanden,35442 der Kernaufgaben-/Rechenwegbeleg. Positive zweite Faktoren1..10 und die Auswahl10→5 sind didaktisch. Zehnerprodukt höchstens100, abgeleitetes Fünferprodukt höchstens50 als rechnerische Konsequenz, keine neue amtliche Obergrenze.",
+    "max_value": 100,
+    "source_ids": [
+      "Q-MA-page139_35415"
+    ],
+    "planning_rule": "Didaktischer Ausschnitt: positive ganzzahlige Faktoren bis 10. Zwei bekannte Kernprodukte mit erstem Faktor aus 2, 5 und 10 und demselben zweiten Faktor von 1 bis 10 werden addiert oder als positive Differenz verbunden. Auch die Summe bzw. Differenz der ersten Faktoren muss zwischen 1 und 10 liegen. Beide Kernprodukte, der abgeleitete Faktor, das Zielprodukt und alle relevanten Zwischen- und Endergebnisse bleiben bis 100. Kein Zwischenprodukt oberhalb 100 auch dann, wenn das Endergebnis kleiner wäre. Keine Null-/Negativfälle, allgemeinen Divisionsstrategien oder Bruchteile. Eigene Entwürfe fachlich prüfen. Für den zusätzlichen GS-Verdoppelbezug187082: zweimal dasselbe Kernprodukt mit erstem Faktor2 oder5 und zweitem Faktor1 bis10. Ausgangsprodukt höchstens50 und verdoppeltes Produkt bis100. Alternativer Halbierungsausschnitt: erstes Produkt10·b bereits bekannt, zweiter Faktor b positiv ganzzahlig von1 bis10. Nur der erste Faktor wird auf5 halbiert; das Produkt wird halbiert, der zweite Faktor bleibt unverändert. Zehnerprodukt und alle Zwischen-/Endergebnisse höchstens100; beide gleichen Teilprodukte jeweils höchstens50. Das Zehnerprodukt ist stets gerade, auch bei ungeradem b. Keine Forderung, dass b gerade sein müsse; keine Halbierung beider Faktoren. Kein zusätzliches Kernprodukt muss bekannt sein. Der Ergebnisrahmen50 ist abgeleitete Konsequenz, keine eigene Lehrplangrenze."
+  },
+  "limits": "Keine vollständige GS-Zieldeckung: Halbieren beliebiger anderer erster Faktoren oder des zweiten Faktors, Bruchteile, Nullfälle, allgemeine Divisionsstrategien und vollständige flexible Strategiewahl sind nicht bestätigt. Bestehende Verdoppel- und Kernproduktwege bleiben erhalten. Die additive Verdoppelentscheidung187057 ist bereitsMA228 abgeschlossen; kein weiterer offener Rest daraus.",
+  "modified_cards": [
+    "MA-047"
+  ],
+  "new_cards": [],
+  "counts": {
+    "cards": 158,
+    "sources": 348,
+    "open_questions": 15,
+    "new_first_reviews": 0,
+    "newly_closed_row_decisions": 1
+  },
+  "individual_review_counts_before": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 68,
+    "closure_review_required": 172,
+    "open_connection_decision": 16,
+    "pending_row_decisions": 421,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 32,
+        "closure_review_required": 107,
+        "open_connection_decision": 13
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "individual_review_counts_after": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 69,
+    "closure_review_required": 172,
+    "open_connection_decision": 15,
+    "pending_row_decisions": 420,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 33,
+        "closure_review_required": 107,
+        "open_connection_decision": 12
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "next_step": "Sprachzeile187086 abschließen:23 multiplikative/divisive Begriffe einzeln gegen beide FSP-Bänder prüfen. Explizite Bemerkungsbegriffe, übergreifendes Fachwortverständnis35415 und Versprachlichen35441 von eigenständiger aktiver Wortpflicht trennen. Begrenzte Sprachanschlüsse einschließlich bestehenderMA158 sowie MA044–051 prüfen und erforderliche Integration im selben Paket abschließen. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "passed": [
+      "scripts/update-mathematik.py",
+      "scripts/prepare-pages.py",
+      "scripts/check-deutsch.py",
+      "scripts/check-mathematik.py",
+      "scripts/test-mathematik-scope.py",
+      "scripts/check-mathematik-inventory.py",
+      "scripts/check-learning-objects.py",
+      "scripts/check-mathematik-live-ma-231.cjs (local)"
+    ],
+    "integrity": "157 andere Mathematikkarten, alle158 IDs,348Quellen, Lernzielebenen-Nachweise und Deutsch unverändert. Root und dist identisch. Keine UI-Logikänderung.",
+    "browser": "MA047 lokal bestanden: Lernzielebenen, Bereiche auf Karte/Zielen/Output, Quellen, Entwurfserhalt, leere Aufgaben/Hilfsmittel, mobile320/390. Keine vollständige158-Karten-Interaktionsprüfung."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.500"
+  }
+}

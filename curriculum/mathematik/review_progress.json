@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-230",
+  "last_batch": "MA-231",
   "complete": false,
   "counts": {
     "cards": 158,
@@ -4439,8 +4439,8 @@
       "remarks": "additive Handlungen: 2 + 2 + 2 = 6 ⇒ 3 · 2 = 6"
     }
   },
-  "next_id": "page912_187082",
-  "next_step": "Halbieren als multiplikative Strategie GS187082 abschließen. GS-Kennen1881 mit Strategie1884 und FSP3/4-35437 unterEinblick gewinnen35435 von35440/35442 unterKennen35439 unterscheiden; beide FSP-Bänder prüfen. Bekannte Produktbeziehung, mögliche gerade Faktoren und sämtliche Zwischen-/Endergebnisse explizit abgrenzen. Bestehende MengenhalbierungMA044 nicht als ganzen Strategieanschluss ausgeben; belegte Konkretisierung im selben Paket integrieren. Danach Sprachzeile187086. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187086",
+  "next_step": "Sprachzeile187086 abschließen:23 multiplikative/divisive Begriffe einzeln gegen beide FSP-Bänder prüfen. Explizite Bemerkungsbegriffe, übergreifendes Fachwortverständnis35415 und Versprachlichen35441 von eigenständiger aktiver Wortpflicht trennen. Begrenzte Sprachanschlüsse einschließlich bestehenderMA158 sowie MA044–051 prüfen und erforderliche Integration im selben Paket abschließen. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4568,7 +4568,8 @@
         "page139_38021"
       ],
       "decision": "FSP 1/2: Rechenvorteile bis 20 (37885) gehören zum Additions-/Subtraktionskontext 37863; die Grundaufgaben bis 10 in37869 sind keine Multiplikationskernaufgaben. Schrittzählen in2er-/5er-Schritten (37950) ist ein verwandter Vorläufer, belegt aber noch keine Produktableitung mit Kernaufgaben der2,5,10. Allgemeine Sach-/Knobelstrategien (37896/38021) benennen diesen spezifischen Weg nicht. FSP3/4 nennt in35442 Kernaufgaben der2,5,10 ausdrücklich als Bemerkung zum Entdecken/Nutzen von Lösungswegen. Der Inhalt, nicht allein ein größerer Zahlenraum, begründet den stufenübergreifenden Anschluss. Kein pauschaler Nichtanschluss für mathematische Strategien in FSP1/2.",
-      "doubling_follow_up": "FSP1/2: Grundaufgaben und Rechenvorteile37869/37885 stehen im additiven Kontext37863; Schrittzählen37950 und allgemeine Strategien37896/38021 belegen noch keine entsprechende multiplikative Produktableitung. FSP3/4 liefert den spezifischen Kernaufgabenbezug35442. Der kleinere Zahlenraum in1/2 ist nicht alleiniger Ausschlussgrund. Verdoppeln/Halbieren35437 ist positiv belegt, steht aber unter Einblick gewinnen in gerechtes Verteilen35435; dieser Operator und Kontext werden nicht mit Kennen35439 vermischt."
+      "doubling_follow_up": "FSP1/2: Grundaufgaben und Rechenvorteile37869/37885 stehen im additiven Kontext37863; Schrittzählen37950 und allgemeine Strategien37896/38021 belegen noch keine entsprechende multiplikative Produktableitung. FSP3/4 liefert den spezifischen Kernaufgabenbezug35442. Der kleinere Zahlenraum in1/2 ist nicht alleiniger Ausschlussgrund. Verdoppeln/Halbieren35437 ist positiv belegt, steht aber unter Einblick gewinnen in gerechtes Verteilen35435; dieser Operator und Kontext werden nicht mit Kennen35439 vermischt.",
+      "halving_follow_up": "MA-231 ergänzt187082 um genau einen didaktischen Halbierungsweg: Aus dem bekannten Produkt10·b wird5·b durch Halbieren des Produkts abgeleitet, bei unverändertem positivem ganzzahligem zweiten Faktor b von1 bis10. Zehn gleich große Gruppen bestehen aus zwei gleich großen Anteilen zu je fünf Gruppen.35440 belegt Multiplikation als Addition gleicher Summanden;35442 nennt Kernaufgaben2/5/10 in der Bemerkung zu Rechenwegen. Dieser Zusammenhang trägt die begrenzte didaktische Verbindung; kein wörtlicher FSP-Halbierungsalgorithmus. GS Kennen1881 und FSP Kennen35439 bleiben die Lernzielebenen. Das bekannte Zehnerprodukt und das Verständnis seiner Halbierung sind Voraussetzungen; das Fünferprodukt muss nicht bereits bekannt sein.35437 unterEinblick gewinnen35435 ist ein getrennter Grundvorstellungsbeleg und wird nicht als Kennen-Strategiezeile übernommen. Keine vollständige GS-Zieldeckung: Halbieren beliebiger anderer erster Faktoren oder des zweiten Faktors, Bruchteile, Nullfälle, allgemeine Divisionsstrategien und vollständige flexible Strategiewahl sind nicht bestätigt. Bestehende Verdoppel- und Kernproduktwege bleiben erhalten. Die additive Verdoppelentscheidung187057 ist bereitsMA228 abgeschlossen; kein weiterer offener Rest daraus. FSP1/2-37863/37869/37885 bleibt additiv;37950/37952 Schrittzählen und37896/38021 allgemeine Strategien tragen keine gleich bestimmte multiplikative Halbierungsverbindung. Nicht allein der Zahlenraum entscheidet."
     },
     "MA-048": {
       "same_band_candidate_ids": [
@@ -4823,22 +4824,8 @@
       "decision": "1/2 belegt Additionsinhalt und unterstützte Umgangssprache, keine spezifische Benennung der Summanden.3/4 nennt gleiche Summanden35440 und übergreifendes Fachwortverständnis35415. Nur dieser begrenzte rezeptive Wortzugang wird stufenübergreifend gewählt; kein Ausschluss allein wegen Zahlenräumen."
     }
   },
-  "last_review_file": "review_batch_230.json",
+  "last_review_file": "review_batch_231.json",
   "open_questions": [
-    {
-      "gs_id": "page912_187082",
-      "scope": "Halbieren als multiplikative Strategie zum Ableiten eines Produkts.",
-      "status": "offen",
-      "reason": "FSP35437 belegt Halbieren unter Einblick gewinnen in gerechtes Verteilen;35441/35442/35443 belegen Beziehungen und Rechenwege unter Kennen. Ob der Grundvorstellungsbeleg einen gesonderten begrenzten Halbierungs-Strategieanschluss trägt, bleibt zu klären. Keine pauschale Nichtanschlussentscheidung und kein Ausschluss wegen Zahlenraum.",
-      "candidate_ids": [
-        "page139_35435",
-        "page139_35437",
-        "page139_35439",
-        "page139_35441",
-        "page139_35442",
-        "page139_35443"
-      ]
-    },
     {
       "gs_id": "page912_187086",
       "scope": "Sprachliche Zuordnung der23 Fachbegriffe: Multiplikation, mal, multiplizieren, Vielfaches, vervielfachen, Produkt, Faktor, Quadratzahl, Division, geteilt durch, dividieren, Teiler, teilen, Dividend, Divisor, Quotient, verdoppeln, halbieren, Tauschaufgabe, Umkehraufgabe, Aufgabenfamilie, Nachbaraufgabe, Kernaufgabe.",
@@ -5485,8 +5472,9 @@
     },
     {
       "gs_id": "page912_187082",
-      "scope": "Halbieren als Strategie zum Ableiten eines Produkts, Verdoppeln anderer Ausgangsprodukte, Änderung des zweiten Faktors, Division, Nullfälle und vollständige flexible Strategiewahl. Der positive FSP-Grundvorstellungsbeleg35437 bleibt erhalten, sichert aber noch nicht die gesamte Strategiezeile. Die additive Verdoppel-Anschlussfrage187057 bleibt gesondert offen.",
-      "status": "offen"
+      "scope": "Keine vollständige GS-Zieldeckung: Halbieren beliebiger anderer erster Faktoren oder des zweiten Faktors, Bruchteile, Nullfälle, allgemeine Divisionsstrategien und vollständige flexible Strategiewahl sind nicht bestätigt. Bestehende Verdoppel- und Kernproduktwege bleiben erhalten. Die additive Verdoppelentscheidung187057 ist bereitsMA228 abgeschlossen; kein weiterer offener Rest daraus.",
+      "status": "documented_limits_not_open",
+      "review_file": "review_batch_231.json"
     },
     {
       "gs_id": "page912_187083",
@@ -9357,6 +9345,22 @@
       ],
       "last_review": "MA-230",
       "resolution": "MA-230: GS187075 abgeschlossen mit bisherigen Verdoppel-/HalbierbezügenMA044 und erweitertem GruppenbezugMA045. Aufteilen bei bekannter positiver Gruppengröße und gesuchter Gruppenanzahl ist ein didaktischer, restfreier Ausschnitt von FSP3/4-Teilen35438 unter Einblick gewinnen35435. GS Kennen1881, keine Gleichsetzung mit Verteilen bei bekannter Gruppenanzahl. Bis100 ist auf beiden Seiten didaktisch gewählt, keine eigene Zeilengrenze. Nicht gedeckt sind situationsabhängiges Deuten oder Weiterbehandeln eines nichtverschwindenden Divisionsrestes, Bruchteile und ungerade ganzzahlige Hälften. GS187075 nennt Restklärung in der Bemerkung. FSP1/2-Mengenzerlegung und Subtraktionsrestmengen sowie FSP3/4-Teilen, Grundaufgaben und allgemeine Sachsituationen belegen keine hinreichend bestimmte Divisionsrestdeutung. Restfreie Gruppierung ist keine solche Restdeutung. Unterschiedliche Sachkontexte, vollständiger Darstellungswechsel und freie Strategiewahl sind ebenfalls nicht vollständig gedeckt; dies sind dokumentierte Grenzen, keine neuen unspezifischen Anschlussfragen."
+    },
+    {
+      "gs_id": "page912_187082",
+      "scope": "Halbieren als multiplikative Strategie zum Ableiten eines Produkts.",
+      "status": "resolved_with_documented_limits",
+      "reason": "FSP35437 belegt Halbieren unter Einblick gewinnen in gerechtes Verteilen;35441/35442/35443 belegen Beziehungen und Rechenwege unter Kennen. Ob der Grundvorstellungsbeleg einen gesonderten begrenzten Halbierungs-Strategieanschluss trägt, bleibt zu klären. Keine pauschale Nichtanschlussentscheidung und kein Ausschluss wegen Zahlenraum.",
+      "candidate_ids": [
+        "page139_35435",
+        "page139_35437",
+        "page139_35439",
+        "page139_35441",
+        "page139_35442",
+        "page139_35443"
+      ],
+      "last_review": "MA-231",
+      "resolution": "MA-231: GS187082 abgeschlossen mit bisherigem Verdoppelanschluss und ergänzt um Halbieren des bekannten Zehnerprodukts zum Fünferprodukt aufMA047. FSP3/4-35440/35442 unterKennen35439 tragen die didaktische Konkretisierung; beide Bänder geprüft, Grundvorstellung35437 unterEinblick getrennt. GS100 ausdrücklich1884, FSP100 didaktisch aus35415; b1..10, bekanntes10·b bis100, abgeleitetes5·b bis50, alle Zwischen-/Endergebnisse begrenzt. Keine vollständige GS-Zieldeckung: Halbieren beliebiger anderer erster Faktoren oder des zweiten Faktors, Bruchteile, Nullfälle, allgemeine Divisionsstrategien und vollständige flexible Strategiewahl sind nicht bestätigt. Bestehende Verdoppel- und Kernproduktwege bleiben erhalten. Die additive Verdoppelentscheidung187057 ist bereitsMA228 abgeschlossen; kein weiterer offener Rest daraus."
     }
   ],
   "learning_level_reviews": {
@@ -9755,6 +9759,14 @@
       ],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Nicht gedeckt sind situationsabhängiges Deuten oder Weiterbehandeln eines nichtverschwindenden Divisionsrestes, Bruchteile und ungerade ganzzahlige Hälften. GS187075 nennt Restklärung in der Bemerkung. FSP1/2-Mengenzerlegung und Subtraktionsrestmengen sowie FSP3/4-Teilen, Grundaufgaben und allgemeine Sachsituationen belegen keine hinreichend bestimmte Divisionsrestdeutung. Restfreie Gruppierung ist keine solche Restdeutung. Unterschiedliche Sachkontexte, vollständiger Darstellungswechsel und freie Strategiewahl sind ebenfalls nicht vollständig gedeckt; dies sind dokumentierte Grenzen, keine neuen unspezifischen Anschlussfragen."
+    },
+    "page912_187082": {
+      "review": "MA-231",
+      "cards": [
+        "MA-047"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine vollständige GS-Zieldeckung: Halbieren beliebiger anderer erster Faktoren oder des zweiten Faktors, Bruchteile, Nullfälle, allgemeine Divisionsstrategien und vollständige flexible Strategiewahl sind nicht bestätigt. Bestehende Verdoppel- und Kernproduktwege bleiben erhalten. Die additive Verdoppelentscheidung187057 ist bereitsMA228 abgeschlossen; kein weiterer offener Rest daraus."
     }
   },
   "user_requested_priority": {
@@ -9784,16 +9796,16 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 68,
+      "decided_with_limits": 69,
       "closure_review_required": 172,
-      "open_connection_decision": 16,
-      "pending_row_decisions": 421,
+      "open_connection_decision": 15,
+      "pending_row_decisions": 420,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 32,
+          "decided_with_limits": 33,
           "closure_review_required": 107,
-          "open_connection_decision": 13
+          "open_connection_decision": 12
         },
         "3": {
           "closure_review_required": 63,

@@ -1,5 +1,5 @@
 {
-  "version": "MA-230",
+  "version": "MA-231",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,16 +41,16 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 68,
+    "decided_with_limits": 69,
     "closure_review_required": 172,
-    "open_connection_decision": 16,
-    "pending_row_decisions": 421,
+    "open_connection_decision": 15,
+    "pending_row_decisions": 420,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 32,
+        "decided_with_limits": 33,
         "closure_review_required": 107,
-        "open_connection_decision": 13
+        "open_connection_decision": 12
       },
       "3": {
         "closure_review_required": 63,
@@ -2123,12 +2123,12 @@
       "target": "Verdoppeln und Halbieren",
       "remarks": "4 · 9 = 2 · 9 + 2 · 9",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187082",
-      "status": "open_connection_decision",
-      "reason": "Konkrete offene Anschlussfrage im Register.",
+      "status": "decided_with_limits",
+      "reason": "MA-231: GS187082 abgeschlossen mit bisherigem Verdoppelanschluss und ergänzt um Halbieren des bekannten Zehnerprodukts zum Fünferprodukt aufMA047. FSP3/4-35440/35442 unterKennen35439 tragen die didaktische Konkretisierung; beide Bänder geprüft, Grundvorstellung35437 unterEinblick getrennt. GS100 ausdrücklich1884, FSP100 didaktisch aus35415; b1..10, bekanntes10·b bis100, abgeleitetes5·b bis50, alle Zwischen-/Endergebnisse begrenzt. Keine vollständige GS-Zieldeckung: Halbieren beliebiger anderer erster Faktoren oder des zweiten Faktors, Bruchteile, Nullfälle, allgemeine Divisionsstrategien und vollständige flexible Strategiewahl sind nicht bestätigt. Bestehende Verdoppel- und Kernproduktwege bleiben erhalten. Die additive Verdoppelentscheidung187057 ist bereitsMA228 abgeschlossen; kein weiterer offener Rest daraus.",
       "audit_present": true,
       "audit_cards": "MA-047",
-      "audit_evidence": "MA-037: teilweise geprüft. GS187082 nennt Verdoppeln und Halbieren als Strategie unter1884/Kennen1881; seine Bemerkung zeigt die Addition zweier gleicher Kernprodukte mit erstem Faktor2. MA-047 enthält bereits die Summe zweier Kernprodukte der2,5,10 bei gleichem zweiten Faktor. Die Fälle zweimal2 bzw. zweimal5 tragen einen begrenzten Verdoppelanschluss. FSP35442 nennt Kernaufgaben der2,5,10 als Bemerkung zum Entdecken/Nutzen verschiedener Lösungswege unter Kennen35439. Der Verdoppelweg ist die didaktische Spezialisierung dieses bereits belegten Kernaufgabenanschlusses, kein neuer FSP-Hauptoperator. Keine zusätzliche Karte und keine erneute Zählung von1885. FSP1/2: Grundaufgaben und Rechenvorteile37869/37885 stehen im additiven Kontext37863; Schrittzählen37950 und allgemeine Strategien37896/38021 belegen noch keine entsprechende multiplikative Produktableitung. FSP3/4 liefert den spezifischen Kernaufgabenbezug35442. Der kleinere Zahlenraum in1/2 ist nicht alleiniger Ausschlussgrund. Verdoppeln/Halbieren35437 ist positiv belegt, steht aber unter Einblick gewinnen in gerechtes Verteilen35435; dieser Operator und Kontext werden nicht mit Kennen35439 vermischt. GS bis100 ausdrücklich in1884. FSP bis100 aus übergreifendem Operationsziel35415 didaktisch abgeleitet, keine eigene Obergrenze in35442. Der zusätzliche Verdoppel-Ausschnitt verwendet ein Kernprodukt mit erstem Faktor2 oder5 und zweitem Faktor1 bis10 zweimal. Ausgangsprodukt höchstens50, verdoppelter erster Faktor4 oder10; sämtliche Zwischen-/Endergebnisse bis100. Keine vollständige GS-Zieldeckung. Rest: Halbieren als Strategie zum Ableiten eines Produkts, Verdoppeln anderer Ausgangsprodukte, Änderung des zweiten Faktors, Division, Nullfälle und vollständige flexible Strategiewahl. Der positive FSP-Grundvorstellungsbeleg35437 bleibt erhalten, sichert aber noch nicht die gesamte Strategiezeile. Die additive Verdoppel-Anschlussfrage187057 bleibt gesondert offen.",
-      "remaining_scope": "Halbieren als Strategie zum Ableiten eines Produkts, Verdoppeln anderer Ausgangsprodukte, Änderung des zweiten Faktors, Division, Nullfälle und vollständige flexible Strategiewahl. Der positive FSP-Grundvorstellungsbeleg35437 bleibt erhalten, sichert aber noch nicht die gesamte Strategiezeile. Die additive Verdoppel-Anschlussfrage187057 bleibt gesondert offen."
+      "audit_evidence": "MA-231: GS187082 abgeschlossen mit bisherigem Verdoppelanschluss und ergänzt um Halbieren des bekannten Zehnerprodukts zum Fünferprodukt aufMA047. FSP3/4-35440/35442 unterKennen35439 tragen die didaktische Konkretisierung; beide Bänder geprüft, Grundvorstellung35437 unterEinblick getrennt. GS100 ausdrücklich1884, FSP100 didaktisch aus35415; b1..10, bekanntes10·b bis100, abgeleitetes5·b bis50, alle Zwischen-/Endergebnisse begrenzt. Keine vollständige GS-Zieldeckung: Halbieren beliebiger anderer erster Faktoren oder des zweiten Faktors, Bruchteile, Nullfälle, allgemeine Divisionsstrategien und vollständige flexible Strategiewahl sind nicht bestätigt. Bestehende Verdoppel- und Kernproduktwege bleiben erhalten. Die additive Verdoppelentscheidung187057 ist bereitsMA228 abgeschlossen; kein weiterer offener Rest daraus.",
+      "remaining_scope": "Keine vollständige GS-Zieldeckung: Halbieren beliebiger anderer erster Faktoren oder des zweiten Faktors, Bruchteile, Nullfälle, allgemeine Divisionsstrategien und vollständige flexible Strategiewahl sind nicht bestätigt. Bestehende Verdoppel- und Kernproduktwege bleiben erhalten. Die additive Verdoppelentscheidung187057 ist bereitsMA228 abgeschlossen; kein weiterer offener Rest daraus."
     },
     {
       "gs_id": "page912_187083",
