@@ -1206,3 +1206,10 @@ Offene Einzelentscheidung page912_1849 Nutzen von Analogien der Stellenwerte abs
 MA225 schließt1849 als begrenzten Stellenwertanalogie-Anschluss aufMA025 ab: wiederkehrende Zehn-zu-eins-Beziehung, GS1/2 zuFSP3/4, beide Beherrschen und bis100.157 Karten,345 Quellenanker,21 Registerfragen;426 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,21 konkrete Anschlussentscheidungen,172 Alt-Abschlussstatus). App1.495.
 
 Offene Sprachentscheidungen page912_187049 (Zahlbezeichnungen und Vergleichsformulierungen) und page912_187053 (Hunderter, Stellenwert, Stellenwerttafel) als zusammenhängendes Paket gegen beide FSP-Bänder abschließen. Inhaltsbelege, aktive Benennung und übergreifende Sprachziele trennen; MA024 und weitere Bestandskarten einbeziehen. Kein Nichtanschluss allein wegen abweichenden Wortlauts. Einzelzeilenzähler fortführen; Deutsch bleibt abgeschlossen.
+
+
+## MA-226 · Stellenwertbegriffe
+
+MA226 schließt die Sprachzeile187053 mit dem bestehenden Einer-/Zehner-AnschlussMA024 und dokumentierter Grenze für Hunderter/Stellenwert/Stellenwerttafel ab. Keine zusätzliche amtliche Fachwortpflicht aus einem Darstellungsmittel abgeleitet.157 Karten und App1.495 unverändert.20 Registerfragen;425 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,20 konkrete Fragen,172 Alt-Abschlussstatus).187049 bleibt konkret offen, keine bloße Inventarisierung als Prüfung gezählt.
+
+Sprachentscheidung page912_187049 abschließen: Zahlwort/Ziffer/Zahl, Vorgänger/Nachfolger/Nachbarzehner und Zahlenvergleichsformulierungen einzeln prüfen. Für größer/kleiner/gleich nicht nur nach identischem Wortlaut suchen, sondern symbolischen Vergleich37956 und Sprachbegleitung37739 sowie35463/35415 auf einen didaktisch begrenzten sprachlichen Teilanschluss prüfen. Bestehende Zwischen- und ParitätsanschlüsseMA014/023 erhalten. Nötige Kartenintegration im selben Paket; anschließend Verdoppelstrategie187057. Deutsch bleibt abgeschlossen.

@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-225",
+  "last_batch": "MA-226",
   "complete": false,
   "counts": {
     "cards": 157,
@@ -4401,7 +4401,7 @@
     }
   },
   "next_id": "page912_187049",
-  "next_step": "Offene Sprachentscheidungen page912_187049 (Zahlbezeichnungen und Vergleichsformulierungen) und page912_187053 (Hunderter, Stellenwert, Stellenwerttafel) als zusammenhängendes Paket gegen beide FSP-Bänder abschließen. Inhaltsbelege, aktive Benennung und übergreifende Sprachziele trennen; MA024 und weitere Bestandskarten einbeziehen. Kein Nichtanschluss allein wegen abweichenden Wortlauts. Einzelzeilenzähler fortführen; Deutsch bleibt abgeschlossen.",
+  "next_step": "Sprachentscheidung page912_187049 abschließen: Zahlwort/Ziffer/Zahl, Vorgänger/Nachfolger/Nachbarzehner und Zahlenvergleichsformulierungen einzeln prüfen. Für größer/kleiner/gleich nicht nur nach identischem Wortlaut suchen, sondern symbolischen Vergleich37956 und Sprachbegleitung37739 sowie35463/35415 auf einen didaktisch begrenzten sprachlichen Teilanschluss prüfen. Bestehende Zwischen- und ParitätsanschlüsseMA014/023 erhalten. Nötige Kartenintegration im selben Paket; anschließend Verdoppelstrategie187057. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4776,23 +4776,13 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_225.json",
+  "last_review_file": "review_batch_226.json",
   "open_questions": [
     {
       "gs_id": "page912_187049",
       "scope": "Eigenständiges Verwenden der Begriffe Zahlwort, Ziffer, Zahl, Vorgänger, Nachfolger, Nachbarzehner sowie der Formulierungen ist größer als, ist kleiner als und ist gleich; vorhandene Inhalts-/Symbolbelege sichern die gesamte Sprachforderung noch nicht.",
       "status": "offen",
       "reason": "FSP-Zahlwortzuordnung ist keine metasprachliche Unterscheidung von Zahlwort/Ziffer/Zahl. Benennen der Nachbarzahlen belegt zunächst Zahlenbenennung; Vergleichszeichen und Mengenformulierungen sind nicht automatisch derselbe Sprachbeleg wie die GS-Zahlenvergleichsformulierungen. Die gezielt belegten Zwischen-/Paritätsausschnitte bleiben davon getrennt."
-    },
-    {
-      "gs_id": "page912_187053",
-      "scope": "Eigenständige Verwendung der Begriffe Hunderter, Stellenwert und Stellenwerttafel; Zehner/Einer auf MA-024 bereits begrenzt belegt.",
-      "status": "offen",
-      "reason": "Die Benennung eines Darstellungsmittels in einer FSP-Bemerkung belegt nicht automatisch die eigenständige Verwendung seines Fachworts. FSP1/2 37871 belegt Zehner/Einer; FSP3/4 35468 nennt Hunderterfeld und Stellentafel als Darstellungskontext.",
-      "candidate_ids": [
-        "page139_37871",
-        "page139_35468"
-      ]
     },
     {
       "gs_id": "page912_187057",
@@ -9239,6 +9229,18 @@
       "follow_up_evidence": "MA-021 bestätigt die begrenzte Rechenübertragung einer bekannten Eineraddition bei zusätzlichem Zehner für GS1863 (Kennen). Ob und wie derselbe Rechenbeleg den Struktur-/Darstellungsanspruch von1849 unter Beherrschen trägt, bleibt gesondert zu prüfen; keine pauschale Erledigung der Stellenwertanalogien.",
       "last_review": "MA-225",
       "resolution": "MA-225: Stellenwertanalogien1849 für die wiederkehrende Zehn-zu-eins-Beziehung von Einer/Zehner und Zehner/Hunderter auf bestehender MA-025 begrenzt abgeschlossen. FSP3/4-35468 nennt Bündelung und dekadisches Positionssystem in der Bemerkung unter Beherrschen35461 bis100. Die Nutzung derselben Beziehung an beiden Stellenübergängen ist didaktische Konkretisierung; kein vollständiger GS-Strukturauftrag. FSP1/2-37871 sichert Zehner/Einer,37885 eine additive Rechenübertragung; beide werden nicht mit dieser rekursiven Bündelungsanalogie gleichgesetzt. Weitere Stellenwertveränderungen und Rechenanalogien sind Grenzen dieses Anschlusses, keine neue unbestimmte Frage."
+    },
+    {
+      "gs_id": "page912_187053",
+      "scope": "Eigenständige Verwendung der Begriffe Hunderter, Stellenwert und Stellenwerttafel; Zehner/Einer auf MA-024 bereits begrenzt belegt.",
+      "status": "resolved_with_documented_limits",
+      "reason": "Die Benennung eines Darstellungsmittels in einer FSP-Bemerkung belegt nicht automatisch die eigenständige Verwendung seines Fachworts. FSP1/2 37871 belegt Zehner/Einer; FSP3/4 35468 nennt Hunderterfeld und Stellentafel als Darstellungskontext.",
+      "candidate_ids": [
+        "page139_37871",
+        "page139_35468"
+      ],
+      "last_review": "MA-226",
+      "resolution": "MA-226: Sprachzeile187053 mit bestehendem TeilanschlussMA024 für Einer/Zehner abgeschlossen. Eigenständiges Verwenden der drei übrigen Fachbezeichnungen Hunderter, Stellenwert und Stellenwerttafel ist nach Prüfung beider FSP-Bänder nicht hinreichend als eigener Sprachauftrag belegt.37871 nennt Zehner/Einer ausdrücklich beim Sprechen/Verwenden, die Stellenwerttafel als Darstellungskontext.35468 nennt Bündelung, dekadisches Positionssystem und Stellentafel, aber keine eigene Benennungsforderung dieser drei Fachwörter.35415 fordert umgangssprachliches Beschreiben; sein Fachwortverständnis bezieht sich auf Grundrechenarten und bekannte geometrische Objekte.37739 stützt unterstützte Umgangssprache. Inhaltliches Stellenwertverständnis und didaktische Wortwahl bleiben möglich; kein Verbot dieser Wörter und kein ganzer Zeilen-Nichtanschluss. Keine weitere offene Entscheidung im abgegrenzten Sprachumfang."
     }
   ],
   "learning_level_reviews": {
@@ -9644,16 +9646,16 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 63,
+      "decided_with_limits": 64,
       "closure_review_required": 172,
-      "open_connection_decision": 21,
-      "pending_row_decisions": 426,
+      "open_connection_decision": 20,
+      "pending_row_decisions": 425,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 27,
+          "decided_with_limits": 28,
           "closure_review_required": 107,
-          "open_connection_decision": 18
+          "open_connection_decision": 17
         },
         "3": {
           "closure_review_required": 63,
