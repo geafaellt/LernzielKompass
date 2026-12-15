@@ -99,7 +99,15 @@
     "level_review": "MA025 bleibt auf beiden Seiten Beherrschen; zusätzlicher eigener GS-Hauptzielbeleg1842 in learning_levels.json, kein Zielhandlungsbegriff als Lernzielebene."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.495"
+    "batch": "MA-225",
+    "status": "published_with_browser_limitation",
+    "app_version": "1.495",
+    "commit": "aea82a786065a5c90d80357cc24d912123c780f3",
+    "pages_run": "https://github.com/geafaellt/LernzielKompass/actions/runs/49490529895",
+    "pages_status": "success",
+    "live_sha256": "8a3ef452a5aa50d6465062f8bade795fd4c0ff75efca468b759162b469742561",
+    "live_comparison": "Byte-identisch mit index.html und dist/index.html; ausgelieferte MA025-Zuordnung1849 und157 Karten geprüft.",
+    "live_browser": "Kein Interaktionsnachweis: lokaler Browserstart trotz Installation des passenden Headless-Browsers mit Timeout gescheitert. Live-Inhalt durch Abruf, Hashvergleich und eingebettete Daten geprüft; keine erfolgreiche UI-Interaktionsprüfung behauptet.",
+    "checked_date": "2026-12-15"
   }
 }
