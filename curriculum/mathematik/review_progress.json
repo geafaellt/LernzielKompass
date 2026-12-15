@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-229",
+  "last_batch": "MA-230",
   "complete": false,
   "counts": {
     "cards": 158,
@@ -4439,8 +4439,8 @@
       "remarks": "additive Handlungen: 2 + 2 + 2 = 6 ⇒ 3 · 2 = 6"
     }
   },
-  "next_id": "page912_187075",
-  "next_step": "Aufteilen und Rest in GS187075 abschließen: bekannte Gruppengröße/gesuchte Gruppenanzahl gegenüber Verteilen trennen; beide FSP-Bänder einschließlich35435/35438/35440/35441 prüfen. MA044/045 bewahren, belegte Teilanschlüsse samt Grenzen integrieren, Restdeutung nicht aus restfreier Division ableiten. Danach weitere Registerfragen in GS-Reihenfolge. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187082",
+  "next_step": "Halbieren als multiplikative Strategie GS187082 abschließen. GS-Kennen1881 mit Strategie1884 und FSP3/4-35437 unterEinblick gewinnen35435 von35440/35442 unterKennen35439 unterscheiden; beide FSP-Bänder prüfen. Bekannte Produktbeziehung, mögliche gerade Faktoren und sämtliche Zwischen-/Endergebnisse explizit abgrenzen. Bestehende MengenhalbierungMA044 nicht als ganzen Strategieanschluss ausgeben; belegte Konkretisierung im selben Paket integrieren. Danach Sprachzeile187086. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4537,7 +4537,7 @@
         "page139_37950",
         "page139_37952"
       ],
-      "decision": "FSP 1/2: Strukturieren und Bündeln von Mengen (37816), Vereinigungs-/Differenzmengen und Teilmengen (37859), Addition/Subtraktion (37863), Rechenvorteile (37885), paarweise Zuordnung (37813) und Schrittzählen (37950/37952) sind verwandte Voraussetzungen. Sie benennen die ausgewählten multiplikativen Grundvorstellungen nicht hinreichend konkret. Ausschlaggebend für FSP 3/4 ist der ausdrückliche Inhalt in 35435/35437/35438, nicht allein der kleinere Zahlenraum in FSP 1/2. Kein pauschaler Nichtanschluss für Mengenarbeit in FSP 1/2."
+      "decision": "MA-230: FSP1/2-37816/37859 Bündeln und Mengenzerlegung sowie37863/37885 additive Beziehungen und37950/37952 Schrittzählen sind Voraussetzungen; sie legen die gesuchte Anzahl gleich großer Gruppen bei bekannter Gruppengröße nicht hinreichend als Divisionsvorstellung fest. FSP3/4-35438 nennt Teilen unter35435 ausdrücklich; restfreies Aufteilen als didaktischer Ausschnitt gleicher Anteile wird deshalb stufenübergreifend gewählt.35440/35441/35443 unterstützen verwandte multiplikative Beziehungen unter anderer LernzielebeneKennen35439, werden nicht in Einblick gewinnen umetikettiert. Kein Ausschluss allein wegen Zahlenräumen."
     },
     "MA-046": {
       "same_band_candidate_ids": [
@@ -4823,20 +4823,8 @@
       "decision": "1/2 belegt Additionsinhalt und unterstützte Umgangssprache, keine spezifische Benennung der Summanden.3/4 nennt gleiche Summanden35440 und übergreifendes Fachwortverständnis35415. Nur dieser begrenzte rezeptive Wortzugang wird stufenübergreifend gewählt; kein Ausschluss allein wegen Zahlenräumen."
     }
   },
-  "last_review_file": "review_batch_229.json",
+  "last_review_file": "review_batch_230.json",
   "open_questions": [
-    {
-      "gs_id": "page912_187075",
-      "scope": "Aufteilen bei vorgegebener Gruppengröße und gesuchter Anzahl der Gruppen; Klärung von Resten am konkreten Sachverhalt.",
-      "status": "offen",
-      "reason": "FSP3/4 benennt Teilen und gerechtes Verteilen sowie Gruppierungen. Der ausgewählte Verteilungsanschluss mit vorgegebener Gruppenanzahl sichert die andere Divisionsvorstellung und Restbehandlung noch nicht eindeutig. Keine pauschale Nichtanschlussentscheidung.",
-      "candidate_ids": [
-        "page139_35435",
-        "page139_35438",
-        "page139_35441",
-        "page139_35443"
-      ]
-    },
     {
       "gs_id": "page912_187082",
       "scope": "Halbieren als multiplikative Strategie zum Ableiten eines Produkts.",
@@ -5451,8 +5439,9 @@
     },
     {
       "gs_id": "page912_187075",
-      "scope": "Aufteilen bei vorgegebener Gruppengröße und gesuchter Gruppenanzahl, Umgang mit Resten, ungerade Hälften bzw. Bruchteile, weitere Sachkontexte und Darstellungswechsel sowie vollständige GS-Zieldeckung. Keine automatische Zuordnung der anschließenden Darstellungs- oder Strategiezeilen.",
-      "status": "offen"
+      "scope": "Nicht gedeckt sind situationsabhängiges Deuten oder Weiterbehandeln eines nichtverschwindenden Divisionsrestes, Bruchteile und ungerade ganzzahlige Hälften. GS187075 nennt Restklärung in der Bemerkung. FSP1/2-Mengenzerlegung und Subtraktionsrestmengen sowie FSP3/4-Teilen, Grundaufgaben und allgemeine Sachsituationen belegen keine hinreichend bestimmte Divisionsrestdeutung. Restfreie Gruppierung ist keine solche Restdeutung. Unterschiedliche Sachkontexte, vollständiger Darstellungswechsel und freie Strategiewahl sind ebenfalls nicht vollständig gedeckt; dies sind dokumentierte Grenzen, keine neuen unspezifischen Anschlussfragen.",
+      "status": "documented_limits_not_open",
+      "review_file": "review_batch_230.json"
     },
     {
       "gs_id": "page912_187076",
@@ -9342,6 +9331,20 @@
       ],
       "last_review": "MA-229",
       "resolution": "MA-229: GS-Sprachzeile187073 nach Einzelentscheidungen für alle15 Begriffe abgeschlossen. SummeMA041 bleibt. Unterstützte didaktische Sprachzugänge für Addition/plus/addieren aufMA027, Subtraktion/minus/subtrahieren aufMA028, TauschaufgabeMA033, UmkehraufgabeMA034; keine selbstständige FSP-Wortlistenpflicht. Summand auf neuer stufenübergreifenderMA158 nur rezeptiv bei gleichen Summanden. Differenz, Minuend, Subtrahend: Differenzmengen und Umkehrbeziehungen belegen mathematische Rollen, aber keine konkret zugeordnete aktive oder rezeptive Fachwortliste dieser drei Rollen; aus35415 allein wird keine beliebige Terminologiepflicht abgeleitet. Zahlenfolge: Zählfolgen1/2 und3/4 sowie Folgen2/5/10 sind Inhaltsbelege, keine gesonderte Benennungsforderung. Aufgabenfamilie: explizite Vierergruppen35442 betreffen Multiplikation/Division, GS187073 Addition/Subtraktion; additive Umkehrbeispiele37885 belegen Beziehungen, keine selbstständige Benennung beliebiger Familien. Für diese fünf Wörter kein zusätzlicher eigenständiger Sprachanschluss hinreichend belegt. Inhalte und zulässige Lehrerwortwahl bleiben erhalten; kein ganzer Zeilen-Nichtanschluss und keine offenen Fragen allein aus Teildeckung."
+    },
+    {
+      "gs_id": "page912_187075",
+      "scope": "Aufteilen bei vorgegebener Gruppengröße und gesuchter Anzahl der Gruppen; Klärung von Resten am konkreten Sachverhalt.",
+      "status": "resolved_with_documented_limits",
+      "reason": "FSP3/4 benennt Teilen und gerechtes Verteilen sowie Gruppierungen. Der ausgewählte Verteilungsanschluss mit vorgegebener Gruppenanzahl sichert die andere Divisionsvorstellung und Restbehandlung noch nicht eindeutig. Keine pauschale Nichtanschlussentscheidung.",
+      "candidate_ids": [
+        "page139_35435",
+        "page139_35438",
+        "page139_35441",
+        "page139_35443"
+      ],
+      "last_review": "MA-230",
+      "resolution": "MA-230: GS187075 abgeschlossen mit bisherigen Verdoppel-/HalbierbezügenMA044 und erweitertem GruppenbezugMA045. Aufteilen bei bekannter positiver Gruppengröße und gesuchter Gruppenanzahl ist ein didaktischer, restfreier Ausschnitt von FSP3/4-Teilen35438 unter Einblick gewinnen35435. GS Kennen1881, keine Gleichsetzung mit Verteilen bei bekannter Gruppenanzahl. Bis100 ist auf beiden Seiten didaktisch gewählt, keine eigene Zeilengrenze. Nicht gedeckt sind situationsabhängiges Deuten oder Weiterbehandeln eines nichtverschwindenden Divisionsrestes, Bruchteile und ungerade ganzzahlige Hälften. GS187075 nennt Restklärung in der Bemerkung. FSP1/2-Mengenzerlegung und Subtraktionsrestmengen sowie FSP3/4-Teilen, Grundaufgaben und allgemeine Sachsituationen belegen keine hinreichend bestimmte Divisionsrestdeutung. Restfreie Gruppierung ist keine solche Restdeutung. Unterschiedliche Sachkontexte, vollständiger Darstellungswechsel und freie Strategiewahl sind ebenfalls nicht vollständig gedeckt; dies sind dokumentierte Grenzen, keine neuen unspezifischen Anschlussfragen."
     }
   ],
   "learning_level_reviews": {
@@ -9731,6 +9734,15 @@
       ],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Differenz, Minuend, Subtrahend: Differenzmengen und Umkehrbeziehungen belegen mathematische Rollen, aber keine konkret zugeordnete aktive oder rezeptive Fachwortliste dieser drei Rollen; aus35415 allein wird keine beliebige Terminologiepflicht abgeleitet. Zahlenfolge: Zählfolgen1/2 und3/4 sowie Folgen2/5/10 sind Inhaltsbelege, keine gesonderte Benennungsforderung. Aufgabenfamilie: explizite Vierergruppen35442 betreffen Multiplikation/Division, GS187073 Addition/Subtraktion; additive Umkehrbeispiele37885 belegen Beziehungen, keine selbstständige Benennung beliebiger Familien. Für diese fünf Wörter kein zusätzlicher eigenständiger Sprachanschluss hinreichend belegt. Inhalte und zulässige Lehrerwortwahl bleiben erhalten; kein ganzer Zeilen-Nichtanschluss und keine offenen Fragen allein aus Teildeckung."
+    },
+    "page912_187075": {
+      "review": "MA-230",
+      "cards": [
+        "MA-044",
+        "MA-045"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Nicht gedeckt sind situationsabhängiges Deuten oder Weiterbehandeln eines nichtverschwindenden Divisionsrestes, Bruchteile und ungerade ganzzahlige Hälften. GS187075 nennt Restklärung in der Bemerkung. FSP1/2-Mengenzerlegung und Subtraktionsrestmengen sowie FSP3/4-Teilen, Grundaufgaben und allgemeine Sachsituationen belegen keine hinreichend bestimmte Divisionsrestdeutung. Restfreie Gruppierung ist keine solche Restdeutung. Unterschiedliche Sachkontexte, vollständiger Darstellungswechsel und freie Strategiewahl sind ebenfalls nicht vollständig gedeckt; dies sind dokumentierte Grenzen, keine neuen unspezifischen Anschlussfragen."
     }
   },
   "user_requested_priority": {
@@ -9760,16 +9772,16 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 67,
+      "decided_with_limits": 68,
       "closure_review_required": 172,
-      "open_connection_decision": 17,
-      "pending_row_decisions": 422,
+      "open_connection_decision": 16,
+      "pending_row_decisions": 421,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 31,
+          "decided_with_limits": 32,
           "closure_review_required": 107,
-          "open_connection_decision": 14
+          "open_connection_decision": 13
         },
         "3": {
           "closure_review_required": 63,

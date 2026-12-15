@@ -1,0 +1,123 @@
+{
+  "id": "MA-230",
+  "date": "2026-12-15",
+  "base_commit": "1cbd040fe09a03bfda56d6a244ff4ab7729c8964",
+  "status": "resolved_with_documented_limits",
+  "decision": "MA-230: GS187075 abgeschlossen mit bisherigen Verdoppel-/HalbierbezügenMA044 und erweitertem GruppenbezugMA045. Aufteilen bei bekannter positiver Gruppengröße und gesuchter Gruppenanzahl ist ein didaktischer, restfreier Ausschnitt von FSP3/4-Teilen35438 unter Einblick gewinnen35435. GS Kennen1881, keine Gleichsetzung mit Verteilen bei bekannter Gruppenanzahl. Bis100 ist auf beiden Seiten didaktisch gewählt, keine eigene Zeilengrenze. Nicht gedeckt sind situationsabhängiges Deuten oder Weiterbehandeln eines nichtverschwindenden Divisionsrestes, Bruchteile und ungerade ganzzahlige Hälften. GS187075 nennt Restklärung in der Bemerkung. FSP1/2-Mengenzerlegung und Subtraktionsrestmengen sowie FSP3/4-Teilen, Grundaufgaben und allgemeine Sachsituationen belegen keine hinreichend bestimmte Divisionsrestdeutung. Restfreie Gruppierung ist keine solche Restdeutung. Unterschiedliche Sachkontexte, vollständiger Darstellungswechsel und freie Strategiewahl sind ebenfalls nicht vollständig gedeckt; dies sind dokumentierte Grenzen, keine neuen unspezifischen Anschlussfragen.",
+  "source_review": {
+    "checked_online": true,
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187075",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35438",
+    "method": "Amtliche HTML-Zielzeilen und Bemerkungen beider Bänder erneut gelesen; bestehendes PrüfpaketMA032 gegengeprüft. Keine neue PDF-Bildprüfung.",
+    "fsp12_candidates": [
+      "page139_37804",
+      "page139_37816",
+      "page139_37859",
+      "page139_37863",
+      "page139_37885",
+      "page139_37950",
+      "page139_37952"
+    ],
+    "fsp12_decision": "Bündeln, Mengenzerlegung, Differenzmengen und Schrittzählen als Voraussetzungen geprüft. Das allgemeine Herausfinden von Angaben und Rechenoperation37898 trägt allein keine konkrete Divisionsrestdeutung. Keine entsprechende eindeutige Divisionsvorstellung bei bekannter Gruppengröße, kein Ausschluss allein wegen20.",
+    "fsp34_candidates": [
+      "page139_35435",
+      "page139_35438",
+      "page139_35439",
+      "page139_35440",
+      "page139_35441",
+      "page139_35443",
+      "page139_35504",
+      "page139_35509"
+    ],
+    "fsp34_decision": "Teilen35438 unter35435 trägt die begrenzte didaktische Gruppierung. Gleiche Summanden35440, Gruppierungen/Umkehrung35441 und Einmaleins35443 unterKennen35439 sind verwandte, getrennte Belege. Allgemeine Sachsituationen35504/35509 erweitern die Behauptung nicht automatisch auf Restdeutung. Kein entsprechender Restauftrag aus diesen Belegen hinreichend bestimmt; ausdrückliche Division mit Rest erst außerhalb der beauftragten Bänder gefunden, nicht als Anschluss übernommen."
+  },
+  "prerequisites": "Positive ganze Gesamtanzahl und Gruppengröße, restfreie Teilbarkeit, mindestens zwei gleiche Gruppen; Verständnis der jeweils bekannten und gesuchten Größen. Keine Aufgaben, Lernhandlungen, Hilfsmittel oder feste Rechenmethode automatisch vorgeben.",
+  "scope_review": "GS1881/1882/187075 ohne eigene Obergrenze;100 ist didaktische Auswahl, nicht aus Nachbarziel1884 übernommen. FSP100 aus35415 didaktisch abgeleitet. Gesamtanzahl, Gruppengröße, Gruppenanzahl und relevante Zwischen-/Endergebnisse begrenzt; Produkt entsprichtGesamtanzahl. Null als Divisor und nichtverschwindende Reste ausgeschlossen.",
+  "limits": "Nicht gedeckt sind situationsabhängiges Deuten oder Weiterbehandeln eines nichtverschwindenden Divisionsrestes, Bruchteile und ungerade ganzzahlige Hälften. GS187075 nennt Restklärung in der Bemerkung. FSP1/2-Mengenzerlegung und Subtraktionsrestmengen sowie FSP3/4-Teilen, Grundaufgaben und allgemeine Sachsituationen belegen keine hinreichend bestimmte Divisionsrestdeutung. Restfreie Gruppierung ist keine solche Restdeutung. Unterschiedliche Sachkontexte, vollständiger Darstellungswechsel und freie Strategiewahl sind ebenfalls nicht vollständig gedeckt; dies sind dokumentierte Grenzen, keine neuen unspezifischen Anschlussfragen.",
+  "modified_cards": [
+    "MA-044",
+    "MA-045"
+  ],
+  "new_cards": [],
+  "counts": {
+    "cards": 158,
+    "sources": 348,
+    "open_questions": 16,
+    "new_first_reviews": 0,
+    "newly_closed_row_decisions": 1
+  },
+  "individual_review_counts_before": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 67,
+    "closure_review_required": 172,
+    "open_connection_decision": 17,
+    "pending_row_decisions": 422,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 31,
+        "closure_review_required": 107,
+        "open_connection_decision": 14
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "individual_review_counts_after": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 68,
+    "closure_review_required": 172,
+    "open_connection_decision": 16,
+    "pending_row_decisions": 421,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 32,
+        "closure_review_required": 107,
+        "open_connection_decision": 13
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "next_step": "Halbieren als multiplikative Strategie GS187082 abschließen. GS-Kennen1881 mit Strategie1884 und FSP3/4-35437 unterEinblick gewinnen35435 von35440/35442 unterKennen35439 unterscheiden; beide FSP-Bänder prüfen. Bekannte Produktbeziehung, mögliche gerade Faktoren und sämtliche Zwischen-/Endergebnisse explizit abgrenzen. Bestehende MengenhalbierungMA044 nicht als ganzen Strategieanschluss ausgeben; belegte Konkretisierung im selben Paket integrieren. Danach Sprachzeile187086. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "passed": [
+      "scripts/update-mathematik.py",
+      "scripts/prepare-pages.py",
+      "scripts/check-deutsch.py",
+      "scripts/check-mathematik.py",
+      "scripts/test-mathematik-scope.py",
+      "scripts/check-mathematik-inventory.py",
+      "scripts/check-learning-objects.py",
+      "scripts/check-mathematik-live-ma-230.cjs (local)"
+    ],
+    "integrity": "156 andere Mathematikkarten, alle158 IDs,348Quellen, Lernzielebenen-Nachweise und Deutsch unverändert. Root und dist identisch. Keine UI-Logikänderung.",
+    "browser": "MA044/045 lokal bestanden: Lernzielebenen, Bereiche auf Karte/Zielen/Output, Quellen, Entwurfserhalt, leere Aufgaben/Hilfsmittel, mobile320/390. Keine vollständige158-Karten-Interaktionsprüfung."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.499"
+  }
+}

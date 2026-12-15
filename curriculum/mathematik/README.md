@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-229
+# Mathematik-Abgleich · MA-230
 
-**Aktueller Fortsetzungspunkt MA-229:** Aufteilen und Rest in GS187075 abschließen: bekannte Gruppengröße/gesuchte Gruppenanzahl gegenüber Verteilen trennen; beide FSP-Bänder einschließlich35435/35438/35440/35441 prüfen. MA044/045 bewahren, belegte Teilanschlüsse samt Grenzen integrieren, Restdeutung nicht aus restfreier Division ableiten. Danach weitere Registerfragen in GS-Reihenfolge. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-230:** Halbieren als multiplikative Strategie GS187082 abschließen. GS-Kennen1881 mit Strategie1884 und FSP3/4-35437 unterEinblick gewinnen35435 von35440/35442 unterKennen35439 unterscheiden; beide FSP-Bänder prüfen. Bekannte Produktbeziehung, mögliche gerade Faktoren und sämtliche Zwischen-/Endergebnisse explizit abgrenzen. Bestehende MengenhalbierungMA044 nicht als ganzen Strategieanschluss ausgeben; belegte Konkretisierung im selben Paket integrieren. Danach Sprachzeile187086. Deutsch bleibt abgeschlossen.
 
-MA229 schließt187073 mit neun begrenzten neuen Sprachaspekten und fünf begründeten Wortgrenzen ab; Summe-Anschluss bleibt.158 Karten, 348 Quellenanker,17 Registerfragen;422 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,17 konkrete Fragen,172 Alt-Abschlussstatus). Eine Zeilenentscheidung abgeschlossen, nicht14 Zeilen gezählt. App1.498.
+MA230 schließt187075 ab: restfreies Aufteilen mit bekannter Gruppengröße aufMA045 didaktisch ergänzt, Verteilen klar getrennt; nichtverschwindende Reste nicht als gedeckt ausgegeben.158 Karten und348 Quellenanker unverändert.16 Registerfragen;421 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,16 konkrete Fragen,172 Alt-Abschlussstatus). Eine Zeilenentscheidung abgeschlossen. App1.499.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -2786,3 +2786,10 @@ Sprachzeile page912_187073 abschließen: die14 offenen Additions-/Subtraktionsbe
 MA229 schließt187073 mit neun begrenzten neuen Sprachaspekten und fünf begründeten Wortgrenzen ab; Summe-Anschluss bleibt.158 Karten, 348 Quellenanker,17 Registerfragen;422 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,17 konkrete Fragen,172 Alt-Abschlussstatus). Eine Zeilenentscheidung abgeschlossen, nicht14 Zeilen gezählt. App1.498.
 
 Aufteilen und Rest in GS187075 abschließen: bekannte Gruppengröße/gesuchte Gruppenanzahl gegenüber Verteilen trennen; beide FSP-Bänder einschließlich35435/35438/35440/35441 prüfen. MA044/045 bewahren, belegte Teilanschlüsse samt Grenzen integrieren, Restdeutung nicht aus restfreier Division ableiten. Danach weitere Registerfragen in GS-Reihenfolge. Deutsch bleibt abgeschlossen.
+
+
+## MA-230 · Restfreies Aufteilen
+
+MA230 schließt187075 ab: restfreies Aufteilen mit bekannter Gruppengröße aufMA045 didaktisch ergänzt, Verteilen klar getrennt; nichtverschwindende Reste nicht als gedeckt ausgegeben.158 Karten und348 Quellenanker unverändert.16 Registerfragen;421 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,16 konkrete Fragen,172 Alt-Abschlussstatus). Eine Zeilenentscheidung abgeschlossen. App1.499.
+
+Halbieren als multiplikative Strategie GS187082 abschließen. GS-Kennen1881 mit Strategie1884 und FSP3/4-35437 unterEinblick gewinnen35435 von35440/35442 unterKennen35439 unterscheiden; beide FSP-Bänder prüfen. Bekannte Produktbeziehung, mögliche gerade Faktoren und sämtliche Zwischen-/Endergebnisse explizit abgrenzen. Bestehende MengenhalbierungMA044 nicht als ganzen Strategieanschluss ausgeben; belegte Konkretisierung im selben Paket integrieren. Danach Sprachzeile187086. Deutsch bleibt abgeschlossen.
