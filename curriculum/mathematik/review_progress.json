@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-224",
+  "last_batch": "MA-225",
   "complete": false,
   "counts": {
     "cards": 157,
@@ -4387,10 +4387,21 @@
       "version": "2026",
       "target": "Nutzen von Entdeckerpäckchen zum Lösen multiplikativer Aufgaben",
       "remarks": "Mittel zum Forschen verwenden"
+    },
+    "page912_1849": {
+      "id": "page912_1849",
+      "grade": "1/2",
+      "area_id": "MA-page912_1751",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "level": 3,
+      "parent_target_id": "page912_1842",
+      "operator": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1849",
+      "version": "2026"
     }
   },
-  "next_id": "page912_1849",
-  "next_step": "Offene Einzelentscheidung page912_1849 Nutzen von Analogien der Stellenwerte abschließen. FSP1/2-37871/37885 und FSP3/4-35468/35485 prüfen; MA024/025 und RechenübertragungMA030 nicht mit vollständigem Strukturauftrag gleichsetzen. Quellenentscheidung und nötige Kartenintegration im selben Paket. Danach weitere Registerfragen in GS-Reihenfolge; individual_review_inventory.json fortführen. Deutsch abgeschlossen.",
+  "next_id": "page912_187049",
+  "next_step": "Offene Sprachentscheidungen page912_187049 (Zahlbezeichnungen und Vergleichsformulierungen) und page912_187053 (Hunderter, Stellenwert, Stellenwerttafel) als zusammenhängendes Paket gegen beide FSP-Bänder abschließen. Inhaltsbelege, aktive Benennung und übergreifende Sprachziele trennen; MA024 und weitere Bestandskarten einbeziehen. Kein Nichtanschluss allein wegen abweichenden Wortlauts. Einzelzeilenzähler fortführen; Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4765,21 +4776,8 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_224.json",
+  "last_review_file": "review_batch_225.json",
   "open_questions": [
-    {
-      "gs_id": "page912_1849",
-      "scope": "Direkter Anschluss des Nutzens von Stellenwertanalogien",
-      "status": "offen",
-      "reason": "FSP1/2 belegt zweistellige Zahlstruktur (37871) und eine Rechenübertragung bei zusätzlichem Zehner (Bemerkung 37885). FSP3/4 belegt dekadischen Zahlenaufbau (35468) und Zahlbildungs-/Rechenstrategien (35485). Die Gleichsetzung dieser Inhalte mit dem spezifischen GS-Unterpunkt Stellenwertanalogien ist noch nicht eindeutig belegt; fehlende Zahlenraumdeckung ist nicht der Ablehnungsgrund.",
-      "candidate_ids": [
-        "page139_37871",
-        "page139_37885",
-        "page139_35468",
-        "page139_35485"
-      ],
-      "follow_up_evidence": "MA-021 bestätigt die begrenzte Rechenübertragung einer bekannten Eineraddition bei zusätzlichem Zehner für GS1863 (Kennen). Ob und wie derselbe Rechenbeleg den Struktur-/Darstellungsanspruch von1849 unter Beherrschen trägt, bleibt gesondert zu prüfen; keine pauschale Erledigung der Stellenwertanalogien."
-    },
     {
       "gs_id": "page912_187049",
       "scope": "Eigenständiges Verwenden der Begriffe Zahlwort, Ziffer, Zahl, Vorgänger, Nachfolger, Nachbarzehner sowie der Formulierungen ist größer als, ist kleiner als und ist gleich; vorhandene Inhalts-/Symbolbelege sichern die gesamte Sprachforderung noch nicht.",
@@ -5335,7 +5333,7 @@
     },
     {
       "gs_id": "page912_1854",
-      "scope": "Hunderterstelle, weitere Stellenwertveränderungen und der GS-Bereich jenseits des didaktischen FSP1/2-Rahmens bis20; offene Stellenwertanalogien1849 bleiben gesondert.",
+      "scope": "Hunderterstelle, weitere Stellenwertveränderungen und der GS-Bereich jenseits des didaktischen FSP1/2-Rahmens bis20; Stellenwertanalogien1849 sind seitMA225 aufMA025 begrenzt entschieden.",
       "status": "offen"
     },
     {
@@ -9214,6 +9212,21 @@
       "last_review": "MA-224",
       "resolution": "MA224: Die eigenständige aktive Verwendung der beiden Nominalausdrücke das Doppelte und die Hälfte ausGS1837 ist in den geprüften FSP-Bändern nicht hinreichend als eigener Fachwortauftrag belegt.35437 sichert den mathematischen Inhalt,35415 das Verstehen von Fachbegriffen und umgangssprachliches Beschreiben; daraus folgt keine Pflicht zu genau diesen Wortformen. Eine didaktische Verwendung dieser Wörter ist möglich, aber keine automatisch gleichwertige amtliche Zieldeckung. Der mathematische Anschluss bleibt erhalten;1837 wird dadurch nicht zusätzlich dieser Karte zugeordnet.",
       "follow_up": "Keine offene Sprachfrage1837 im dokumentierten Umfang. MA009 trägt drei Vergleichsausdrücke; kein zusätzlicher aktiver Doppel-/Halbwortauftrag aufMA011."
+    },
+    {
+      "gs_id": "page912_1849",
+      "scope": "Direkter Anschluss des Nutzens von Stellenwertanalogien",
+      "status": "resolved_with_documented_limits",
+      "reason": "FSP1/2 belegt zweistellige Zahlstruktur (37871) und eine Rechenübertragung bei zusätzlichem Zehner (Bemerkung 37885). FSP3/4 belegt dekadischen Zahlenaufbau (35468) und Zahlbildungs-/Rechenstrategien (35485). Die Gleichsetzung dieser Inhalte mit dem spezifischen GS-Unterpunkt Stellenwertanalogien ist noch nicht eindeutig belegt; fehlende Zahlenraumdeckung ist nicht der Ablehnungsgrund.",
+      "candidate_ids": [
+        "page139_37871",
+        "page139_37885",
+        "page139_35468",
+        "page139_35485"
+      ],
+      "follow_up_evidence": "MA-021 bestätigt die begrenzte Rechenübertragung einer bekannten Eineraddition bei zusätzlichem Zehner für GS1863 (Kennen). Ob und wie derselbe Rechenbeleg den Struktur-/Darstellungsanspruch von1849 unter Beherrschen trägt, bleibt gesondert zu prüfen; keine pauschale Erledigung der Stellenwertanalogien.",
+      "last_review": "MA-225",
+      "resolution": "MA-225: Stellenwertanalogien1849 für die wiederkehrende Zehn-zu-eins-Beziehung von Einer/Zehner und Zehner/Hunderter auf bestehender MA-025 begrenzt abgeschlossen. FSP3/4-35468 nennt Bündelung und dekadisches Positionssystem in der Bemerkung unter Beherrschen35461 bis100. Die Nutzung derselben Beziehung an beiden Stellenübergängen ist didaktische Konkretisierung; kein vollständiger GS-Strukturauftrag. FSP1/2-37871 sichert Zehner/Einer,37885 eine additive Rechenübertragung; beide werden nicht mit dieser rekursiven Bündelungsanalogie gleichgesetzt. Weitere Stellenwertveränderungen und Rechenanalogien sind Grenzen dieses Anschlusses, keine neue unbestimmte Frage."
     }
   ],
   "learning_level_reviews": {
@@ -9619,16 +9632,16 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 62,
+      "decided_with_limits": 63,
       "closure_review_required": 172,
-      "open_connection_decision": 22,
-      "pending_row_decisions": 427,
+      "open_connection_decision": 21,
+      "pending_row_decisions": 426,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 26,
+          "decided_with_limits": 27,
           "closure_review_required": 107,
-          "open_connection_decision": 19
+          "open_connection_decision": 18
         },
         "3": {
           "closure_review_required": 63,

@@ -1199,3 +1199,10 @@ Zuerst offene Einzelentscheidung page912_1837 (sprachliches Verwenden von das Do
 MA224 schließt die Fachwortfrage1837 und den alten Reststatus1847 ab;187045 erneut bestätigt ohne Doppelzählung. MA011 bleibt mathematischer Anschluss mit präzisierten Bereichsgrenzen, kein zusätzlicher aktiver Fachwortauftrag.157 Karten,22 Registerfragen;427 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,22 konkrete Anschlussentscheidungen,172 Abschlussstatus zu klären). App1.494.
 
 Offene Einzelentscheidung page912_1849 Nutzen von Analogien der Stellenwerte abschließen. FSP1/2-37871/37885 und FSP3/4-35468/35485 prüfen; MA024/025 und RechenübertragungMA030 nicht mit vollständigem Strukturauftrag gleichsetzen. Quellenentscheidung und nötige Kartenintegration im selben Paket. Danach weitere Registerfragen in GS-Reihenfolge; individual_review_inventory.json fortführen. Deutsch abgeschlossen.
+
+
+## MA-225 · Begrenzte Stellenwertanalogie
+
+MA225 schließt1849 als begrenzten Stellenwertanalogie-Anschluss aufMA025 ab: wiederkehrende Zehn-zu-eins-Beziehung, GS1/2 zuFSP3/4, beide Beherrschen und bis100.157 Karten,345 Quellenanker,21 Registerfragen;426 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,21 konkrete Anschlussentscheidungen,172 Alt-Abschlussstatus). App1.495.
+
+Offene Sprachentscheidungen page912_187049 (Zahlbezeichnungen und Vergleichsformulierungen) und page912_187053 (Hunderter, Stellenwert, Stellenwerttafel) als zusammenhängendes Paket gegen beide FSP-Bänder abschließen. Inhaltsbelege, aktive Benennung und übergreifende Sprachziele trennen; MA024 und weitere Bestandskarten einbeziehen. Kein Nichtanschluss allein wegen abweichenden Wortlauts. Einzelzeilenzähler fortführen; Deutsch bleibt abgeschlossen.

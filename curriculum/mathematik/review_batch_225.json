@@ -1,0 +1,105 @@
+{
+  "id": "MA-225",
+  "date": "2026-12-15",
+  "base_commit": "f807d27cbb5bdc10d69e5af2784e572f3dfe961e",
+  "status": "resolved_with_documented_limits",
+  "decision": "MA-225: Stellenwertanalogien1849 für die wiederkehrende Zehn-zu-eins-Beziehung von Einer/Zehner und Zehner/Hunderter auf bestehender MA-025 begrenzt abgeschlossen. FSP3/4-35468 nennt Bündelung und dekadisches Positionssystem in der Bemerkung unter Beherrschen35461 bis100. Die Nutzung derselben Beziehung an beiden Stellenübergängen ist didaktische Konkretisierung; kein vollständiger GS-Strukturauftrag. FSP1/2-37871 sichert Zehner/Einer,37885 eine additive Rechenübertragung; beide werden nicht mit dieser rekursiven Bündelungsanalogie gleichgesetzt. Weitere Stellenwertveränderungen und Rechenanalogien sind Grenzen dieses Anschlusses, keine neue unbestimmte Frage.",
+  "source_review": {
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1849",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35468",
+    "checked_online": true,
+    "fsp12": "37871 unter Einblick gewinnen37851: Zehner/Einer-Zusammensetzung als Vorbezug.37885 nennt additive Übertragung in Bemerkung bis20, kein eigener Beherrschen-Strukturauftrag. Kein Ausschluss wegen20.",
+    "fsp34": "35468 unter Beherrschen35461 ausdrücklich bis100: Bündelung und dekadisches Positionssystem in Bemerkung. Gleiches Zehn-zu-eins-Verhältnis an beiden Stellenübergängen fachlich enthalten, Nutzung der Analogie ausdrücklich didaktisch.35485 unter Übertragen35470 bleibt gesonderter Rechenweg; nicht als Ebene dieser Karte übernommen.",
+    "limits": "Amtliche HTML-Zeilen und Hierarchien gelesen; keine neue PDF-Bildprüfung."
+  },
+  "prerequisites": "Beide Stellenübergänge und ihre wertgleiche Bündelung; Einer/Zehner/Hunderter, Bündelanzahl und Gesamtwert unterscheiden. Keine Aufgaben, Lernhandlungen oder Hilfsmittel automatisch befüllen.",
+  "scope_review": "Beide Hauptziele bis100 ausdrücklich; nichtnegative ganze Werte, sämtliche Ausgangs-, Zwischen-, Kontroll- und Endwerte bis100. Keine tausenderbezogene Fortsetzung, keine allgemeine Ziffernverschiebung.",
+  "modified_cards": [
+    "MA-025",
+    "MA-030"
+  ],
+  "new_cards": [],
+  "counts": {
+    "cards": 157,
+    "same_band": 123,
+    "cross_band": 34,
+    "sources": 345,
+    "open_questions": 21,
+    "new_first_reviews": 0,
+    "newly_closed_row_decisions": 1
+  },
+  "individual_review_counts_before": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 62,
+    "closure_review_required": 172,
+    "open_connection_decision": 22,
+    "pending_row_decisions": 427,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 26,
+        "closure_review_required": 107,
+        "open_connection_decision": 19
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "individual_review_counts_after": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 63,
+    "closure_review_required": 172,
+    "open_connection_decision": 21,
+    "pending_row_decisions": 426,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 27,
+        "closure_review_required": 107,
+        "open_connection_decision": 18
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "next_step": "Offene Sprachentscheidungen page912_187049 (Zahlbezeichnungen und Vergleichsformulierungen) und page912_187053 (Hunderter, Stellenwert, Stellenwerttafel) als zusammenhängendes Paket gegen beide FSP-Bänder abschließen. Inhaltsbelege, aktive Benennung und übergreifende Sprachziele trennen; MA024 und weitere Bestandskarten einbeziehen. Kein Nichtanschluss allein wegen abweichenden Wortlauts. Einzelzeilenzähler fortführen; Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "static_passed_browser_blocked",
+    "checks": [
+      "update-mathematik.py",
+      "prepare-pages.py",
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-learning-objects.py",
+      "check-mathematik-inventory.py"
+    ],
+    "integrity": "155 andere Karten und alle Deutsch-Dateien unverändert; MA030 nur veralteten Querverweis korrigiert. Alle bisherigen Quellen erhalten; ein GS-Zeilenanker ergänzt. index/dist identisch.",
+    "browser": "Gezieltes Prüfpaket check-mathematik-live-ma-225.cjs erstellt und gestartet. Standardbrowser fehlte; passenden Chromium-Headless-Shell nach /tmp installiert. Start scheitert mit Timeout180000ms vor Laden der App. Kein erfolgreicher lokaler Interaktionsnachweis. Keine UI-Logikänderung.",
+    "level_review": "MA025 bleibt auf beiden Seiten Beherrschen; zusätzlicher eigener GS-Hauptzielbeleg1842 in learning_levels.json, kein Zielhandlungsbegriff als Lernzielebene."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.495"
+  }
+}

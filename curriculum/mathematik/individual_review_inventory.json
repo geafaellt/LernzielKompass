@@ -1,5 +1,5 @@
 {
-  "version": "MA-224",
+  "version": "MA-225",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,16 +41,16 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 62,
+    "decided_with_limits": 63,
     "closure_review_required": 172,
-    "open_connection_decision": 22,
-    "pending_row_decisions": 427,
+    "open_connection_decision": 21,
+    "pending_row_decisions": 426,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 26,
+        "decided_with_limits": 27,
         "closure_review_required": 107,
-        "open_connection_decision": 19
+        "open_connection_decision": 18
       },
       "3": {
         "closure_review_required": 63,
@@ -1275,11 +1275,11 @@
       "target": "Nutzen von Analogien der Stellenwerte",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1849",
-      "status": "open_connection_decision",
-      "reason": "Konkrete offene Anschlussfrage im Register.",
+      "status": "decided_with_limits",
+      "reason": "MA-225: Stellenwertanalogien1849 für die wiederkehrende Zehn-zu-eins-Beziehung von Einer/Zehner und Zehner/Hunderter auf bestehender MA-025 begrenzt abgeschlossen. FSP3/4-35468 nennt Bündelung und dekadisches Positionssystem in der Bemerkung unter Beherrschen35461 bis100. Die Nutzung derselben Beziehung an beiden Stellenübergängen ist didaktische Konkretisierung; kein vollständiger GS-Strukturauftrag. FSP1/2-37871 sichert Zehner/Einer,37885 eine additive Rechenübertragung; beide werden nicht mit dieser rekursiven Bündelungsanalogie gleichgesetzt. Weitere Stellenwertveränderungen und Rechenanalogien sind Grenzen dieses Anschlusses, keine neue unbestimmte Frage.",
       "audit_present": true,
-      "audit_cards": "",
-      "audit_evidence": "MA-013: Kandidaten beider FSP-Bänder geprüft; direkte Zuordnung bleibt als Anschlussfrage offen. Zahlenaufbau und Rechenübertragung bei zusätzlichem Zehner belegen Stellenwertanalogien nicht eindeutig. Keine Karte; kein abschließender Nichtanschluss und kein Zahlenraum-Ausschluss.",
+      "audit_cards": "MA-025",
+      "audit_evidence": "MA-225: Stellenwertanalogien1849 für die wiederkehrende Zehn-zu-eins-Beziehung von Einer/Zehner und Zehner/Hunderter auf bestehender MA-025 begrenzt abgeschlossen. FSP3/4-35468 nennt Bündelung und dekadisches Positionssystem in der Bemerkung unter Beherrschen35461 bis100. Die Nutzung derselben Beziehung an beiden Stellenübergängen ist didaktische Konkretisierung; kein vollständiger GS-Strukturauftrag. FSP1/2-37871 sichert Zehner/Einer,37885 eine additive Rechenübertragung; beide werden nicht mit dieser rekursiven Bündelungsanalogie gleichgesetzt. Weitere Stellenwertveränderungen und Rechenanalogien sind Grenzen dieses Anschlusses, keine neue unbestimmte Frage.",
       "remaining_scope": ""
     },
     {

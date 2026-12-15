@@ -1,7 +1,7 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-14.8",
-  "checked_on": "2026-12-14",
+  "version": "MA-2026-12-15.1",
+  "checked_on": "2026-12-15",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
   "areas": [
@@ -2174,6 +2174,12 @@
       "title": "GS Mathematik3 · Entdeckerpäckchen und multiplikative Aufgaben",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187220",
       "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_1849",
+      "title": "GS Mathematik 1/2 · Lernbereich 2: Zahl und Operation",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1849",
+      "version": "2026"
     }
   ],
   "connections": [
@@ -4178,11 +4184,11 @@
       "theme": "Zehnerbündelung im dekadischen System",
       "app_area": "MA-page912_1751",
       "status": "Begrenzter Anschluss · stufenübergreifend · dekadische Bündelung aus FSP-Bemerkung",
-      "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 2: Zahl und Operation · Bündelungsprinzip bis 100, begrenzt auf Gleichwertigkeit benachbarter Stellen",
+      "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 2: Zahl und Operation · Bündelungsprinzip bis 100, begrenzt auf Gleichwertigkeit benachbarter Stellen; zusätzlich Nutzen von Stellenwertanalogien (1849 unter1842), begrenzt auf dieselbe Zehn-zu-eins-Beziehung an zwei Stellenübergängen",
       "fsp_anchor": "FSP Lernen Mathematik Kl. 3/4 · Lernbereich 2: Die Welt um mich herum · Strukturelemente des Zahlenaufbaus bis 100; Bündelung und dekadisches Positionssystem aus Bemerkung",
       "gs_operator": "Beherrschen",
       "fsp_operator": "Beherrschen",
-      "operator_relation": "GS: Beherrschen · FSP: Beherrschen. Stufenübergreifend von GS 1/2 zu FSP 3/4. FSP35468 nennt Strukturelemente im Zahlenaufbau als Unterziel; Bündelung und dekadisches Positionssystem stehen gemeinsam in der Bemerkung. Lernzielebene Beherrschen und Zahlenraum bis 100 stammen aus35461. Die Gleichwertigkeit zehn Einer/ein Zehner und zehn Zehner/ein Hunderter ist eine didaktische Konkretisierung dieses dekadischen Bündelungsbezugs, kein wörtlicher zusätzlicher Lehrplansatz. Allgemeines Mengenbündeln und die Zehner-Einer-Zahlstruktur in FSP1/2 bleiben relevante Vorläufer; sie werden nicht mit der gesamten rekursiven Bündelungsregel gleichgesetzt. Keine vollständige GS-Zieldeckung: alle Darstellungs-/Notationsformen und Rechenverfahren mit Übertrag sind nicht abgedeckt.",
+      "operator_relation": "GS: Beherrschen · FSP: Beherrschen. Stufenübergreifend von GS 1/2 zu FSP 3/4. FSP35468 nennt Strukturelemente im Zahlenaufbau als Unterziel; Bündelung und dekadisches Positionssystem stehen gemeinsam in der Bemerkung. Lernzielebene Beherrschen und Zahlenraum bis 100 stammen aus35461. Die Gleichwertigkeit zehn Einer/ein Zehner und zehn Zehner/ein Hunderter ist eine didaktische Konkretisierung dieses dekadischen Bündelungsbezugs, kein wörtlicher zusätzlicher Lehrplansatz. Allgemeines Mengenbündeln und die Zehner-Einer-Zahlstruktur in FSP1/2 bleiben relevante Vorläufer; sie werden nicht mit der gesamten rekursiven Bündelungsregel gleichgesetzt. Keine vollständige GS-Zieldeckung: alle Darstellungs-/Notationsformen und Rechenverfahren mit Übertrag sind nicht abgedeckt. MA-225 ergänzt GS1849 unter Beherrschen1842: Dieselbe Zehn-zu-eins-Beziehung wird an den Übergängen Einer/Zehner und Zehner/Hunderter genutzt. Dieser begrenzte Analogiebezug folgt didaktisch aus der ausdrücklich genannten dekadischen Bündelung in FSP35468; er ist kein zusätzlicher wörtlicher FSP-Unterpunkt. GS bis100 und FSP bis100 sind in ihren Hauptzielen ausdrücklich belegt. Keine vollständige GS-Zieldeckung: freies Verschieben von Ziffern, alle Stellenwertveränderungen und allgemeine Rechenanalogien werden nicht mitgeprüft oder automatisch gefordert.",
       "gs_target_ids": [
         "page912_1852",
         "page912_1853",
@@ -4197,7 +4203,9 @@
         "Q-MA-page912_1853",
         "Q-MA-page912_187050",
         "Q-MA-page139_35461",
-        "Q-MA-page139_35468"
+        "Q-MA-page139_35468",
+        "Q-MA-page912_1842",
+        "Q-MA-page912_1849"
       ],
       "stage_alignment": {
         "gs_anchor_grade": "1/2",
@@ -4208,19 +4216,19 @@
         "relation": "cross-band"
       },
       "content_review_required": true,
-      "app_review_message": "Stufenübergreifend von GS 1/2 zu FSP 3/4. FSP35468 nennt Strukturelemente im Zahlenaufbau als Unterziel; Bündelung und dekadisches Positionssystem stehen gemeinsam in der Bemerkung. Lernzielebene Beherrschen und Zahlenraum bis 100 stammen aus35461. Die Gleichwertigkeit zehn Einer/ein Zehner und zehn Zehner/ein Hunderter ist eine didaktische Konkretisierung dieses dekadischen Bündelungsbezugs, kein wörtlicher zusätzlicher Lehrplansatz. Allgemeines Mengenbündeln und die Zehner-Einer-Zahlstruktur in FSP1/2 bleiben relevante Vorläufer; sie werden nicht mit der gesamten rekursiven Bündelungsregel gleichgesetzt. Keine vollständige GS-Zieldeckung: alle Darstellungs-/Notationsformen und Rechenverfahren mit Übertrag sind nicht abgedeckt.",
+      "app_review_message": "Stufenübergreifend von GS 1/2 zu FSP 3/4. FSP35468 nennt Strukturelemente im Zahlenaufbau als Unterziel; Bündelung und dekadisches Positionssystem stehen gemeinsam in der Bemerkung. Lernzielebene Beherrschen und Zahlenraum bis 100 stammen aus35461. Die Gleichwertigkeit zehn Einer/ein Zehner und zehn Zehner/ein Hunderter ist eine didaktische Konkretisierung dieses dekadischen Bündelungsbezugs, kein wörtlicher zusätzlicher Lehrplansatz. Allgemeines Mengenbündeln und die Zehner-Einer-Zahlstruktur in FSP1/2 bleiben relevante Vorläufer; sie werden nicht mit der gesamten rekursiven Bündelungsregel gleichgesetzt. Keine vollständige GS-Zieldeckung: alle Darstellungs-/Notationsformen und Rechenverfahren mit Übertrag sind nicht abgedeckt. MA-225 ergänzt GS1849 unter Beherrschen1842: Dieselbe Zehn-zu-eins-Beziehung wird an den Übergängen Einer/Zehner und Zehner/Hunderter genutzt. Dieser begrenzte Analogiebezug folgt didaktisch aus der ausdrücklich genannten dekadischen Bündelung in FSP35468; er ist kein zusätzlicher wörtlicher FSP-Unterpunkt. GS bis100 und FSP bis100 sind in ihren Hauptzielen ausdrücklich belegt. Keine vollständige GS-Zieldeckung: freies Verschieben von Ziffern, alle Stellenwertveränderungen und allgemeine Rechenanalogien werden nicht mitgeprüft oder automatisch gefordert.",
       "shared_object_suggestion": "Zehn Einer sind ein Zehner, zehn Zehner ein Hunderter – gleichwertige Bündel im Zahlaufbau.",
       "fine_goals": [
         {
           "track": "Grundschule",
-          "goal": "Das Kind ordnet im Zahlenraum bis 100 sicher zehn Einer einem Zehner und zehn Zehner einem Hunderter als gleichwertig zu.",
-          "criterion": "Die benachbarten Stellen sind im Verhältnis zehn zu eins richtig zugeordnet; der Gesamtwert bleibt gleich. Alle dargestellten Werte und Ergebnisse bleiben bis 100.",
+          "goal": "Das Kind ordnet im Zahlenraum bis 100 sicher zehn Einer einem Zehner und zehn Zehner einem Hunderter als gleichwertig zu. Dabei nutzt es dieselbe Zehn-zu-eins-Beziehung an beiden Stellenübergängen.",
+          "criterion": "Die benachbarten Stellen sind im Verhältnis zehn zu eins richtig zugeordnet; der Gesamtwert bleibt gleich. Alle dargestellten Werte und Ergebnisse bleiben bis 100. Zehn Einheiten einer Stelle entsprechen jeweils einer Einheit der nächsthöheren Stelle; diese Übereinstimmung wird für beide genannten Zuordnungen genutzt. Anzahl der Bündel, Wert eines Bündels und Gesamtwert werden unterschieden; alle relevanten Zwischen- und Endwerte bleiben bis100. Keine sprachliche Fachwortpflicht für Analogie oder Stellenwert.",
           "status": "Didaktische Konkretisierung; begrenzter Ausschnitt."
         },
         {
           "track": "FSP Lernen",
-          "goal": "Das Kind ordnet im Zahlenraum bis 100 sicher zehn Einer einem Zehner und zehn Zehner einem Hunderter als gleichwertig zu.",
-          "criterion": "Die benachbarten Stellen sind im Verhältnis zehn zu eins richtig zugeordnet; der Gesamtwert bleibt gleich. Ausgangswerte, relevante Zwischenwerte und Ergebnisse bleiben bis 100.",
+          "goal": "Das Kind ordnet im Zahlenraum bis 100 sicher zehn Einer einem Zehner und zehn Zehner einem Hunderter als gleichwertig zu. Dabei nutzt es dieselbe Zehn-zu-eins-Beziehung an beiden Stellenübergängen.",
+          "criterion": "Die benachbarten Stellen sind im Verhältnis zehn zu eins richtig zugeordnet; der Gesamtwert bleibt gleich. Ausgangswerte, relevante Zwischenwerte und Ergebnisse bleiben bis 100. Zehn Einheiten einer Stelle entsprechen jeweils einer Einheit der nächsthöheren Stelle; diese Übereinstimmung wird für beide genannten Zuordnungen genutzt. Anzahl der Bündel, Wert eines Bündels und Gesamtwert werden unterschieden; alle relevanten Zwischen- und Endwerte bleiben bis100. Keine sprachliche Fachwortpflicht für Analogie oder Stellenwert.",
           "status": "Didaktische Konkretisierung; begrenzter Ausschnitt.",
           "scope_status": "explicit",
           "range_max": 100
@@ -4233,7 +4241,8 @@
         "context_only_gs_ids": [
           "page912_1852",
           "page912_1853"
-        ]
+        ],
+        "additional_gs": "1849 unter Beherrschen1842, eigene GS-Hierarchie. Analogie der beiden Zehn-zu-eins-Übergänge didaktisch aus FSP35468; keine Übernahme der Rechenebene aus35470/35485."
       },
       "fsp_scope": {
         "status": "explicit",
@@ -4244,8 +4253,24 @@
           "Q-MA-page139_35461",
           "Q-MA-page139_35468"
         ],
-        "planning_rule": "Nur nichtnegative ganze Zahlen; dargestellter Gesamtwert, relevante Zwischenwerte und Ergebnisse bleiben bis 100. Auf Einer, Zehner und Hunderter begrenzen; keine Tausender oder schriftlichen Übertragsverfahren ergänzen."
-      }
+        "planning_rule": "Nur nichtnegative ganze Zahlen; dargestellter Gesamtwert, relevante Zwischenwerte und Ergebnisse bleiben bis 100. Auf Einer, Zehner und Hunderter begrenzen; keine Tausender oder schriftlichen Übertragsverfahren ergänzen. Dieselbe Zehn-zu-eins-Beziehung nur an den beiden genannten Übergängen; Bündelanzahl, Bündelwert und Gesamtwert getrennt halten. Beide Seiten der Gleichwertigkeit und alle Zwischen-/Endwerte bis100."
+      },
+      "additional_gs_target_groups": [
+        {
+          "target_ids": [
+            "page912_1842",
+            "page912_1849"
+          ],
+          "operator": "Beherrschen",
+          "scope": "Wiederkehrende Zehn-zu-eins-Beziehung Einer/Zehner und Zehner/Hunderter im Zahlenraum bis100; keine vollständige Stellenwertanalogie-Deckung.",
+          "context_only_ids": [
+            "page912_1842"
+          ],
+          "covered_ids": [
+            "page912_1849"
+          ]
+        }
+      ]
     },
     {
       "id": "MA-026",
@@ -4605,7 +4630,7 @@
       "fsp_anchor": "FSP Lernen Mathematik Kl. 1/2 · Lernbereich 2: Die Welt um mich herum · Rechenvorteil bei einem zusätzlichen Zehner im ersten Summanden; Bemerkungsbeispiel unter Einblick gewinnen, ausdrücklich bis 20",
       "gs_operator": "Kennen",
       "fsp_operator": "Einblick gewinnen",
-      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP 1/2 bis 20, ausdrücklich in der ausgewählten Unterzielzeile zu Rechenwegen und Rechenvorteilen (37885). Der begrenzte Anschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Anschluss. GS verlangt Kennen, FSP Einblick gewinnen. Der FSP-Unterpunkt nennt Rechenwege und Rechenvorteile bis 20; die konkrete Strategie stammt aus seiner Bemerkung und wird hier didaktisch eingegrenzt. Die niedrigere FSP-Zahlengrenze ist kein Ausschlussgrund. Gedächtnismäßiges Verfügen über Grundaufgaben allein belegt noch nicht das Ableiten neuer Ergebnisse. Bestehende Mengen-, Stellenwert- und Operationskarten bleiben eigene Gegenstände. Es werden keine konkreten Rechenaufgaben oder Hilfsmittel vorgeschlagen. Der ausgewählte Weg verändert den ersten Summanden einer bekannten Eineraddition um einen zusätzlichen Zehner; der zweite Summand bleibt gleich. Die Summe wächst entsprechend um einen Zehner. Das Wort Übertragen im FSP-Bemerkungsbeispiel bezeichnet den Rechenweg, keine zusätzliche amtliche Lernzielebene. Andere Stellenwertübertragungen, Subtraktion und allgemeines Zurückführen auf sämtliche Grundaufgaben bleiben offen. Die Anschlussfrage zu GS-Stellenwertanalogien1849 unter Beherrschen wird damit nicht pauschal abgeschlossen.",
+      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP 1/2 bis 20, ausdrücklich in der ausgewählten Unterzielzeile zu Rechenwegen und Rechenvorteilen (37885). Der begrenzte Anschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Anschluss. GS verlangt Kennen, FSP Einblick gewinnen. Der FSP-Unterpunkt nennt Rechenwege und Rechenvorteile bis 20; die konkrete Strategie stammt aus seiner Bemerkung und wird hier didaktisch eingegrenzt. Die niedrigere FSP-Zahlengrenze ist kein Ausschlussgrund. Gedächtnismäßiges Verfügen über Grundaufgaben allein belegt noch nicht das Ableiten neuer Ergebnisse. Bestehende Mengen-, Stellenwert- und Operationskarten bleiben eigene Gegenstände. Es werden keine konkreten Rechenaufgaben oder Hilfsmittel vorgeschlagen. Der ausgewählte Weg verändert den ersten Summanden einer bekannten Eineraddition um einen zusätzlichen Zehner; der zweite Summand bleibt gleich. Die Summe wächst entsprechend um einen Zehner. Das Wort Übertragen im FSP-Bemerkungsbeispiel bezeichnet den Rechenweg, keine zusätzliche amtliche Lernzielebene. Andere Stellenwertübertragungen, Subtraktion und allgemeines Zurückführen auf sämtliche Grundaufgaben bleiben offen. GS-Stellenwertanalogien1849 unter Beherrschen sind seitMA225 aufMA025 für den begrenzten Bündelungsbezug entschieden; dieser Rechenanschluss erhält dadurch keine zusätzliche Strukturzielzuordnung.",
       "gs_target_ids": [
         "page912_1857",
         "page912_1862",
@@ -4633,7 +4658,7 @@
         "relation": "same-band"
       },
       "content_review_required": true,
-      "app_review_message": "Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP 1/2 bis 20, ausdrücklich in der ausgewählten Unterzielzeile zu Rechenwegen und Rechenvorteilen (37885). Der begrenzte Anschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Anschluss. GS verlangt Kennen, FSP Einblick gewinnen. Der FSP-Unterpunkt nennt Rechenwege und Rechenvorteile bis 20; die konkrete Strategie stammt aus seiner Bemerkung und wird hier didaktisch eingegrenzt. Die niedrigere FSP-Zahlengrenze ist kein Ausschlussgrund. Gedächtnismäßiges Verfügen über Grundaufgaben allein belegt noch nicht das Ableiten neuer Ergebnisse. Bestehende Mengen-, Stellenwert- und Operationskarten bleiben eigene Gegenstände. Es werden keine konkreten Rechenaufgaben oder Hilfsmittel vorgeschlagen. Der ausgewählte Weg verändert den ersten Summanden einer bekannten Eineraddition um einen zusätzlichen Zehner; der zweite Summand bleibt gleich. Die Summe wächst entsprechend um einen Zehner. Das Wort Übertragen im FSP-Bemerkungsbeispiel bezeichnet den Rechenweg, keine zusätzliche amtliche Lernzielebene. Andere Stellenwertübertragungen, Subtraktion und allgemeines Zurückführen auf sämtliche Grundaufgaben bleiben offen. Die Anschlussfrage zu GS-Stellenwertanalogien1849 unter Beherrschen wird damit nicht pauschal abgeschlossen.",
+      "app_review_message": "Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP 1/2 bis 20, ausdrücklich in der ausgewählten Unterzielzeile zu Rechenwegen und Rechenvorteilen (37885). Der begrenzte Anschluss belegt keine vollständige GS-Zieldeckung. Stufenbandpassender Anschluss. GS verlangt Kennen, FSP Einblick gewinnen. Der FSP-Unterpunkt nennt Rechenwege und Rechenvorteile bis 20; die konkrete Strategie stammt aus seiner Bemerkung und wird hier didaktisch eingegrenzt. Die niedrigere FSP-Zahlengrenze ist kein Ausschlussgrund. Gedächtnismäßiges Verfügen über Grundaufgaben allein belegt noch nicht das Ableiten neuer Ergebnisse. Bestehende Mengen-, Stellenwert- und Operationskarten bleiben eigene Gegenstände. Es werden keine konkreten Rechenaufgaben oder Hilfsmittel vorgeschlagen. Der ausgewählte Weg verändert den ersten Summanden einer bekannten Eineraddition um einen zusätzlichen Zehner; der zweite Summand bleibt gleich. Die Summe wächst entsprechend um einen Zehner. Das Wort Übertragen im FSP-Bemerkungsbeispiel bezeichnet den Rechenweg, keine zusätzliche amtliche Lernzielebene. Andere Stellenwertübertragungen, Subtraktion und allgemeines Zurückführen auf sämtliche Grundaufgaben bleiben offen. GS-Stellenwertanalogien1849 unter Beherrschen sind seitMA225 aufMA025 für den begrenzten Bündelungsbezug entschieden; dieser Rechenanschluss erhält dadurch keine zusätzliche Strukturzielzuordnung.",
       "shared_object_suggestion": "Ein Zehner mehr im ersten Summanden, derselbe zweite Summand – die Summe wächst um einen Zehner.",
       "fine_goals": [
         {
