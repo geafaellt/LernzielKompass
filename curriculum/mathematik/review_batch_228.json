@@ -91,14 +91,23 @@
       "test-mathematik-scope.py",
       "check-mathematik-inventory.py",
       "check-learning-objects.py",
-      "check-mathematik-live-ma-228.cjs (local)"
+      "check-mathematik-live-ma-228.cjs (local)",
+      "check-mathematik-live-ma-228.cjs (live)"
     ],
     "integrity": "156 andere Karten, Lernzielebenendatei und Deutsch-Abschluss unverändert. Root/Dist byte-identisch.",
     "browser": "Gezielte lokale PrüfungMA031 bestanden: Quellen, Bereich in Karte/Zielen/Output, Zielübernahme, leere Aufgaben/Hilfsmittel, Entwurfserhalt und mobile Breiten320/390. Keine Gesamtprüfung aller Karten.",
     "correction": "Fortsetzungszeile187073 war bereits im Fragenregister offen, CSV verwendete nur Anschlussfrage. Expliziten offenen Status ergänzt; keine neue fachliche Prüfung/Zählung dieser Zeile."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.497"
+    "batch": "MA-228",
+    "status": "published",
+    "app_version": "1.497",
+    "commit": "330b1684330dab6ea62d418b5361592a20f9c93f",
+    "pages_run": "https://github.com/geafaellt/LernzielKompass/actions/runs/49577964444",
+    "pages_status": "success",
+    "live_sha256": "100dc9925ba69a0fb3a1bccdfa0dbdf5f7a728f09d820dc4217eb489c2959435",
+    "live_comparison": "Byte-identisch mit index.html und dist/index.html.",
+    "live_browser": "Gezielte MA031-Prüfung lokal und live bestanden: Quellen, Bereich in Karte/Zielen/Output, Zielübernahme, leere Aufgaben/Hilfsmittel, Entwurfserhalt, mobile320/390. Keine Gesamtprüfung aller Karten; frühere andere Prüfpakete dadurch nicht nachträglich als bestanden behauptet.",
+    "checked_date": "2026-12-15"
   }
 }
