@@ -1,0 +1,104 @@
+{
+  "id": "MA-228",
+  "date": "2026-12-15",
+  "base_commit": "38024c28a8d524b1c9840654946213b10d93ff08",
+  "status": "resolved_with_documented_limits",
+  "decision": "MA-228: Verdoppelstrategie187057 aufMA031 stufengleich als begrenzter didaktischer Sonderfall der belegten additiven Nachbarstrategie37885 abgeschlossen: Eine bereits bekannte Verdopplungssumme wird für die Addition mit um eins größerem zweiten Summanden genutzt. Gleiche positive Ausgangssummanden sind die didaktische Auswahl, kein wörtlicher FSP-Verdoppelauftrag. Das bekannte Verdopplungsergebnis ist Voraussetzung, nicht neu behaupteter FSP-Grundfakt. GS Kennen1857 bis100/FSP Einblick gewinnen37851, Rechenwege37885 ausdrücklich bis20. Beide Bänder geprüft; ausdrücklicher Mengenverdoppelbeleg35437 ist kein automatischer Strategiebeleg. Kein vollständiger Verdoppelstrategie-/Subtraktionsanschluss.",
+  "source_review": {
+    "checked_online": true,
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187057",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37885",
+    "fsp12": "37863 Addition und37885 Rechenwege mit ausdrücklich gezeigter Nachbarbeziehung unter Einblick gewinnen37851. Gleiche Start-Summanden sind zulässiger didaktischer Unterfall; Bekanntheit des Doppelergebnisses wird individuell vorausgesetzt, nicht aus Grundaufgaben37869 automatisch gefolgert.",
+    "fsp34": "35437 nennt Verdoppeln unter Einblick gewinnen35435 im Verteilungskontext.35440 gleiche Summanden und35442 Kern-/Nachbarbezüge unter Kennen35439 sowie35485 bekannte Aufgaben unter Übertragen35470 liefern verwandte Inhalte. Sie rechtfertigen keine Gleichsetzung von Mengenverdoppeln und ganzer additiver/subtraktiver Strategie. Der konkrete stufengleiche Nachbarbeleg37885 wird für den engen Sonderfall bevorzugt.",
+    "method": "Amtliche HTML-Zielzeilen und Bemerkungen erneut gelesen; MA022 und BestandskarteMA031 geprüft. Keine neue PDF-Bildprüfung."
+  },
+  "prerequisites": "Bekannte Verdopplungssumme zweier gleicher positiver ganzer Summanden und Verständnis, dass eine Erhöhung des zweiten Summanden um eins die Summe um eins erhöht. Keine Aufgabe, Lernhandlung oder Hilfsmittel automatisch vorgeben.",
+  "scope_review": "GS bis100 unter1857, FSP bis20 ausdrücklich37885. Alle Startwerte, beide Summanden der Ausgangs-/Zieladdition, bekannte doppelte Summe und Zielsumme begrenzt. FSP-Sonderfall1..9 folgt aus2a+1<=20 und positiv-ganzzahliger Auswahl, keine amtliche eigene Grenze. Allgemeiner MA031-Nachbarfall mit nichtnegativen Zahlen unverändert.",
+  "limits": "Kein unbekanntes Doppelergebnis erarbeiten, keine allgemeine Strategiewahl, keine Minus-eins- oder Subtraktionsstrategie, keine vollständige GS-Deckung. Diese Grenzen sind keine neue unspezifische offene Frage.",
+  "modified_cards": [
+    "MA-031"
+  ],
+  "new_cards": [],
+  "counts": {
+    "cards": 157,
+    "sources": 346,
+    "open_questions": 18,
+    "new_first_reviews": 0,
+    "newly_closed_row_decisions": 1
+  },
+  "individual_review_counts_before": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 65,
+    "closure_review_required": 172,
+    "open_connection_decision": 19,
+    "pending_row_decisions": 424,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 29,
+        "closure_review_required": 107,
+        "open_connection_decision": 16
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "individual_review_counts_after": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 66,
+    "closure_review_required": 172,
+    "open_connection_decision": 18,
+    "pending_row_decisions": 423,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 30,
+        "closure_review_required": 107,
+        "open_connection_decision": 15
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "next_step": "Sprachzeile page912_187073 abschließen: die14 offenen Additions-/Subtraktionsbegriffe einzeln gegen beide FSP-Bänder prüfen; bestehender Summe-Anschluss bleibt erhalten. Explizite Bemerkungsbegriffe, sprachliches Beschreiben von Operationen und eigenständige Fachwortpflicht unterscheiden. Belegte didaktische Teilanschlüsse samt Kartenintegration im selben Paket; anschließend Aufteilen/Rest187075. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "local_passed",
+    "checks": [
+      "update-mathematik.py",
+      "prepare-pages.py",
+      "check-deutsch.py",
+      "check-mathematik.py",
+      "test-mathematik-scope.py",
+      "check-mathematik-inventory.py",
+      "check-learning-objects.py",
+      "check-mathematik-live-ma-228.cjs (local)"
+    ],
+    "integrity": "156 andere Karten, Lernzielebenendatei und Deutsch-Abschluss unverändert. Root/Dist byte-identisch.",
+    "browser": "Gezielte lokale PrüfungMA031 bestanden: Quellen, Bereich in Karte/Zielen/Output, Zielübernahme, leere Aufgaben/Hilfsmittel, Entwurfserhalt und mobile Breiten320/390. Keine Gesamtprüfung aller Karten.",
+    "correction": "Fortsetzungszeile187073 war bereits im Fragenregister offen, CSV verwendete nur Anschlussfrage. Expliziten offenen Status ergänzt; keine neue fachliche Prüfung/Zählung dieser Zeile."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.497"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-227",
+  "last_batch": "MA-228",
   "complete": false,
   "counts": {
     "cards": 157,
@@ -4398,10 +4398,23 @@
       "operator": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1849",
       "version": "2026"
+    },
+    "page912_187057": {
+      "id": "page912_187057",
+      "level": 3,
+      "parent_target_id": "page912_1857",
+      "target": "Verdoppeln",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187057",
+      "grade": "1/2",
+      "area_id": "MA-page912_1751",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "version": "2026",
+      "operator": ""
     }
   },
-  "next_id": "page912_187057",
-  "next_step": "Verdoppeln als additive Strategie page912_187057 unter Kennen1857 abschließen. FSP1/2 Rechenwege37885 und FSP3/4 Verdoppeln35437 unter Einblick gewinnen35435 sowie gleiche Summanden35440/Strategien35442/35485 prüfen. MengenverdopplungMA011 nicht als vollständigen Strategieanschluss oder falsche GS-Lernzielebene übernehmen. Belegte didaktische Verbindung einschließlich Zahlen-/Zwischenergebnisgrenzen integrieren; keine offene Frage allein wegen Teildeckung. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187073",
+  "next_step": "Sprachzeile page912_187073 abschließen: die14 offenen Additions-/Subtraktionsbegriffe einzeln gegen beide FSP-Bänder prüfen; bestehender Summe-Anschluss bleibt erhalten. Explizite Bemerkungsbegriffe, sprachliches Beschreiben von Operationen und eigenständige Fachwortpflicht unterscheiden. Belegte didaktische Teilanschlüsse samt Kartenintegration im selben Paket; anschließend Aufteilen/Rest187075. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4776,27 +4789,8 @@
       "decision": "Beide Bänder inMA174 geprüft.3/4-Strategien und lokale Umkehrbezüge bleiben positive Kandidaten, belegen aber nicht automatisch die Entscheidung auch widersprüchlicher Vorgaben.1/2-38035 benennt den gewählten Gegenstand ausdrücklich. Kein Ausschluss wegen kleineren Zahlenraums."
     }
   },
-  "last_review_file": "review_batch_227.json",
+  "last_review_file": "review_batch_228.json",
   "open_questions": [
-    {
-      "gs_id": "page912_187057",
-      "scope": "Verdoppeln als Strategie zum Lösen von Additions-/Subtraktionsaufgaben, abgegrenzt vom bereits belegten Verdoppeln von Mengen und Zahlbeziehungen.",
-      "status": "offen",
-      "reason": "Positiver inhaltlicher FSP3/4-Beleg35437 und MA-011 bleiben erhalten. Der Strategiebezug zu GS187057 unter Kennen ist gegenüber dem Mengen-/Zahlbeziehungsbezug unter Beherrschen noch gesondert zu entscheiden. FSP1/2 nennt Rechenwege und Grundaufgaben, aber nicht ausdrücklich eine additive Verdoppelstrategie; FSP3/4 nennt Verdoppeln im Verteilungskontext und gleiche Summanden im Multiplikationskontext. Keine pauschale Nichtanschlussentscheidung und kein Ausschluss wegen Zahlenraum.",
-      "candidate_ids": [
-        "page139_37863",
-        "page139_37869",
-        "page139_37885",
-        "page139_35435",
-        "page139_35437",
-        "page139_35439",
-        "page139_35440",
-        "page139_35442",
-        "page139_35475",
-        "page139_35485"
-      ],
-      "follow_up": "Prüfen, ob der ausdrückliche Verdoppelbeleg einen didaktisch begrenzten additiven Strategiezugang trägt; tatsächliche Hauptoperatoren und Verteilungskontext erhalten. MA-011 nicht ungeprüft mit anderem GS-Hauptoperator wiederverwenden oder doppelt zählen."
-    },
     {
       "gs_id": "page912_187073",
       "scope": "Verwendung der übrigen 14 Fachwörter: Addition, plus, addieren, Summand, Subtraktion, minus, subtrahieren, Differenz, Minuend, Subtrahend, Tauschaufgabe, Umkehraufgabe, Zahlenfolge, Aufgabenfamilie.",
@@ -9266,6 +9260,27 @@
       "reason": "FSP-Zahlwortzuordnung ist keine metasprachliche Unterscheidung von Zahlwort/Ziffer/Zahl. Benennen der Nachbarzahlen belegt zunächst Zahlenbenennung; Vergleichszeichen und Mengenformulierungen sind nicht automatisch derselbe Sprachbeleg wie die GS-Zahlenvergleichsformulierungen. Die gezielt belegten Zwischen-/Paritätsausschnitte bleiben davon getrennt.",
       "last_review": "MA-227",
       "resolution": "MA-227: Sprachzeile187049 mit dokumentierten Teilanschlüssen abgeschlossen. MA021 ergänzt die sprachliche Bedeutung von kleiner/größer/gleich zum ausdrücklich belegten Zahlenvergleich37956, didaktisch verbunden mit unterstützter Sprachbegleitung37739. MA022 ergänzt Nachbarzehner als didaktische Benennung der in35466 ausdrücklich bezeichneten Zahlbeziehung, unterstützt durch Sachverhaltsbeschreibung35415. Zwischen-BeziehungMA014 und gerade/ungeradeMA023 bleiben erhalten. Eigenständiges Verwenden der metasprachlichen Begriffe Zahlwort/Ziffer/Zahl sowie der Nominalbegriffe Vorgänger/Nachfolger ist durch Zahlenlesen, Zuordnen und Nachbarzahlenbenennen nicht hinreichend als eigener Fachwortauftrag belegt. Keine gesamte Sprachzieldeckung, keine bloße Ablehnung wegen anderen Wortlauts und kein Verbot didaktischer Wortwahl."
+    },
+    {
+      "gs_id": "page912_187057",
+      "scope": "Verdoppeln als Strategie zum Lösen von Additions-/Subtraktionsaufgaben, abgegrenzt vom bereits belegten Verdoppeln von Mengen und Zahlbeziehungen.",
+      "status": "resolved_with_documented_limits",
+      "reason": "Positiver inhaltlicher FSP3/4-Beleg35437 und MA-011 bleiben erhalten. Der Strategiebezug zu GS187057 unter Kennen ist gegenüber dem Mengen-/Zahlbeziehungsbezug unter Beherrschen noch gesondert zu entscheiden. FSP1/2 nennt Rechenwege und Grundaufgaben, aber nicht ausdrücklich eine additive Verdoppelstrategie; FSP3/4 nennt Verdoppeln im Verteilungskontext und gleiche Summanden im Multiplikationskontext. Keine pauschale Nichtanschlussentscheidung und kein Ausschluss wegen Zahlenraum.",
+      "candidate_ids": [
+        "page139_37863",
+        "page139_37869",
+        "page139_37885",
+        "page139_35435",
+        "page139_35437",
+        "page139_35439",
+        "page139_35440",
+        "page139_35442",
+        "page139_35475",
+        "page139_35485"
+      ],
+      "follow_up": "Prüfen, ob der ausdrückliche Verdoppelbeleg einen didaktisch begrenzten additiven Strategiezugang trägt; tatsächliche Hauptoperatoren und Verteilungskontext erhalten. MA-011 nicht ungeprüft mit anderem GS-Hauptoperator wiederverwenden oder doppelt zählen.",
+      "last_review": "MA-228",
+      "resolution": "MA-228: Verdoppelstrategie187057 aufMA031 stufengleich als begrenzter didaktischer Sonderfall der belegten additiven Nachbarstrategie37885 abgeschlossen: Eine bereits bekannte Verdopplungssumme wird für die Addition mit um eins größerem zweiten Summanden genutzt. Gleiche positive Ausgangssummanden sind die didaktische Auswahl, kein wörtlicher FSP-Verdoppelauftrag. Das bekannte Verdopplungsergebnis ist Voraussetzung, nicht neu behaupteter FSP-Grundfakt. GS Kennen1857 bis100/FSP Einblick gewinnen37851, Rechenwege37885 ausdrücklich bis20. Beide Bänder geprüft; ausdrücklicher Mengenverdoppelbeleg35437 ist kein automatischer Strategiebeleg. Kein vollständiger Verdoppelstrategie-/Subtraktionsanschluss."
     }
   ],
   "learning_level_reviews": {
@@ -9671,16 +9686,16 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 65,
+      "decided_with_limits": 66,
       "closure_review_required": 172,
-      "open_connection_decision": 19,
-      "pending_row_decisions": 424,
+      "open_connection_decision": 18,
+      "pending_row_decisions": 423,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 29,
+          "decided_with_limits": 30,
           "closure_review_required": 107,
-          "open_connection_decision": 16
+          "open_connection_decision": 15
         },
         "3": {
           "closure_review_required": 63,

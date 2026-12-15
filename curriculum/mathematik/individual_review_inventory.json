@@ -1,5 +1,5 @@
 {
-  "version": "MA-227",
+  "version": "MA-228",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,16 +41,16 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 65,
+    "decided_with_limits": 66,
     "closure_review_required": 172,
-    "open_connection_decision": 19,
-    "pending_row_decisions": 424,
+    "open_connection_decision": 18,
+    "pending_row_decisions": 423,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 29,
+        "decided_with_limits": 30,
         "closure_review_required": 107,
-        "open_connection_decision": 16
+        "open_connection_decision": 15
       },
       "3": {
         "closure_review_required": 63,
@@ -1643,11 +1643,11 @@
       "target": "Verdoppeln",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187057",
-      "status": "open_connection_decision",
-      "reason": "Konkrete offene Anschlussfrage im Register.",
+      "status": "decided_with_limits",
+      "reason": "MA-228: Verdoppelstrategie187057 aufMA031 stufengleich als begrenzter didaktischer Sonderfall der belegten additiven Nachbarstrategie37885 abgeschlossen: Eine bereits bekannte Verdopplungssumme wird für die Addition mit um eins größerem zweiten Summanden genutzt. Gleiche positive Ausgangssummanden sind die didaktische Auswahl, kein wörtlicher FSP-Verdoppelauftrag. Das bekannte Verdopplungsergebnis ist Voraussetzung, nicht neu behaupteter FSP-Grundfakt. GS Kennen1857 bis100/FSP Einblick gewinnen37851, Rechenwege37885 ausdrücklich bis20. Beide Bänder geprüft; ausdrücklicher Mengenverdoppelbeleg35437 ist kein automatischer Strategiebeleg. Kein vollständiger Verdoppelstrategie-/Subtraktionsanschluss.",
       "audit_present": true,
-      "audit_cards": "",
-      "audit_evidence": "MA-022: Kandidaten beider FSP-Bänder geprüft; Strategie-Anschlussfrage offen. Positiver Verdoppelbezug in MA-011, aber keine automatische Übernahme des anderen GS-Hauptoperators. Kein begründeter Nichtanschluss; keine neue Karte/Abdeckung.",
+      "audit_cards": "MA-031",
+      "audit_evidence": "MA-228: Verdoppelstrategie187057 aufMA031 stufengleich als begrenzter didaktischer Sonderfall der belegten additiven Nachbarstrategie37885 abgeschlossen: Eine bereits bekannte Verdopplungssumme wird für die Addition mit um eins größerem zweiten Summanden genutzt. Gleiche positive Ausgangssummanden sind die didaktische Auswahl, kein wörtlicher FSP-Verdoppelauftrag. Das bekannte Verdopplungsergebnis ist Voraussetzung, nicht neu behaupteter FSP-Grundfakt. GS Kennen1857 bis100/FSP Einblick gewinnen37851, Rechenwege37885 ausdrücklich bis20. Beide Bänder geprüft; ausdrücklicher Mengenverdoppelbeleg35437 ist kein automatischer Strategiebeleg. Kein vollständiger Verdoppelstrategie-/Subtraktionsanschluss.",
       "remaining_scope": ""
     },
     {
@@ -1871,7 +1871,7 @@
       "reason": "Konkrete offene Anschlussfrage im Register.",
       "audit_present": true,
       "audit_cards": "MA-041",
-      "audit_evidence": "MA-029: teilweise geprüft. Der Begriff Summe ist in der FSP-Bemerkung zu 37927 ausdrücklich als Differenzierung beim Rechnen mit Geldbeträgen genannt. Die Karte konkretisiert diesen Hinweis didaktisch als Begriffszugang zum Ergebnis einer Addition in einer Geldsachsituation. GS-Kennen stammt aus 1857, FSP-Einblick gewinnen aus 37913. GS verwendet das Fachwort; FSP erschließt seine Bedeutung mit sprachlicher Unterstützung. Der Differenzierungshinweis wird nicht zu einer für alle verbindlichen gleichwertigen Fachwortanforderung erweitert. Hinweis zum Zahlenraum: GS bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Ziel 37739 abgeleitet. Nur ganze Geldbeträge in derselben Einheit Euro oder Cent. Die FSP-Zielzeile 37927 nennt keine eigene Obergrenze; 20 Euro bzw. 20 Cent sind keine wörtlichen Lehrplangrenzen. Keine vollständige GS-Zieldeckung. Rest: Die übrigen 14 Fachwörter der GS-Zeile, selbstständiges flexibles Verwenden der gesamten Fachwortliste, andere Sachkontexte und GS-Zahlenraum oberhalb 20. Keine vollständige GS-Zieldeckung. Übrige Fachwortverwendung bleibt Anschlussfrage; siehe review_batch_029.json.",
+      "audit_evidence": "MA-029: teilweise geprüft. Der Begriff Summe ist in der FSP-Bemerkung zu 37927 ausdrücklich als Differenzierung beim Rechnen mit Geldbeträgen genannt. Die Karte konkretisiert diesen Hinweis didaktisch als Begriffszugang zum Ergebnis einer Addition in einer Geldsachsituation. GS-Kennen stammt aus 1857, FSP-Einblick gewinnen aus 37913. GS verwendet das Fachwort; FSP erschließt seine Bedeutung mit sprachlicher Unterstützung. Der Differenzierungshinweis wird nicht zu einer für alle verbindlichen gleichwertigen Fachwortanforderung erweitert. Hinweis zum Zahlenraum: GS bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Ziel 37739 abgeleitet. Nur ganze Geldbeträge in derselben Einheit Euro oder Cent. Die FSP-Zielzeile 37927 nennt keine eigene Obergrenze; 20 Euro bzw. 20 Cent sind keine wörtlichen Lehrplangrenzen. Keine vollständige GS-Zieldeckung. Rest: Die übrigen 14 Fachwörter der GS-Zeile, selbstständiges flexibles Verwenden der gesamten Fachwortliste, andere Sachkontexte und GS-Zahlenraum oberhalb 20. Keine vollständige GS-Zieldeckung. Übrige Fachwortverwendung bleibt Anschlussfrage; siehe review_batch_029.json. MA-228 Fortsetzung: konkrete Sprachanschlussfrage weiterhin offen; keine neue fachliche Prüfung dieser Zeile gezählt.",
       "remaining_scope": "Die übrigen 14 Fachwörter der GS-Zeile, selbstständiges flexibles Verwenden der gesamten Fachwortliste, andere Sachkontexte und GS-Zahlenraum oberhalb 20. Keine vollständige GS-Zieldeckung."
     },
     {

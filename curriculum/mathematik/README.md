@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-227
+# Mathematik-Abgleich · MA-228
 
-**Aktueller Fortsetzungspunkt MA-227:** Verdoppeln als additive Strategie page912_187057 unter Kennen1857 abschließen. FSP1/2 Rechenwege37885 und FSP3/4 Verdoppeln35437 unter Einblick gewinnen35435 sowie gleiche Summanden35440/Strategien35442/35485 prüfen. MengenverdopplungMA011 nicht als vollständigen Strategieanschluss oder falsche GS-Lernzielebene übernehmen. Belegte didaktische Verbindung einschließlich Zahlen-/Zwischenergebnisgrenzen integrieren; keine offene Frage allein wegen Teildeckung. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-228:** Sprachzeile page912_187073 abschließen: die14 offenen Additions-/Subtraktionsbegriffe einzeln gegen beide FSP-Bänder prüfen; bestehender Summe-Anschluss bleibt erhalten. Explizite Bemerkungsbegriffe, sprachliches Beschreiben von Operationen und eigenständige Fachwortpflicht unterscheiden. Belegte didaktische Teilanschlüsse samt Kartenintegration im selben Paket; anschließend Aufteilen/Rest187075. Deutsch bleibt abgeschlossen.
 
-MA227 schließt Sprachzeile187049 ab: Vergleichssprache aufMA021 und Bezeichnung Nachbarzehner aufMA022 didaktisch ergänzt; bestehende Zwischen-/Paritätsbezüge erhalten. Keine gesamte Fachwortliste als gedeckt ausgegeben.157 Karten,345 Quellenanker,19 Registerfragen;424 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,19 konkrete Fragen,172 Alt-Abschlussstatus). App1.496.
+MA228 schließt187057 mit bekanntem Verdopplungsergebnis als Start einer Plus-eins-Nachbarableitung aufMA031 ab. Stufengleicher didaktischer Sonderfall, GS100/FSP20 ausdrücklich; keine gesamte Verdoppelstrategie.157 Karten,346 Quellenanker,18 Registerfragen;423 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,18 konkrete Fragen,172 Alt-Abschlussstatus). App1.497.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -2772,3 +2772,10 @@ Sprachentscheidung page912_187049 abschließen: Zahlwort/Ziffer/Zahl, Vorgänger
 MA227 schließt Sprachzeile187049 ab: Vergleichssprache aufMA021 und Bezeichnung Nachbarzehner aufMA022 didaktisch ergänzt; bestehende Zwischen-/Paritätsbezüge erhalten. Keine gesamte Fachwortliste als gedeckt ausgegeben.157 Karten,345 Quellenanker,19 Registerfragen;424 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,19 konkrete Fragen,172 Alt-Abschlussstatus). App1.496.
 
 Verdoppeln als additive Strategie page912_187057 unter Kennen1857 abschließen. FSP1/2 Rechenwege37885 und FSP3/4 Verdoppeln35437 unter Einblick gewinnen35435 sowie gleiche Summanden35440/Strategien35442/35485 prüfen. MengenverdopplungMA011 nicht als vollständigen Strategieanschluss oder falsche GS-Lernzielebene übernehmen. Belegte didaktische Verbindung einschließlich Zahlen-/Zwischenergebnisgrenzen integrieren; keine offene Frage allein wegen Teildeckung. Deutsch bleibt abgeschlossen.
+
+
+## MA-228 · Bekannte Verdopplung als Nachbarstrategie
+
+MA228 schließt187057 mit bekanntem Verdopplungsergebnis als Start einer Plus-eins-Nachbarableitung aufMA031 ab. Stufengleicher didaktischer Sonderfall, GS100/FSP20 ausdrücklich; keine gesamte Verdoppelstrategie.157 Karten,346 Quellenanker,18 Registerfragen;423 ausstehende Zeilenentscheidungen (233 ohne Einzelzeilenaudit,18 konkrete Fragen,172 Alt-Abschlussstatus). App1.497.
+
+Sprachzeile page912_187073 abschließen: die14 offenen Additions-/Subtraktionsbegriffe einzeln gegen beide FSP-Bänder prüfen; bestehender Summe-Anschluss bleibt erhalten. Explizite Bemerkungsbegriffe, sprachliches Beschreiben von Operationen und eigenständige Fachwortpflicht unterscheiden. Belegte didaktische Teilanschlüsse samt Kartenintegration im selben Paket; anschließend Aufteilen/Rest187075. Deutsch bleibt abgeschlossen.
