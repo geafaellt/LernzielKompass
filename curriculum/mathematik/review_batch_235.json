@@ -1,0 +1,132 @@
+{
+  "id": "MA-235",
+  "date": "2026-12-16",
+  "base_commit": "100f2bd716feba6ac9d671dc05f0ed0efa212433",
+  "status": "resolved_with_documented_limits",
+  "decision": "MA235:187120 mit vorbereitendem TeilanschlussMA159 abgeschlossen; Einheitenwahl und benachbarte Umrechnung ohne hinreichend bestimmten zusätzlichen Anschluss entschieden. MA235: Vorbereitender Anschluss ausschließlich zur GS-Bemerkung187120: größere Einheit sowie veränderte Maßzahl bei gleichbleibender Strecke. FSP35515 nennt1m=100cm ausdrücklich unterÜbertragen35511. Daraus wird didaktisch die Zuordnung derselben Länge zu beiden Angaben und der Vergleich der Einheitslängen1m und1cm konkretisiert.1m ist länger als1cm, während1m und100cm gleich lang sind. Maßzahl und Größe sind zu unterscheiden. GS Kennen1922, FSP Übertragen35511; Vergleichen/Zuordnen sind Zielhandlungen, keine zusätzlichen Lernzielebenen. Keine vollständige GS-Zieldeckung: m/cm ist in der GS-Einheitenfolge mm/cm/dm/m nicht benachbart. Kein Nachweis benachbarten Umrechnens, eines allgemeinen Umrechnungsverfahrens oder selbstständiger zweckmäßiger Einheitenwahl. Weitere Längen, gemischte Angaben, Kommaschreibweisen und Rechnungen sind nicht Bestandteil dieses Vorbereitungsanschlusses. FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519.",
+  "source_review": {
+    "checked_online": true,
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187120",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35515",
+    "method": "Amtliche HTML-Fassungen2026/2019, Zielhierarchie und Bemerkungsspalten beider Bänder erneut geprüft,MA059 gegengeprüft. Keine neue PDF-Bildprüfung.",
+    "candidate_decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
+  },
+  "aspects": [
+    {
+      "aspect": "Größere Einheit, gleiche Länge bei anderer Maßzahl",
+      "status": "resolved_with_preparatory_connection",
+      "card": "MA-159",
+      "decision": "MA235: Vorbereitender Anschluss ausschließlich zur GS-Bemerkung187120: größere Einheit sowie veränderte Maßzahl bei gleichbleibender Strecke. FSP35515 nennt1m=100cm ausdrücklich unterÜbertragen35511. Daraus wird didaktisch die Zuordnung derselben Länge zu beiden Angaben und der Vergleich der Einheitslängen1m und1cm konkretisiert.1m ist länger als1cm, während1m und100cm gleich lang sind. Maßzahl und Größe sind zu unterscheiden. GS Kennen1922, FSP Übertragen35511; Vergleichen/Zuordnen sind Zielhandlungen, keine zusätzlichen Lernzielebenen. Keine vollständige GS-Zieldeckung: m/cm ist in der GS-Einheitenfolge mm/cm/dm/m nicht benachbart. Kein Nachweis benachbarten Umrechnens, eines allgemeinen Umrechnungsverfahrens oder selbstständiger zweckmäßiger Einheitenwahl. Weitere Längen, gemischte Angaben, Kommaschreibweisen und Rechnungen sind nicht Bestandteil dieses Vorbereitungsanschlusses."
+    },
+    {
+      "aspect": "Passende Einheit selbstständig wählen",
+      "status": "resolved_without_specific_additional_connection",
+      "decision": "Benennen/Verwenden von Einheiten und lebensnahe Messkontexte bestimmen noch keinen eigenen Auswahlmaßstab. Kein hinreichend spezifischer Anschluss für selbstständige Zweckmäßigkeitswahl bestätigt."
+    },
+    {
+      "aspect": "Benachbarte Einheiten umrechnen",
+      "status": "resolved_without_specific_additional_connection",
+      "decision": "m/cm ist wegen dm nicht benachbart in der GS-Folge. Keine hinreichend bestimmten Zielbelege für die benachbarten Paare mm/cm,cm/dm,dm/m in FSP1/2 oder3/4.35515 als positive vorbereitende Beziehung erhalten."
+    }
+  ],
+  "existing_card_review": {
+    "MA-062": "Meter-Kommanotation ohne Umwandlung unverändert.",
+    "MA-064": "Messung ganzer cm und gemischte Messangabe unverändert; kein Beleg allgemeiner Umrechnung."
+  },
+  "modified_cards": [],
+  "new_cards": [
+    "MA-159"
+  ],
+  "limits": "Keine vollständige GS-Zieldeckung: m/cm ist in der GS-Einheitenfolge mm/cm/dm/m nicht benachbart. Kein Nachweis benachbarten Umrechnens, eines allgemeinen Umrechnungsverfahrens oder selbstständiger zweckmäßiger Einheitenwahl. Weitere Längen, gemischte Angaben, Kommaschreibweisen und Rechnungen sind nicht Bestandteil dieses Vorbereitungsanschlusses.",
+  "scope_review": {
+    "status": "domain_specific",
+    "summary": "Fachspezifisch: 1m = 100cm · keine allgemeine Höchstlänge",
+    "detail": "35515 belegt1m=100cm ausdrücklich. Gegenstand sind diese Beziehung und der daraus abgeleitete Vergleich1m/1cm. GS187120 nennt keine Höchstlänge. Die Einheitenbeziehung ist weder Zahlenraum100 noch eine allgemeine Grenze von100cm oder100m. Keine erfundene Obergrenze für weitergehende Umrechnungen.",
+    "max_value": null,
+    "source_ids": [
+      "Q-MA-page139_35515"
+    ],
+    "planning_rule": "Nur1m=100cm in beiden Richtungen als gleiche Länge sowie1m gegenüber1cm als Vergleich der Einheitsgrößen behandeln. Maßzahl stets mit Einheit verbinden; dieselbe Strecke bleibt trotz anderer Maßzahl gleich lang. Keine zusätzlichen Ausgangs-, Zwischen- oder Endwerte, Rechnungen, gemischten Angaben oder Kommawerte ergänzen. Keine selbstständige Einheitenwahl oder benachbarte Umrechnung behaupten. Die Aussagen sind eine fachspezifische Gegenstandsgrenze, keine allgemeine Höchstlänge. Eigene Entwürfe gesondert fachlich prüfen; Freitext ist nicht automatisch validiert."
+  },
+  "counts": {
+    "cards": 159,
+    "sources": 352,
+    "open_questions": 11,
+    "new_first_reviews": 0,
+    "newly_closed_row_decisions": 1
+  },
+  "individual_review_counts_before": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 72,
+    "closure_review_required": 172,
+    "open_connection_decision": 12,
+    "pending_row_decisions": 417,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 36,
+        "closure_review_required": 107,
+        "open_connection_decision": 9
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "individual_review_counts_after": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 73,
+    "closure_review_required": 172,
+    "open_connection_decision": 11,
+    "pending_row_decisions": 416,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 37,
+        "closure_review_required": 107,
+        "open_connection_decision": 8
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "next_step": "GS1/2-187127 Zeitspannen Tag/Woche und Monat/Jahr abschließen: Kalenderorientierung von Dauereinheiten und Umrechnungen trennen; beide FSP-Bänder und vorhandene Zeitkarten prüfen. Qualitativen Vorbereitungsanschluss nur mit konkreten Quellen integrieren; übrige Unterschiede abschließend begrenzen. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "commands": [
+      "scripts/update-mathematik.py",
+      "scripts/prepare-pages.py",
+      "scripts/check-deutsch.py",
+      "scripts/check-mathematik.py",
+      "scripts/test-mathematik-scope.py",
+      "scripts/check-mathematik-inventory.py",
+      "scripts/check-learning-objects.py",
+      "scripts/check-mathematik-live-ma-235.cjs (local)"
+    ],
+    "integrity": "Alle158 bisherigen Mathematikkarten und IDs, Deutsch und bestehende Lernzielebenen unverändert;MA159 im Ebenenregister ergänzt; root/dist identisch. Keine UI-Logikänderung.",
+    "browser": "MA159 lokal bestanden: Quellen, Lernzielebenen, Bereiche auf Karte/Zielen/Output, Zielübernahme, leere Aufgaben/Hilfsmittel, Erhalt eigener Entwürfe, mobile320/390. Keine Gesamtprüfung aller159 Karten."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.504"
+  }
+}

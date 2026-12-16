@@ -1030,3 +1030,10 @@ GS1/2-187116 Längen mit zwei Einheiten abschließen: gemischte Meter-Zentimeter
 MA234 schließt187116 ab: gemischte Meter-Zentimeter-Messangabe als didaktischer stufenübergreifender Teilanschluss aufMA064 ergänzt; kein Umrechnen aus Kommametern oder Gesamtzentimetern.158 Karten,351 Quellenanker. Registerfragen13→12; ausstehende Zeilenentscheidungen418→417 (233 ohne Einzelzeilenaudit,12 konkrete Fragen,172 Alt-Abschlussstatus).72 von489 Zeilen abschließend entschieden. App1.503.
 
 GS1/2-187120 Einheitenwahl und benachbartes Umrechnen abschließen: vorbereitenden Vergleich/Größeninvarianz aus1m=100cm35515 von benachbarten Einheiten mm/cm/dm/m und allgemeinem Umrechnungsverfahren trennen. Beide FSP-Bänder und bestehendeMA062/MA064 prüfen; belegten Teilanschluss integrieren, übrige Unterschiede abschließend begrenzen. Deutsch bleibt abgeschlossen.
+
+
+## MA-235 · Einheitenvergleich und gleiche Länge
+
+MA235 schließt187120 ab:MA159 für1m=100cm und größere Einheit/gleiche Länge ergänzt, ausschließlich vorbereitender Bemerkungsanschluss. Keine selbstständige Einheitenwahl oder benachbarte Umrechnung behauptet.159 Karten,123 stufengleich/36 stufenübergreifend,352 Quellenanker. Registerfragen12→11; ausstehende Zeilenentscheidungen417→416 (233 ohne Einzelzeilenaudit,11 konkrete Fragen,172 Alt-Abschlussstatus).73 von489 Zeilen abschließend entschieden. App1.504.
+
+GS1/2-187127 Zeitspannen Tag/Woche und Monat/Jahr abschließen: Kalenderorientierung von Dauereinheiten und Umrechnungen trennen; beide FSP-Bänder und vorhandene Zeitkarten prüfen. Qualitativen Vorbereitungsanschluss nur mit konkreten Quellen integrieren; übrige Unterschiede abschließend begrenzen. Deutsch bleibt abgeschlossen.

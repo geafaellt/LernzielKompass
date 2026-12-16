@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-16.1",
+  "version": "MA-2026-12-16.2",
   "checked_on": "2026-12-15",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2215,6 +2215,12 @@
       "id": "Q-MA-page912_187116",
       "title": "GS Mathematik1/2 · Längen mit zwei Einheiten",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187116",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187120",
+      "title": "GS Mathematik1/2 · Einheitenwahl und Umrechnen mit Bemerkungsaspekten",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187120",
       "version": "2026"
     }
   ],
@@ -15317,6 +15323,80 @@
         "fsp": "35440 verbindlicher Inhalt unter Kennen35439;35415 übergreifendes Fachwortverständnis, didaktisch konkretisiert. Keine eigene aktive Wortliste.",
         "context_only_gs_ids": [
           "page912_1857"
+        ]
+      }
+    },
+    {
+      "id": "MA-159",
+      "subject": "Mathematik",
+      "theme": "Ein Meter und hundert Zentimeter: gleiche Länge, andere Maßzahl",
+      "app_area": "MA-page912_1753",
+      "status": "Vorbereitender Teilanschluss · stufenübergreifend · konkrete Einheitenbeziehung",
+      "gs_anchor": "GS1/2 · Größen und Messen · Bemerkung187120 unterKennen1922: größere Einheit und veränderte Maßzahl bei gleichbleibender Strecke; kein benachbartes Umrechnen",
+      "fsp_anchor": "FSP3/4 · Natur entdecken und erleben · Beziehung1m=100cm35515 unterÜbertragen35511",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Übertragen",
+      "operator_relation": "GS: Kennen · FSP: Übertragen. MA235: Vorbereitender Anschluss ausschließlich zur GS-Bemerkung187120: größere Einheit sowie veränderte Maßzahl bei gleichbleibender Strecke. FSP35515 nennt1m=100cm ausdrücklich unterÜbertragen35511. Daraus wird didaktisch die Zuordnung derselben Länge zu beiden Angaben und der Vergleich der Einheitslängen1m und1cm konkretisiert.1m ist länger als1cm, während1m und100cm gleich lang sind. Maßzahl und Größe sind zu unterscheiden. GS Kennen1922, FSP Übertragen35511; Vergleichen/Zuordnen sind Zielhandlungen, keine zusätzlichen Lernzielebenen. Keine vollständige GS-Zieldeckung: m/cm ist in der GS-Einheitenfolge mm/cm/dm/m nicht benachbart. Kein Nachweis benachbarten Umrechnens, eines allgemeinen Umrechnungsverfahrens oder selbstständiger zweckmäßiger Einheitenwahl. Weitere Längen, gemischte Angaben, Kommaschreibweisen und Rechnungen sind nicht Bestandteil dieses Vorbereitungsanschlusses.",
+      "gs_target_ids": [
+        "page912_1922",
+        "page912_187120"
+      ],
+      "fsp_target_ids": [
+        "page139_35511",
+        "page139_35514",
+        "page139_35515"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1922",
+        "Q-MA-page912_187120",
+        "Q-MA-page139_35511",
+        "Q-MA-page139_35514",
+        "Q-MA-page139_35515"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "MA235: Vorbereitender Anschluss ausschließlich zur GS-Bemerkung187120: größere Einheit sowie veränderte Maßzahl bei gleichbleibender Strecke. FSP35515 nennt1m=100cm ausdrücklich unterÜbertragen35511. Daraus wird didaktisch die Zuordnung derselben Länge zu beiden Angaben und der Vergleich der Einheitslängen1m und1cm konkretisiert.1m ist länger als1cm, während1m und100cm gleich lang sind. Maßzahl und Größe sind zu unterscheiden. GS Kennen1922, FSP Übertragen35511; Vergleichen/Zuordnen sind Zielhandlungen, keine zusätzlichen Lernzielebenen. Keine vollständige GS-Zieldeckung: m/cm ist in der GS-Einheitenfolge mm/cm/dm/m nicht benachbart. Kein Nachweis benachbarten Umrechnens, eines allgemeinen Umrechnungsverfahrens oder selbstständiger zweckmäßiger Einheitenwahl. Weitere Längen, gemischte Angaben, Kommaschreibweisen und Rechnungen sind nicht Bestandteil dieses Vorbereitungsanschlusses.",
+      "shared_object_suggestion": "Dieselbe Länge als ein Meter oder hundert Zentimeter; Meter und Zentimeter sind verschieden große Einheiten.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind erkennt1m und100cm als dieselbe Länge und erklärt, dass Meter die größere Einheit gegenüber Zentimeter ist.",
+          "criterion": "1m und100cm werden derselben Länge zugeordnet. Die Einheitslänge1m ist größer als1cm; die größere Maßzahl100 macht100cm nicht länger als1m. Zahlen und Einheiten bleiben richtig verbunden. Gegenstand und Ergebnisse bleiben auf1m=100cm sowie den Vergleich1m mit1cm begrenzt; keine weiteren Längen, Zwischenrechnungen oder selbstständige Wahl einer Einheit verlangen.",
+          "status": "Didaktische Konkretisierung ausschließlich des vorbereitenden Bemerkungsaspekts187120; keine Erfüllung des benachbarten Umrechnens."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind ordnet im Umweltbezug1m und100cm als dieselbe Länge einander zu und unterscheidet die Einheitslängen1m und1cm.",
+          "criterion": "1m und100cm werden derselben Länge zugeordnet. Die Einheitslänge1m ist größer als1cm; die größere Maßzahl100 macht100cm nicht länger als1m. Zahlen und Einheiten bleiben richtig verbunden. Gegenstand und Ergebnisse bleiben auf1m=100cm sowie den Vergleich1m mit1cm begrenzt; keine weiteren Längen, Zwischenrechnungen oder selbstständige Wahl einer Einheit verlangen.",
+          "status": "Didaktische Konkretisierung der ausdrücklich belegten Beziehung35515 unterÜbertragen35511; Vergleich der Einheitslängen daraus abgeleitet.",
+          "scope_status": "domain_specific"
+        }
+      ],
+      "fsp_scope": {
+        "status": "domain_specific",
+        "summary": "Fachspezifisch: 1m = 100cm · keine allgemeine Höchstlänge",
+        "detail": "35515 belegt1m=100cm ausdrücklich. Gegenstand sind diese Beziehung und der daraus abgeleitete Vergleich1m/1cm. GS187120 nennt keine Höchstlänge. Die Einheitenbeziehung ist weder Zahlenraum100 noch eine allgemeine Grenze von100cm oder100m. Keine erfundene Obergrenze für weitergehende Umrechnungen.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_35515"
+        ],
+        "planning_rule": "Nur1m=100cm in beiden Richtungen als gleiche Länge sowie1m gegenüber1cm als Vergleich der Einheitsgrößen behandeln. Maßzahl stets mit Einheit verbinden; dieselbe Strecke bleibt trotz anderer Maßzahl gleich lang. Keine zusätzlichen Ausgangs-, Zwischen- oder Endwerte, Rechnungen, gemischten Angaben oder Kommawerte ergänzen. Keine selbstständige Einheitenwahl oder benachbarte Umrechnung behaupten. Die Aussagen sind eine fachspezifische Gegenstandsgrenze, keine allgemeine Höchstlänge. Eigene Entwürfe gesondert fachlich prüfen; Freitext ist nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "187120 ist Zielzeile unterKennen1922. Der Anschluss betrifft ausschließlich die Bemerkung zu größerer Einheit und veränderter Maßzahl bei gleicher Strecke; nicht den gesamten Auftrag Einheitenwahl/benachbartes Umrechnen.",
+        "fsp": "35515 nennt Zentimeter und1m=100cm als Zielinhalt unterÜbertragen35511.35514 ist Längenkontext. Vergleich der Einheitslängen und beidseitige Zuordnung sind didaktische Konkretisierungen. Keine Umwandlung35518 und keine Umwandlungen35519 bleiben im jeweils eigenen Kontext.",
+        "context_only_gs_ids": [
+          "page912_1922"
+        ],
+        "gs_remark_anchors": [
+          "page912_187120"
         ]
       }
     }

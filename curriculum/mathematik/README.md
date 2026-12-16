@@ -1,14 +1,14 @@
-# Mathematik-Abgleich · MA-234
+# Mathematik-Abgleich · MA-235
 
-**Aktueller Fortsetzungspunkt MA-234:** GS1/2-187120 Einheitenwahl und benachbartes Umrechnen abschließen: vorbereitenden Vergleich/Größeninvarianz aus1m=100cm35515 von benachbarten Einheiten mm/cm/dm/m und allgemeinem Umrechnungsverfahren trennen. Beide FSP-Bänder und bestehendeMA062/MA064 prüfen; belegten Teilanschluss integrieren, übrige Unterschiede abschließend begrenzen. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-235:** GS1/2-187127 Zeitspannen Tag/Woche und Monat/Jahr abschließen: Kalenderorientierung von Dauereinheiten und Umrechnungen trennen; beide FSP-Bänder und vorhandene Zeitkarten prüfen. Qualitativen Vorbereitungsanschluss nur mit konkreten Quellen integrieren; übrige Unterschiede abschließend begrenzen. Deutsch bleibt abgeschlossen.
 
-MA234 schließt187116 ab: gemischte Meter-Zentimeter-Messangabe als didaktischer stufenübergreifender Teilanschluss aufMA064 ergänzt; kein Umrechnen aus Kommametern oder Gesamtzentimetern.158 Karten,351 Quellenanker. Registerfragen13→12; ausstehende Zeilenentscheidungen418→417 (233 ohne Einzelzeilenaudit,12 konkrete Fragen,172 Alt-Abschlussstatus).72 von489 Zeilen abschließend entschieden. App1.503.
+MA235 schließt187120 ab:MA159 für1m=100cm und größere Einheit/gleiche Länge ergänzt, ausschließlich vorbereitender Bemerkungsanschluss. Keine selbstständige Einheitenwahl oder benachbarte Umrechnung behauptet.159 Karten,123 stufengleich/36 stufenübergreifend,352 Quellenanker. Registerfragen12→11; ausstehende Zeilenentscheidungen417→416 (233 ohne Einzelzeilenaudit,11 konkrete Fragen,172 Alt-Abschlussstatus).73 von489 Zeilen abschließend entschieden. App1.504.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
-Einhundertachtundfünfzig Karten dokumentieren begrenzte Anschlüsse. Einhundertdreiundzwanzig liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143, MA-144 und MA-158 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
+Einhundertneunundfünfzig Karten dokumentieren begrenzte Anschlüsse. Einhundertdreiundzwanzig liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143, MA-144 MA-158 und MA-159 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
 
 | Karten | Geprüfte Ausschnitte |
 | --- | --- |
@@ -2821,3 +2821,10 @@ GS1/2-187116 Längen mit zwei Einheiten abschließen: gemischte Meter-Zentimeter
 MA234 schließt187116 ab: gemischte Meter-Zentimeter-Messangabe als didaktischer stufenübergreifender Teilanschluss aufMA064 ergänzt; kein Umrechnen aus Kommametern oder Gesamtzentimetern.158 Karten,351 Quellenanker. Registerfragen13→12; ausstehende Zeilenentscheidungen418→417 (233 ohne Einzelzeilenaudit,12 konkrete Fragen,172 Alt-Abschlussstatus).72 von489 Zeilen abschließend entschieden. App1.503.
 
 GS1/2-187120 Einheitenwahl und benachbartes Umrechnen abschließen: vorbereitenden Vergleich/Größeninvarianz aus1m=100cm35515 von benachbarten Einheiten mm/cm/dm/m und allgemeinem Umrechnungsverfahren trennen. Beide FSP-Bänder und bestehendeMA062/MA064 prüfen; belegten Teilanschluss integrieren, übrige Unterschiede abschließend begrenzen. Deutsch bleibt abgeschlossen.
+
+
+## MA-235 · Einheitenvergleich und gleiche Länge
+
+MA235 schließt187120 ab:MA159 für1m=100cm und größere Einheit/gleiche Länge ergänzt, ausschließlich vorbereitender Bemerkungsanschluss. Keine selbstständige Einheitenwahl oder benachbarte Umrechnung behauptet.159 Karten,123 stufengleich/36 stufenübergreifend,352 Quellenanker. Registerfragen12→11; ausstehende Zeilenentscheidungen417→416 (233 ohne Einzelzeilenaudit,11 konkrete Fragen,172 Alt-Abschlussstatus).73 von489 Zeilen abschließend entschieden. App1.504.
+
+GS1/2-187127 Zeitspannen Tag/Woche und Monat/Jahr abschließen: Kalenderorientierung von Dauereinheiten und Umrechnungen trennen; beide FSP-Bänder und vorhandene Zeitkarten prüfen. Qualitativen Vorbereitungsanschluss nur mit konkreten Quellen integrieren; übrige Unterschiede abschließend begrenzen. Deutsch bleibt abgeschlossen.
