@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-236
+# Mathematik-Abgleich · MA-237
 
-**Aktueller Fortsetzungspunkt MA-236:** GS1/2-187138 Zeitspannenberechnung innerhalb derselben Stunde abschließen: Minutenbezug35547/35549 und Beschränkung volle Stunden35552 getrennt prüfen; vorhandeneMA075/MA077/MA078 nicht automatisch als Minutenberechnung ausgeben. Beide FSP-Bänder prüfen und belegten Ausschnitt samt Integration/Tests oder begründete Grenze im selben Paket abschließen. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-237:** GS1/2-1962 Säulen- und Balkendiagramme abschließen: FSP1/2 Umweltdaten darstellen37959 gegen quantitative Längenkodierung, gemeinsame Grundlinie und Kategorienzuordnung prüfen; einen didaktisch begrenzten Einerschritt-Ausschnitt nicht allein wegen fehlender wörtlicher Diagrammnennung verwerfen. Beide FSP-Bänder prüfen; bei Beleg Kartenintegration und Tests im selben Paket, sonst begründete Grenze. Danach Fachbegriffe1963. Deutsch bleibt abgeschlossen.
 
-MA236 schließt187127 ab: Tag/Woche und Monat/Jahr als Dauereinheiten getrennt geprüft; allgemeine Dauer- und Kalenderbezüge bleiben erhalten, kein hinreichend spezifischer zusätzlicher direkter Anschluss. Keine neue Karte oder App-Änderung.159 Karten,352 Quellenanker,App1.504 unverändert. Registerfragen11→10; ausstehende Zeilenentscheidungen416→415 (233 ohne Einzelzeilenaudit,10 konkrete Fragen,172 Alt-Abschlussstatus).74 von489 Zeilen abschließend entschieden.
+MA237 schließt187138 ab: Minutenberechnung innerhalb derselben Stunde nach Prüfung beider FSP-Bänder ohne hinreichend spezifischen direkten Beleg entschieden; Dauer-, Ablese-, Mess- und Stundenanschlüsse bleiben erhalten.159 Karten und352 Quellenanker,App1.504 unverändert. Registerfragen10→9; ausstehende Zeilenentscheidungen415→414 (233 ohne Einzelzeilenaudit,9 konkrete Fragen,172 Alt-Abschlussstatus).75 von489 Zeilen abschließend entschieden.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -2835,3 +2835,10 @@ GS1/2-187127 Zeitspannen Tag/Woche und Monat/Jahr abschließen: Kalenderorientie
 MA236 schließt187127 ab: Tag/Woche und Monat/Jahr als Dauereinheiten getrennt geprüft; allgemeine Dauer- und Kalenderbezüge bleiben erhalten, kein hinreichend spezifischer zusätzlicher direkter Anschluss. Keine neue Karte oder App-Änderung.159 Karten,352 Quellenanker,App1.504 unverändert. Registerfragen11→10; ausstehende Zeilenentscheidungen416→415 (233 ohne Einzelzeilenaudit,10 konkrete Fragen,172 Alt-Abschlussstatus).74 von489 Zeilen abschließend entschieden.
 
 GS1/2-187138 Zeitspannenberechnung innerhalb derselben Stunde abschließen: Minutenbezug35547/35549 und Beschränkung volle Stunden35552 getrennt prüfen; vorhandeneMA075/MA077/MA078 nicht automatisch als Minutenberechnung ausgeben. Beide FSP-Bänder prüfen und belegten Ausschnitt samt Integration/Tests oder begründete Grenze im selben Paket abschließen. Deutsch bleibt abgeschlossen.
+
+
+## MA-237 · Minutenrechnung und Vorleistungen getrennt
+
+MA237 schließt187138 ab: Minutenberechnung innerhalb derselben Stunde nach Prüfung beider FSP-Bänder ohne hinreichend spezifischen direkten Beleg entschieden; Dauer-, Ablese-, Mess- und Stundenanschlüsse bleiben erhalten.159 Karten und352 Quellenanker,App1.504 unverändert. Registerfragen10→9; ausstehende Zeilenentscheidungen415→414 (233 ohne Einzelzeilenaudit,9 konkrete Fragen,172 Alt-Abschlussstatus).75 von489 Zeilen abschließend entschieden.
+
+GS1/2-1962 Säulen- und Balkendiagramme abschließen: FSP1/2 Umweltdaten darstellen37959 gegen quantitative Längenkodierung, gemeinsame Grundlinie und Kategorienzuordnung prüfen; einen didaktisch begrenzten Einerschritt-Ausschnitt nicht allein wegen fehlender wörtlicher Diagrammnennung verwerfen. Beide FSP-Bänder prüfen; bei Beleg Kartenintegration und Tests im selben Paket, sonst begründete Grenze. Danach Fachbegriffe1963. Deutsch bleibt abgeschlossen.

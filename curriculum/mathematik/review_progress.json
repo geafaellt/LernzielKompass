@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-236",
+  "last_batch": "MA-237",
   "complete": false,
   "counts": {
     "cards": 159,
@@ -4491,8 +4491,8 @@
       "version": "2026"
     }
   },
-  "next_id": "page912_187138",
-  "next_step": "GS1/2-187138 Zeitspannenberechnung innerhalb derselben Stunde abschließen: Minutenbezug35547/35549 und Beschränkung volle Stunden35552 getrennt prüfen; vorhandeneMA075/MA077/MA078 nicht automatisch als Minutenberechnung ausgeben. Beide FSP-Bänder prüfen und belegten Ausschnitt samt Integration/Tests oder begründete Grenze im selben Paket abschließen. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_1962",
+  "next_step": "GS1/2-1962 Säulen- und Balkendiagramme abschließen: FSP1/2 Umweltdaten darstellen37959 gegen quantitative Längenkodierung, gemeinsame Grundlinie und Kategorienzuordnung prüfen; einen didaktisch begrenzten Einerschritt-Ausschnitt nicht allein wegen fehlender wörtlicher Diagrammnennung verwerfen. Beide FSP-Bänder prüfen; bei Beleg Kartenintegration und Tests im selben Paket, sonst begründete Grenze. Danach Fachbegriffe1963. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4887,35 +4887,8 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_236.json",
+  "last_review_file": "review_batch_237.json",
   "open_questions": [
-    {
-      "gs_id": "page912_187138",
-      "scope": "Zeitspannenberechnung bei Anfang und Ende innerhalb derselben Stunde als Unterfall von187136",
-      "status": "offen",
-      "reason": "1/2-Ereignisdauer37994 mit Ermitteln von Zeitspanne/-punkt, Subtraktion37863 und Sachaufgabenstrategien37896 sind positive Kandidaten. Die ausdrückliche Minutenbeziehung35547 und minutengenaues Uhrablesen35549 stehen in3/4, tragen aber für sich keine Minuten-Differenzrechnung. Die Berechnungszeile35552 ist durch ihre Bemerkung auf volle Stunden begrenzt; diese Grenze darf nicht durch bloßes Kombinieren mit Minutenablesen oder allgemeinen Rechenzielen umgangen werden. Zu prüfen bleibt, ob ein eigener vorbereitender stufengleicher Anschluss oder ein hinreichend belegter weiterer Teilanschluss mit ausdrücklicher Kennzeichnung der didaktischen Ableitung möglich ist. Kleinerer Zahlenraum oder fehlende Karte allein sind kein Ausschluss. Kein neuer Nichtanschluss beschlossen.",
-      "candidate_ids": [
-        "page139_37986",
-        "page139_37989",
-        "page139_37994",
-        "page139_37995",
-        "page139_37851",
-        "page139_37863",
-        "page139_37896",
-        "page139_35539",
-        "page139_35547",
-        "page139_35549",
-        "page139_35552",
-        "page139_35470",
-        "page139_35504"
-      ],
-      "review_file": "review_batch_071.json",
-      "follow_up_checks": [
-        "Qualitative Dauerermittlung37994 von numerischer Minuten-Differenzbildung unterscheiden.",
-        "Allgemeine Rechenziele nur mit belegtem Zeit-/Einheitenbezug verbinden; Operatoren und Zielzeilengrenzen dabei erhalten.",
-        "Gegebenenfalls eingeschränkten Minutenbereich prüfen; alle Anfangs-, End-, Zwischen- und Ergebniswerte berücksichtigen. Keine Grenze allein aus60-Minuten-Einheitenbeziehung erfinden."
-      ]
-    },
     {
       "gs_id": "page912_1962",
       "scope": "Erstellen von Säulen- und Balkendiagrammen: Grenze zwischen vorbereitender Mengendarstellung und einem fachlich belegten didaktischen Diagrammausschnitt",
@@ -6240,7 +6213,8 @@
     "page912_187215",
     "page912_187221",
     "page912_187211",
-    "page912_187127"
+    "page912_187127",
+    "page912_187138"
   ],
   "inventory_scope": {
     "gs_blocks": [
@@ -7840,6 +7814,35 @@
       ],
       "last_review": "MA-236",
       "resolution": "MA236:187127 nach getrennter Prüfung Tag/Woche und Monat/Jahr sowie beider FSP-Bänder abschließend ohne hinreichend spezifischen direkten Anschluss für die Dauereinheiten entschieden. Allgemeiner qualitativer Vorbezug bereits aufMA069 für187125; keine zusätzliche Zuordnung derselben allgemeinen Leistung zur Einheitenzeile. 37989 belegt Zeiteinteilung im Tages-/Wochenablauf und Zeitspannenempfinden;37994 belegt Ereignisdauer mit Anfang/Ende. Beide tragen einen qualitativen zeitlichen Vorbezug. Sie bestimmen jedoch weder einen vollständigen Tag/eine vollständige Woche als Messintervall noch deren Verwendung als wiederholbare Dauereinheiten. Das Einordnen eines Ereignisses in einen Wochenablauf ist nicht dasselbe wie dessen Dauer in Wochen zu erfassen. Schultag ist nicht Kalendertag; Ferien ist keine feste Wochenzahl. Der allgemeine Dauerbezug ist aufMA069 bereits fürGS187125 belegt. Seine Wiederholung mit bloßem Tages-/Wochenkontext würde den zusätzlichen Einheitengehalt187127 nicht nachweisen. Daher keine weitere Zeilenzuordnung oder Karte. Kalender als Umweltdatenbeispiel37959 und Kalender/Zeitangaben35461 tragen das Auffinden und Deuten von Kalenderinformationen. Daraus folgt kein bestimmter Umgang mit Monaten/Jahren als Dauern: Datum, Einordnung in ein Jahr und Dauer eines Monats sind unterschiedliche Gegenstände. MA068/MA073 bleiben Kalender-Vorbezüge; keine Übertragung ihrer Lernzielebene auf den Dauerblock. Monats-/Jahreslängen werden nicht pauschal festgesetzt. Zeitplanung35539/35545 behandelt Zeiten und Pflichten;35547 konkretisiert Stunden/Minuten,35549 Uhrzeitpunkte,35552 Zeitspannen in vollen Stunden. Diese positiven Inhalte tragen keine zusätzliche Forderung nach Tag/Woche/Monat/Jahr als Dauereinheiten. Stundenleistung wird nicht bloß mit dem Argument größerer Zeiträume ausgeschlossen: Entscheidend ist die fehlende belegte Verbindung zu den konkret zu prüfenden Einheiten und den damit verbundenen Vergleichs-/Ordnungs-/Darstellungsleistungen. Stunden-/Minutenkarten bleiben erhalten. Qualitative Dauererfassung und Kalenderorientierung bleiben belegte vorbereitende Inhalte aufMA069 beziehungsweiseMA068/MA073, aber keine Abdeckung der zusätzlichen Dauereinheiten187127. Keine Behauptung, solche Unterrichtsinhalte seien verboten oder fachlich unmöglich. Keine festen Monats-/Jahresdauern, Umrechnungen, Obergrenzen oder neuen Aufgaben/Hilfsmittel ableiten. Kein Ausschluss wegen kleinerem Zahlenraum oder fehlender Karte."
+    },
+    {
+      "gs_id": "page912_187138",
+      "scope": "Zeitspannenberechnung bei Anfang und Ende innerhalb derselben Stunde als Unterfall von187136",
+      "status": "resolved_with_documented_limits",
+      "reason": "1/2-Ereignisdauer37994 mit Ermitteln von Zeitspanne/-punkt, Subtraktion37863 und Sachaufgabenstrategien37896 sind positive Kandidaten. Die ausdrückliche Minutenbeziehung35547 und minutengenaues Uhrablesen35549 stehen in3/4, tragen aber für sich keine Minuten-Differenzrechnung. Die Berechnungszeile35552 ist durch ihre Bemerkung auf volle Stunden begrenzt; diese Grenze darf nicht durch bloßes Kombinieren mit Minutenablesen oder allgemeinen Rechenzielen umgangen werden. Zu prüfen bleibt, ob ein eigener vorbereitender stufengleicher Anschluss oder ein hinreichend belegter weiterer Teilanschluss mit ausdrücklicher Kennzeichnung der didaktischen Ableitung möglich ist. Kleinerer Zahlenraum oder fehlende Karte allein sind kein Ausschluss. Kein neuer Nichtanschluss beschlossen.",
+      "candidate_ids": [
+        "page139_37986",
+        "page139_37989",
+        "page139_37994",
+        "page139_37995",
+        "page139_37851",
+        "page139_37863",
+        "page139_37896",
+        "page139_35539",
+        "page139_35547",
+        "page139_35549",
+        "page139_35552",
+        "page139_35470",
+        "page139_35504"
+      ],
+      "review_file": "review_batch_071.json",
+      "follow_up_checks": [
+        "Qualitative Dauerermittlung37994 von numerischer Minuten-Differenzbildung unterscheiden.",
+        "Allgemeine Rechenziele nur mit belegtem Zeit-/Einheitenbezug verbinden; Operatoren und Zielzeilengrenzen dabei erhalten.",
+        "Gegebenenfalls eingeschränkten Minutenbereich prüfen; alle Anfangs-, End-, Zwischen- und Ergebniswerte berücksichtigen. Keine Grenze allein aus60-Minuten-Einheitenbeziehung erfinden."
+      ],
+      "last_review": "MA-237",
+      "resolution": "MA-237: Anschlussentscheidung187138 nach Prüfung beider FSP-Bänder abgeschlossen. Dauer, Anfang und Ende sowie das Ermitteln von Zeitspanne und Zeitpunkt sind positive zeitliche Voraussetzungen. Das Zeitermitteln ist nicht pauschal auf qualitative Leistungen beschränkt; der Text legt hierfür aber keine Minutenrechnung fest. Volle Uhrstunden und die umgangssprachliche Differenzierung halb/viertel/dreiviertel tragen keine allgemeine Minutenwert-Differenzbildung innerhalb einer Stunde. Allgemeine Subtraktion und Sachaufgabenstrategien tragen die Rechenoperation, belegen aber noch nicht die notwendige Übersetzung zweier Minutenpositionen in eine Dauer. Der qualitative Vorbezug bleibt MA-069 zugeordnet; keine erneute Zuordnung zur engeren Berechnungszeile allein durch Umbenennung. Minutengenaues Uhrablesen, Minutenmessung und die Beziehung 1h=60min sind konkret belegt. Uhrzeitpunkte, unmittelbar gemessene Dauern und berechnete Differenzen sind jedoch verschiedene Leistungen. Die ausdrücklich genannte Berechnung von Zeitspannen steht mit der Bemerkung in vollen Stunden. Diese Bemerkung ist eine empfohlene Konkretisierung, kein Verbot weiteren Unterrichts; sie liefert hier aber nur einen konkreten Beleg für Stundenrechnung. Eine zusätzliche Minutenberechnung wird nicht als amtlich gesichert ausgewiesen. MA-072, MA-075, MA-077 und MA-078 behalten ihre unterschiedlichen Gegenstände und Grenzen. Subtraktion bis100 und mathematische Sachverhaltsbearbeitung sind positive Voraussetzungen, ebenso Größenvorstellungen zur Zeit. Auch bei kleinen vorgegebenen Minutenwerten wäre die Differenz mathematisch berechenbar. Daraus folgt jedoch kein hinreichend spezifischer curricularer Nachweis für die zusätzlich erforderliche Deutung von Minutenpositionen als Dauer: Die Kombination würde den konkret belegten Stundenfall erweitern. Ein kleinerer Zahlenraum, fehlender identischer Wortlaut oder fehlende Karte sind ausdrücklich keine Ablehnungsgründe. Kein neuer direkter Anschluss bestätigt; die Vorleistungen bleiben eigenständig erhalten. Kein hinreichend spezifisch belegter direkter Anschluss für GS187138 in FSP1/2 oder3/4 bestätigt. Keine Behauptung, Minutenrechnung sei unzulässig oder für Lernende unmöglich. Dauererfassung, Uhrablesen, Dauermessung und Stundenrechnung bleiben belegte Vorleistungen; sie ersetzen den konkreten Minuten-Rechengegenstand nicht. Keine neue Zahlengrenze oder Aufgabenfolge abgeleitet."
     }
   ],
   "learning_level_reviews": {
@@ -8288,6 +8291,12 @@
       "cards": [],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Qualitative Dauererfassung und Kalenderorientierung bleiben belegte vorbereitende Inhalte aufMA069 beziehungsweiseMA068/MA073, aber keine Abdeckung der zusätzlichen Dauereinheiten187127. Keine Behauptung, solche Unterrichtsinhalte seien verboten oder fachlich unmöglich. Keine festen Monats-/Jahresdauern, Umrechnungen, Obergrenzen oder neuen Aufgaben/Hilfsmittel ableiten. Kein Ausschluss wegen kleinerem Zahlenraum oder fehlender Karte."
+    },
+    "page912_187138": {
+      "review": "MA-237",
+      "cards": [],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Kein hinreichend spezifisch belegter direkter Anschluss für GS187138 in FSP1/2 oder3/4 bestätigt. Keine Behauptung, Minutenrechnung sei unzulässig oder für Lernende unmöglich. Dauererfassung, Uhrablesen, Dauermessung und Stundenrechnung bleiben belegte Vorleistungen; sie ersetzen den konkreten Minuten-Rechengegenstand nicht. Keine neue Zahlengrenze oder Aufgabenfolge abgeleitet."
     }
   },
   "user_requested_priority": {
@@ -8317,16 +8326,16 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 74,
+      "decided_with_limits": 75,
       "closure_review_required": 172,
-      "open_connection_decision": 10,
-      "pending_row_decisions": 415,
+      "open_connection_decision": 9,
+      "pending_row_decisions": 414,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 38,
+          "decided_with_limits": 39,
           "closure_review_required": 107,
-          "open_connection_decision": 7
+          "open_connection_decision": 6
         },
         "3": {
           "closure_review_required": 63,
