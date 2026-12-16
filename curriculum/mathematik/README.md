@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-232
+# Mathematik-Abgleich · MA-233
 
-**Aktueller Fortsetzungspunkt MA-232:** GS1/2-1917 Geldbeträge in der Stellenwerttafel abschließen: Geldhandlungen und Einheiten beider FSP-Bänder mit dekadischer Stellenstruktur und100-Cent-Beziehung getrennt prüfen. Bestehende Karten einbeziehen; eine belegte didaktische Verbindung einschließlich notwendiger Integration im selben Paket abschließen. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-233:** GS1/2-187116 Längen mit zwei Einheiten abschließen: gemischte Meter-Zentimeter-Angaben gegen beide FSP-Bänder prüfen;35514/35515 und Schreibweisen35518 sowie bestehendeMA062/MA064 einbeziehen. Einheitenbeziehung, mögliche Zahlenrahmen und normalisierte Schreibweise getrennt behandeln; erforderliche Integration und Tests im selben Paket. Deutsch bleibt abgeschlossen.
 
-MA232 schließt Sprachzeile187086 mit23 Einzelbegriffen ab:15 begrenzte Sprachbezüge auf fünf bestehenden Karten, acht zusätzliche Wortanschlüsse nicht bestätigt.158 Karten,349 Quellenanker. Registerfragen15→14; ausstehende Zeilenentscheidungen420→419 (233 ohne Einzelzeilenaudit,14 konkrete Fragen,172 Alt-Abschlussstatus).70 von489 Zeilen abschließend entschieden.23 Begriffe zählen als eine GS-Zeilenentscheidung. App1.501.
+MA233 schließt1917 ab: Geld-Stellenwertdarstellung auf bestehenderMA056 als didaktischer stufenübergreifender Teilanschluss ergänzt.10:1 zwischen Stellen und100:1 zwischen Euro/Cent getrennt; keine erfundene Betragsobergrenze.158 Karten,350 Quellenanker. Registerfragen14→13; ausstehende Zeilenentscheidungen419→418 (233 ohne Einzelzeilenaudit,13 konkrete Fragen,172 Alt-Abschlussstatus).71 von489 Zeilen abschließend entschieden. App1.502.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -2807,3 +2807,10 @@ Sprachzeile187086 abschließen:23 multiplikative/divisive Begriffe einzeln gegen
 MA232 schließt Sprachzeile187086 mit23 Einzelbegriffen ab:15 begrenzte Sprachbezüge auf fünf bestehenden Karten, acht zusätzliche Wortanschlüsse nicht bestätigt.158 Karten,349 Quellenanker. Registerfragen15→14; ausstehende Zeilenentscheidungen420→419 (233 ohne Einzelzeilenaudit,14 konkrete Fragen,172 Alt-Abschlussstatus).70 von489 Zeilen abschließend entschieden.23 Begriffe zählen als eine GS-Zeilenentscheidung. App1.501.
 
 GS1/2-1917 Geldbeträge in der Stellenwerttafel abschließen: Geldhandlungen und Einheiten beider FSP-Bänder mit dekadischer Stellenstruktur und100-Cent-Beziehung getrennt prüfen. Bestehende Karten einbeziehen; eine belegte didaktische Verbindung einschließlich notwendiger Integration im selben Paket abschließen. Deutsch bleibt abgeschlossen.
+
+
+## MA-233 · Geldbeträge in der Stellenwerttafel
+
+MA233 schließt1917 ab: Geld-Stellenwertdarstellung auf bestehenderMA056 als didaktischer stufenübergreifender Teilanschluss ergänzt.10:1 zwischen Stellen und100:1 zwischen Euro/Cent getrennt; keine erfundene Betragsobergrenze.158 Karten,350 Quellenanker. Registerfragen14→13; ausstehende Zeilenentscheidungen419→418 (233 ohne Einzelzeilenaudit,13 konkrete Fragen,172 Alt-Abschlussstatus).71 von489 Zeilen abschließend entschieden. App1.502.
+
+GS1/2-187116 Längen mit zwei Einheiten abschließen: gemischte Meter-Zentimeter-Angaben gegen beide FSP-Bänder prüfen;35514/35515 und Schreibweisen35518 sowie bestehendeMA062/MA064 einbeziehen. Einheitenbeziehung, mögliche Zahlenrahmen und normalisierte Schreibweise getrennt behandeln; erforderliche Integration und Tests im selben Paket. Deutsch bleibt abgeschlossen.

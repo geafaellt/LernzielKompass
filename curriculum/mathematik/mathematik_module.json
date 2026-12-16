@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-15.7",
+  "version": "MA-2026-12-15.8",
   "checked_on": "2026-12-15",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2203,6 +2203,12 @@
       "id": "Q-MA-page912_187086",
       "title": "GS Mathematik1/2 · Fachbegriffe Multiplikation und Division",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187086",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_1917",
+      "title": "GS Mathematik1/2 · Geldbeträge in der Stellenwerttafel",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1917",
       "version": "2026"
     }
   ],
@@ -6834,20 +6840,21 @@
     {
       "id": "MA-056",
       "subject": "Mathematik",
-      "theme": "Geldbeträge mit zwei Einheiten und Kommaschreibweise",
+      "theme": "Geldbeträge: Euro/Cent, Kommaschreibweise und Stellenwerttafel",
       "app_area": "MA-page912_1753",
       "status": "Begrenzter Anschluss · stufenübergreifend · Betragsrahmen noch festzulegen",
-      "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 3: Größen und Messen · Geldbeträge mit zwei Einheiten (1916) und in Kommaschreibweise (1918) unter Kennen (1912)",
-      "fsp_anchor": "FSP Lernen Mathematik Kl. 3/4 · Lernbereich 2: Die Welt um mich herum · Notieren von Geldbeträgen (35492), Beziehung Euro/Cent (35493) und Kommaschreibweise (35494) unter Übertragen (35491)",
+      "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 3: Größen und Messen · Geldbeträge mit zwei Einheiten (1916) und in Kommaschreibweise (1918) unter Kennen (1912); Stellenwerttafel1917 unter demselben Hauptziel",
+      "fsp_anchor": "FSP Lernen Mathematik Kl. 3/4 · Lernbereich 2: Die Welt um mich herum · Notieren von Geldbeträgen (35492), Beziehung Euro/Cent (35493) und Kommaschreibweise (35494) unter Übertragen (35491); Geldtafel didaktisch aus dem Übertragungsziel, dekadische Struktur35468 als Voraussetzung",
       "gs_operator": "Kennen",
       "fsp_operator": "Übertragen",
-      "operator_relation": "GS: Kennen · FSP: Übertragen. Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4: denselben Geldwert mit Euro und Cent sowie in Kommaschreibweise darstellen. GS: Kennen aus 1912; FSP: Übertragen aus 35491. Die sprachliche Euro-Cent-Angabe ist in der Bemerkung zu 35494 belegt, Kommaschreibweise in dessen Zieltext. FSP 1/2 bietet Einheiten und Geldhandlungen, aber keinen ebenso konkreten Beleg für diesen Darstellungswechsel. Keine vollständige GS-Zieldeckung; Stellenwerttafel, Wechseln, Rechnen und allgemeine Dezimalzahlen bleiben außerhalb der Karte. Beide ausgewählten Zielzeilen nennen keine eigene Betragsobergrenze. Der Betragsrahmen ist vor der Nutzung festzulegen.",
+      "operator_relation": "GS: Kennen · FSP: Übertragen. Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4: denselben Geldwert mit Euro und Cent sowie in Kommaschreibweise darstellen. GS: Kennen aus 1912; FSP: Übertragen aus 35491. Die sprachliche Euro-Cent-Angabe ist in der Bemerkung zu 35494 belegt, Kommaschreibweise in dessen Zieltext. FSP 1/2 bietet Einheiten und Geldhandlungen, aber keinen ebenso konkreten Beleg für diesen Darstellungswechsel. Keine vollständige GS-Zieldeckung; Wechseln, Rechnen und allgemeine Dezimalzahlen bleiben außerhalb der Karte. Beide ausgewählten Zielzeilen nennen keine eigene Betragsobergrenze. Der Betragsrahmen ist vor der Nutzung festzulegen. MA233: GS1917 ergänzt als begrenzter Stellenwerttafelanschluss. FSP35491 fordert ausdrücklich das Übertragen von Mengen- und Zahlvorstellungen auf Geld;35492–35494 verbinden Darstellen/Notieren mit1Euro=100Cent und Kommaschreibweise. Damit ist eine positionsgerechte Geldtafeldarstellung als didaktische Konkretisierung tragfähig. Die Geldtafel wird im FSP nicht wörtlich als eigenes Ziel genannt.35468 mit Stellentafel/dekadischem Positionssystem unterBeherrschen35461 ist getrennte fachliche Voraussetzung, keine zweite Lernzielebene der Geldkarte. GS Kennen1912 und FSP Übertragen35491 bleiben unverändert. Benachbarte dekadische Spalten haben Wertverhältnis10:1; Euro und Cent als Einheiten stehen im Verhältnis100:1. Zwischen1Euro und1Cent liegt deshalb die10-Cent-Stelle. Euro-/Cent-Spalten allein ohne diese Stellenunterscheidung sind keine vollständige dekadische Stellenwerttafel. Keine vollständige GS-Zieldeckung: Die Karte erfasst wertgleiche normalisierte Darstellungen, nicht das selbstständige Entwickeln einer Tafel, Bündeln mit Überträgen, Gesamtcentumrechnung, Wechselgeld, Rechnen mit Geld oder allgemeine Dezimalzahlen. Der Betragsrahmen ist weiterhin vor Nutzung festzulegen. Diese fachlichen Grenzen sind keine offenen Anschlussentscheidungen.",
       "gs_target_ids": [
         "page912_1912",
         "page912_1913",
         "page912_1915",
         "page912_1916",
-        "page912_1918"
+        "page912_1918",
+        "page912_1917"
       ],
       "fsp_target_ids": [
         "page139_35491",
@@ -6864,7 +6871,10 @@
         "Q-MA-page139_35491",
         "Q-MA-page139_35492",
         "Q-MA-page139_35493",
-        "Q-MA-page139_35494"
+        "Q-MA-page139_35494",
+        "Q-MA-page912_1917",
+        "Q-MA-page139_35461",
+        "Q-MA-page139_35468"
       ],
       "stage_alignment": {
         "gs_anchor_grade": "1/2",
@@ -6875,38 +6885,38 @@
         "relation": "cross-band"
       },
       "content_review_required": true,
-      "app_review_message": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4: denselben Geldwert mit Euro und Cent sowie in Kommaschreibweise darstellen. GS: Kennen aus 1912; FSP: Übertragen aus 35491. Die sprachliche Euro-Cent-Angabe ist in der Bemerkung zu 35494 belegt, Kommaschreibweise in dessen Zieltext. FSP 1/2 bietet Einheiten und Geldhandlungen, aber keinen ebenso konkreten Beleg für diesen Darstellungswechsel. Keine vollständige GS-Zieldeckung; Stellenwerttafel, Wechseln, Rechnen und allgemeine Dezimalzahlen bleiben außerhalb der Karte. Beide ausgewählten Zielzeilen nennen keine eigene Betragsobergrenze. Der Betragsrahmen ist vor der Nutzung festzulegen.",
-      "shared_object_suggestion": "Ein Geldwert in zwei Schreibweisen: Euro und Cent getrennt angegeben oder gemeinsam als Eurobetrag mit Komma.",
+      "app_review_message": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4: denselben Geldwert mit Euro und Cent sowie in Kommaschreibweise darstellen. GS: Kennen aus 1912; FSP: Übertragen aus 35491. Die sprachliche Euro-Cent-Angabe ist in der Bemerkung zu 35494 belegt, Kommaschreibweise in dessen Zieltext. FSP 1/2 bietet Einheiten und Geldhandlungen, aber keinen ebenso konkreten Beleg für diesen Darstellungswechsel. Keine vollständige GS-Zieldeckung; Wechseln, Rechnen und allgemeine Dezimalzahlen bleiben außerhalb der Karte. Beide ausgewählten Zielzeilen nennen keine eigene Betragsobergrenze. Der Betragsrahmen ist vor der Nutzung festzulegen. MA233: GS1917 ergänzt als begrenzter Stellenwerttafelanschluss. FSP35491 fordert ausdrücklich das Übertragen von Mengen- und Zahlvorstellungen auf Geld;35492–35494 verbinden Darstellen/Notieren mit1Euro=100Cent und Kommaschreibweise. Damit ist eine positionsgerechte Geldtafeldarstellung als didaktische Konkretisierung tragfähig. Die Geldtafel wird im FSP nicht wörtlich als eigenes Ziel genannt.35468 mit Stellentafel/dekadischem Positionssystem unterBeherrschen35461 ist getrennte fachliche Voraussetzung, keine zweite Lernzielebene der Geldkarte. GS Kennen1912 und FSP Übertragen35491 bleiben unverändert. Benachbarte dekadische Spalten haben Wertverhältnis10:1; Euro und Cent als Einheiten stehen im Verhältnis100:1. Zwischen1Euro und1Cent liegt deshalb die10-Cent-Stelle. Euro-/Cent-Spalten allein ohne diese Stellenunterscheidung sind keine vollständige dekadische Stellenwerttafel. Keine vollständige GS-Zieldeckung: Die Karte erfasst wertgleiche normalisierte Darstellungen, nicht das selbstständige Entwickeln einer Tafel, Bündeln mit Überträgen, Gesamtcentumrechnung, Wechselgeld, Rechnen mit Geld oder allgemeine Dezimalzahlen. Der Betragsrahmen ist weiterhin vor Nutzung festzulegen. Diese fachlichen Grenzen sind keine offenen Anschlussentscheidungen.",
+      "shared_object_suggestion": "Derselbe Geldwert als Euro-Cent-Angabe, Euro-Kommaschreibweise und positionsgerechte Geldtafeldarstellung.",
       "fine_goals": [
         {
           "track": "Grundschule",
-          "goal": "Das Kind erkennt im vorab festgelegten Betragsrahmen einen Geldbetrag mit Euro- und Centangabe und die entsprechende Euro-Kommaschreibweise als denselben Wert.",
-          "criterion": "Euroanteil und Centanteil entsprechen einander in beiden Schreibweisen; die zwei Nachkommastellen bilden den Centanteil einschließlich nötiger Nullen ab. Alle Angaben bleiben im festgelegten Betragsrahmen. Rechnen mit Geld und Umrechnen in einen Gesamtcentbetrag werden nicht verlangt.",
-          "status": "Didaktische Konkretisierung eines Darstellungszusammenhangs unter Kennen; keine vollständige Abdeckung von 1913/1916/1918."
+          "goal": "Das Kind erkennt im vorab festgelegten Betragsrahmen einen Geldbetrag mit Euro- und Centangabe und die entsprechende Euro-Kommaschreibweise als denselben Wert. Es erkennt außerdem die entsprechende positionsgerechte Geldtafeldarstellung als denselben Geldwert.",
+          "criterion": "Euroanteil und Centanteil entsprechen einander in beiden Schreibweisen; die zwei Nachkommastellen bilden den Centanteil einschließlich nötiger Nullen ab. Alle Angaben bleiben im festgelegten Betragsrahmen. Rechnen mit Geld und Umrechnen in einen Gesamtcentbetrag werden nicht verlangt. In der Geldtafeldarstellung stehen die Ziffern in den zugehörigen dekadischen Eurostellen sowie getrennt in der10-Cent- und1-Cent-Stelle. Beide Centziffern liegen zwischen0 und9; zusammen bilden sie den normalisierten Centanteil von0 bis99Cent. Nötige Nullen erhalten die Position auch bei ganzen Eurobeträgen, einstelligen Centanteilen und fehlenden Eurostellen. Die1-Euro-Stelle ist zehnmal so viel wert wie die10-Cent-Stelle, diese zehnmal so viel wie die1-Cent-Stelle;1Euro entspricht100Cent. Alle drei Darstellungen bezeichnen denselben vorab zulässigen Betrag. Kein Bündelungsübertrag oder zusätzlicher Rechenzwischenschritt ist Bestandteil dieses Nachweises.",
+          "status": "Didaktische Konkretisierung eines Darstellungszusammenhangs unter Kennen; keine vollständige Abdeckung von 1913/1916/1918. MA233: Geldtafel als didaktische Konkretisierung des Darstellungszusammenhangs, kein zusätzlicher FSP-Pflichtauftrag oder Hilfsmittelvorschlag. Die dekadische Struktur muss als Voraussetzung verstanden sein; keine unbelegte Betragsobergrenze."
         },
         {
           "track": "FSP Lernen",
-          "goal": "Das Kind überträgt im vorab festgelegten Zahlenraum einen vertrauten Geldbetrag aus der Euro-Cent-Angabe in die wertgleiche Euro-Kommaschreibweise und zurück.",
-          "criterion": "In beiden Schreibweisen bleibt der Geldwert gleich; Euroanteil, Centanteil, Einheiten und zwei Nachkommastellen einschließlich nötiger Nullen stimmen. Der Centanteil ist kleiner als ein Euro. Alle verwendeten Beträge und relevanten Zwischen- und Endwerte liegen im festgelegten Zahlenraum. Ein Gesamtcentbetrag, weitere Rechnungen oder Überträge werden nicht verlangt.",
-          "status": "Didaktische Konkretisierung aus Notieren, Euro-Cent-Beziehung und Kommaschreibweise; Betragsrahmen vor Verwendung fachlich festlegen.",
+          "goal": "Das Kind überträgt im vorab festgelegten Zahlenraum einen vertrauten Geldbetrag aus der Euro-Cent-Angabe in die wertgleiche Euro-Kommaschreibweise und zurück. Es überträgt denselben Geldwert zusätzlich in die positionsgerechte Geldtafeldarstellung und zurück.",
+          "criterion": "In beiden Schreibweisen bleibt der Geldwert gleich; Euroanteil, Centanteil, Einheiten und zwei Nachkommastellen einschließlich nötiger Nullen stimmen. Der Centanteil ist kleiner als ein Euro. Alle verwendeten Beträge und relevanten Zwischen- und Endwerte liegen im festgelegten Zahlenraum. Ein Gesamtcentbetrag, weitere Rechnungen oder Überträge werden nicht verlangt. In der Geldtafeldarstellung stehen die Ziffern in den zugehörigen dekadischen Eurostellen sowie getrennt in der10-Cent- und1-Cent-Stelle. Beide Centziffern liegen zwischen0 und9; zusammen bilden sie den normalisierten Centanteil von0 bis99Cent. Nötige Nullen erhalten die Position auch bei ganzen Eurobeträgen, einstelligen Centanteilen und fehlenden Eurostellen. Die1-Euro-Stelle ist zehnmal so viel wert wie die10-Cent-Stelle, diese zehnmal so viel wie die1-Cent-Stelle;1Euro entspricht100Cent. Alle drei Darstellungen bezeichnen denselben vorab zulässigen Betrag. Kein Bündelungsübertrag oder zusätzlicher Rechenzwischenschritt ist Bestandteil dieses Nachweises.",
+          "status": "Didaktische Konkretisierung aus Notieren, Euro-Cent-Beziehung und Kommaschreibweise; Betragsrahmen vor Verwendung fachlich festlegen. MA233: Geldtafel als didaktische Konkretisierung des Darstellungszusammenhangs, kein zusätzlicher FSP-Pflichtauftrag oder Hilfsmittelvorschlag. Die dekadische Struktur muss als Voraussetzung verstanden sein; keine unbelegte Betragsobergrenze.",
           "scope_status": "unspecified"
         }
       ],
       "fsp_scope": {
         "status": "unspecified",
         "summary": "Euro-Cent-Schreibweisen · Betragsrahmen noch festzulegen",
-        "detail": "Die Zielzeilen 35491–35494 nennen keine eigene numerische Höchstgrenze des Geldbetrags. Die Bemerkung zu 35492 nennt Operieren mit Münzen und Scheinen im Zahlenraum bis 100; sie legt keine eindeutige Höchstgrenze von 100 Euro oder 100 Cent für diesen Schreibweisenwechsel fest. Auch die GS-Zeilen 1916/1918 nennen keine eigene Obergrenze. Aus der belegten Beziehung 1 Euro = 100 Cent wird die normale Euro-Cent-Darstellung mit einem Centanteil kleiner als einem Euro und zwei Nachkommastellen didaktisch konkretisiert. Dies ist eine Einheiten-/Schreibregel, keine Betragsobergrenze.",
+        "detail": "Die Zielzeilen 35491–35494 nennen keine eigene numerische Höchstgrenze des Geldbetrags. Die Bemerkung zu 35492 nennt Operieren mit Münzen und Scheinen im Zahlenraum bis 100; sie legt keine eindeutige Höchstgrenze von 100 Euro oder 100 Cent für diesen Schreibweisenwechsel fest. Auch die GS-Zeilen 1916/1918 nennen keine eigene Obergrenze. Aus der belegten Beziehung 1 Euro = 100 Cent wird die normale Euro-Cent-Darstellung mit einem Centanteil kleiner als einem Euro und zwei Nachkommastellen didaktisch konkretisiert. Dies ist eine Einheiten-/Schreibregel, keine Betragsobergrenze. Für GS1917 gilt ebenfalls keine eigene Betragsobergrenze.35468 unter35461 belegt eine dekadische Stellentafel für Zahlen bis100 als getrennte Voraussetzung. Dieser Zahlenrahmen wird nicht zur Euro-/Cent-Höchstgrenze der Geldkarte umgedeutet. Centziffern0..9 und Centanteil0..99 sind aus1Euro=100Cent abgeleitete Normalisierungsbedingungen, keine Höchstgrenze des Gesamtbetrags.",
         "max_value": null,
         "source_ids": [
           "Q-MA-page139_35492",
           "Q-MA-page139_35493",
           "Q-MA-page139_35494"
         ],
-        "planning_rule": "Vor Nutzung den Zahlen- und Betragsrahmen anhand der Lernvoraussetzungen festlegen; die Karte setzt keine unbelegte Euro- oder Centobergrenze. Nur nichtnegative Geldbeträge in normaler Euro-Cent-Darstellung mit Centanteil kleiner als einem Euro und Euro-Kommaschreibweise mit zwei Nachkommastellen. Alle Beträge und relevanten Zwischen-/Endwerte müssen im festgelegten Rahmen bleiben. Nur wertgleicher Schreibweisenwechsel; kein Gesamtcentbetrag, Rechnen, Wechselgeld oder Übertrag. Eigene Entwürfe müssen fachlich geprüft werden; ihre Freitexte sind nicht automatisch validiert."
+        "planning_rule": "Vor Nutzung den Zahlen- und Betragsrahmen anhand der Lernvoraussetzungen festlegen; die Karte setzt keine unbelegte Euro- oder Centobergrenze. Nur nichtnegative Geldbeträge in normaler Euro-Cent-Darstellung mit Centanteil kleiner als einem Euro und Euro-Kommaschreibweise mit zwei Nachkommastellen. Alle Beträge und relevanten Zwischen-/Endwerte müssen im festgelegten Rahmen bleiben. Nur wertgleicher Darstellungswechsel einschließlich positionsgerechter Geldtafeldarstellung; kein Gesamtcentbetrag, Rechnen, Wechselgeld oder Übertrag. Eigene Entwürfe müssen fachlich geprüft werden; ihre Freitexte sind nicht automatisch validiert. Für die Geldtafel müssen die benötigten dekadischen Stellen bereits verstanden sein. Euroanteil in seinen einzelnen Stellen und Centanteil in10-Cent- und1-Cent-Stelle trennen; Ziffern jeweils0..9. Normalisierter Centanteil0..99Cent, kein Betrag mit100 oder mehr Cent als unnormalisiertem Restanteil. Nötige Nullen erhalten die Stellen. Die Einheitenbeziehung100:1 nicht als Verhältnis benachbarter Stellen ausgeben. Kein Zahlenrahmen100 aus35461 wird als100Euro oder100Cent-Grenze übernommen. Sämtliche bezeichneten Werte bleiben im vorab festgelegten Rahmen; keine zusätzlichen Zwischenrechnungen."
       },
       "evidence_classification": {
-        "gs": "1916/1918 sind Unterpunkte der Geldbetragsdarstellung1913 unter Kennen1912;1915 benennt Euro und Cent.1912 bleibt Hauptzielkontext.",
-        "fsp": "35492 nennt Notieren,35493 die Einheitenbeziehung und35494 die Kommaschreibweise unter Übertragen35491. Die Formulierung mit beiden Einheiten steht in der Bemerkung zu35494. Der beidseitige Schreibweisenwechsel und die Normalform sind didaktische Konkretisierungen dieses Zusammenhangs, keine zusätzlich erfundenen Zieloperatoren.",
+        "gs": "1916/1918 sind Unterpunkte der Geldbetragsdarstellung1913 unter Kennen1912;1915 benennt Euro und Cent.1912 bleibt Hauptzielkontext. MA233:1917 ist Unterpunkt der Darstellung1913 unterKennen1912; die100-Einer/1-Hunderter-Analogie steht in der Bemerkung.",
+        "fsp": "35492 nennt Notieren,35493 die Einheitenbeziehung und35494 die Kommaschreibweise unter Übertragen35491. Die Formulierung mit beiden Einheiten steht in der Bemerkung zu35494. Der beidseitige Schreibweisenwechsel und die Normalform sind didaktische Konkretisierungen dieses Zusammenhangs, keine zusätzlich erfundenen Zieloperatoren. MA233: Geldtafel ist didaktische Konkretisierung des ausdrücklich geforderten Übertragens35491 auf Darstellen/Notieren35492, Einheitenbeziehung35493 und Kommaschreibweise35494.35461/35468 sind getrennte Voraussetzungen, nicht zusätzliche Karten-Lernzielebenen.",
         "fsp_remark_anchors": [
           "page139_35492",
           "page139_35494"
@@ -6914,7 +6924,11 @@
         "context_only_gs_ids": [
           "page912_1912"
         ]
-      }
+      },
+      "prerequisite_source_ids": [
+        "Q-MA-page139_35461",
+        "Q-MA-page139_35468"
+      ]
     },
     {
       "id": "MA-057",

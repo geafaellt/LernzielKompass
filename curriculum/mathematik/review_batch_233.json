@@ -1,0 +1,136 @@
+{
+  "id": "MA-233",
+  "date": "2026-12-15",
+  "base_commit": "baae932ba77e5337a4aadf67e12e0b6a0227242e",
+  "status": "resolved_with_documented_limits",
+  "decision": "MA233:1917 nach Prüfung beider FSP-Bänder mit begrenzter Integration aufMA056 abgeschlossen. MA233: GS1917 ergänzt als begrenzter Stellenwerttafelanschluss. FSP35491 fordert ausdrücklich das Übertragen von Mengen- und Zahlvorstellungen auf Geld;35492–35494 verbinden Darstellen/Notieren mit1Euro=100Cent und Kommaschreibweise. Damit ist eine positionsgerechte Geldtafeldarstellung als didaktische Konkretisierung tragfähig. Die Geldtafel wird im FSP nicht wörtlich als eigenes Ziel genannt.35468 mit Stellentafel/dekadischem Positionssystem unterBeherrschen35461 ist getrennte fachliche Voraussetzung, keine zweite Lernzielebene der Geldkarte. GS Kennen1912 und FSP Übertragen35491 bleiben unverändert. Benachbarte dekadische Spalten haben Wertverhältnis10:1; Euro und Cent als Einheiten stehen im Verhältnis100:1. Zwischen1Euro und1Cent liegt deshalb die10-Cent-Stelle. Euro-/Cent-Spalten allein ohne diese Stellenunterscheidung sind keine vollständige dekadische Stellenwerttafel. Keine vollständige GS-Zieldeckung: Die Karte erfasst wertgleiche normalisierte Darstellungen, nicht das selbstständige Entwickeln einer Tafel, Bündeln mit Überträgen, Gesamtcentumrechnung, Wechselgeld, Rechnen mit Geld oder allgemeine Dezimalzahlen. Der Betragsrahmen ist weiterhin vor Nutzung festzulegen. Diese fachlichen Grenzen sind keine offenen Anschlussentscheidungen. FSP1/2-37871 belegt Zehner/Einer und Stellenwerttafel für zweistellige ganze Zahlen unterEinblick37851.37921/37926 belegen Einheiten und Geldhandlungen unterEinblick37913. Daraus allein folgt noch kein hinreichend bestimmter Euro-/Cent-Stellenübergang100:1 samt normalisierter Nachkommastellen; der getrennte Zahlenaufbau ersetzt diese Einheitenbeziehung nicht. FSP3/4 belegt sie ausdrücklich35493 und fordert das Übertragen35491. Daher stufenübergreifender Anschluss; kein Ausschluss des Bandes1/2 allein wegen kleinerem Zahlenraum.",
+  "source_review": {
+    "checked_online": true,
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1917",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35491",
+    "method": "Amtliche HTML-Fassungen2026/2019, Zielhierarchie und Bemerkungsspalten beider Bänder erneut geprüft,MA048 gegengeprüft. Keine neue PDF-Bildprüfung.",
+    "same_band": "FSP1/2-37871 belegt Zehner/Einer und Stellenwerttafel für zweistellige ganze Zahlen unterEinblick37851.37921/37926 belegen Einheiten und Geldhandlungen unterEinblick37913. Daraus allein folgt noch kein hinreichend bestimmter Euro-/Cent-Stellenübergang100:1 samt normalisierter Nachkommastellen; der getrennte Zahlenaufbau ersetzt diese Einheitenbeziehung nicht. FSP3/4 belegt sie ausdrücklich35493 und fordert das Übertragen35491. Daher stufenübergreifender Anschluss; kein Ausschluss des Bandes1/2 allein wegen kleinerem Zahlenraum.",
+    "cross_band": "MA233: GS1917 ergänzt als begrenzter Stellenwerttafelanschluss. FSP35491 fordert ausdrücklich das Übertragen von Mengen- und Zahlvorstellungen auf Geld;35492–35494 verbinden Darstellen/Notieren mit1Euro=100Cent und Kommaschreibweise. Damit ist eine positionsgerechte Geldtafeldarstellung als didaktische Konkretisierung tragfähig. Die Geldtafel wird im FSP nicht wörtlich als eigenes Ziel genannt.35468 mit Stellentafel/dekadischem Positionssystem unterBeherrschen35461 ist getrennte fachliche Voraussetzung, keine zweite Lernzielebene der Geldkarte. GS Kennen1912 und FSP Übertragen35491 bleiben unverändert. Benachbarte dekadische Spalten haben Wertverhältnis10:1; Euro und Cent als Einheiten stehen im Verhältnis100:1. Zwischen1Euro und1Cent liegt deshalb die10-Cent-Stelle. Euro-/Cent-Spalten allein ohne diese Stellenunterscheidung sind keine vollständige dekadische Stellenwerttafel. Keine vollständige GS-Zieldeckung: Die Karte erfasst wertgleiche normalisierte Darstellungen, nicht das selbstständige Entwickeln einer Tafel, Bündeln mit Überträgen, Gesamtcentumrechnung, Wechselgeld, Rechnen mit Geld oder allgemeine Dezimalzahlen. Der Betragsrahmen ist weiterhin vor Nutzung festzulegen. Diese fachlichen Grenzen sind keine offenen Anschlussentscheidungen.",
+    "fsp12_candidates": [
+      "page139_37851",
+      "page139_37871",
+      "page139_37913",
+      "page139_37921",
+      "page139_37926"
+    ],
+    "fsp34_candidates": [
+      "page139_35461",
+      "page139_35468",
+      "page139_35491",
+      "page139_35492",
+      "page139_35493",
+      "page139_35494",
+      "page139_35554",
+      "page139_35556"
+    ],
+    "elective_decision": "Einkauf35554/35556 kann andere Stückelungen und Kommazahlen kontextualisieren; für die Geldtafeldarstellung ist der Pflichtbereich35491–35494 der unmittelbare Beleg, keine zusätzliche Wahlbereichsvoraussetzung."
+  },
+  "existing_card_review": {
+    "MA-024/MA-025": "Ganzzahliger dekadischer Zahlenaufbau als Vorbezug, keine Geldtafelabdeckung; unverändert.",
+    "MA-003": "Geldbeträge innerhalb einer Einheit bleiben stufengleich belegt; keine neue Behauptung gemischter Stellenwertdarstellung.",
+    "MA-059": "Elementare Einheitenbeziehung1Euro=100Cent bleibt erhalten, kein allgemeines Umrechnungsverfahren."
+  },
+  "modified_cards": [
+    "MA-056"
+  ],
+  "new_cards": [],
+  "limits": "Keine vollständige GS-Zieldeckung: Die Karte erfasst wertgleiche normalisierte Darstellungen, nicht das selbstständige Entwickeln einer Tafel, Bündeln mit Überträgen, Gesamtcentumrechnung, Wechselgeld, Rechnen mit Geld oder allgemeine Dezimalzahlen. Der Betragsrahmen ist weiterhin vor Nutzung festzulegen. Diese fachlichen Grenzen sind keine offenen Anschlussentscheidungen.",
+  "scope_review": {
+    "status": "unspecified",
+    "summary": "Euro-Cent-Schreibweisen · Betragsrahmen noch festzulegen",
+    "detail": "Die Zielzeilen 35491–35494 nennen keine eigene numerische Höchstgrenze des Geldbetrags. Die Bemerkung zu 35492 nennt Operieren mit Münzen und Scheinen im Zahlenraum bis 100; sie legt keine eindeutige Höchstgrenze von 100 Euro oder 100 Cent für diesen Schreibweisenwechsel fest. Auch die GS-Zeilen 1916/1918 nennen keine eigene Obergrenze. Aus der belegten Beziehung 1 Euro = 100 Cent wird die normale Euro-Cent-Darstellung mit einem Centanteil kleiner als einem Euro und zwei Nachkommastellen didaktisch konkretisiert. Dies ist eine Einheiten-/Schreibregel, keine Betragsobergrenze. Für GS1917 gilt ebenfalls keine eigene Betragsobergrenze.35468 unter35461 belegt eine dekadische Stellentafel für Zahlen bis100 als getrennte Voraussetzung. Dieser Zahlenrahmen wird nicht zur Euro-/Cent-Höchstgrenze der Geldkarte umgedeutet. Centziffern0..9 und Centanteil0..99 sind aus1Euro=100Cent abgeleitete Normalisierungsbedingungen, keine Höchstgrenze des Gesamtbetrags.",
+    "max_value": null,
+    "source_ids": [
+      "Q-MA-page139_35492",
+      "Q-MA-page139_35493",
+      "Q-MA-page139_35494"
+    ],
+    "planning_rule": "Vor Nutzung den Zahlen- und Betragsrahmen anhand der Lernvoraussetzungen festlegen; die Karte setzt keine unbelegte Euro- oder Centobergrenze. Nur nichtnegative Geldbeträge in normaler Euro-Cent-Darstellung mit Centanteil kleiner als einem Euro und Euro-Kommaschreibweise mit zwei Nachkommastellen. Alle Beträge und relevanten Zwischen-/Endwerte müssen im festgelegten Rahmen bleiben. Nur wertgleicher Darstellungswechsel einschließlich positionsgerechter Geldtafeldarstellung; kein Gesamtcentbetrag, Rechnen, Wechselgeld oder Übertrag. Eigene Entwürfe müssen fachlich geprüft werden; ihre Freitexte sind nicht automatisch validiert. Für die Geldtafel müssen die benötigten dekadischen Stellen bereits verstanden sein. Euroanteil in seinen einzelnen Stellen und Centanteil in10-Cent- und1-Cent-Stelle trennen; Ziffern jeweils0..9. Normalisierter Centanteil0..99Cent, kein Betrag mit100 oder mehr Cent als unnormalisiertem Restanteil. Nötige Nullen erhalten die Stellen. Die Einheitenbeziehung100:1 nicht als Verhältnis benachbarter Stellen ausgeben. Kein Zahlenrahmen100 aus35461 wird als100Euro oder100Cent-Grenze übernommen. Sämtliche bezeichneten Werte bleiben im vorab festgelegten Rahmen; keine zusätzlichen Zwischenrechnungen."
+  },
+  "counts": {
+    "cards": 158,
+    "sources": 350,
+    "open_questions": 13,
+    "new_first_reviews": 0,
+    "newly_closed_row_decisions": 1
+  },
+  "individual_review_counts_before": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 70,
+    "closure_review_required": 172,
+    "open_connection_decision": 14,
+    "pending_row_decisions": 419,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 34,
+        "closure_review_required": 107,
+        "open_connection_decision": 11
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "individual_review_counts_after": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 71,
+    "closure_review_required": 172,
+    "open_connection_decision": 13,
+    "pending_row_decisions": 418,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 35,
+        "closure_review_required": 107,
+        "open_connection_decision": 10
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "next_step": "GS1/2-187116 Längen mit zwei Einheiten abschließen: gemischte Meter-Zentimeter-Angaben gegen beide FSP-Bänder prüfen;35514/35515 und Schreibweisen35518 sowie bestehendeMA062/MA064 einbeziehen. Einheitenbeziehung, mögliche Zahlenrahmen und normalisierte Schreibweise getrennt behandeln; erforderliche Integration und Tests im selben Paket. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "commands": [
+      "scripts/update-mathematik.py",
+      "scripts/prepare-pages.py",
+      "scripts/check-deutsch.py",
+      "scripts/check-mathematik.py",
+      "scripts/test-mathematik-scope.py",
+      "scripts/check-mathematik-inventory.py",
+      "scripts/check-learning-objects.py",
+      "scripts/check-mathematik-live-ma-233.cjs (local)"
+    ],
+    "integrity": "157 andere Mathematikkarten, alle158 IDs, Deutsch und Lernzielebenenregister unverändert; root/dist identisch. Keine UI-Logikänderung.",
+    "browser": "MA056 lokal bestanden: Quellen, Lernzielebenen, Bereiche auf Karte/Zielen/Output, Zielübernahme, leere Aufgaben/Hilfsmittel, Erhalt eigener Entwürfe, mobile320/390. Keine Gesamtprüfung aller158 Karten."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.502"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-232",
+  "last_batch": "MA-233",
   "complete": false,
   "counts": {
     "cards": 158,
@@ -4450,10 +4450,23 @@
       "version": "2026",
       "target": "Verwenden der Fachbegriffe: Multiplikation, mal, multiplizieren, Vielfaches, vervielfachen, Produkt, Faktor, Quadratzahl, Division, geteilt durch, dividieren, Teiler, teilen, Dividend, Divisor, Quotient, verdoppeln, halbieren, Tauschaufgabe, Umkehraufgabe, Aufgabenfamilie, Nachbaraufgabe, Kernaufgabe",
       "remarks": ""
+    },
+    "page912_1917": {
+      "id": "page912_1917",
+      "level": 3,
+      "parent_target_id": "page912_1912",
+      "target": "Stellenwerttafel",
+      "remarks": "Analogie zur Bündelung:100 Einer sind1 Hunderter",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1917",
+      "grade": "1/2",
+      "area_id": "MA-page912_1753",
+      "area": "Lernbereich 3: Größen und Messen",
+      "operator": null,
+      "version": "2026"
     }
   },
-  "next_id": "page912_1917",
-  "next_step": "GS1/2-1917 Geldbeträge in der Stellenwerttafel abschließen: Geldhandlungen und Einheiten beider FSP-Bänder mit dekadischer Stellenstruktur und100-Cent-Beziehung getrennt prüfen. Bestehende Karten einbeziehen; eine belegte didaktische Verbindung einschließlich notwendiger Integration im selben Paket abschließen. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187116",
+  "next_step": "GS1/2-187116 Längen mit zwei Einheiten abschließen: gemischte Meter-Zentimeter-Angaben gegen beide FSP-Bänder prüfen;35514/35515 und Schreibweisen35518 sowie bestehendeMA062/MA064 einbeziehen. Einheitenbeziehung, mögliche Zahlenrahmen und normalisierte Schreibweise getrennt behandeln; erforderliche Integration und Tests im selben Paket. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4660,7 +4673,8 @@
         "page139_37851",
         "page139_37871"
       ],
-      "decision": "FSP1/2 nennt Euro/Cent und Geldhandlungen; die Zehner-Einer-Stellenwerttafel betrifft zweistellige ganze Zahlen. Für die gemeinsame Darstellung eines Geldwerts mit beiden Einheiten und in Kommaschreibweise ist FSP3/4 35492–35494 unter Übertragen35491 der spezifischere positive Beleg. Die Entscheidung folgt dem Inhalt und der Schreibweise, nicht einem kleineren FSP1/2-Zahlenraum. Kein pauschaler Nichtanschluss für Geld in1/2."
+      "decision": "FSP1/2 nennt Euro/Cent und Geldhandlungen; die Zehner-Einer-Stellenwerttafel betrifft zweistellige ganze Zahlen. Für die gemeinsame Darstellung eines Geldwerts mit beiden Einheiten und in Kommaschreibweise ist FSP3/4 35492–35494 unter Übertragen35491 der spezifischere positive Beleg. Die Entscheidung folgt dem Inhalt und der Schreibweise, nicht einem kleineren FSP1/2-Zahlenraum. Kein pauschaler Nichtanschluss für Geld in1/2.",
+      "place_value_review": "FSP1/2-37871 belegt Zehner/Einer und Stellenwerttafel für zweistellige ganze Zahlen unterEinblick37851.37921/37926 belegen Einheiten und Geldhandlungen unterEinblick37913. Daraus allein folgt noch kein hinreichend bestimmter Euro-/Cent-Stellenübergang100:1 samt normalisierter Nachkommastellen; der getrennte Zahlenaufbau ersetzt diese Einheitenbeziehung nicht. FSP3/4 belegt sie ausdrücklich35493 und fordert das Übertragen35491. Daher stufenübergreifender Anschluss; kein Ausschluss des Bandes1/2 allein wegen kleinerem Zahlenraum."
     },
     "MA-059": {
       "same_band_candidate_ids": [
@@ -4837,28 +4851,8 @@
       "decision": "1/2 belegt Additionsinhalt und unterstützte Umgangssprache, keine spezifische Benennung der Summanden.3/4 nennt gleiche Summanden35440 und übergreifendes Fachwortverständnis35415. Nur dieser begrenzte rezeptive Wortzugang wird stufenübergreifend gewählt; kein Ausschluss allein wegen Zahlenräumen."
     }
   },
-  "last_review_file": "review_batch_232.json",
+  "last_review_file": "review_batch_233.json",
   "open_questions": [
-    {
-      "gs_id": "page912_1917",
-      "scope": "Geldbeträge in der Stellenwerttafel; Analogie 100 Einer = 1 Hunderter in der GS-Bemerkung.",
-      "status": "offen",
-      "reason": "Positive Gegenbezüge: FSP1/2-Zehner/Einer-Struktur mit Stellenwerttafel37871 sowie Einheiten37921 und Geldhandlungen37926; FSP3/4-dekadischer Zahlenaufbau/Stellentafel35468 und Geldbeziehung35493 mit Kommaschreibweise35494. Die Zahlenstrukturziele betreffen ganze Zahlen, das Geldziel einen gesonderten Übertragen-Zusammenhang. Eine fachlich tragfähige Verknüpfung zur konkreten Euro-/Cent-Stellenwerttafel einschließlich Cent-Zehnern, Nullen, Einheiten und zulässigem Betragsrahmen ist noch einzeln zu klären. Keine automatische Gleichsetzung der Zehn-zu-eins-Stellenbeziehung mit der Hundert-zu-eins-Einheitenbeziehung. Kein Nichtanschluss allein wegen fehlendem identischen Wortlaut; bestehende MA-024/MA-025 sind Vorbezüge, keine bereits geprüfte Geldtafelkarte.",
-      "candidate_ids": [
-        "page139_37851",
-        "page139_37871",
-        "page139_37913",
-        "page139_37921",
-        "page139_37926",
-        "page139_35461",
-        "page139_35468",
-        "page139_35491",
-        "page139_35492",
-        "page139_35493",
-        "page139_35494"
-      ],
-      "review_file": "review_batch_048.json"
-    },
     {
       "gs_id": "page912_187116",
       "scope": "Längenangaben mit zwei Einheiten,insbesondere gemischte Meter-Zentimeter-Notation.",
@@ -7897,6 +7891,28 @@
       "review_file": "review_batch_040.json",
       "last_review": "MA-232",
       "resolution": "MA232:23 Begriffe aus187086 einzeln gegen beide FSP-Bänder abschließend geprüft.15 didaktisch begrenzte rezeptive/unterstützte Sprachbezüge aufMA044,MA045,MA047,MA048,MA049 integriert; acht zusätzliche Fachwortanschlüsse begründet nicht bestätigt. GS Kennen1881; FSP Einblick gewinnen35435 oder Kennen35439, Fachwortverständnis35415 nur Kontext. GS-Sprachzeile187086 hat keine eigene numerische Obergrenze und ist kein Unterziel von1884. Bis100 ist für den zusätzlichen Sprachanschluss auf GS-Seite eine didaktische Auswahl, nicht aus1884 geerbte amtliche Grenze. FSP bis100 bleibt didaktisch aus dem übergreifenden Ziel35415 abgeleitet. Die engeren bestehenden Kartenbedingungen gelten auch für jedes sprachlich bezeichnete Beispiel einschließlich aller relevanten Zwischen- und Endergebnisse. Keine vollständige GS-Fachwortdeckung: FSP-Verstehen im begrenzten Inhalt und unterstützte Versprachlichung sind nicht mit selbstständiger aktiver Verwendung aller23 GS-Begriffe gleichzusetzen. Für Vielfaches,Produkt,Faktor,Quadratzahl,Teiler,Dividend,Divisor,Quotient ist kein hinreichend spezifischer zusätzlicher Fachwortanschluss in den beiden geprüften FSP-Bändern bestätigt. Mathematische Inhalte bleiben erhalten; keine Verbote eigener Wortwahl. Diese Grenzen sind abgeschlossene Entscheidungen, keine neuen offenen Anschlussfragen."
+    },
+    {
+      "gs_id": "page912_1917",
+      "scope": "Geldbeträge in der Stellenwerttafel; Analogie 100 Einer = 1 Hunderter in der GS-Bemerkung.",
+      "status": "resolved_with_documented_limits",
+      "reason": "Positive Gegenbezüge: FSP1/2-Zehner/Einer-Struktur mit Stellenwerttafel37871 sowie Einheiten37921 und Geldhandlungen37926; FSP3/4-dekadischer Zahlenaufbau/Stellentafel35468 und Geldbeziehung35493 mit Kommaschreibweise35494. Die Zahlenstrukturziele betreffen ganze Zahlen, das Geldziel einen gesonderten Übertragen-Zusammenhang. Eine fachlich tragfähige Verknüpfung zur konkreten Euro-/Cent-Stellenwerttafel einschließlich Cent-Zehnern, Nullen, Einheiten und zulässigem Betragsrahmen ist noch einzeln zu klären. Keine automatische Gleichsetzung der Zehn-zu-eins-Stellenbeziehung mit der Hundert-zu-eins-Einheitenbeziehung. Kein Nichtanschluss allein wegen fehlendem identischen Wortlaut; bestehende MA-024/MA-025 sind Vorbezüge, keine bereits geprüfte Geldtafelkarte.",
+      "candidate_ids": [
+        "page139_37851",
+        "page139_37871",
+        "page139_37913",
+        "page139_37921",
+        "page139_37926",
+        "page139_35461",
+        "page139_35468",
+        "page139_35491",
+        "page139_35492",
+        "page139_35493",
+        "page139_35494"
+      ],
+      "review_file": "review_batch_048.json",
+      "last_review": "MA-233",
+      "resolution": "MA233:1917 nach Prüfung beider FSP-Bänder mit begrenzter Integration aufMA056 abgeschlossen. MA233: GS1917 ergänzt als begrenzter Stellenwerttafelanschluss. FSP35491 fordert ausdrücklich das Übertragen von Mengen- und Zahlvorstellungen auf Geld;35492–35494 verbinden Darstellen/Notieren mit1Euro=100Cent und Kommaschreibweise. Damit ist eine positionsgerechte Geldtafeldarstellung als didaktische Konkretisierung tragfähig. Die Geldtafel wird im FSP nicht wörtlich als eigenes Ziel genannt.35468 mit Stellentafel/dekadischem Positionssystem unterBeherrschen35461 ist getrennte fachliche Voraussetzung, keine zweite Lernzielebene der Geldkarte. GS Kennen1912 und FSP Übertragen35491 bleiben unverändert. Benachbarte dekadische Spalten haben Wertverhältnis10:1; Euro und Cent als Einheiten stehen im Verhältnis100:1. Zwischen1Euro und1Cent liegt deshalb die10-Cent-Stelle. Euro-/Cent-Spalten allein ohne diese Stellenunterscheidung sind keine vollständige dekadische Stellenwerttafel. Keine vollständige GS-Zieldeckung: Die Karte erfasst wertgleiche normalisierte Darstellungen, nicht das selbstständige Entwickeln einer Tafel, Bündeln mit Überträgen, Gesamtcentumrechnung, Wechselgeld, Rechnen mit Geld oder allgemeine Dezimalzahlen. Der Betragsrahmen ist weiterhin vor Nutzung festzulegen. Diese fachlichen Grenzen sind keine offenen Anschlussentscheidungen. FSP1/2-37871 belegt Zehner/Einer und Stellenwerttafel für zweistellige ganze Zahlen unterEinblick37851.37921/37926 belegen Einheiten und Geldhandlungen unterEinblick37913. Daraus allein folgt noch kein hinreichend bestimmter Euro-/Cent-Stellenübergang100:1 samt normalisierter Nachkommastellen; der getrennte Zahlenaufbau ersetzt diese Einheitenbeziehung nicht. FSP3/4 belegt sie ausdrücklich35493 und fordert das Übertragen35491. Daher stufenübergreifender Anschluss; kein Ausschluss des Bandes1/2 allein wegen kleinerem Zahlenraum."
     }
   ],
   "learning_level_reviews": {
@@ -8315,6 +8331,14 @@
       ],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Keine vollständige GS-Fachwortdeckung: FSP-Verstehen im begrenzten Inhalt und unterstützte Versprachlichung sind nicht mit selbstständiger aktiver Verwendung aller23 GS-Begriffe gleichzusetzen. Für Vielfaches,Produkt,Faktor,Quadratzahl,Teiler,Dividend,Divisor,Quotient ist kein hinreichend spezifischer zusätzlicher Fachwortanschluss in den beiden geprüften FSP-Bändern bestätigt. Mathematische Inhalte bleiben erhalten; keine Verbote eigener Wortwahl. Diese Grenzen sind abgeschlossene Entscheidungen, keine neuen offenen Anschlussfragen."
+    },
+    "page912_1917": {
+      "review": "MA-233",
+      "cards": [
+        "MA-056"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine vollständige GS-Zieldeckung: Die Karte erfasst wertgleiche normalisierte Darstellungen, nicht das selbstständige Entwickeln einer Tafel, Bündeln mit Überträgen, Gesamtcentumrechnung, Wechselgeld, Rechnen mit Geld oder allgemeine Dezimalzahlen. Der Betragsrahmen ist weiterhin vor Nutzung festzulegen. Diese fachlichen Grenzen sind keine offenen Anschlussentscheidungen."
     }
   },
   "user_requested_priority": {
@@ -8344,16 +8368,16 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 70,
+      "decided_with_limits": 71,
       "closure_review_required": 172,
-      "open_connection_decision": 14,
-      "pending_row_decisions": 419,
+      "open_connection_decision": 13,
+      "pending_row_decisions": 418,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 34,
+          "decided_with_limits": 35,
           "closure_review_required": 107,
-          "open_connection_decision": 11
+          "open_connection_decision": 10
         },
         "3": {
           "closure_review_required": 63,
