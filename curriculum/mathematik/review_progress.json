@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-235",
+  "last_batch": "MA-236",
   "complete": false,
   "counts": {
     "cards": 159,
@@ -4491,8 +4491,8 @@
       "version": "2026"
     }
   },
-  "next_id": "page912_187127",
-  "next_step": "GS1/2-187127 Zeitspannen Tag/Woche und Monat/Jahr abschließen: Kalenderorientierung von Dauereinheiten und Umrechnungen trennen; beide FSP-Bänder und vorhandene Zeitkarten prüfen. Qualitativen Vorbereitungsanschluss nur mit konkreten Quellen integrieren; übrige Unterschiede abschließend begrenzen. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187138",
+  "next_step": "GS1/2-187138 Zeitspannenberechnung innerhalb derselben Stunde abschließen: Minutenbezug35547/35549 und Beschränkung volle Stunden35552 getrennt prüfen; vorhandeneMA075/MA077/MA078 nicht automatisch als Minutenberechnung ausgeben. Beide FSP-Bänder prüfen und belegten Ausschnitt samt Integration/Tests oder begründete Grenze im selben Paket abschließen. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4887,33 +4887,8 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_235.json",
+  "last_review_file": "review_batch_236.json",
   "open_questions": [
-    {
-      "gs_id": "page912_187127",
-      "scope": "Zeitspannen in Tag/Woche sowie Monat/Jahr;vorbereitenden qualitativen Teilanschluss von Kalenderorientierung und Dauereinheiten unterscheiden",
-      "status": "offen",
-      "reason": "GS187127 konkretisiert unter187125 das Erfassen,Vergleichen,Ordnen und Darstellen von Zeitspannen in Tag,Woche,Monat,Jahr;keine isolierte Kalenderwortliste. FSP1/2-Tages-/Wochenablauf37989 und Dauer/Anfang/Ende37994 sind positive Gegenbezüge. Sie lassen einen vorbereitenden qualitativen Tag-/Wochenbezug zu,belegen aber noch nicht eindeutig den ausgewählten Umgang mit diesen Einheiten als Dauern. Schultag ist nicht automatisch ein vollständiger Kalendertag;Ferien ist keine feste Anzahl Tage oder Wochen. Kalenderdaten37959 bzw.3/4-Kalender/Zeitangaben35461 sind ebenfalls positiv,jedoch kein automatischer Dauernvergleich. FSP3/4-Zeitplanung35539/35545 und Zeitspannen35552 tragen weitere Bezüge;in vollen Stunden35552 wird nicht ohne Prüfung auf Tage/Wochen/Monate/Jahre ausgeweitet. Die fehlende vollständige Vierer-Liste verhindert keinen möglichen belegten Teilanschluss:Tag/Woche und Monat/Jahr sind getrennt weiter zu prüfen. Keine neue Nichtanschlussentscheidung und kein Ausschluss allein wegen Zahlenraum oder fehlender Karte.",
-      "candidate_ids": [
-        "page139_37931",
-        "page139_37959",
-        "page139_37986",
-        "page139_37989",
-        "page139_37994",
-        "page139_35461",
-        "page139_35539",
-        "page139_35545",
-        "page139_35547",
-        "page139_35549",
-        "page139_35552"
-      ],
-      "review_file": "review_batch_064.json",
-      "follow_up_checks": [
-        "Tag/Woche:Kann ein konkreter qualitativer Dauerbezug aus37989/37994 ohne Gleichsetzung von Schultag und Kalendertag begrenzt werden?",
-        "Monat/Jahr:Kalenderdaten37959/35461 von Dauerangaben unterscheiden;keine Einheitenbeziehung allein aus Kalenderbeispiel folgern.",
-        "Vergleichen,Ordnen,Darstellen je Ausschnitt gesondert belegen;fehlende Gesamtdeckung nicht als Ausschluss eines Teilanschlusses werten."
-      ]
-    },
     {
       "gs_id": "page912_187138",
       "scope": "Zeitspannenberechnung bei Anfang und Ende innerhalb derselben Stunde als Unterfall von187136",
@@ -6264,7 +6239,8 @@
     "page912_203453",
     "page912_187215",
     "page912_187221",
-    "page912_187211"
+    "page912_187211",
+    "page912_187127"
   ],
   "inventory_scope": {
     "gs_blocks": [
@@ -7953,6 +7929,33 @@
       "review_file": "review_batch_059.json",
       "last_review": "MA-235",
       "resolution": "MA235:187120 mit vorbereitendem TeilanschlussMA159 abgeschlossen; Einheitenwahl und benachbarte Umrechnung ohne hinreichend bestimmten zusätzlichen Anschluss entschieden. MA235: Vorbereitender Anschluss ausschließlich zur GS-Bemerkung187120: größere Einheit sowie veränderte Maßzahl bei gleichbleibender Strecke. FSP35515 nennt1m=100cm ausdrücklich unterÜbertragen35511. Daraus wird didaktisch die Zuordnung derselben Länge zu beiden Angaben und der Vergleich der Einheitslängen1m und1cm konkretisiert.1m ist länger als1cm, während1m und100cm gleich lang sind. Maßzahl und Größe sind zu unterscheiden. GS Kennen1922, FSP Übertragen35511; Vergleichen/Zuordnen sind Zielhandlungen, keine zusätzlichen Lernzielebenen. Keine vollständige GS-Zieldeckung: m/cm ist in der GS-Einheitenfolge mm/cm/dm/m nicht benachbart. Kein Nachweis benachbarten Umrechnens, eines allgemeinen Umrechnungsverfahrens oder selbstständiger zweckmäßiger Einheitenwahl. Weitere Längen, gemischte Angaben, Kommaschreibweisen und Rechnungen sind nicht Bestandteil dieses Vorbereitungsanschlusses. FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
+    },
+    {
+      "gs_id": "page912_187127",
+      "scope": "Zeitspannen in Tag/Woche sowie Monat/Jahr;vorbereitenden qualitativen Teilanschluss von Kalenderorientierung und Dauereinheiten unterscheiden",
+      "status": "resolved_with_documented_limits",
+      "reason": "GS187127 konkretisiert unter187125 das Erfassen,Vergleichen,Ordnen und Darstellen von Zeitspannen in Tag,Woche,Monat,Jahr;keine isolierte Kalenderwortliste. FSP1/2-Tages-/Wochenablauf37989 und Dauer/Anfang/Ende37994 sind positive Gegenbezüge. Sie lassen einen vorbereitenden qualitativen Tag-/Wochenbezug zu,belegen aber noch nicht eindeutig den ausgewählten Umgang mit diesen Einheiten als Dauern. Schultag ist nicht automatisch ein vollständiger Kalendertag;Ferien ist keine feste Anzahl Tage oder Wochen. Kalenderdaten37959 bzw.3/4-Kalender/Zeitangaben35461 sind ebenfalls positiv,jedoch kein automatischer Dauernvergleich. FSP3/4-Zeitplanung35539/35545 und Zeitspannen35552 tragen weitere Bezüge;in vollen Stunden35552 wird nicht ohne Prüfung auf Tage/Wochen/Monate/Jahre ausgeweitet. Die fehlende vollständige Vierer-Liste verhindert keinen möglichen belegten Teilanschluss:Tag/Woche und Monat/Jahr sind getrennt weiter zu prüfen. Keine neue Nichtanschlussentscheidung und kein Ausschluss allein wegen Zahlenraum oder fehlender Karte.",
+      "candidate_ids": [
+        "page139_37931",
+        "page139_37959",
+        "page139_37986",
+        "page139_37989",
+        "page139_37994",
+        "page139_35461",
+        "page139_35539",
+        "page139_35545",
+        "page139_35547",
+        "page139_35549",
+        "page139_35552"
+      ],
+      "review_file": "review_batch_064.json",
+      "follow_up_checks": [
+        "Tag/Woche:Kann ein konkreter qualitativer Dauerbezug aus37989/37994 ohne Gleichsetzung von Schultag und Kalendertag begrenzt werden?",
+        "Monat/Jahr:Kalenderdaten37959/35461 von Dauerangaben unterscheiden;keine Einheitenbeziehung allein aus Kalenderbeispiel folgern.",
+        "Vergleichen,Ordnen,Darstellen je Ausschnitt gesondert belegen;fehlende Gesamtdeckung nicht als Ausschluss eines Teilanschlusses werten."
+      ],
+      "last_review": "MA-236",
+      "resolution": "MA236:187127 nach getrennter Prüfung Tag/Woche und Monat/Jahr sowie beider FSP-Bänder abschließend ohne hinreichend spezifischen direkten Anschluss für die Dauereinheiten entschieden. Allgemeiner qualitativer Vorbezug bereits aufMA069 für187125; keine zusätzliche Zuordnung derselben allgemeinen Leistung zur Einheitenzeile. 37989 belegt Zeiteinteilung im Tages-/Wochenablauf und Zeitspannenempfinden;37994 belegt Ereignisdauer mit Anfang/Ende. Beide tragen einen qualitativen zeitlichen Vorbezug. Sie bestimmen jedoch weder einen vollständigen Tag/eine vollständige Woche als Messintervall noch deren Verwendung als wiederholbare Dauereinheiten. Das Einordnen eines Ereignisses in einen Wochenablauf ist nicht dasselbe wie dessen Dauer in Wochen zu erfassen. Schultag ist nicht Kalendertag; Ferien ist keine feste Wochenzahl. Der allgemeine Dauerbezug ist aufMA069 bereits fürGS187125 belegt. Seine Wiederholung mit bloßem Tages-/Wochenkontext würde den zusätzlichen Einheitengehalt187127 nicht nachweisen. Daher keine weitere Zeilenzuordnung oder Karte. Kalender als Umweltdatenbeispiel37959 und Kalender/Zeitangaben35461 tragen das Auffinden und Deuten von Kalenderinformationen. Daraus folgt kein bestimmter Umgang mit Monaten/Jahren als Dauern: Datum, Einordnung in ein Jahr und Dauer eines Monats sind unterschiedliche Gegenstände. MA068/MA073 bleiben Kalender-Vorbezüge; keine Übertragung ihrer Lernzielebene auf den Dauerblock. Monats-/Jahreslängen werden nicht pauschal festgesetzt. Zeitplanung35539/35545 behandelt Zeiten und Pflichten;35547 konkretisiert Stunden/Minuten,35549 Uhrzeitpunkte,35552 Zeitspannen in vollen Stunden. Diese positiven Inhalte tragen keine zusätzliche Forderung nach Tag/Woche/Monat/Jahr als Dauereinheiten. Stundenleistung wird nicht bloß mit dem Argument größerer Zeiträume ausgeschlossen: Entscheidend ist die fehlende belegte Verbindung zu den konkret zu prüfenden Einheiten und den damit verbundenen Vergleichs-/Ordnungs-/Darstellungsleistungen. Stunden-/Minutenkarten bleiben erhalten. Qualitative Dauererfassung und Kalenderorientierung bleiben belegte vorbereitende Inhalte aufMA069 beziehungsweiseMA068/MA073, aber keine Abdeckung der zusätzlichen Dauereinheiten187127. Keine Behauptung, solche Unterrichtsinhalte seien verboten oder fachlich unmöglich. Keine festen Monats-/Jahresdauern, Umrechnungen, Obergrenzen oder neuen Aufgaben/Hilfsmittel ableiten. Kein Ausschluss wegen kleinerem Zahlenraum oder fehlender Karte."
     }
   ],
   "learning_level_reviews": {
@@ -8395,6 +8398,12 @@
       ],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Keine vollständige GS-Zieldeckung: m/cm ist in der GS-Einheitenfolge mm/cm/dm/m nicht benachbart. Kein Nachweis benachbarten Umrechnens, eines allgemeinen Umrechnungsverfahrens oder selbstständiger zweckmäßiger Einheitenwahl. Weitere Längen, gemischte Angaben, Kommaschreibweisen und Rechnungen sind nicht Bestandteil dieses Vorbereitungsanschlusses."
+    },
+    "page912_187127": {
+      "review": "MA-236",
+      "cards": [],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Qualitative Dauererfassung und Kalenderorientierung bleiben belegte vorbereitende Inhalte aufMA069 beziehungsweiseMA068/MA073, aber keine Abdeckung der zusätzlichen Dauereinheiten187127. Keine Behauptung, solche Unterrichtsinhalte seien verboten oder fachlich unmöglich. Keine festen Monats-/Jahresdauern, Umrechnungen, Obergrenzen oder neuen Aufgaben/Hilfsmittel ableiten. Kein Ausschluss wegen kleinerem Zahlenraum oder fehlender Karte."
     }
   },
   "user_requested_priority": {
@@ -8424,16 +8433,16 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 73,
+      "decided_with_limits": 74,
       "closure_review_required": 172,
-      "open_connection_decision": 11,
-      "pending_row_decisions": 416,
+      "open_connection_decision": 10,
+      "pending_row_decisions": 415,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 37,
+          "decided_with_limits": 38,
           "closure_review_required": 107,
-          "open_connection_decision": 8
+          "open_connection_decision": 7
         },
         "3": {
           "closure_review_required": 63,

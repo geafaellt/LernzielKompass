@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-235
+# Mathematik-Abgleich · MA-236
 
-**Aktueller Fortsetzungspunkt MA-235:** GS1/2-187127 Zeitspannen Tag/Woche und Monat/Jahr abschließen: Kalenderorientierung von Dauereinheiten und Umrechnungen trennen; beide FSP-Bänder und vorhandene Zeitkarten prüfen. Qualitativen Vorbereitungsanschluss nur mit konkreten Quellen integrieren; übrige Unterschiede abschließend begrenzen. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-236:** GS1/2-187138 Zeitspannenberechnung innerhalb derselben Stunde abschließen: Minutenbezug35547/35549 und Beschränkung volle Stunden35552 getrennt prüfen; vorhandeneMA075/MA077/MA078 nicht automatisch als Minutenberechnung ausgeben. Beide FSP-Bänder prüfen und belegten Ausschnitt samt Integration/Tests oder begründete Grenze im selben Paket abschließen. Deutsch bleibt abgeschlossen.
 
-MA235 schließt187120 ab:MA159 für1m=100cm und größere Einheit/gleiche Länge ergänzt, ausschließlich vorbereitender Bemerkungsanschluss. Keine selbstständige Einheitenwahl oder benachbarte Umrechnung behauptet.159 Karten,123 stufengleich/36 stufenübergreifend,352 Quellenanker. Registerfragen12→11; ausstehende Zeilenentscheidungen417→416 (233 ohne Einzelzeilenaudit,11 konkrete Fragen,172 Alt-Abschlussstatus).73 von489 Zeilen abschließend entschieden. App1.504.
+MA236 schließt187127 ab: Tag/Woche und Monat/Jahr als Dauereinheiten getrennt geprüft; allgemeine Dauer- und Kalenderbezüge bleiben erhalten, kein hinreichend spezifischer zusätzlicher direkter Anschluss. Keine neue Karte oder App-Änderung.159 Karten,352 Quellenanker,App1.504 unverändert. Registerfragen11→10; ausstehende Zeilenentscheidungen416→415 (233 ohne Einzelzeilenaudit,10 konkrete Fragen,172 Alt-Abschlussstatus).74 von489 Zeilen abschließend entschieden.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -2828,3 +2828,10 @@ GS1/2-187120 Einheitenwahl und benachbartes Umrechnen abschließen: vorbereitend
 MA235 schließt187120 ab:MA159 für1m=100cm und größere Einheit/gleiche Länge ergänzt, ausschließlich vorbereitender Bemerkungsanschluss. Keine selbstständige Einheitenwahl oder benachbarte Umrechnung behauptet.159 Karten,123 stufengleich/36 stufenübergreifend,352 Quellenanker. Registerfragen12→11; ausstehende Zeilenentscheidungen417→416 (233 ohne Einzelzeilenaudit,11 konkrete Fragen,172 Alt-Abschlussstatus).73 von489 Zeilen abschließend entschieden. App1.504.
 
 GS1/2-187127 Zeitspannen Tag/Woche und Monat/Jahr abschließen: Kalenderorientierung von Dauereinheiten und Umrechnungen trennen; beide FSP-Bänder und vorhandene Zeitkarten prüfen. Qualitativen Vorbereitungsanschluss nur mit konkreten Quellen integrieren; übrige Unterschiede abschließend begrenzen. Deutsch bleibt abgeschlossen.
+
+
+## MA-236 · Dauereinheiten und Kalenderbezüge getrennt
+
+MA236 schließt187127 ab: Tag/Woche und Monat/Jahr als Dauereinheiten getrennt geprüft; allgemeine Dauer- und Kalenderbezüge bleiben erhalten, kein hinreichend spezifischer zusätzlicher direkter Anschluss. Keine neue Karte oder App-Änderung.159 Karten,352 Quellenanker,App1.504 unverändert. Registerfragen11→10; ausstehende Zeilenentscheidungen416→415 (233 ohne Einzelzeilenaudit,10 konkrete Fragen,172 Alt-Abschlussstatus).74 von489 Zeilen abschließend entschieden.
+
+GS1/2-187138 Zeitspannenberechnung innerhalb derselben Stunde abschließen: Minutenbezug35547/35549 und Beschränkung volle Stunden35552 getrennt prüfen; vorhandeneMA075/MA077/MA078 nicht automatisch als Minutenberechnung ausgeben. Beide FSP-Bänder prüfen und belegten Ausschnitt samt Integration/Tests oder begründete Grenze im selben Paket abschließen. Deutsch bleibt abgeschlossen.
