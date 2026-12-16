@@ -125,8 +125,17 @@
     "unchanged_files": "index.html, dist/index.html, mathematik_module.json, learning_levels.json und Deutschbestand bytegleich MA235. Keine UI-Änderung; kein neuer Browserlauf."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-236",
+    "status": "published_verified",
+    "commit": "fe56f746ea1b3b0e51b70ed642d698414852f9f3",
+    "branch": "main",
+    "pages_run": 49829969950,
+    "pages_status": "success",
+    "app_changed": false,
     "app_version": "1.504",
-    "app_changed": false
+    "live_sha256": "20bb56d8d2a262bc8d9aa4d945dd9e55aa5901cbd94763f3919404b0afbf9c3a",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Kein neuer Browserlauf: ausschließlich Auditänderung, App unverändert.",
+    "source_limit": "Amtliche HTML-Fassungen geprüft; keine neue PDF-Bildprüfung."
   }
 }
