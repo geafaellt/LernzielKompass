@@ -1,0 +1,132 @@
+{
+  "id": "MA-234",
+  "date": "2026-12-16",
+  "base_commit": "418a2a8df5d39af6a4d7e574e67c34aa37c331f5",
+  "status": "resolved_with_documented_limits",
+  "decision": "MA234:187116 nach Prüfung beider FSP-Bänder mit begrenzter Integration aufMA064 abgeschlossen. MA234: Zusätzlich begrenzter Anschluss für GS187116. FSP35514 nennt Messen von Längen mit Meter- und Zentimeterangabe in der Bemerkung;35515 nennt die Einheit Zentimeter und ausdrücklich1m=100cm. Zusammen unterÜbertragen35511 trägt dies eine didaktisch konkretisierte gemeinsame Messangabe aus ganzen Metern und verbleibenden ganzen Zentimetern. Die Quelle schreibt die gemischte Schreibform nicht ausdrücklich vor; sie wird nicht als wörtliches FSP-Unterziel ausgegeben. Der ganze Zentimeteranteil ist kleiner als100cm, weil100cm bereits einen weiteren ganzen Meter bilden. Diese Normalisierung ist eine Einheiten-/Darstellungsbedingung, keine Höchstlänge. Die Messangabe wird unmittelbar als Gesamtlänge gedeutet, nicht durch eine verlangte Umrechnung aus Kommametern oder Gesamtzentimetern gewonnen. Die Einschränkung keine Umwandlung aus35518 bleibt für die gesonderte KommakarteMA062 erhalten. Lernzielebenen bleiben GS Kennen1922 und FSP Übertragen35511; Messen oder Darstellen sind keine Ersatzebenen. Keine vollständige GS-Zieldeckung: Nur Meter und ganze Zentimeter als gemeinsam gedeutete Messangabe, keine Kombinationen mit Millimeter/Dezimeter, keine Dezimalzentimeter, Rundung, Gesamtzentimeter-Umrechnung oder Umwandlung einer Kommaangabe. Zahlen- und Längenrahmen vorab festlegen. Diese begrenzte Entscheidung schließt187116 ab; Einheitenwahl und benachbartes Umrechnen187120 bleiben eigenständige Frage. FSP1/2-37961/37967/37974 belegt Messen und Meterangaben, aber keine bestimmte Beziehung einer zweiten metrischen Einheit zur ersten. Körpermaße/Stock-/Bandlängen sind alternative Maße, kein Beleg einer normalisierten m/cm-Angabe. Der konkrete Einheitenbezug entscheidet, nicht der kleinere Zahlenraum. FSP3/4-35514/35515 verbindet die beiden Einheiten mit dem Messen und ihrer ausdrücklich bestimmten Beziehung.35516 bleibt Messbeleg ganzer Zentimeter,35518 wird wegen seines Umwandlungsausschlusses nicht zur Begründung eines Notationswechsels herangezogen.",
+  "source_review": {
+    "checked_online": true,
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187116",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35514",
+    "method": "Amtliche HTML-Fassungen2026/2019, Zielhierarchie und Bemerkungsspalten beider Bänder erneut geprüft,MA055 gegengeprüft. Keine neue PDF-Bildprüfung.",
+    "same_band": "FSP1/2-37961/37967/37974 belegt Messen und Meterangaben, aber keine bestimmte Beziehung einer zweiten metrischen Einheit zur ersten. Körpermaße/Stock-/Bandlängen sind alternative Maße, kein Beleg einer normalisierten m/cm-Angabe. Der konkrete Einheitenbezug entscheidet, nicht der kleinere Zahlenraum. FSP3/4-35514/35515 verbindet die beiden Einheiten mit dem Messen und ihrer ausdrücklich bestimmten Beziehung.35516 bleibt Messbeleg ganzer Zentimeter,35518 wird wegen seines Umwandlungsausschlusses nicht zur Begründung eines Notationswechsels herangezogen.",
+    "cross_band": "MA234: Zusätzlich begrenzter Anschluss für GS187116. FSP35514 nennt Messen von Längen mit Meter- und Zentimeterangabe in der Bemerkung;35515 nennt die Einheit Zentimeter und ausdrücklich1m=100cm. Zusammen unterÜbertragen35511 trägt dies eine didaktisch konkretisierte gemeinsame Messangabe aus ganzen Metern und verbleibenden ganzen Zentimetern. Die Quelle schreibt die gemischte Schreibform nicht ausdrücklich vor; sie wird nicht als wörtliches FSP-Unterziel ausgegeben. Der ganze Zentimeteranteil ist kleiner als100cm, weil100cm bereits einen weiteren ganzen Meter bilden. Diese Normalisierung ist eine Einheiten-/Darstellungsbedingung, keine Höchstlänge. Die Messangabe wird unmittelbar als Gesamtlänge gedeutet, nicht durch eine verlangte Umrechnung aus Kommametern oder Gesamtzentimetern gewonnen. Die Einschränkung keine Umwandlung aus35518 bleibt für die gesonderte KommakarteMA062 erhalten. Lernzielebenen bleiben GS Kennen1922 und FSP Übertragen35511; Messen oder Darstellen sind keine Ersatzebenen. Keine vollständige GS-Zieldeckung: Nur Meter und ganze Zentimeter als gemeinsam gedeutete Messangabe, keine Kombinationen mit Millimeter/Dezimeter, keine Dezimalzentimeter, Rundung, Gesamtzentimeter-Umrechnung oder Umwandlung einer Kommaangabe. Zahlen- und Längenrahmen vorab festlegen. Diese begrenzte Entscheidung schließt187116 ab; Einheitenwahl und benachbartes Umrechnen187120 bleiben eigenständige Frage.",
+    "fsp12_candidates": [
+      "page139_37961",
+      "page139_37967",
+      "page139_37974",
+      "page139_37976"
+    ],
+    "fsp34_candidates": [
+      "page139_35511",
+      "page139_35514",
+      "page139_35515",
+      "page139_35516",
+      "page139_35518",
+      "page139_35519",
+      "page139_35520"
+    ]
+  },
+  "existing_card_review": {
+    "MA-062": "Kommanotation ohne Umwandlung bleibt unverändert; gemischte Messangabe wird eigenständig aus35514/35515 konkretisiert.",
+    "MA-064": "Bisheriger Messanteil in ganzen cm bleibt bestehen; alternative gemeinsame m/cm-Messangabe ergänzt. Zahlenbereich weiterhin unspecified, keine erfundene Höchstlänge."
+  },
+  "modified_cards": [
+    "MA-064"
+  ],
+  "new_cards": [],
+  "limits": "Keine vollständige GS-Zieldeckung: Nur Meter und ganze Zentimeter als gemeinsam gedeutete Messangabe, keine Kombinationen mit Millimeter/Dezimeter, keine Dezimalzentimeter, Rundung, Gesamtzentimeter-Umrechnung oder Umwandlung einer Kommaangabe. Zahlen- und Längenrahmen vorab festlegen. Diese begrenzte Entscheidung schließt187116 ab; Einheitenwahl und benachbartes Umrechnen187120 bleiben eigenständige Frage.",
+  "scope_review": {
+    "status": "unspecified",
+    "summary": "Ganze Zentimeter oder Meter/Zentimeter · Zahlen- und Längenbereich vorab festlegen",
+    "detail": "35516 legt ganze cm und Punktbegrenzung ausdrücklich fest, aber keine größte Strecke. 35515 nennt Zentimeter und 1 m = 100 cm; diese Einheitenbeziehung ist keine Höchstlänge von 100 cm. Der allgemeine Bandrahmen bis 100 ist ebenfalls keine ausdrückliche Messgrenze. GS 1922/1924 nennen keine numerische Obergrenze. Der Messanteil wird von Zeichnen, Meter-Kommanotation und Umrechnen getrennt. Für den alternativen gemischten Ausschnitt liefern35514/35515 den Mess- und Einheitenbezug. Ganze Meter und verbleibende0..99cm sind didaktische Normalisierung; sie begrenzen nicht die Gesamtlänge. GS187116 nennt ebenfalls keine numerische Obergrenze. Aus1m=100cm, den Beispielen2,50m/2,05m oder dem allgemeinen Zahlenraum100 wird keine Höchstlänge abgeleitet.",
+    "max_value": null,
+    "source_ids": [
+      "Q-MA-page139_35515",
+      "Q-MA-page139_35516",
+      "Q-MA-page139_35514"
+    ],
+    "planning_rule": "Vor Verwendung einen zu den Lernvoraussetzungen passenden Zahlenbereich festlegen. Alle nichtnegativen Längen- und Messwerte sowie relevante Zwischen- und Endwerte müssen darin bleiben. Nur durch Punkte begrenzte Strecken mit in ganzen Zentimetern darstellbarer Länge in den ausgewählten Messausschnitt aufnehmen; weder Dezimalzentimeter noch Rundung voraussetzen. Der Umweltbezug des Hauptziels bleibt erhalten. Keine zusätzliche Zeichenanforderung, Umrechnung oder Längenrechnung ergänzen. 1 m = 100 cm begründet keine Obergrenze von 100 cm. Konkrete Aufgaben, Lernhandlungen, Messgegenstände und Hilfsmittel bestimmt die Lehrkraft; eigene Entwürfe sind gesondert fachlich zu prüfen. Alternativ gemischte Messangaben: ganze nichtnegative Meter und verbleibende ganze Zentimeter von0 bis99; beide zusammen bezeichnen die Strecke. Fehlende Anteile als Null richtig deuten. Vorab zulässige gesamte Längen und ihre jeweiligen Maßzahlen festlegen; alle Teil-, Zwischen- und Endwerte müssen darin liegen. Der cm-Rest ist eine Normalisierungsregel aus1m=100cm, keine100cm-Gesamtgrenze. Keine Übernahme oder Umrechnung von Kommametern/Gesamtzentimetern verlangen. Keine weiteren Einheiten, gebrochenen Zentimeter, Rundungen oder zusätzliche Messmethode ergänzen."
+  },
+  "counts": {
+    "cards": 158,
+    "sources": 351,
+    "open_questions": 12,
+    "new_first_reviews": 0,
+    "newly_closed_row_decisions": 1
+  },
+  "individual_review_counts_before": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 71,
+    "closure_review_required": 172,
+    "open_connection_decision": 13,
+    "pending_row_decisions": 418,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 35,
+        "closure_review_required": 107,
+        "open_connection_decision": 10
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "individual_review_counts_after": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 72,
+    "closure_review_required": 172,
+    "open_connection_decision": 12,
+    "pending_row_decisions": 417,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 36,
+        "closure_review_required": 107,
+        "open_connection_decision": 9
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "next_step": "GS1/2-187120 Einheitenwahl und benachbartes Umrechnen abschließen: vorbereitenden Vergleich/Größeninvarianz aus1m=100cm35515 von benachbarten Einheiten mm/cm/dm/m und allgemeinem Umrechnungsverfahren trennen. Beide FSP-Bänder und bestehendeMA062/MA064 prüfen; belegten Teilanschluss integrieren, übrige Unterschiede abschließend begrenzen. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "commands": [
+      "scripts/update-mathematik.py",
+      "scripts/prepare-pages.py",
+      "scripts/check-deutsch.py",
+      "scripts/check-mathematik.py",
+      "scripts/test-mathematik-scope.py",
+      "scripts/check-mathematik-inventory.py",
+      "scripts/check-learning-objects.py",
+      "scripts/check-mathematik-live-ma-234.cjs (local)"
+    ],
+    "integrity": "157 andere Mathematikkarten, alle158 IDs, Deutsch und Lernzielebenenregister unverändert; root/dist identisch. Keine UI-Logikänderung.",
+    "browser": "MA064 lokal bestanden: Quellen, Lernzielebenen, Bereiche auf Karte/Zielen/Output, Zielübernahme, leere Aufgaben/Hilfsmittel, Erhalt eigener Entwürfe, mobile320/390. Keine Gesamtprüfung aller158 Karten."
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.503"
+  }
+}

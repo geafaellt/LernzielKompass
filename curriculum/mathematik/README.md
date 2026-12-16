@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-233
+# Mathematik-Abgleich · MA-234
 
-**Aktueller Fortsetzungspunkt MA-233:** GS1/2-187116 Längen mit zwei Einheiten abschließen: gemischte Meter-Zentimeter-Angaben gegen beide FSP-Bänder prüfen;35514/35515 und Schreibweisen35518 sowie bestehendeMA062/MA064 einbeziehen. Einheitenbeziehung, mögliche Zahlenrahmen und normalisierte Schreibweise getrennt behandeln; erforderliche Integration und Tests im selben Paket. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-234:** GS1/2-187120 Einheitenwahl und benachbartes Umrechnen abschließen: vorbereitenden Vergleich/Größeninvarianz aus1m=100cm35515 von benachbarten Einheiten mm/cm/dm/m und allgemeinem Umrechnungsverfahren trennen. Beide FSP-Bänder und bestehendeMA062/MA064 prüfen; belegten Teilanschluss integrieren, übrige Unterschiede abschließend begrenzen. Deutsch bleibt abgeschlossen.
 
-MA233 schließt1917 ab: Geld-Stellenwertdarstellung auf bestehenderMA056 als didaktischer stufenübergreifender Teilanschluss ergänzt.10:1 zwischen Stellen und100:1 zwischen Euro/Cent getrennt; keine erfundene Betragsobergrenze.158 Karten,350 Quellenanker. Registerfragen14→13; ausstehende Zeilenentscheidungen419→418 (233 ohne Einzelzeilenaudit,13 konkrete Fragen,172 Alt-Abschlussstatus).71 von489 Zeilen abschließend entschieden. App1.502.
+MA234 schließt187116 ab: gemischte Meter-Zentimeter-Messangabe als didaktischer stufenübergreifender Teilanschluss aufMA064 ergänzt; kein Umrechnen aus Kommametern oder Gesamtzentimetern.158 Karten,351 Quellenanker. Registerfragen13→12; ausstehende Zeilenentscheidungen418→417 (233 ohne Einzelzeilenaudit,12 konkrete Fragen,172 Alt-Abschlussstatus).72 von489 Zeilen abschließend entschieden. App1.503.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -2814,3 +2814,10 @@ GS1/2-1917 Geldbeträge in der Stellenwerttafel abschließen: Geldhandlungen und
 MA233 schließt1917 ab: Geld-Stellenwertdarstellung auf bestehenderMA056 als didaktischer stufenübergreifender Teilanschluss ergänzt.10:1 zwischen Stellen und100:1 zwischen Euro/Cent getrennt; keine erfundene Betragsobergrenze.158 Karten,350 Quellenanker. Registerfragen14→13; ausstehende Zeilenentscheidungen419→418 (233 ohne Einzelzeilenaudit,13 konkrete Fragen,172 Alt-Abschlussstatus).71 von489 Zeilen abschließend entschieden. App1.502.
 
 GS1/2-187116 Längen mit zwei Einheiten abschließen: gemischte Meter-Zentimeter-Angaben gegen beide FSP-Bänder prüfen;35514/35515 und Schreibweisen35518 sowie bestehendeMA062/MA064 einbeziehen. Einheitenbeziehung, mögliche Zahlenrahmen und normalisierte Schreibweise getrennt behandeln; erforderliche Integration und Tests im selben Paket. Deutsch bleibt abgeschlossen.
+
+
+## MA-234 · Gemischte Meter-Zentimeter-Messangaben
+
+MA234 schließt187116 ab: gemischte Meter-Zentimeter-Messangabe als didaktischer stufenübergreifender Teilanschluss aufMA064 ergänzt; kein Umrechnen aus Kommametern oder Gesamtzentimetern.158 Karten,351 Quellenanker. Registerfragen13→12; ausstehende Zeilenentscheidungen418→417 (233 ohne Einzelzeilenaudit,12 konkrete Fragen,172 Alt-Abschlussstatus).72 von489 Zeilen abschließend entschieden. App1.503.
+
+GS1/2-187120 Einheitenwahl und benachbartes Umrechnen abschließen: vorbereitenden Vergleich/Größeninvarianz aus1m=100cm35515 von benachbarten Einheiten mm/cm/dm/m und allgemeinem Umrechnungsverfahren trennen. Beide FSP-Bänder und bestehendeMA062/MA064 prüfen; belegten Teilanschluss integrieren, übrige Unterschiede abschließend begrenzen. Deutsch bleibt abgeschlossen.

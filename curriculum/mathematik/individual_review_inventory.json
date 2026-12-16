@@ -1,5 +1,5 @@
 {
-  "version": "MA-233",
+  "version": "MA-234",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,16 +41,16 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 71,
+    "decided_with_limits": 72,
     "closure_review_required": 172,
-    "open_connection_decision": 13,
-    "pending_row_decisions": 418,
+    "open_connection_decision": 12,
+    "pending_row_decisions": 417,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 35,
+        "decided_with_limits": 36,
         "closure_review_required": 107,
-        "open_connection_decision": 10
+        "open_connection_decision": 9
       },
       "3": {
         "closure_review_required": 63,
@@ -2555,12 +2555,12 @@
       "target": "mit zwei Einheiten",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187116",
-      "status": "open_connection_decision",
-      "reason": "Konkrete offene Anschlussfrage im Register.",
+      "status": "decided_with_limits",
+      "reason": "MA234:187116 nach Prüfung beider FSP-Bänder mit begrenzter Integration aufMA064 abgeschlossen. MA234: Zusätzlich begrenzter Anschluss für GS187116. FSP35514 nennt Messen von Längen mit Meter- und Zentimeterangabe in der Bemerkung;35515 nennt die Einheit Zentimeter und ausdrücklich1m=100cm. Zusammen unterÜbertragen35511 trägt dies eine didaktisch konkretisierte gemeinsame Messangabe aus ganzen Metern und verbleibenden ganzen Zentimetern. Die Quelle schreibt die gemischte Schreibform nicht ausdrücklich vor; sie wird nicht als wörtliches FSP-Unterziel ausgegeben. Der ganze Zentimeteranteil ist kleiner als100cm, weil100cm bereits einen weiteren ganzen Meter bilden. Diese Normalisierung ist eine Einheiten-/Darstellungsbedingung, keine Höchstlänge. Die Messangabe wird unmittelbar als Gesamtlänge gedeutet, nicht durch eine verlangte Umrechnung aus Kommametern oder Gesamtzentimetern gewonnen. Die Einschränkung keine Umwandlung aus35518 bleibt für die gesonderte KommakarteMA062 erhalten. Lernzielebenen bleiben GS Kennen1922 und FSP Übertragen35511; Messen oder Darstellen sind keine Ersatzebenen. Keine vollständige GS-Zieldeckung: Nur Meter und ganze Zentimeter als gemeinsam gedeutete Messangabe, keine Kombinationen mit Millimeter/Dezimeter, keine Dezimalzentimeter, Rundung, Gesamtzentimeter-Umrechnung oder Umwandlung einer Kommaangabe. Zahlen- und Längenrahmen vorab festlegen. Diese begrenzte Entscheidung schließt187116 ab; Einheitenwahl und benachbartes Umrechnen187120 bleiben eigenständige Frage. FSP1/2-37961/37967/37974 belegt Messen und Meterangaben, aber keine bestimmte Beziehung einer zweiten metrischen Einheit zur ersten. Körpermaße/Stock-/Bandlängen sind alternative Maße, kein Beleg einer normalisierten m/cm-Angabe. Der konkrete Einheitenbezug entscheidet, nicht der kleinere Zahlenraum. FSP3/4-35514/35515 verbindet die beiden Einheiten mit dem Messen und ihrer ausdrücklich bestimmten Beziehung.35516 bleibt Messbeleg ganzer Zentimeter,35518 wird wegen seines Umwandlungsausschlusses nicht zur Begründung eines Notationswechsels herangezogen.",
       "audit_present": true,
-      "audit_cards": "",
-      "audit_evidence": "MA-055: Anschlussfrage offen. FSP1/2 nennt die Einheit Meter37974. FSP3/4 nennt Meter- und Zentimeterangabe in Bemerkung35514,die Beziehung1m=100cm in35515 sowie verschiedene Schreib-/Sprechweisen bei Meter-Kommaschreibweise35518. Dies sind positive Gegenbezüge. Ob Meter- und Zentimeterangabe eine gemischte Angabe oder getrennte Angaben meint,ist nicht eindeutig. Keine Umwandlung in Bemerkung35518 begrenzt den ausgewählten Komma-Ausschnitt; daraus wird kein globales Verbot gemischter Angaben abgeleitet. Die bloße gemeinsame Nennung zweier Einheiten wird nicht als vollständiger Beleg der GS-Zielzeile ausgegeben. Kein begründeter Nichtanschluss und kein Ausschluss allein wegen Zahlenraum. MA-062 betrifft ausschließlich Kommaschreibweise187117.",
-      "remaining_scope": ""
+      "audit_cards": "MA-064",
+      "audit_evidence": "MA234:187116 nach Prüfung beider FSP-Bänder mit begrenzter Integration aufMA064 abgeschlossen. MA234: Zusätzlich begrenzter Anschluss für GS187116. FSP35514 nennt Messen von Längen mit Meter- und Zentimeterangabe in der Bemerkung;35515 nennt die Einheit Zentimeter und ausdrücklich1m=100cm. Zusammen unterÜbertragen35511 trägt dies eine didaktisch konkretisierte gemeinsame Messangabe aus ganzen Metern und verbleibenden ganzen Zentimetern. Die Quelle schreibt die gemischte Schreibform nicht ausdrücklich vor; sie wird nicht als wörtliches FSP-Unterziel ausgegeben. Der ganze Zentimeteranteil ist kleiner als100cm, weil100cm bereits einen weiteren ganzen Meter bilden. Diese Normalisierung ist eine Einheiten-/Darstellungsbedingung, keine Höchstlänge. Die Messangabe wird unmittelbar als Gesamtlänge gedeutet, nicht durch eine verlangte Umrechnung aus Kommametern oder Gesamtzentimetern gewonnen. Die Einschränkung keine Umwandlung aus35518 bleibt für die gesonderte KommakarteMA062 erhalten. Lernzielebenen bleiben GS Kennen1922 und FSP Übertragen35511; Messen oder Darstellen sind keine Ersatzebenen. Keine vollständige GS-Zieldeckung: Nur Meter und ganze Zentimeter als gemeinsam gedeutete Messangabe, keine Kombinationen mit Millimeter/Dezimeter, keine Dezimalzentimeter, Rundung, Gesamtzentimeter-Umrechnung oder Umwandlung einer Kommaangabe. Zahlen- und Längenrahmen vorab festlegen. Diese begrenzte Entscheidung schließt187116 ab; Einheitenwahl und benachbartes Umrechnen187120 bleiben eigenständige Frage. FSP1/2-37961/37967/37974 belegt Messen und Meterangaben, aber keine bestimmte Beziehung einer zweiten metrischen Einheit zur ersten. Körpermaße/Stock-/Bandlängen sind alternative Maße, kein Beleg einer normalisierten m/cm-Angabe. Der konkrete Einheitenbezug entscheidet, nicht der kleinere Zahlenraum. FSP3/4-35514/35515 verbindet die beiden Einheiten mit dem Messen und ihrer ausdrücklich bestimmten Beziehung.35516 bleibt Messbeleg ganzer Zentimeter,35518 wird wegen seines Umwandlungsausschlusses nicht zur Begründung eines Notationswechsels herangezogen.",
+      "remaining_scope": "Keine vollständige GS-Zieldeckung: Nur Meter und ganze Zentimeter als gemeinsam gedeutete Messangabe, keine Kombinationen mit Millimeter/Dezimeter, keine Dezimalzentimeter, Rundung, Gesamtzentimeter-Umrechnung oder Umwandlung einer Kommaangabe. Zahlen- und Längenrahmen vorab festlegen. Diese begrenzte Entscheidung schließt187116 ab; Einheitenwahl und benachbartes Umrechnen187120 bleiben eigenständige Frage."
     },
     {
       "gs_id": "page912_187117",
