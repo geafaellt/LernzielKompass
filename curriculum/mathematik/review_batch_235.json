@@ -120,13 +120,22 @@
       "scripts/test-mathematik-scope.py",
       "scripts/check-mathematik-inventory.py",
       "scripts/check-learning-objects.py",
-      "scripts/check-mathematik-live-ma-235.cjs (local)"
+      "scripts/check-mathematik-live-ma-235.cjs (local)",
+      "scripts/check-mathematik-live-ma-235.cjs (live)"
     ],
     "integrity": "Alle158 bisherigen Mathematikkarten und IDs, Deutsch und bestehende Lernzielebenen unverändert;MA159 im Ebenenregister ergänzt; root/dist identisch. Keine UI-Logikänderung.",
-    "browser": "MA159 lokal bestanden: Quellen, Lernzielebenen, Bereiche auf Karte/Zielen/Output, Zielübernahme, leere Aufgaben/Hilfsmittel, Erhalt eigener Entwürfe, mobile320/390. Keine Gesamtprüfung aller159 Karten."
+    "browser": "MA159 lokal und live bestanden: Lernzielebenen, Quellen, Bereiche auf Karte/Zielen/Output, Zielübernahme, leere Aufgaben/Hilfsmittel, Erhalt eigener Entwürfe, mobile320/390. Keine Gesamtprüfung aller159 Karten."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.504"
+    "batch": "MA-235",
+    "status": "published",
+    "app_version": "1.504",
+    "commit": "b0c7f92235ea032941773c9a3c57b45716ef905b",
+    "pages_run": "https://github.com/geafaellt/LernzielKompass/actions/runs/49805405971",
+    "pages_status": "success",
+    "live_sha256": "20bb56d8d2a262bc8d9aa4d945dd9e55aa5901cbd94763f3919404b0afbf9c3a",
+    "live_comparison": "Byte-identisch mit index.html und dist/index.html.",
+    "live_browser": "MA159 lokal und live bestanden: Lernzielebenen, Quellen, Bereiche auf Karte/Zielen/Output, Zielübernahme, leere Aufgaben/Hilfsmittel, Erhalt eigener Entwürfe, mobile320/390. Keine Gesamtprüfung aller159 Karten.",
+    "checked_date": "2026-12-16"
   }
 }
