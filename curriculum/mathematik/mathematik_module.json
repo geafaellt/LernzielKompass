@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-17.5",
+  "version": "MA-2026-12-17.6",
   "checked_on": "2026-12-17",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2275,6 +2275,12 @@
       "id": "Q-MA-page912_187161",
       "title": "GS Mathematik3 · Einander schneidende Geraden und Strecken",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187161",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187168",
+      "title": "GS Mathematik3 · Schätzen im Flächeninhalt-/Umfangskontext",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187168",
       "version": "2026"
     }
   ],
@@ -15699,6 +15705,93 @@
         "source_id": "Q-MA-page139_37980",
         "basis": "main_target_with_remark",
         "remark_excerpt": "Würfel-, Domino-, Karten-, Labyrinthspiele"
+      }
+    },
+    {
+      "id": "MA-163",
+      "subject": "Mathematik",
+      "theme": "Gesamte dreieckige Randlänge schätzen",
+      "app_area": "MA-page912_1998",
+      "status": "Begrenzter Anschluss · Umfang als gesamte Randlänge",
+      "gs_anchor": "GS3 · Raum und Form · Schätzen187168 unter Erfassen2028/Einblick gewinnen2027; begrenzt auf Umfang",
+      "fsp_anchor": "FSP3/4 · Natur entdecken und erleben · Längenschätzen35514, Zentimeter35515 und Längenrechnung35520 unter Übertragen35511",
+      "gs_operator": "Einblick gewinnen",
+      "fsp_operator": "Übertragen",
+      "operator_relation": "GS: Einblick gewinnen · FSP: Übertragen. Stufengleicher Teilanschluss GS3 → FSP3/4: gesamte Randlänge einer dreieckigen Alltagsbegrenzung aus ungefähren Seitenangaben schätzen. GS Einblick gewinnen aus2027; FSP Übertragen aus35511.35514 belegt Längenschätzen,35520 Längenrechnung und35515 die Einheit Zentimeter. Der geschlossene Dreiecksrand als Summe dreier Seitenschätzungen ist eine didaktische Verbindung dieser Belege, kein wörtliches FSP-Umfangsschätzziel. Der Referenzbezug und der vorab festgelegte Genauigkeitsrahmen unterscheiden das Feinziel von bloßem Addieren vorgegebener exakter Zahlen. Ganze Zentimeter als Schätznotation sind hier didaktisch gewählt, nicht aus der Messvorgabe35516 entlehnt. Bis100 ist aus dem übergreifenden FSP-Zahlziel35415 didaktisch abgeleitet, keine amtliche Höchstlänge. GS187168/2027/2028 nennen keine eigene Zahlenobergrenze; derselbe GS-Feinzielrahmen ist didaktisch, nicht die1000-Grenze eines anderen GS-Ziels. Keine vollständige GS-Zieldeckung: Flächeninhaltsschätzung und Schätzung von Teilflächenanzahlen sind nicht belegt; andere Figuren, gebogene Ränder, andere Einheiten und allgemeinere Schätzverfahren sind nicht abgedeckt. Keine exakte Umfangsbestimmung, Flächenmaße, Umfangsformel oder Umrechnung verlangen. Die richtige Addition geschätzter Seitenwerte macht das Ergebnis nicht zu einem exakten Messwert.",
+      "gs_target_ids": [
+        "page912_2027",
+        "page912_2028",
+        "page912_187168"
+      ],
+      "fsp_target_ids": [
+        "page139_35511",
+        "page139_35514",
+        "page139_35515",
+        "page139_35520"
+      ],
+      "source_ids": [
+        "Q-MA-page912_2027",
+        "Q-MA-page912_2028",
+        "Q-MA-page912_187168",
+        "Q-MA-page139_35511",
+        "Q-MA-page139_35514",
+        "Q-MA-page139_35515",
+        "Q-MA-page139_35520",
+        "Q-MA-page139_35415"
+      ],
+      "context_source_ids": [
+        "Q-MA-page139_35415"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "3",
+        "gs_curriculum_band": "3/4",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher Teilanschluss GS3 → FSP3/4: gesamte Randlänge einer dreieckigen Alltagsbegrenzung aus ungefähren Seitenangaben schätzen. GS Einblick gewinnen aus2027; FSP Übertragen aus35511.35514 belegt Längenschätzen,35520 Längenrechnung und35515 die Einheit Zentimeter. Der geschlossene Dreiecksrand als Summe dreier Seitenschätzungen ist eine didaktische Verbindung dieser Belege, kein wörtliches FSP-Umfangsschätzziel. Der Referenzbezug und der vorab festgelegte Genauigkeitsrahmen unterscheiden das Feinziel von bloßem Addieren vorgegebener exakter Zahlen. Ganze Zentimeter als Schätznotation sind hier didaktisch gewählt, nicht aus der Messvorgabe35516 entlehnt. Bis100 ist aus dem übergreifenden FSP-Zahlziel35415 didaktisch abgeleitet, keine amtliche Höchstlänge. GS187168/2027/2028 nennen keine eigene Zahlenobergrenze; derselbe GS-Feinzielrahmen ist didaktisch, nicht die1000-Grenze eines anderen GS-Ziels. Keine vollständige GS-Zieldeckung: Flächeninhaltsschätzung und Schätzung von Teilflächenanzahlen sind nicht belegt; andere Figuren, gebogene Ränder, andere Einheiten und allgemeinere Schätzverfahren sind nicht abgedeckt. Keine exakte Umfangsbestimmung, Flächenmaße, Umfangsformel oder Umrechnung verlangen. Die richtige Addition geschätzter Seitenwerte macht das Ergebnis nicht zu einem exakten Messwert.",
+      "shared_object_suggestion": "Die ungefähre gesamte Randlänge einer dreieckigen Alltagsbegrenzung im Bezug zu bekannten Längen.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind schätzt den Umfang einer geklärten dreieckigen Alltagsbegrenzung anhand bekannter Längenreferenzen und eigener Seitenschätzungen in ganzen Zentimetern; alle Werte und die gesamte ungefähre Randlänge bleiben bis 100.",
+          "criterion": "Alle drei Seiten gehen genau einmal mit einer eigenen ungefähren Längenangabe in Zentimetern ein. Die Angaben passen zum bekannten Referenzbezug und zum vorab festgelegten Genauigkeitsrahmen; die Summe der Schätzwerte ist rechnerisch richtig und bleibt ausdrücklich ungefähr. Referenzwerte, Seitenschätzungen, sämtliche Teilsummen und gesamte geschätzte Randlänge bleiben bis 100; Schätzwerte und ihre Summen sind ganze Zentimeterwerte. Flächeninhalt und Randlänge werden nicht verwechselt. Die gesamte Schätzung ist im vorab geklärten Rahmen plausibel; keine exakte Übereinstimmung mit einem Messwert fordern. Bloßes Addieren vorgegebener genauer Seitenwerte genügt nicht als Schätznachweis.",
+          "status": "Didaktische Konkretisierung des Umfangsanteils187168 unter Einblick gewinnen2027. Dreieck, ganze Zentimeter und Rahmen bis100 sind didaktisch; keine Flächeninhaltsschätzung."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind überträgt Längenvorstellungen auf eine geklärte dreieckige Alltagsbegrenzung, schätzt deren Seiten mit bekanntem Referenzbezug in ganzen Zentimetern und ermittelt daraus die ungefähre gesamte Randlänge bis 100.",
+          "criterion": "Alle drei Seiten gehen genau einmal mit einer eigenen ungefähren Längenangabe in Zentimetern ein. Die Angaben passen zum bekannten Referenzbezug und zum vorab festgelegten Genauigkeitsrahmen; die Summe der Schätzwerte ist rechnerisch richtig und bleibt ausdrücklich ungefähr. Referenzwerte, Seitenschätzungen, sämtliche Teilsummen und gesamte geschätzte Randlänge bleiben bis 100; Schätzwerte und ihre Summen sind ganze Zentimeterwerte. Flächeninhalt und Randlänge werden nicht verwechselt. Die gesamte Schätzung ist im vorab geklärten Rahmen plausibel; keine exakte Übereinstimmung mit einem Messwert fordern. Bloßes Addieren vorgegebener genauer Seitenwerte genügt nicht als Schätznachweis.",
+          "scope_status": "derived",
+          "range_max": 100,
+          "status": "Didaktische Verbindung von Längenschätzen35514 und Längenrechnung35520 unter Übertragen35511. Gesamter Dreiecksrand und ganzzahlige Schätznotation didaktisch ausgewählt; Rahmen bis100 aus35415 abgeleitet."
+        }
+      ],
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Schätzwerte und gesamte Randlänge bis 100 in Zentimetern · didaktischer Rahmen",
+        "detail": "35514/35520 nennen keine numerische Höchstlänge.35515 belegt Zentimeter. Bis100 stammt didaktisch aus dem übergreifenden Zahlziel35415 und gilt für alle relevanten Zwischen- und Endwerte, nicht nur einzelne Seiten. Die ganzzahlige Schätznotation ist eine didaktische Auswahl;35516 betrifft Messen/Zeichnen, nicht diesen Schätzauftrag. Auch GS187168 nennt keine eigene Obergrenze; bis100 ist für das GS-Feinziel didaktisch gewählt. Keine Übernahme der GS1000-Grenze. Keine vollständige GS-Zieldeckung: Flächeninhaltsschätzung und Schätzung von Teilflächenanzahlen sind nicht belegt; andere Figuren, gebogene Ränder, andere Einheiten und allgemeinere Schätzverfahren sind nicht abgedeckt. Keine exakte Umfangsbestimmung, Flächenmaße, Umfangsformel oder Umrechnung verlangen. Die richtige Addition geschätzter Seitenwerte macht das Ergebnis nicht zu einem exakten Messwert.",
+        "max_value": 100,
+        "source_ids": [
+          "Q-MA-page139_35415",
+          "Q-MA-page139_35514",
+          "Q-MA-page139_35515",
+          "Q-MA-page139_35520"
+        ],
+        "planning_rule": "Eine reale nicht entartete dreieckige Alltagsbegrenzung mit eindeutig bekannten Randabschnitten und einem fachlich geklärten vertrauten Längenreferenzbezug voraussetzen. Einheit durchgehend Zentimeter. Ganze Zentimeter als Schätznotation, Dreiecksform und Rechenrahmen sind didaktisch gewählt. Genauigkeitsrahmen für Seitenschätzungen und gesamte Randlänge vorab passend festlegen, einschließlich der möglichen Aufsummierung von Schätzabweichungen; keine amtliche Toleranz erfinden. Die Lehrkraft klärt die tatsächlichen Größenverhältnisse vorab. Referenzlängen, tatsächliche Seiten-/Randlängen, Schätzwerte sowie sämtliche Teil- und Gesamtsummen bleiben im gewählten Rahmen bis 100. Eine außerhalb liegende Schätzung nicht auf100 abschneiden oder automatisch für gültig erklären. Die Angaben müssen eigene Schätzwerte vor Kenntnis der genauen Seitenwerte sein. Keine zusätzliche Messleistung des Kindes voraussetzen. Alle drei Randabschnitte genau einmal berücksichtigen; keine Innenstrecken oder Flächenwerte addieren. Die Schätzsumme ist ungefähre Gesamtlänge. Keine Rundungsregel, Kommawerte, gemischten Einheiten, numerische Fehlerrechnung oder Formel ergänzen. Aufgaben, Lernhandlungen und Hilfsmittel bleiben Lehrkraftentscheidung. Eigene Entwürfe gesondert prüfen; Freitext ist nicht automatisch fachlich validiert."
+      },
+      "evidence_classification": {
+        "gs": "187168 ist Unterziel Schätzen unter2028/Einblick gewinnen2027. Nur Umfangsanteil begrenzt zugeordnet; Flächenanteil gesondert entschieden.",
+        "fsp": "35514/35515/35520 sind Längenunterziele unter Übertragen35511. Dreiecksrand, Bezug auf eigene Seitenschätzwerte und deren Addition sind eine offengelegte didaktische Verknüpfung.35415 nur übergreifende Zahlenraumquelle. Kein Messziel35516 als Schätzvorgabe umgedeutet.",
+        "fsp_remark_anchors": [
+          "page139_35514"
+        ],
+        "context_only_gs_ids": [
+          "page912_2027",
+          "page912_2028"
+        ]
       }
     }
   ]

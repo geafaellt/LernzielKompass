@@ -1086,3 +1086,10 @@ GS3-187161 einander schneidende Geraden/Strecken abschließen:MA094 für gemeins
 MA242 schließt187161 ab:MA094 für den gemeinsamen Endpunkt benachbarter Rechteckseiten begrenzt zugeordnet. Keine inneren Schnitte oder beliebigen Winkel; FSP-Erkennen wird nicht zu Zeichnen umgedeutet.162 Karten unverändert,126 stufengleich/36 stufenübergreifend,361 Quellenanker. Registerfragen3→2; ausstehende Einzelzeilenentscheidungen407→406 (233 ohne Einzelzeilenaudit,2 konkrete Fragen,171 Alt-Abschlussstatus).83 von489 Zeilen abschließend entschieden. Keine neue Erstprüfung, keine neue Karte und keine zusätzliche Hauptzielzählung. App1.509.
 
 GS3-187168 Schätzen von Flächeninhalten und Umfängen abschließen: Größenbezug, qualitative Vorstufe und belegte Mess-/Zahlenräume getrennt gegen beide FSP-Bänder prüfen. Vorhandene Flächen-/Umfangskarten prüfen; belegten Teilanschluss im selben Paket integrieren. Danach187197 Notationen/Rechenwege, anschließend171 Alt-Abschlussstatus und233 fehlende Einzelzeilenaudits. Deutsch bleibt abgeschlossen.
+
+
+## MA-243 · Gesamte Randlänge schätzen
+
+MA243 schließt187168 ab:MA163 für die geschätzte gesamte Dreiecksrandlänge ergänzt, mit Referenzbezug und vorab festgelegtem Genauigkeitsrahmen. Flächeninhaltsschätzung und Teilflächenanzahlschätzung ohne hinreichend belegten zusätzlichen Anschluss entschieden.163 Karten,127 stufengleich/36 stufenübergreifend,362 Quellenanker. Registerfragen2→1; ausstehende Einzelzeilenentscheidungen406→405 (233 ohne Einzelzeilenaudit,1 konkrete Frage,171 Alt-Abschlussstatus).84 von489 Zeilen abschließend entschieden. App1.510.
+
+GS3-187197 Beschreiben, Vergleichen und Bewerten verschiedener Rechenwege und Notationsformen abschließen: vorhandene Karten und beide FSP-Bänder auf die verbleibenden Notations-/Bewertungsaspekte prüfen. Didaktische Darstellungsauswahl von amtlichem Ziel unterscheiden; belegte Teilanschlüsse im selben Paket integrieren. Danach171 Alt-Abschlussstatus und233 fehlende Einzelzeilenaudits systematisch prüfen. Deutsch bleibt abgeschlossen.

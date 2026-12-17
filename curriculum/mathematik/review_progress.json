@@ -1,8 +1,8 @@
 {
-  "last_batch": "MA-242",
+  "last_batch": "MA-243",
   "complete": false,
   "counts": {
-    "cards": 162,
+    "cards": 163,
     "cross_band": 36
   },
   "source_plans": {
@@ -4606,10 +4606,23 @@
       "area": "Lernbereich 1: Raum und Form",
       "operator": null,
       "version": "2026"
+    },
+    "page912_187168": {
+      "id": "page912_187168",
+      "level": 3,
+      "parent_target_id": "page912_2027",
+      "target": "Schätzen",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187168",
+      "grade": "3",
+      "area_id": "MA-page912_1998",
+      "area": "Lernbereich 1: Raum und Form",
+      "operator": null,
+      "version": "2026"
     }
   },
-  "next_id": "page912_187168",
-  "next_step": "GS3-187168 Schätzen von Flächeninhalten und Umfängen abschließen: Größenbezug, qualitative Vorstufe und belegte Mess-/Zahlenräume getrennt gegen beide FSP-Bänder prüfen. Vorhandene Flächen-/Umfangskarten prüfen; belegten Teilanschluss im selben Paket integrieren. Danach187197 Notationen/Rechenwege, anschließend171 Alt-Abschlussstatus und233 fehlende Einzelzeilenaudits. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187197",
+  "next_step": "GS3-187197 Beschreiben, Vergleichen und Bewerten verschiedener Rechenwege und Notationsformen abschließen: vorhandene Karten und beide FSP-Bänder auf die verbleibenden Notations-/Bewertungsaspekte prüfen. Didaktische Darstellungsauswahl von amtlichem Ziel unterscheiden; belegte Teilanschlüsse im selben Paket integrieren. Danach171 Alt-Abschlussstatus und233 fehlende Einzelzeilenaudits systematisch prüfen. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -5004,44 +5017,8 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_242.json",
+  "last_review_file": "review_batch_243.json",
   "open_questions": [
-    {
-      "gs_id": "page912_187168",
-      "scope": "Schätzen im Flächeninhalt-/Umfangskontext: Reichweite von Längenschätzung und Längenrechnung für einen gesamten geschlossenen Rand; Flächeninhaltsschätzung getrennt.",
-      "status": "offen",
-      "reason": "GS187168 nennt Schätzen unter Erfassen von Flächeninhalt und Umfang2028 und Einblick gewinnen2027. Die Zielzeile spezifiziert weder Schätzobjekt, Einheit noch Verfahren; der gemeinsame Kontext darf nicht auf beliebiges Schätzen von Zahlen reduziert werden. FSP3/4 35514 nennt ausdrücklich Schätzen von Längen unter Übertragen35511 mit Umweltbezug;35520 nennt Rechnen mit Längen. Das sind positive Kandidaten für einen begrenzten Umfangsanschluss, aber kein unmittelbar belegter Flächeninhaltsschätzauftrag. Ein einzelner Seiten-Schätzwert ist noch kein geschätzter Gesamtumfang. FSP1/2 37967 nennt erste Erfahrungen im Schätzen nur in der Bemerkung unter Kennen37961;37962 erwähnt gekrümmte und gerade Linien in der Bemerkung. Der Naturkontext und der Einstiegscharakter bleiben erhalten. Auch dieser Beleg ist nicht pauschal auf einzelne gerade Seiten beschränkt, weist aber noch keinen bestimmten Gesamtumfangsgegenstand aus. Die Kombination von Schätzen und Längenrechnung ist als didaktisch möglicher enger Umfangsanschluss weiter zu klären; vorerst offene Anschlussfrage, keine neue Karte und kein endgültiger Nichtanschluss.",
-      "candidate_ids": [
-        "page139_35511",
-        "page139_35514",
-        "page139_35515",
-        "page139_35518",
-        "page139_35520",
-        "page139_35461",
-        "page139_35463",
-        "page139_35466",
-        "page139_35470",
-        "page139_35487",
-        "page139_35539",
-        "page139_35552",
-        "page139_35554",
-        "page139_35558",
-        "page139_37913",
-        "page139_37926",
-        "page139_37931",
-        "page139_37944",
-        "page139_37961",
-        "page139_37962",
-        "page139_37967",
-        "page139_37974",
-        "page139_37976",
-        "page139_38011",
-        "page139_38015"
-      ],
-      "review": "MA-099",
-      "follow_up_evidence": "Bei der anschließenden Prüfung187169 zuerst FSP3/4 35511/35514/35520 auf einen konkreten geschlossenen Randlinien- beziehungsweise Seitenlängensummen-Ausschnitt prüfen. Fehlende wörtliche Nennung Umfang allein ist kein Ausschluss; mathematisch begründen, ob die gewählte Gesamtlänge als didaktischer Umfangsfall tragfähig ist. Schätzen und Rechnen dürfen kombiniert werden, sofern beide Belege, Einheit, Referenzbezug und alle Zwischen-/Endwerte ausdrücklich berücksichtigt sind; keine unbekannte Umfangsformel hinzufügen. Danach entscheiden, ob derselbe festgelegte Gegenstand mit Schätzwerten auch187168 begrenzt trägt. Als Alternative FSP1/2 37961/37962/37967/37976 mit Naturkontext und ersten Schätzerfahrungen prüfen. MA-066/067 nur nach Prüfung ihres tatsächlichen Gegenstands wiederverwenden; keine automatische Deckung durch allgemeines Schätzen oder Addieren. Den Flächeninhaltsschätzanteil unabhängig vom Umfang offen halten, sofern dafür kein eigener belegter Teilanschluss gefunden wird.",
-      "follow_up_in_MA100": "MA-101 bestätigt einen didaktisch begrenzten geschlossenen Rand als Gesamtlängenfall. Die frühere grundsätzliche Randlinienfrage ist damit für diesen Dreiecksfall geklärt. Offen bleibt die eigene Konkretisierung für Schätzwerte mit Referenzbezug/Genauigkeitsrahmen; exakte Werte nicht nur umbenennen. Flächeninhaltsschätzung bleibt unabhängig offen."
-    },
     {
       "gs_id": "page912_187197",
       "scope": "Beschreiben, Vergleichen und Bewerten von Notationsformen sowie breitere Rechenvorteils-/Effizienzvergleiche außerhalb der begrenzten KartenMA-120/121/122.",
@@ -5733,9 +5710,10 @@
     },
     {
       "gs_id": "page912_187168",
-      "scope": "Der Anschlussentscheid zu187168 bleibt offen; keine neue GS-Zieldeckung. Flächeninhaltsschätzung, Schätzung eines gesamten Umfangs und Schätzung von Teilflächenanzahlen bleiben getrennt zu entscheiden.187169 Bestimmen/Vergleichen von Umfängen und2029 Fachbegriffe folgen separat. Alle bestehenden begrenzten Anschlüsse und Restumfänge bleiben erhalten.",
-      "status": "offen",
-      "review": "MA-099"
+      "scope": "Keine vollständige GS-Zieldeckung: Flächeninhaltsschätzung und Schätzung von Teilflächenanzahlen sind nicht belegt; andere Figuren, gebogene Ränder, andere Einheiten und allgemeinere Schätzverfahren sind nicht abgedeckt. Keine exakte Umfangsbestimmung, Flächenmaße, Umfangsformel oder Umrechnung verlangen. Die richtige Addition geschätzter Seitenwerte macht das Ergebnis nicht zu einem exakten Messwert.",
+      "status": "documented_limits_not_open",
+      "review": "MA-099",
+      "review_file": "review_batch_243.json"
     },
     {
       "gs_id": "page912_187169",
@@ -7978,6 +7956,44 @@
       "follow_up_evidence": "Bei der abschließenden Nachprüfung prüfen, ob der unveränderte rechteckbezogene Teilgegenstand von MA-094 unter expliziter Kennzeichnung des gemeinsamen Endpunkts für187161 genügt oder ein eigenständig belegter FSP-Schnittlagengegenstand fehlt. Kein Umdeuten in ein zusätzliches FSP-Zeichenziel. Allgemeine Muster-/Werkzeugziele allein tragen nicht jede frei ergänzte Schnittlagenanforderung.",
       "last_review": "MA-242",
       "resolution": "MA242:187161 mit begrenztem vorbereitendem TeilanschlussMA094 abgeschlossen. MA242:187161 wird als begrenzter, vorbereitender Schnittpunktbezug auf der bestehendenMA094 zugeordnet. Zwei benachbarte Seiten eines nicht entarteten Rechtecks haben genau ihren gemeinsamen Eckpunkt gemeinsam. Der Schnitt liegt hier an beiden Streckenenden, nicht im Inneren. Das ist eine mathematische Einordnung des vorhandenen geometrischen Gegenstands, keine zusätzliche amtliche FSP-Schnittzielzeile. GS187161 legt weder Innenpunkt noch Winkelart fest; daraus wird weder ein Innenpunktgebot noch vollständige Deckung durch den Eckpunktfall abgeleitet. FSP35526 trägt das Erkennen des rechten Winkels im Rechteckkontext35524 unterGestalten35521. Die vorhandene GS-Zeichenleistung erzeugt denselben gemeinsamen Endpunkt; FSP erkennt weiterhin den Winkel an diesem Punkt. Keine vollständige GS-Zieldeckung: nur der gemeinsame Endpunkt zweier benachbarter Rechteckseiten als begrenzter Schnittpunktbezug. Keine inneren Schnittpunkte, nicht rechten Schnittwinkel, beliebigen Geradenlagen oder selbstständigen Konstruktionen im FSP belegt. FSP-Erkennen ersetzt die GS-Zeichenleistung nicht; keine allgemeine Schnittlagenklassifikation oder aktive Verwendung des Fachworts Schnittpunkt verlangen. Stufengleich FSP3/4:35521/35524/35526 trägt den rechten Winkel am Rechteck;35527 Darstellen von Rechtecken/Quadraten und35535 Muster/Fantasiebilder ergeben keinen eigenständigen Auftrag zu beliebigen Schnittlagen.35511/35516 betrifft punktbegrenzte Einzelstrecken in ganzen cm, keine spezielle Beziehung zweier schneidender Objekte.35432/35433/35434 Spiegelbilder/Symmetrie/Spiegelachse liefert keinen bestimmten Schnitt zweier Geraden; aus Symmetrie keine zusätzliche Kreuzungsanforderung ableiten. FSP1/2:37821/37832/37836/37844 Grundformen,Figurenmerkmale undDarstellung;37961/37962 lineare Figuren/Gerade;37981/37982/37983/37984 Freihandzeichnen,Werkzeugumgang,Muster tragen allgemeine Linien-/Formhandlungen, aber keinen spezifischeren Schnittlagenbeleg.37759/37766 Überkreuzen der Körpermittellinie ist Körperorientierung, kein Zeichnen oder Klassifizieren geometrischer Schnitte. Kein Ausschluss wegen kleinerem Zahlenraum. Stufengleichen ausdrücklichen Winkelbeleg bevorzugt; FSP3/4 bleibt gebündelt."
+    },
+    {
+      "gs_id": "page912_187168",
+      "scope": "Schätzen im Flächeninhalt-/Umfangskontext: Reichweite von Längenschätzung und Längenrechnung für einen gesamten geschlossenen Rand; Flächeninhaltsschätzung getrennt.",
+      "status": "resolved_with_documented_limits",
+      "reason": "GS187168 nennt Schätzen unter Erfassen von Flächeninhalt und Umfang2028 und Einblick gewinnen2027. Die Zielzeile spezifiziert weder Schätzobjekt, Einheit noch Verfahren; der gemeinsame Kontext darf nicht auf beliebiges Schätzen von Zahlen reduziert werden. FSP3/4 35514 nennt ausdrücklich Schätzen von Längen unter Übertragen35511 mit Umweltbezug;35520 nennt Rechnen mit Längen. Das sind positive Kandidaten für einen begrenzten Umfangsanschluss, aber kein unmittelbar belegter Flächeninhaltsschätzauftrag. Ein einzelner Seiten-Schätzwert ist noch kein geschätzter Gesamtumfang. FSP1/2 37967 nennt erste Erfahrungen im Schätzen nur in der Bemerkung unter Kennen37961;37962 erwähnt gekrümmte und gerade Linien in der Bemerkung. Der Naturkontext und der Einstiegscharakter bleiben erhalten. Auch dieser Beleg ist nicht pauschal auf einzelne gerade Seiten beschränkt, weist aber noch keinen bestimmten Gesamtumfangsgegenstand aus. Die Kombination von Schätzen und Längenrechnung ist als didaktisch möglicher enger Umfangsanschluss weiter zu klären; vorerst offene Anschlussfrage, keine neue Karte und kein endgültiger Nichtanschluss.",
+      "candidate_ids": [
+        "page139_35511",
+        "page139_35514",
+        "page139_35515",
+        "page139_35518",
+        "page139_35520",
+        "page139_35461",
+        "page139_35463",
+        "page139_35466",
+        "page139_35470",
+        "page139_35487",
+        "page139_35539",
+        "page139_35552",
+        "page139_35554",
+        "page139_35558",
+        "page139_37913",
+        "page139_37926",
+        "page139_37931",
+        "page139_37944",
+        "page139_37961",
+        "page139_37962",
+        "page139_37967",
+        "page139_37974",
+        "page139_37976",
+        "page139_38011",
+        "page139_38015"
+      ],
+      "review": "MA-099",
+      "follow_up_evidence": "Bei der anschließenden Prüfung187169 zuerst FSP3/4 35511/35514/35520 auf einen konkreten geschlossenen Randlinien- beziehungsweise Seitenlängensummen-Ausschnitt prüfen. Fehlende wörtliche Nennung Umfang allein ist kein Ausschluss; mathematisch begründen, ob die gewählte Gesamtlänge als didaktischer Umfangsfall tragfähig ist. Schätzen und Rechnen dürfen kombiniert werden, sofern beide Belege, Einheit, Referenzbezug und alle Zwischen-/Endwerte ausdrücklich berücksichtigt sind; keine unbekannte Umfangsformel hinzufügen. Danach entscheiden, ob derselbe festgelegte Gegenstand mit Schätzwerten auch187168 begrenzt trägt. Als Alternative FSP1/2 37961/37962/37967/37976 mit Naturkontext und ersten Schätzerfahrungen prüfen. MA-066/067 nur nach Prüfung ihres tatsächlichen Gegenstands wiederverwenden; keine automatische Deckung durch allgemeines Schätzen oder Addieren. Den Flächeninhaltsschätzanteil unabhängig vom Umfang offen halten, sofern dafür kein eigener belegter Teilanschluss gefunden wird.",
+      "follow_up_in_MA100": "MA-101 bestätigt einen didaktisch begrenzten geschlossenen Rand als Gesamtlängenfall. Die frühere grundsätzliche Randlinienfrage ist damit für diesen Dreiecksfall geklärt. Offen bleibt die eigene Konkretisierung für Schätzwerte mit Referenzbezug/Genauigkeitsrahmen; exakte Werte nicht nur umbenennen. Flächeninhaltsschätzung bleibt unabhängig offen.",
+      "last_review": "MA-243",
+      "resolution": "MA243:187168 abgeschlossen:Umfangsanteil begrenzt aufMA163; Flächeninhaltsschätzung und Teilflächenanzahlschätzung ohne hinreichend bestimmten zusätzlichen Anschluss entschieden. Stufengleicher Teilanschluss GS3 → FSP3/4: gesamte Randlänge einer dreieckigen Alltagsbegrenzung aus ungefähren Seitenangaben schätzen. GS Einblick gewinnen aus2027; FSP Übertragen aus35511.35514 belegt Längenschätzen,35520 Längenrechnung und35515 die Einheit Zentimeter. Der geschlossene Dreiecksrand als Summe dreier Seitenschätzungen ist eine didaktische Verbindung dieser Belege, kein wörtliches FSP-Umfangsschätzziel. Der Referenzbezug und der vorab festgelegte Genauigkeitsrahmen unterscheiden das Feinziel von bloßem Addieren vorgegebener exakter Zahlen. Ganze Zentimeter als Schätznotation sind hier didaktisch gewählt, nicht aus der Messvorgabe35516 entlehnt. Bis100 ist aus dem übergreifenden FSP-Zahlziel35415 didaktisch abgeleitet, keine amtliche Höchstlänge. GS187168/2027/2028 nennen keine eigene Zahlenobergrenze; derselbe GS-Feinzielrahmen ist didaktisch, nicht die1000-Grenze eines anderen GS-Ziels. Keine vollständige GS-Zieldeckung: Flächeninhaltsschätzung und Schätzung von Teilflächenanzahlen sind nicht belegt; andere Figuren, gebogene Ränder, andere Einheiten und allgemeinere Schätzverfahren sind nicht abgedeckt. Keine exakte Umfangsbestimmung, Flächenmaße, Umfangsformel oder Umrechnung verlangen. Die richtige Addition geschätzter Seitenwerte macht das Ergebnis nicht zu einem exakten Messwert. FSP3/4:35511/35514/35515/35520 trägt die stufengleiche Verbindung von Längenschätzen und Längenrechnung am gesamten geklärten Rand.35518 betrifft Kommameter, keinen allgemeineren Schätzauftrag. FSP1/2:37961/37962/37967/37974/37976 nennt Längen im Naturkontext, Meter und erste Schätzerfahrungen in der Bemerkung; ein didaktischer Randlängenfall ist nicht grundsätzlich ausgeschlossen, jedoch bietet3/4 den stufengleichen ausdrücklichen Schätzbeleg. Kein Ausschluss wegen kleinerem Zahlenraum. Flächenanteil getrennt:35461/35463/35466 und37931/37944 bestimmen Anzahlen durch Zählen, nicht Schätzen. Gleich große Flächenhälften aus35432/35434 sind ein exakter Symmetriebezug, keine ungefähre Flächenmaß- oder Teilanzahlbestimmung.38011/38015 Flächengestaltung/Parkettierung belegt weder quantitative Flächenschätzung noch geschätzte Teilflächenanzahl.35470/35487 Abschätzen bei Rechenkontrolle liefert keine neue geometrische Größenart.37913/37926 Preisabschätzen,35539/35552 Zeitspannen und35554/35558 Geld-/Überschlagsbezug betreffen andere Größen; gleicher Handlungsbegriff allein genügt nicht. Kein zusätzlicher belegter Anschluss für Flächeninhaltsschätzung oder Teilflächenanzahlschätzung bestätigt; dies ist eine abgeschlossene Inhaltsgrenze, keine fortgesetzte offene Frage."
     }
   ],
   "learning_level_reviews": {
@@ -8492,6 +8508,14 @@
       ],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Keine vollständige GS-Zieldeckung: nur der gemeinsame Endpunkt zweier benachbarter Rechteckseiten als begrenzter Schnittpunktbezug. Keine inneren Schnittpunkte, nicht rechten Schnittwinkel, beliebigen Geradenlagen oder selbstständigen Konstruktionen im FSP belegt. FSP-Erkennen ersetzt die GS-Zeichenleistung nicht; keine allgemeine Schnittlagenklassifikation oder aktive Verwendung des Fachworts Schnittpunkt verlangen."
+    },
+    "page912_187168": {
+      "review": "MA-243",
+      "cards": [
+        "MA-163"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine vollständige GS-Zieldeckung: Flächeninhaltsschätzung und Schätzung von Teilflächenanzahlen sind nicht belegt; andere Figuren, gebogene Ränder, andere Einheiten und allgemeinere Schätzverfahren sind nicht abgedeckt. Keine exakte Umfangsbestimmung, Flächenmaße, Umfangsformel oder Umrechnung verlangen. Die richtige Addition geschätzter Seitenwerte macht das Ergebnis nicht zu einem exakten Messwert."
     }
   },
   "user_requested_priority": {
@@ -8521,10 +8545,10 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 83,
+      "decided_with_limits": 84,
       "closure_review_required": 171,
-      "open_connection_decision": 2,
-      "pending_row_decisions": 406,
+      "open_connection_decision": 1,
+      "pending_row_decisions": 405,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
@@ -8533,8 +8557,8 @@
         },
         "3": {
           "closure_review_required": 63,
-          "decided_with_limits": 35,
-          "open_connection_decision": 2,
+          "decided_with_limits": 36,
+          "open_connection_decision": 1,
           "not_individually_audited": 74
         },
         "4": {
