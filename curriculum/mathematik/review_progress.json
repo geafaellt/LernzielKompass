@@ -6738,18 +6738,18 @@
     "source_limit": "Amtliche HTML-Fassungen erneut geprüft; keine neue PDF-Bildprüfung."
   },
   "latest_audit_publication": {
-    "batch": "MA-237",
-    "status": "published_verified",
-    "commit": "1e364370adfa523ba030500854ac46d6bb068d89",
+    "batch": "MA-244",
+    "status": "published_and_verified",
+    "commit": "2d9bc46704cf1564eb7244f1de1a409d482b7184",
     "branch": "main",
-    "pages_run": 49835972404,
+    "pages_run": 50047328810,
     "pages_status": "success",
     "app_changed": false,
-    "app_version": "1.504",
-    "live_sha256": "20bb56d8d2a262bc8d9aa4d945dd9e55aa5901cbd94763f3919404b0afbf9c3a",
+    "app_version": "1.510",
+    "live_sha256": "64e04bdb48195896ec12cb245d9e5f9b1c2686b9ead1a7ac16ae97bfe68c2ee1",
     "live_byte_equal_to_root_and_dist": true,
-    "browser": "Kein neuer Browserlauf: ausschließlich Auditänderung, App unverändert.",
-    "source_limit": "Amtliche HTML-Fassungen geprüft; keine neue PDF-Bildprüfung."
+    "browser": "Kein neuer Browserlauf: reine Auditänderung; App bytegleich zu MA243 mit dort bestandenem vollständigem lokalen und gezielten lokalen/live Browserlauf.",
+    "source_limit": "Amtliche HTML-Fassungen erneut geprüft; keine neue PDF-Bildprüfung."
   },
   "continuation_correction": {
     "batch": "MA-067",
