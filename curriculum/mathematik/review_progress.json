@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-238",
+  "last_batch": "MA-239",
   "complete": false,
   "counts": {
     "cards": 160,
@@ -4502,10 +4502,23 @@
       "area": "Lernbereich 4: Daten und Zufall",
       "operator": null,
       "version": "2026"
+    },
+    "page912_1963": {
+      "id": "page912_1963",
+      "level": 2,
+      "parent_target_id": "page912_1959",
+      "target": "Verwenden der Fachbegriffe: Tabelle, Spalte, Zeile, Zelle, Kopfspalte, Kopfzeile, Säulen-, Balkendiagramm, Achse",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1963",
+      "grade": "1/2",
+      "area_id": "MA-page912_1755",
+      "area": "Lernbereich 4: Daten und Zufall",
+      "operator": null,
+      "version": "2026"
     }
   },
-  "next_id": "page912_1963",
-  "next_step": "GS1/2-1963 neun Tabellen-/Diagrammbegriffe einzeln abschließen. Tabelle zuMA080 und Säulen-/Balkendiagramm zuMA160 in ihrer tatsächlichen Belegart prüfen; Inhaltsanschluss nicht automatisch als amtliche Fachwortpflicht ausgeben. Spalte, Zeile, Zelle, Kopfspalte, Kopfzeile und Achse gesondert prüfen; Spiegelachse ist keine Diagrammachse. Beide FSP-Bänder, Sprachziele und notwendige Kartenintegration im selben Paket. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187144",
+  "next_step": "GS1/2-187144 Kombinationen gegen beide FSP-Bänder abschließen: Muster/Reihung und geometrisches Probieren von systematischem Finden und Darstellen von Kombinationen trennen. Endliche vorgegebene Auswahlmöglichkeiten, zulässige Kombinationen und Vollständigkeitsanspruch getrennt prüfen; belegten Teilanschluss im selben Paket integrieren. Danach187145 Lösungswegbeschreibung und187146 Fachwort Kombination. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4900,35 +4913,8 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_238.json",
+  "last_review_file": "review_batch_239.json",
   "open_questions": [
-    {
-      "gs_id": "page912_1963",
-      "scope": "Aktive Verwendung der neun Tabellen-/Diagrammbegriffe; Tabelle und acht übrige Begriffe getrennt entscheiden",
-      "status": "offen",
-      "reason": "GS 1963 verlangt die Verwendung von neun Fachbegriffen. Tabelle ist in FSP 1/2-Bemerkung 37908 und FSP 3/4-Bemerkungen 35509/35586 genannt; 3/4-Bandziel 35415 nennt Tabellieren als Arbeitstechnik. 1/2-Bandziel 37739 stützt sprachliche Begleitung geometrischer und arithmetischer Lösungswege, 3/4-Bandziel 35415 das Beschreiben mathematischer Sachverhalte. Diese positiven Bezüge sind noch kein geprüfter Nachweis der aktiven Verwendung jedes Tabellen-/Diagrammbegriffs. Das 3/4-Ziel zum Fachwortverständnis betrifft Grundrechenarten und bekannte geometrische Objekte und wird nicht pauschal auf Statistikterminologie erweitert. Für Tabelle ist ein begrenzter sprachlicher Anschluss zu MA-080 gesondert zu entscheiden; für die übrigen Begriffe sind Bedeutung und Verwenden einzeln zu prüfen. Spiegelachse 35434 ist keine Diagrammachse. Keine Nichtanschlussentscheidung allein wegen fehlender Einzelwörter.",
-      "candidate_ids": [
-        "page139_37739",
-        "page139_37896",
-        "page139_37908",
-        "page139_37931",
-        "page139_37959",
-        "page139_35415",
-        "page139_35504",
-        "page139_35509",
-        "page139_35582",
-        "page139_35586",
-        "page139_35432",
-        "page139_35434"
-      ],
-      "review_file": "review_batch_075.json",
-      "follow_up_checks": [
-        "Tabelle: Kann das sprachliche Benennen der bereits auf MA-080 verwendeten Darstellungsform aus Sachaufgaben-/Tabellenbeleg und übergreifender Sprachbegleitung begrenzt abgeleitet werden? Nicht mit Tabellen-Erstellung oder dem Verwenden aller Fachwörter gleichsetzen.",
-        "Spalte, Zeile, Zelle, Kopfspalte, Kopfzeile: Strukturelemente verstehen und bezeichnen getrennt vom Ausfüllen bereits geklärter Felder prüfen.",
-        "Säulendiagramm, Balkendiagramm, Achse: an die noch offene Inhaltsprüfung 1962 anbinden; Achse im Diagrammsinn von Spiegelachse unterscheiden.",
-        "Keine numerische Grenze für ein reines Benennungsziel erfinden; falls an eine Zahlenkarte angeknüpft, deren vorhandenen Geltungsbereich erhalten."
-      ]
-    },
     {
       "gs_id": "page912_187144",
       "scope": "Finden und Darstellen von Kombinationen: Abgrenzung gegenüber Musterbildung, Reihung und geometrischem Probieren",
@@ -7860,6 +7846,35 @@
       ],
       "last_review": "MA-238",
       "resolution": "MA-238:1962 mit didaktisch begrenztem AnschlussMA160 abgeschlossen. Stufenbandpassender Teilanschluss GS1/2 → FSP1/2: bereits geklärte Anzahldaten im Naturkontext in einem vollständig geklärten Diagrammrahmen durch passende Säulenhöhen oder Balkenlängen darstellen. GS1962 unter Kennen1959; FSP37959 unter Beherrschen37931. Die quantitative Darstellung ist ausdrücklich belegt, die konkrete Diagrammform didaktisch gewählt. Kategorien, gemeinsame Nullgrundlinie, einheitliche Einerschrittskala und Orientierung sind Voraussetzungen; erst die vom Kind hergestellten passenden Höhen/Längen bilden die Daten ab. Dadurch entsteht ein echter Diagrammausschnitt, nicht bloß eine sortierte Menge. GS-Zielzeile1962 und FSP37959 nennen keine eigene Zahlengrenze. FSP bis20 wird aus Bandziel37739 didaktisch abgeleitet; GS bis20 ist hier didaktisch gewählt, keine amtliche GS-Datengrenze. Keine vollständige GS-Zieldeckung: keine selbstständige Wahl oder Konstruktion von Achsen, Skala, Kategorien oder Diagrammtyp, keine anderen Skalierungen, relativen Häufigkeiten, eigenen Erhebungen oder Fachwortpflichten. FSP37959 nennt keine Diagrammform ausdrücklich; das ausgewählte Einerschritt-Diagramm ist eine didaktische Konkretisierung des Darstellens von Anzahldaten, keine amtliche Forderung nach Säulen- und Balkendiagrammen. FSP1/2-37959 ist der stufengleiche Hauptbeleg;37937 und37818 stützen Mengenrepräsentation/Vergleich, reichen allein aber nicht als Diagrammnachweis.37908 nennt Tabelle als Bemerkung,38019 grafische Rechenformate, nicht automatisch Daten-Diagramme. FSP3/4-35461/35463 stützen Zahldarstellungen,35504/35509 mathematisches Darstellen und35582/35586 Tierweltdaten/Tabellen; diese weiterführenden Kandidaten werden nicht benötigt, weil der eng eingegrenzte Daten-Darstellungsanschluss bereits im Band1/2 getragen wird. Spiegelachse35434 ist keine Diagrammachse. Spätere Diagramm-/Statistikziele37723/39003 werden nicht auf1/2 oder3/4 vorgezogen. Der fehlende ausdrückliche Diagrammname schließt eine gekennzeichnete didaktische Darstellungsauswahl nicht aus. Die Konventionen werden als geklärte Voraussetzungen ausgewiesen; frei konstruierte Diagramme bleiben außerhalb der belegten Teildeckung."
+    },
+    {
+      "gs_id": "page912_1963",
+      "scope": "Aktive Verwendung der neun Tabellen-/Diagrammbegriffe; Tabelle und acht übrige Begriffe getrennt entscheiden",
+      "status": "resolved_with_documented_limits",
+      "reason": "GS 1963 verlangt die Verwendung von neun Fachbegriffen. Tabelle ist in FSP 1/2-Bemerkung 37908 und FSP 3/4-Bemerkungen 35509/35586 genannt; 3/4-Bandziel 35415 nennt Tabellieren als Arbeitstechnik. 1/2-Bandziel 37739 stützt sprachliche Begleitung geometrischer und arithmetischer Lösungswege, 3/4-Bandziel 35415 das Beschreiben mathematischer Sachverhalte. Diese positiven Bezüge sind noch kein geprüfter Nachweis der aktiven Verwendung jedes Tabellen-/Diagrammbegriffs. Das 3/4-Ziel zum Fachwortverständnis betrifft Grundrechenarten und bekannte geometrische Objekte und wird nicht pauschal auf Statistikterminologie erweitert. Für Tabelle ist ein begrenzter sprachlicher Anschluss zu MA-080 gesondert zu entscheiden; für die übrigen Begriffe sind Bedeutung und Verwenden einzeln zu prüfen. Spiegelachse 35434 ist keine Diagrammachse. Keine Nichtanschlussentscheidung allein wegen fehlender Einzelwörter.",
+      "candidate_ids": [
+        "page139_37739",
+        "page139_37896",
+        "page139_37908",
+        "page139_37931",
+        "page139_37959",
+        "page139_35415",
+        "page139_35504",
+        "page139_35509",
+        "page139_35582",
+        "page139_35586",
+        "page139_35432",
+        "page139_35434"
+      ],
+      "review_file": "review_batch_075.json",
+      "follow_up_checks": [
+        "Tabelle: Kann das sprachliche Benennen der bereits auf MA-080 verwendeten Darstellungsform aus Sachaufgaben-/Tabellenbeleg und übergreifender Sprachbegleitung begrenzt abgeleitet werden? Nicht mit Tabellen-Erstellung oder dem Verwenden aller Fachwörter gleichsetzen.",
+        "Spalte, Zeile, Zelle, Kopfspalte, Kopfzeile: Strukturelemente verstehen und bezeichnen getrennt vom Ausfüllen bereits geklärter Felder prüfen.",
+        "Säulendiagramm, Balkendiagramm, Achse: an die noch offene Inhaltsprüfung 1962 anbinden; Achse im Diagrammsinn von Spiegelachse unterscheiden.",
+        "Keine numerische Grenze für ein reines Benennungsziel erfinden; falls an eine Zahlenkarte angeknüpft, deren vorhandenen Geltungsbereich erhalten."
+      ],
+      "last_review": "MA-239",
+      "resolution": "MA-239:1963 nach neun Einzelwortprüfungen abgeschlossen: Tabelle didaktisch aufMA080 ergänzt, acht weitere aktive Fachwortanschlüsse nicht hinreichend bestätigt. Zusätzlicher GS-Teilbezug1963: die bereits verwendete Darstellungsform mit Unterstützung als Tabelle bezeichnen. FSP37908 nennt Tabelle als Bemerkungsbeispiel; das Bandziel37739 stützt das sprachliche Begleiten und unterstützte umgangssprachliche Erklären arithmetischer Lösungswege. Die Verbindung ist didaktisch konkretisiert, keine eigenständige amtliche Fachwortpflicht. Die Bezeichnung gilt für die konkrete additive Tabelle, nicht als Definition oder als gesamte Tabellen-/Diagrammterminologie. Beide FSP-Bänder geprüft. 3/4-35509 unterEinblick gewinnen35504 und35586 unterAnwenden35582 nennen Tabellen;35415 nennt Tabellieren und Sachverhaltsbeschreibung. Für den konkreten unterstützten Tabellen-Namen reicht der stufengleiche Beleg37908 mit37739. Der3/4-Passus Fachwortverständnis ist auf Grundrechenarten und bekannte geometrische Objekte bezogen, keine pauschale Pflicht aller Statistikbegriffe. Die acht zusätzlichen Benennungsforderungen werden weder aus dem Tabellengebrauch noch aus MA160 automatisch abgeleitet. Spätere Statistikziele nicht auf1/2 oder3/4 vorziehen. Keine vollständige GS-Fachwortdeckung. Spalte, Zeile, Zelle, Kopfspalte, Kopfzeile, Säulendiagramm, Balkendiagramm und Achse sind nach Einzelprüfung nicht als zusätzliche aktive Fachwortanschlüsse bestätigt. Vorstrukturierte Felder nutzen beziehungsweise Datenkörper darstellen ist nicht automatisch Fachbegriffe erklären oder aktiv verwenden. Kein Verbot dieser Wörter und kein Ausschluss allein wegen fehlender wörtlicher Nennung; bestätigte Inhaltsanschlüsse bleiben erhalten."
     }
   ],
   "learning_level_reviews": {
@@ -8322,6 +8337,14 @@
       ],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Keine vollständige GS-Zieldeckung: keine selbstständige Wahl oder Konstruktion von Achsen, Skala, Kategorien oder Diagrammtyp, keine anderen Skalierungen, relativen Häufigkeiten, eigenen Erhebungen oder Fachwortpflichten. FSP37959 nennt keine Diagrammform ausdrücklich; das ausgewählte Einerschritt-Diagramm ist eine didaktische Konkretisierung des Darstellens von Anzahldaten, keine amtliche Forderung nach Säulen- und Balkendiagrammen."
+    },
+    "page912_1963": {
+      "review": "MA-239",
+      "cards": [
+        "MA-080"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine vollständige GS-Fachwortdeckung. Spalte, Zeile, Zelle, Kopfspalte, Kopfzeile, Säulendiagramm, Balkendiagramm und Achse sind nach Einzelprüfung nicht als zusätzliche aktive Fachwortanschlüsse bestätigt. Vorstrukturierte Felder nutzen beziehungsweise Datenkörper darstellen ist nicht automatisch Fachbegriffe erklären oder aktiv verwenden. Kein Verbot dieser Wörter und kein Ausschluss allein wegen fehlender wörtlicher Nennung; bestätigte Inhaltsanschlüsse bleiben erhalten."
     }
   },
   "user_requested_priority": {
@@ -8351,16 +8374,16 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 76,
+      "decided_with_limits": 77,
       "closure_review_required": 172,
-      "open_connection_decision": 8,
-      "pending_row_decisions": 413,
+      "open_connection_decision": 7,
+      "pending_row_decisions": 412,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 40,
+          "decided_with_limits": 41,
           "closure_review_required": 107,
-          "open_connection_decision": 5
+          "open_connection_decision": 4
         },
         "3": {
           "closure_review_required": 63,

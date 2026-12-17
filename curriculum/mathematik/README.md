@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-238
+# Mathematik-Abgleich · MA-239
 
-**Aktueller Fortsetzungspunkt MA-238:** GS1/2-1963 neun Tabellen-/Diagrammbegriffe einzeln abschließen. Tabelle zuMA080 und Säulen-/Balkendiagramm zuMA160 in ihrer tatsächlichen Belegart prüfen; Inhaltsanschluss nicht automatisch als amtliche Fachwortpflicht ausgeben. Spalte, Zeile, Zelle, Kopfspalte, Kopfzeile und Achse gesondert prüfen; Spiegelachse ist keine Diagrammachse. Beide FSP-Bänder, Sprachziele und notwendige Kartenintegration im selben Paket. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-239:** GS1/2-187144 Kombinationen gegen beide FSP-Bänder abschließen: Muster/Reihung und geometrisches Probieren von systematischem Finden und Darstellen von Kombinationen trennen. Endliche vorgegebene Auswahlmöglichkeiten, zulässige Kombinationen und Vollständigkeitsanspruch getrennt prüfen; belegten Teilanschluss im selben Paket integrieren. Danach187145 Lösungswegbeschreibung und187146 Fachwort Kombination. Deutsch bleibt abgeschlossen.
 
-MA238 schließt1962 ab:MA160 stellt Anzahldaten im geklärten Säulen-/Balkendiagrammrahmen dar; Diagrammform didaktisch konkretisiert, FSP1/2 bis20 aus Bandziel abgeleitet.160 Karten,124 stufengleich/36 stufenübergreifend,353 Quellenanker. Registerfragen9→8; ausstehende Zeilenentscheidungen414→413 (233 ohne Einzelzeilenaudit,8 konkrete Fragen,172 Alt-Abschlussstatus).76 von489 Zeilen abschließend entschieden. App1.505.
+MA239 schließt1963 nach neun Wortprüfungen ab: unterstützte Bezeichnung Tabelle aufMA080 didaktisch ergänzt; acht weitere aktive Fachwortanschlüsse nicht bestätigt.160 Karten,354 Quellenanker. Registerfragen8→7; ausstehende Zeilenentscheidungen413→412 (233 ohne Einzelzeilenaudit,7 konkrete Fragen,172 Alt-Abschlussstatus).77 von489 Zeilen abschließend entschieden; neun Begriffe zählen als eine Zeilenentscheidung. App1.506.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -2849,3 +2849,10 @@ GS1/2-1962 Säulen- und Balkendiagramme abschließen: FSP1/2 Umweltdaten darstel
 MA238 schließt1962 ab:MA160 stellt Anzahldaten im geklärten Säulen-/Balkendiagrammrahmen dar; Diagrammform didaktisch konkretisiert, FSP1/2 bis20 aus Bandziel abgeleitet.160 Karten,124 stufengleich/36 stufenübergreifend,353 Quellenanker. Registerfragen9→8; ausstehende Zeilenentscheidungen414→413 (233 ohne Einzelzeilenaudit,8 konkrete Fragen,172 Alt-Abschlussstatus).76 von489 Zeilen abschließend entschieden. App1.505.
 
 GS1/2-1963 neun Tabellen-/Diagrammbegriffe einzeln abschließen. Tabelle zuMA080 und Säulen-/Balkendiagramm zuMA160 in ihrer tatsächlichen Belegart prüfen; Inhaltsanschluss nicht automatisch als amtliche Fachwortpflicht ausgeben. Spalte, Zeile, Zelle, Kopfspalte, Kopfzeile und Achse gesondert prüfen; Spiegelachse ist keine Diagrammachse. Beide FSP-Bänder, Sprachziele und notwendige Kartenintegration im selben Paket. Deutsch bleibt abgeschlossen.
+
+
+## MA-239 · Tabellen- und Diagrammwörter einzeln geprüft
+
+MA239 schließt1963 nach neun Wortprüfungen ab: unterstützte Bezeichnung Tabelle aufMA080 didaktisch ergänzt; acht weitere aktive Fachwortanschlüsse nicht bestätigt.160 Karten,354 Quellenanker. Registerfragen8→7; ausstehende Zeilenentscheidungen413→412 (233 ohne Einzelzeilenaudit,7 konkrete Fragen,172 Alt-Abschlussstatus).77 von489 Zeilen abschließend entschieden; neun Begriffe zählen als eine Zeilenentscheidung. App1.506.
+
+GS1/2-187144 Kombinationen gegen beide FSP-Bänder abschließen: Muster/Reihung und geometrisches Probieren von systematischem Finden und Darstellen von Kombinationen trennen. Endliche vorgegebene Auswahlmöglichkeiten, zulässige Kombinationen und Vollständigkeitsanspruch getrennt prüfen; belegten Teilanschluss im selben Paket integrieren. Danach187145 Lösungswegbeschreibung und187146 Fachwort Kombination. Deutsch bleibt abgeschlossen.
