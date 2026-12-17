@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-17.2",
+  "version": "MA-2026-12-17.3",
   "checked_on": "2026-12-17",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2234,6 +2234,30 @@
       "title": "GS Mathematik1/2 · Tabellen- und Diagrammbegriffe",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1963",
       "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187143",
+      "title": "GS Mathematik1/2 · Einblick gewinnen in kombinatorische Denkweisen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187143",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187144",
+      "title": "GS Mathematik1/2 · Finden und Darstellen von Kombinationen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187144",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187145",
+      "title": "GS Mathematik1/2 · Beschreiben von eigenen Lösungswegen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187145",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page139_38037",
+      "title": "FSP Lernen Mathematik1/2 · Lösen durch Skizze",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38037",
+      "version": "2019"
     }
   ],
   "connections": [
@@ -15488,6 +15512,94 @@
           "page912_1959"
         ],
         "fsp_remark_anchors": []
+      }
+    },
+    {
+      "id": "MA-161",
+      "subject": "Mathematik",
+      "theme": "Verschiedene geometrische Anordnungen und der eigene Suchweg · FSP-Wahlbereich",
+      "app_area": "MA-page912_1755",
+      "status": "Bedingter Anschluss · FSP-Wahlbereich erforderlich · nichtnumerischer Ausschnitt",
+      "gs_anchor": "GS1/2 · Daten und Zufall · Finden/Darstellen187144 und Beschreiben187145 unter Einblick gewinnen187143",
+      "fsp_anchor": "FSP1/2 · Wahlbereich4 Zahlenzauberei · Probieren38022 und Skizze38037 unter Einblick gewinnen38021; unterstützte Sprache aus Bandziel37739. Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei.",
+      "gs_operator": "Einblick gewinnen",
+      "fsp_operator": "Einblick gewinnen",
+      "operator_relation": "GS: Einblick gewinnen · FSP: Einblick gewinnen. Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei. Stufengleicher bedingter Teilanschluss GS1/2 → FSP1/2: zwei verschiedene zulässige geometrische Anordnungen unter denselben Bedingungen finden, bildlich darstellen und den eigenen Weg mit Unterstützung beschreiben. GS Einblick gewinnen aus187143, FSP Einblick gewinnen aus38021; Finden, Darstellen und Beschreiben sind Zielhandlungen. Der kombinatorische Spezialfall ist eine didaktische Auswahl innerhalb des geometrischen Probierens38022 und Lösens durch Skizze38037, kein ausdrücklich benanntes FSP-Kombinatorikziel. Tangram ist nur geometrischer Bemerkungsbeleg zu38022, keine vorgegebene Aufgabe. Sprachliches Begleiten und unterstütztes umgangssprachliches Erklären stammen aus dem übergreifenden Ziel37739. Keine vollständige GS-Zieldeckung: kein systematisches Finden aller Möglichkeiten, kein Vollständigkeitsnachweis, keine geordnete Liste oder Tabelle aller Fälle, keine Zählformel und keine Übertragung auf beliebige kombinatorische Fälle. Das aktive Fachwort Kombination wird nicht als FSP-Ziel belegt. Unterstützte umgangssprachliche Beschreibung ist keine selbstständige umfassende Strategieerklärung.",
+      "gs_target_ids": [
+        "page912_187143",
+        "page912_187144",
+        "page912_187145"
+      ],
+      "fsp_target_ids": [
+        "page139_38021",
+        "page139_38022",
+        "page139_38037"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187143",
+        "Q-MA-page912_187144",
+        "Q-MA-page912_187145",
+        "Q-MA-page139_38021",
+        "Q-MA-page139_38022",
+        "Q-MA-page139_38037",
+        "Q-MA-page139_37739"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "1/2"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei. Stufengleicher bedingter Teilanschluss GS1/2 → FSP1/2: zwei verschiedene zulässige geometrische Anordnungen unter denselben Bedingungen finden, bildlich darstellen und den eigenen Weg mit Unterstützung beschreiben. GS Einblick gewinnen aus187143, FSP Einblick gewinnen aus38021; Finden, Darstellen und Beschreiben sind Zielhandlungen. Der kombinatorische Spezialfall ist eine didaktische Auswahl innerhalb des geometrischen Probierens38022 und Lösens durch Skizze38037, kein ausdrücklich benanntes FSP-Kombinatorikziel. Tangram ist nur geometrischer Bemerkungsbeleg zu38022, keine vorgegebene Aufgabe. Sprachliches Begleiten und unterstütztes umgangssprachliches Erklären stammen aus dem übergreifenden Ziel37739. Keine vollständige GS-Zieldeckung: kein systematisches Finden aller Möglichkeiten, kein Vollständigkeitsnachweis, keine geordnete Liste oder Tabelle aller Fälle, keine Zählformel und keine Übertragung auf beliebige kombinatorische Fälle. Das aktive Fachwort Kombination wird nicht als FSP-Ziel belegt. Unterstützte umgangssprachliche Beschreibung ist keine selbstständige umfassende Strategieerklärung.",
+      "shared_object_suggestion": "Verschiedene zulässige Anordnungen derselben geometrischen Bestandteile auf festen Plätzen unter gleichen Bedingungen und der eigene Suchweg.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind findet und stellt zwei verschiedene zulässige Anordnungen derselben geometrischen Bestandteile unter gleichen bekannten Bedingungen dar und beschreibt seinen eigenen Suchweg.",
+          "criterion": "Zwei verschiedene zulässige Anordnungen derselben Bestandteile sind bildlich nachvollziehbar. Jeder Bestandteil ist in jeder Anordnung genau einmal einem festen Platz zugeordnet; beide erfüllen dieselben bekannten Bedingungen. Eine tatsächlich veränderte Zuordnung und ihr Bezug zu diesen Bedingungen werden nachvollziehbar beschrieben. Die zwei Fälle sind ein didaktischer Erfolgsumfang, keine amtliche Zahlenraumgrenze und kein Beweis, alle Möglichkeiten gefunden zu haben. Keine Messung, Berechnung oder Anzahlbestimmung aller Fälle verlangen.",
+          "status": "Didaktische Konkretisierung des begrenzten geometrischen Falls zu187144/187145 unter Einblick gewinnen187143; keine vollständige kombinatorische Zieldeckung."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind findet im gewählten Wahlbereich zwei verschiedene zulässige geometrische Anordnungen derselben Bestandteile unter gleichen bekannten Bedingungen, stellt sie bildlich dar und erklärt mit Unterstützung eine Veränderung seines eigenen Suchwegs umgangssprachlich.",
+          "criterion": "Mit Unterstützung: Zwei verschiedene zulässige Anordnungen derselben Bestandteile sind bildlich nachvollziehbar. Jeder Bestandteil ist in jeder Anordnung genau einmal einem festen Platz zugeordnet; beide erfüllen dieselben bekannten Bedingungen. Eine tatsächlich veränderte Zuordnung und ihr Bezug zu diesen Bedingungen werden nachvollziehbar beschrieben. Die zwei Fälle sind ein didaktischer Erfolgsumfang, keine amtliche Zahlenraumgrenze und kein Beweis, alle Möglichkeiten gefunden zu haben. Keine Messung, Berechnung oder Anzahlbestimmung aller Fälle verlangen.",
+          "status": "Didaktische Konkretisierung von38022/38037 unter Einblick gewinnen38021; geometrischer Fall und zwei Erfolgsfälle didaktisch ausgewählt. Unterstützte Beschreibung aus übergreifendem Sprachziel37739, kein eigener Operator der Unterzeile.",
+          "scope_status": "domain_specific"
+        }
+      ],
+      "context_source_ids": [
+        "Q-MA-page139_37739"
+      ],
+      "fsp_scope": {
+        "status": "domain_specific",
+        "summary": "Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei. Geometrische Anordnungen · kein numerischer Zahlenraum maßgeblich",
+        "detail": "GS187144/187145 und FSP38022/38037 nennen keine eigene numerische Obergrenze. Der nichtnumerische geometrische Spezialfall wird didaktisch begrenzt; zwei Erfolgsfälle sind keine amtliche Höchstzahl. Die arithmetischen Bandzahlenräume werden weder auf die Teilezahl noch auf den geometrischen Suchraum übertragen. Der didaktisch ausgewählte Fall hat eine vorab festgelegte endliche Menge unterscheidbarer geometrischer Bestandteile und ebenso viele feste unterscheidbare Plätze. Jeder Bestandteil kommt je Anordnung genau einmal vor. Gleiche bekannte Zulässigkeitsbedingungen gelten für beide Anordnungen. Vorab ist fachlich zu sichern, dass mindestens zwei verschiedene zulässige Anordnungen existieren. Verschiedenheit bezieht sich auf die Zuordnung der Bestandteile zu den festen Plätzen; keine bloß gedrehte oder anders abgebildete Wiederholung desselben Falls zählen. Teilezahl, konkrete Bedingungen und Unterscheidbarkeit bleiben vorab zu klären, ohne erfundene amtliche Höchstzahl.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_38022",
+          "Q-MA-page139_38037",
+          "Q-MA-page139_37739"
+        ],
+        "planning_rule": "Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei. Der didaktisch ausgewählte Fall hat eine vorab festgelegte endliche Menge unterscheidbarer geometrischer Bestandteile und ebenso viele feste unterscheidbare Plätze. Jeder Bestandteil kommt je Anordnung genau einmal vor. Gleiche bekannte Zulässigkeitsbedingungen gelten für beide Anordnungen. Vorab ist fachlich zu sichern, dass mindestens zwei verschiedene zulässige Anordnungen existieren. Verschiedenheit bezieht sich auf die Zuordnung der Bestandteile zu den festen Plätzen; keine bloß gedrehte oder anders abgebildete Wiederholung desselben Falls zählen. Teilezahl, konkrete Bedingungen und Unterscheidbarkeit bleiben vorab zu klären, ohne erfundene amtliche Höchstzahl. Auch vorläufige Anordnungen und bildliche Darstellungen bleiben im festgelegten geometrischen Gegenstand. Fehlerhafte Zwischenanordnungen dürfen im Suchweg vorkommen; als Erfolg zählen nur zwei verschiedene gültige Endanordnungen. Keine Anzahl aller Fälle, Zählformel, Messgröße oder numerische Zwischen- und Endrechnung ergänzen. Keine Vollständigkeit fordern und das Wort Kombination nicht als nachgewiesenes FSP-Lernziel bewerten. Eigene Lehrkraftentwürfe gesondert prüfen; Freitext ist nicht automatisch fachlich validiert."
+      },
+      "evidence_classification": {
+        "gs": "187143 ist Hauptziel mit Einblick gewinnen;187144/187145 sind Unterziele. Alle Kombinationen gemeinsam finden sowie geordnete Listen/Tabellen stehen in der Bemerkung187144; sie bleiben außerhalb des Teilanschlusses.187146 wird getrennt ohne bestätigten direkten Wortanschluss abgeschlossen.",
+        "fsp": "38021 ist Hauptziel mit Einblick gewinnen,38022/38037 sind Unterziele; Tangram ist Bemerkung. Der endliche geometrische Anordnungsfall ist didaktisch ausgewählt, nicht amtlich als Kombinatorik bezeichnet.37739 liefert nur den übergreifenden Sprachbezug. Keine Entlehnung der Lernzielebene Kennen aus3/4.",
+        "context_only_gs_ids": [
+          "page912_187143"
+        ],
+        "fsp_remark_anchors": [
+          "page139_38022"
+        ]
+      },
+      "fsp_elective_requirement": {
+        "required": true,
+        "area_id": "MA-page139_37750",
+        "label": "Wahlbereich 4: Zahlenzauberei",
+        "notice": "Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei."
       }
     }
   ]

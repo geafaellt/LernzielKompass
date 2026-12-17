@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-239
+# Mathematik-Abgleich · MA-240
 
-**Aktueller Fortsetzungspunkt MA-239:** GS1/2-187144 Kombinationen gegen beide FSP-Bänder abschließen: Muster/Reihung und geometrisches Probieren von systematischem Finden und Darstellen von Kombinationen trennen. Endliche vorgegebene Auswahlmöglichkeiten, zulässige Kombinationen und Vollständigkeitsanspruch getrennt prüfen; belegten Teilanschluss im selben Paket integrieren. Danach187145 Lösungswegbeschreibung und187146 Fachwort Kombination. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-240:** GS1/2-187148 einfache Zufallsexperimente gegen beide FSP-Bänder abschließen: zufälliger Vorgang und mögliche Ergebnisse von reinem Spiel/Probieren sowie kombinatorischem Anordnen trennen. Voraussetzungen und Grenzen belegter Anschlüsse im selben Paket integrieren. Danach187161,187168 und187197; anschließend172 Alt-Abschlussstatus und233 fehlende Einzelzeilenaudits systematisch prüfen. Deutsch bleibt abgeschlossen.
 
-MA239 schließt1963 nach neun Wortprüfungen ab: unterstützte Bezeichnung Tabelle aufMA080 didaktisch ergänzt; acht weitere aktive Fachwortanschlüsse nicht bestätigt.160 Karten,354 Quellenanker. Registerfragen8→7; ausstehende Zeilenentscheidungen413→412 (233 ohne Einzelzeilenaudit,7 konkrete Fragen,172 Alt-Abschlussstatus).77 von489 Zeilen abschließend entschieden; neun Begriffe zählen als eine Zeilenentscheidung. App1.506.
+MA240 schließt drei kombinatorische Unterzeilen187144/187145/187146 ab:MA161 für zwei zulässige geometrische Anordnungen und unterstützte Suchwegbeschreibung im FSP-Wahlbereich1/2 ergänzt; Fachwort Kombination ohne hinreichend belegten direkten Anschluss entschieden.161 Karten,125 stufengleich/36 stufenübergreifend,358 Quellenanker. Registerfragen7→4; ausstehende Zeilenentscheidungen412→409 (233 ohne Einzelzeilenaudit,4 konkrete Fragen,172 Alt-Abschlussstatus).80 von489 Zeilen abschließend entschieden; Hauptziel187143 nicht zusätzlich gezählt. App1.507.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -2856,3 +2856,10 @@ GS1/2-1963 neun Tabellen-/Diagrammbegriffe einzeln abschließen. Tabelle zuMA080
 MA239 schließt1963 nach neun Wortprüfungen ab: unterstützte Bezeichnung Tabelle aufMA080 didaktisch ergänzt; acht weitere aktive Fachwortanschlüsse nicht bestätigt.160 Karten,354 Quellenanker. Registerfragen8→7; ausstehende Zeilenentscheidungen413→412 (233 ohne Einzelzeilenaudit,7 konkrete Fragen,172 Alt-Abschlussstatus).77 von489 Zeilen abschließend entschieden; neun Begriffe zählen als eine Zeilenentscheidung. App1.506.
 
 GS1/2-187144 Kombinationen gegen beide FSP-Bänder abschließen: Muster/Reihung und geometrisches Probieren von systematischem Finden und Darstellen von Kombinationen trennen. Endliche vorgegebene Auswahlmöglichkeiten, zulässige Kombinationen und Vollständigkeitsanspruch getrennt prüfen; belegten Teilanschluss im selben Paket integrieren. Danach187145 Lösungswegbeschreibung und187146 Fachwort Kombination. Deutsch bleibt abgeschlossen.
+
+
+## MA-240 · Geometrische Kombinationen und Suchweg
+
+MA240 schließt drei kombinatorische Unterzeilen187144/187145/187146 ab:MA161 für zwei zulässige geometrische Anordnungen und unterstützte Suchwegbeschreibung im FSP-Wahlbereich1/2 ergänzt; Fachwort Kombination ohne hinreichend belegten direkten Anschluss entschieden.161 Karten,125 stufengleich/36 stufenübergreifend,358 Quellenanker. Registerfragen7→4; ausstehende Zeilenentscheidungen412→409 (233 ohne Einzelzeilenaudit,4 konkrete Fragen,172 Alt-Abschlussstatus).80 von489 Zeilen abschließend entschieden; Hauptziel187143 nicht zusätzlich gezählt. App1.507.
+
+GS1/2-187148 einfache Zufallsexperimente gegen beide FSP-Bänder abschließen: zufälliger Vorgang und mögliche Ergebnisse von reinem Spiel/Probieren sowie kombinatorischem Anordnen trennen. Voraussetzungen und Grenzen belegter Anschlüsse im selben Paket integrieren. Danach187161,187168 und187197; anschließend172 Alt-Abschlussstatus und233 fehlende Einzelzeilenaudits systematisch prüfen. Deutsch bleibt abgeschlossen.

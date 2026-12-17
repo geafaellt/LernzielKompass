@@ -1,8 +1,8 @@
 {
-  "last_batch": "MA-239",
+  "last_batch": "MA-240",
   "complete": false,
   "counts": {
-    "cards": 160,
+    "cards": 161,
     "cross_band": 36
   },
   "source_plans": {
@@ -4515,10 +4515,62 @@
       "area": "Lernbereich 4: Daten und Zufall",
       "operator": null,
       "version": "2026"
+    },
+    "page912_187143": {
+      "id": "page912_187143",
+      "level": 1,
+      "parent_target_id": "page912_187143",
+      "target": "Einblick gewinnen in kombinatorische Denkweisen",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187143",
+      "grade": "1/2",
+      "area_id": "MA-page912_1755",
+      "area": "Lernbereich 4: Daten und Zufall",
+      "operator": "Einblick gewinnen",
+      "version": "2026"
+    },
+    "page912_187144": {
+      "id": "page912_187144",
+      "level": 2,
+      "parent_target_id": "page912_187143",
+      "target": "Finden und Darstellen von Kombinationen",
+      "remarks": "alle Kombinationen gemeinsam finden geordnete Listen und Tabellen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187144",
+      "grade": "1/2",
+      "area_id": "MA-page912_1755",
+      "area": "Lernbereich 4: Daten und Zufall",
+      "operator": null,
+      "version": "2026"
+    },
+    "page912_187145": {
+      "id": "page912_187145",
+      "level": 2,
+      "parent_target_id": "page912_187143",
+      "target": "Beschreiben von eigenen Lösungswegen",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187145",
+      "grade": "1/2",
+      "area_id": "MA-page912_1755",
+      "area": "Lernbereich 4: Daten und Zufall",
+      "operator": null,
+      "version": "2026"
+    },
+    "page139_38037": {
+      "id": "page139_38037",
+      "level": 2,
+      "parent_target_id": "page139_38021",
+      "target": "Lösen durch Skizze",
+      "remarks": "Strichliste, Bündelung, Schritte an der Geraden, 8 + 3 + 5 – 2 = 14",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38037",
+      "grade": "1/2",
+      "area_id": "MA-page139_37750",
+      "area": "Wahlbereich 4: Zahlenzauberei",
+      "operator": null,
+      "version": "2019"
     }
   },
-  "next_id": "page912_187144",
-  "next_step": "GS1/2-187144 Kombinationen gegen beide FSP-Bänder abschließen: Muster/Reihung und geometrisches Probieren von systematischem Finden und Darstellen von Kombinationen trennen. Endliche vorgegebene Auswahlmöglichkeiten, zulässige Kombinationen und Vollständigkeitsanspruch getrennt prüfen; belegten Teilanschluss im selben Paket integrieren. Danach187145 Lösungswegbeschreibung und187146 Fachwort Kombination. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187148",
+  "next_step": "GS1/2-187148 einfache Zufallsexperimente gegen beide FSP-Bänder abschließen: zufälliger Vorgang und mögliche Ergebnisse von reinem Spiel/Probieren sowie kombinatorischem Anordnen trennen. Voraussetzungen und Grenzen belegter Anschlüsse im selben Paket integrieren. Danach187161,187168 und187197; anschließend172 Alt-Abschlussstatus und233 fehlende Einzelzeilenaudits systematisch prüfen. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4913,119 +4965,8 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_239.json",
+  "last_review_file": "review_batch_240.json",
   "open_questions": [
-    {
-      "gs_id": "page912_187144",
-      "scope": "Finden und Darstellen von Kombinationen: Abgrenzung gegenüber Musterbildung, Reihung und geometrischem Probieren",
-      "status": "offen",
-      "reason": "FSP 1/2 nennt Figuren-/Musterbildung 37844, Musterentwicklung mit mehreren Merkmalen 37984 sowie Reihungen 38016. Diese positiven Bezüge erfassen Gestaltung und Regelhaftigkeit, verlangen aber nicht ohne weitere Konkretisierung das Finden verschiedener zulässiger Auswahlen oder Anordnungen unter gemeinsamen Bedingungen. Knobelstrategien 38021/38022/38037 im Wahlbereich 4 tragen Probieren und bildliches Festhalten; die Bemerkung Tangram konkretisiert geometrisches Probehandeln. FSP 3/4 nennt Probieren 35577 unter Kennen 35571 im Wahlbereich 2 sowie Musterbildung 35535 unter Gestalten 35521. Noch offen ist, ob daraus ein eng begrenzter kombinatorischer Fall mit unterscheidbaren zulässigen Möglichkeiten fachlich getragen werden kann. Nur die fehlende Forderung nach allen Kombinationen wäre kein Ausschluss eines Teilanschlusses. Geordnete Listen und Tabellen sind GS-Bemerkungen zu 187144, keine FSP-Aufzählungsforderung.",
-      "candidate_ids": [
-        "page139_37821",
-        "page139_37844",
-        "page139_37981",
-        "page139_37984",
-        "page139_38011",
-        "page139_38015",
-        "page139_38016",
-        "page139_38021",
-        "page139_38022",
-        "page139_38037",
-        "page139_37896",
-        "page139_37908",
-        "page139_35521",
-        "page139_35535",
-        "page139_35571",
-        "page139_35577",
-        "page139_35578",
-        "page139_35580",
-        "page139_35504",
-        "page139_35509",
-        "page139_35510",
-        "page139_37739",
-        "page139_35415"
-      ],
-      "review_file": "review_batch_078.json",
-      "follow_up_checks": [
-        "Prüfen, ob 38021/38022/38037 einen begrenzten kombinatorischen Ausschnitt als didaktische Auswahl trägt. Zulässigkeitsbedingungen, Unterscheidbarkeit von Möglichkeiten und Darstellungsbezug festhalten; keine konkreten Aufgaben, Lernhandlungen oder Hilfsmittel vorgeben.",
-        "Einzelne verschiedene Möglichkeiten von vollständiger Aufzählung trennen; Wiederholung und Reihenfolge nur bei fachlich benötigtem, geklärtem Modell festlegen. Keine pauschale Permutations-/Produktregel unterstellen.",
-        "Musterfortsetzung oder eine einzige passende geometrische Zielform nicht ohne Begründung als Finden mehrerer Kombinationen zählen. Wahlbereichsvoraussetzung beider Bänder bewahren."
-      ]
-    },
-    {
-      "gs_id": "page912_187145",
-      "scope": "Beschreiben eigener kombinatorischer Lösungswege; mögliche Wiederverwendung von MA-055 erst nach Inhaltsprüfung",
-      "status": "offen",
-      "reason": "FSP 3/4 nennt Beschreiben eigener Lösungswege ausdrücklich in 35580 unter Kennen 35571 im Wahlbereich 2: Zahlenzauberei. Stufengleich tragen 38021/38022 im Wahlbereich 4 und das übergreifende Sprachziel 37739 bereits den geometrischen Probierweg auf MA-055. Der GS-Unterpunkt 187145 steht jedoch im Hauptziel kombinatorische Denkweisen 187143. Ein geometrisches Verändern bis zur passenden Zielform oder das Beschreiben eines Rechenweges belegt nicht automatisch das Beschreiben eines kombinatorischen Suchweges. Zuerst den inhaltlichen Ausschnitt zu 187144 sichern, danach dessen Beschreibung gesondert zuordnen. Der ausdrücklichere 3/4-Sprachbeleg rechtfertigt allein keine Stufenüberschreitung; stufengleicher unterstützter Sprachanschluss bleibt bevorzugt zu prüfen.",
-      "candidate_ids": [
-        "page139_37821",
-        "page139_37844",
-        "page139_37981",
-        "page139_37984",
-        "page139_38011",
-        "page139_38015",
-        "page139_38016",
-        "page139_38021",
-        "page139_38022",
-        "page139_38037",
-        "page139_37896",
-        "page139_37908",
-        "page139_35521",
-        "page139_35535",
-        "page139_35571",
-        "page139_35577",
-        "page139_35578",
-        "page139_35580",
-        "page139_35504",
-        "page139_35509",
-        "page139_35510",
-        "page139_37739",
-        "page139_35415"
-      ],
-      "review_file": "review_batch_078.json",
-      "follow_up_checks": [
-        "Zuerst einen belegten kombinatorischen Gegenstand bestimmen. Ein allgemeines Sprachziel ersetzt den Inhaltsbeleg nicht.",
-        "MA-055 nur wiederverwenden, wenn ihr geometrischer Probierweg tatsächlich den neu belegten kombinatorischen Ausschnitt erfasst. Vorhandene nichtnumerische Grenze und Wahlbereichsvoraussetzung bewahren; keine neue Karte für denselben Ausschnitt.",
-        "FSP 1/2 unterstützte Sprachbegleitung aus 37739 von ausdrücklichem Beschreiben in FSP 3/4 35580 unterscheiden; Operatoren Einblick gewinnen und Kennen nicht vermischen."
-      ]
-    },
-    {
-      "gs_id": "page912_187146",
-      "scope": "Aktive Verwendung des Fachbegriffs Kombination auf Basis eines belegten Inhaltsanschlusses",
-      "status": "offen",
-      "reason": "Der Begriff Kombination ist im GS-Unterziel 187146 aktiv zu verwenden. Frühe FSP-Belege zu Mustern, Reihungen und Knobelstrategien liefern verwandte Inhalte, jedoch noch keinen gesicherten Begriffsbezug auf einen geprüften kombinatorischen Ausschnitt. Bandziel 37739 unterstützt sprachliche Begleitung geometrischer und arithmetischer Lösungswege. Bandziel 35415 nennt Beschreiben mathematischer Sachverhalte; sein Fachwortverständnis ist auf Grundrechenarten und bekannte geometrische Objekte bezogen. Daraus folgt nicht ungeprüft die aktive Verwendung des kombinatorischen Fachbegriffs. Fehlender identischer Wortlaut allein ist kein Nichtanschluss: Nach gesichertem Inhaltsanschluss ist ein didaktisch ausgewählter Benennungsanschluss zu prüfen.",
-      "candidate_ids": [
-        "page139_37821",
-        "page139_37844",
-        "page139_37981",
-        "page139_37984",
-        "page139_38011",
-        "page139_38015",
-        "page139_38016",
-        "page139_38021",
-        "page139_38022",
-        "page139_38037",
-        "page139_37896",
-        "page139_37908",
-        "page139_35521",
-        "page139_35535",
-        "page139_35571",
-        "page139_35577",
-        "page139_35578",
-        "page139_35580",
-        "page139_35504",
-        "page139_35509",
-        "page139_35510",
-        "page139_37739",
-        "page139_35415"
-      ],
-      "review_file": "review_batch_078.json",
-      "follow_up_checks": [
-        "Inhaltsprüfung 187144 abwarten; anschließend das Benennen einer konkreten zulässigen Kombination von allgemeinem Kombinieren und Musterbildung abgrenzen.",
-        "Übergreifende Sprachziele als solche ausweisen, kein erfundener Benennungsoperator in 38022 oder 35577.",
-        "Für rein sprachliche oder nichtnumerische Konkretisierung keine Zahlgrenze erfinden. Bei Anzahlermittlung Ausgangsmenge, mögliche Ergebnisse und Zwischenwerte gesondert prüfen."
-      ]
-    },
     {
       "gs_id": "page912_187148",
       "scope": "Begrenzter Einstieg in Zufallsexperimente aus ausdrücklich genannten Würfel-/Kartenspielhandlungen, abgegrenzt von Rechnen und bloßem Ergebnisablesen",
@@ -6179,7 +6120,8 @@
     "page912_187221",
     "page912_187211",
     "page912_187127",
-    "page912_187138"
+    "page912_187138",
+    "page912_187146"
   ],
   "inventory_scope": {
     "gs_blocks": [
@@ -7875,6 +7817,123 @@
       ],
       "last_review": "MA-239",
       "resolution": "MA-239:1963 nach neun Einzelwortprüfungen abgeschlossen: Tabelle didaktisch aufMA080 ergänzt, acht weitere aktive Fachwortanschlüsse nicht hinreichend bestätigt. Zusätzlicher GS-Teilbezug1963: die bereits verwendete Darstellungsform mit Unterstützung als Tabelle bezeichnen. FSP37908 nennt Tabelle als Bemerkungsbeispiel; das Bandziel37739 stützt das sprachliche Begleiten und unterstützte umgangssprachliche Erklären arithmetischer Lösungswege. Die Verbindung ist didaktisch konkretisiert, keine eigenständige amtliche Fachwortpflicht. Die Bezeichnung gilt für die konkrete additive Tabelle, nicht als Definition oder als gesamte Tabellen-/Diagrammterminologie. Beide FSP-Bänder geprüft. 3/4-35509 unterEinblick gewinnen35504 und35586 unterAnwenden35582 nennen Tabellen;35415 nennt Tabellieren und Sachverhaltsbeschreibung. Für den konkreten unterstützten Tabellen-Namen reicht der stufengleiche Beleg37908 mit37739. Der3/4-Passus Fachwortverständnis ist auf Grundrechenarten und bekannte geometrische Objekte bezogen, keine pauschale Pflicht aller Statistikbegriffe. Die acht zusätzlichen Benennungsforderungen werden weder aus dem Tabellengebrauch noch aus MA160 automatisch abgeleitet. Spätere Statistikziele nicht auf1/2 oder3/4 vorziehen. Keine vollständige GS-Fachwortdeckung. Spalte, Zeile, Zelle, Kopfspalte, Kopfzeile, Säulendiagramm, Balkendiagramm und Achse sind nach Einzelprüfung nicht als zusätzliche aktive Fachwortanschlüsse bestätigt. Vorstrukturierte Felder nutzen beziehungsweise Datenkörper darstellen ist nicht automatisch Fachbegriffe erklären oder aktiv verwenden. Kein Verbot dieser Wörter und kein Ausschluss allein wegen fehlender wörtlicher Nennung; bestätigte Inhaltsanschlüsse bleiben erhalten."
+    },
+    {
+      "gs_id": "page912_187144",
+      "scope": "Finden und Darstellen von Kombinationen: Abgrenzung gegenüber Musterbildung, Reihung und geometrischem Probieren",
+      "status": "resolved_with_documented_limits",
+      "reason": "FSP 1/2 nennt Figuren-/Musterbildung 37844, Musterentwicklung mit mehreren Merkmalen 37984 sowie Reihungen 38016. Diese positiven Bezüge erfassen Gestaltung und Regelhaftigkeit, verlangen aber nicht ohne weitere Konkretisierung das Finden verschiedener zulässiger Auswahlen oder Anordnungen unter gemeinsamen Bedingungen. Knobelstrategien 38021/38022/38037 im Wahlbereich 4 tragen Probieren und bildliches Festhalten; die Bemerkung Tangram konkretisiert geometrisches Probehandeln. FSP 3/4 nennt Probieren 35577 unter Kennen 35571 im Wahlbereich 2 sowie Musterbildung 35535 unter Gestalten 35521. Noch offen ist, ob daraus ein eng begrenzter kombinatorischer Fall mit unterscheidbaren zulässigen Möglichkeiten fachlich getragen werden kann. Nur die fehlende Forderung nach allen Kombinationen wäre kein Ausschluss eines Teilanschlusses. Geordnete Listen und Tabellen sind GS-Bemerkungen zu 187144, keine FSP-Aufzählungsforderung.",
+      "candidate_ids": [
+        "page139_37821",
+        "page139_37844",
+        "page139_37981",
+        "page139_37984",
+        "page139_38011",
+        "page139_38015",
+        "page139_38016",
+        "page139_38021",
+        "page139_38022",
+        "page139_38037",
+        "page139_37896",
+        "page139_37908",
+        "page139_35521",
+        "page139_35535",
+        "page139_35571",
+        "page139_35577",
+        "page139_35578",
+        "page139_35580",
+        "page139_35504",
+        "page139_35509",
+        "page139_35510",
+        "page139_37739",
+        "page139_35415"
+      ],
+      "review_file": "review_batch_078.json",
+      "follow_up_checks": [
+        "Prüfen, ob 38021/38022/38037 einen begrenzten kombinatorischen Ausschnitt als didaktische Auswahl trägt. Zulässigkeitsbedingungen, Unterscheidbarkeit von Möglichkeiten und Darstellungsbezug festhalten; keine konkreten Aufgaben, Lernhandlungen oder Hilfsmittel vorgeben.",
+        "Einzelne verschiedene Möglichkeiten von vollständiger Aufzählung trennen; Wiederholung und Reihenfolge nur bei fachlich benötigtem, geklärtem Modell festlegen. Keine pauschale Permutations-/Produktregel unterstellen.",
+        "Musterfortsetzung oder eine einzige passende geometrische Zielform nicht ohne Begründung als Finden mehrerer Kombinationen zählen. Wahlbereichsvoraussetzung beider Bänder bewahren."
+      ],
+      "last_review": "MA-240",
+      "resolution": "MA240:187144 mitMA161 begrenzt abgeschlossen. Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei. Stufengleicher bedingter Teilanschluss GS1/2 → FSP1/2: zwei verschiedene zulässige geometrische Anordnungen unter denselben Bedingungen finden, bildlich darstellen und den eigenen Weg mit Unterstützung beschreiben. GS Einblick gewinnen aus187143, FSP Einblick gewinnen aus38021; Finden, Darstellen und Beschreiben sind Zielhandlungen. Der kombinatorische Spezialfall ist eine didaktische Auswahl innerhalb des geometrischen Probierens38022 und Lösens durch Skizze38037, kein ausdrücklich benanntes FSP-Kombinatorikziel. Tangram ist nur geometrischer Bemerkungsbeleg zu38022, keine vorgegebene Aufgabe. Sprachliches Begleiten und unterstütztes umgangssprachliches Erklären stammen aus dem übergreifenden Ziel37739. Keine vollständige GS-Zieldeckung: kein systematisches Finden aller Möglichkeiten, kein Vollständigkeitsnachweis, keine geordnete Liste oder Tabelle aller Fälle, keine Zählformel und keine Übertragung auf beliebige kombinatorische Fälle. Das aktive Fachwort Kombination wird nicht als FSP-Ziel belegt. Unterstützte umgangssprachliche Beschreibung ist keine selbstständige umfassende Strategieerklärung. Der didaktisch ausgewählte Fall hat eine vorab festgelegte endliche Menge unterscheidbarer geometrischer Bestandteile und ebenso viele feste unterscheidbare Plätze. Jeder Bestandteil kommt je Anordnung genau einmal vor. Gleiche bekannte Zulässigkeitsbedingungen gelten für beide Anordnungen. Vorab ist fachlich zu sichern, dass mindestens zwei verschiedene zulässige Anordnungen existieren. Verschiedenheit bezieht sich auf die Zuordnung der Bestandteile zu den festen Plätzen; keine bloß gedrehte oder anders abgebildete Wiederholung desselben Falls zählen. Teilezahl, konkrete Bedingungen und Unterscheidbarkeit bleiben vorab zu klären, ohne erfundene amtliche Höchstzahl. FSP1/2:37821/37844 Figuren/Muster,37981/37984 kreative Muster,38011/38015/38016 Ornamente/Reihung geprüft. Regelhaftes Fortsetzen oder freie Formgestaltung allein verlangt keine verschiedenen zulässigen Belegungen desselben endlichen Suchraums.38021/38022/38037 trägt dagegen den ausgewählten geometrischen Probierfall mit bildlicher Darstellung;37739 dessen unterstützte Beschreibung. FSP3/4:35521/35535 Fantasieformen,35571/35577/35578/35580 Knobelstrategien mit ausdrücklicher Lösungswegbeschreibung,35504/35509/35510 Sachverhaltsvarianten und35415 Sprachziele geprüft. Diese ermöglichen ebenfalls didaktische Fälle, liefern aber keine zusätzliche vollständige kombinatorische Aufzählung oder ein spezifisches Begriffsverwendungsziel. Stufengleicher Anschluss bevorzugt; ausdrücklichere Beschreibung35580 allein rechtfertigt keinen Bandwechsel. Kein Ausschluss wegen kleinerem Zahlenraum."
+    },
+    {
+      "gs_id": "page912_187145",
+      "scope": "Beschreiben eigener kombinatorischer Lösungswege; mögliche Wiederverwendung von MA-055 erst nach Inhaltsprüfung",
+      "status": "resolved_with_documented_limits",
+      "reason": "FSP 3/4 nennt Beschreiben eigener Lösungswege ausdrücklich in 35580 unter Kennen 35571 im Wahlbereich 2: Zahlenzauberei. Stufengleich tragen 38021/38022 im Wahlbereich 4 und das übergreifende Sprachziel 37739 bereits den geometrischen Probierweg auf MA-055. Der GS-Unterpunkt 187145 steht jedoch im Hauptziel kombinatorische Denkweisen 187143. Ein geometrisches Verändern bis zur passenden Zielform oder das Beschreiben eines Rechenweges belegt nicht automatisch das Beschreiben eines kombinatorischen Suchweges. Zuerst den inhaltlichen Ausschnitt zu 187144 sichern, danach dessen Beschreibung gesondert zuordnen. Der ausdrücklichere 3/4-Sprachbeleg rechtfertigt allein keine Stufenüberschreitung; stufengleicher unterstützter Sprachanschluss bleibt bevorzugt zu prüfen.",
+      "candidate_ids": [
+        "page139_37821",
+        "page139_37844",
+        "page139_37981",
+        "page139_37984",
+        "page139_38011",
+        "page139_38015",
+        "page139_38016",
+        "page139_38021",
+        "page139_38022",
+        "page139_38037",
+        "page139_37896",
+        "page139_37908",
+        "page139_35521",
+        "page139_35535",
+        "page139_35571",
+        "page139_35577",
+        "page139_35578",
+        "page139_35580",
+        "page139_35504",
+        "page139_35509",
+        "page139_35510",
+        "page139_37739",
+        "page139_35415"
+      ],
+      "review_file": "review_batch_078.json",
+      "follow_up_checks": [
+        "Zuerst einen belegten kombinatorischen Gegenstand bestimmen. Ein allgemeines Sprachziel ersetzt den Inhaltsbeleg nicht.",
+        "MA-055 nur wiederverwenden, wenn ihr geometrischer Probierweg tatsächlich den neu belegten kombinatorischen Ausschnitt erfasst. Vorhandene nichtnumerische Grenze und Wahlbereichsvoraussetzung bewahren; keine neue Karte für denselben Ausschnitt.",
+        "FSP 1/2 unterstützte Sprachbegleitung aus 37739 von ausdrücklichem Beschreiben in FSP 3/4 35580 unterscheiden; Operatoren Einblick gewinnen und Kennen nicht vermischen."
+      ],
+      "last_review": "MA-240",
+      "resolution": "MA240:187145 mitMA161 begrenzt abgeschlossen. Die Beschreibung bezieht sich ausdrücklich auf das Finden verschiedener gültiger Anordnungen, nicht bloß auf irgendeinen geometrischen Weg zu einer Zielform. Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei. Stufengleicher bedingter Teilanschluss GS1/2 → FSP1/2: zwei verschiedene zulässige geometrische Anordnungen unter denselben Bedingungen finden, bildlich darstellen und den eigenen Weg mit Unterstützung beschreiben. GS Einblick gewinnen aus187143, FSP Einblick gewinnen aus38021; Finden, Darstellen und Beschreiben sind Zielhandlungen. Der kombinatorische Spezialfall ist eine didaktische Auswahl innerhalb des geometrischen Probierens38022 und Lösens durch Skizze38037, kein ausdrücklich benanntes FSP-Kombinatorikziel. Tangram ist nur geometrischer Bemerkungsbeleg zu38022, keine vorgegebene Aufgabe. Sprachliches Begleiten und unterstütztes umgangssprachliches Erklären stammen aus dem übergreifenden Ziel37739. Keine vollständige GS-Zieldeckung: kein systematisches Finden aller Möglichkeiten, kein Vollständigkeitsnachweis, keine geordnete Liste oder Tabelle aller Fälle, keine Zählformel und keine Übertragung auf beliebige kombinatorische Fälle. Das aktive Fachwort Kombination wird nicht als FSP-Ziel belegt. Unterstützte umgangssprachliche Beschreibung ist keine selbstständige umfassende Strategieerklärung. FSP1/2:37821/37844 Figuren/Muster,37981/37984 kreative Muster,38011/38015/38016 Ornamente/Reihung geprüft. Regelhaftes Fortsetzen oder freie Formgestaltung allein verlangt keine verschiedenen zulässigen Belegungen desselben endlichen Suchraums.38021/38022/38037 trägt dagegen den ausgewählten geometrischen Probierfall mit bildlicher Darstellung;37739 dessen unterstützte Beschreibung. FSP3/4:35521/35535 Fantasieformen,35571/35577/35578/35580 Knobelstrategien mit ausdrücklicher Lösungswegbeschreibung,35504/35509/35510 Sachverhaltsvarianten und35415 Sprachziele geprüft. Diese ermöglichen ebenfalls didaktische Fälle, liefern aber keine zusätzliche vollständige kombinatorische Aufzählung oder ein spezifisches Begriffsverwendungsziel. Stufengleicher Anschluss bevorzugt; ausdrücklichere Beschreibung35580 allein rechtfertigt keinen Bandwechsel. Kein Ausschluss wegen kleinerem Zahlenraum."
+    },
+    {
+      "gs_id": "page912_187146",
+      "scope": "Aktive Verwendung des Fachbegriffs Kombination auf Basis eines belegten Inhaltsanschlusses",
+      "status": "resolved_with_documented_limits",
+      "reason": "Der Begriff Kombination ist im GS-Unterziel 187146 aktiv zu verwenden. Frühe FSP-Belege zu Mustern, Reihungen und Knobelstrategien liefern verwandte Inhalte, jedoch noch keinen gesicherten Begriffsbezug auf einen geprüften kombinatorischen Ausschnitt. Bandziel 37739 unterstützt sprachliche Begleitung geometrischer und arithmetischer Lösungswege. Bandziel 35415 nennt Beschreiben mathematischer Sachverhalte; sein Fachwortverständnis ist auf Grundrechenarten und bekannte geometrische Objekte bezogen. Daraus folgt nicht ungeprüft die aktive Verwendung des kombinatorischen Fachbegriffs. Fehlender identischer Wortlaut allein ist kein Nichtanschluss: Nach gesichertem Inhaltsanschluss ist ein didaktisch ausgewählter Benennungsanschluss zu prüfen.",
+      "candidate_ids": [
+        "page139_37821",
+        "page139_37844",
+        "page139_37981",
+        "page139_37984",
+        "page139_38011",
+        "page139_38015",
+        "page139_38016",
+        "page139_38021",
+        "page139_38022",
+        "page139_38037",
+        "page139_37896",
+        "page139_37908",
+        "page139_35521",
+        "page139_35535",
+        "page139_35571",
+        "page139_35577",
+        "page139_35578",
+        "page139_35580",
+        "page139_35504",
+        "page139_35509",
+        "page139_35510",
+        "page139_37739",
+        "page139_35415"
+      ],
+      "review_file": "review_batch_078.json",
+      "follow_up_checks": [
+        "Inhaltsprüfung 187144 abwarten; anschließend das Benennen einer konkreten zulässigen Kombination von allgemeinem Kombinieren und Musterbildung abgrenzen.",
+        "Übergreifende Sprachziele als solche ausweisen, kein erfundener Benennungsoperator in 38022 oder 35577.",
+        "Für rein sprachliche oder nichtnumerische Konkretisierung keine Zahlgrenze erfinden. Bei Anzahlermittlung Ausgangsmenge, mögliche Ergebnisse und Zwischenwerte gesondert prüfen."
+      ],
+      "last_review": "MA-240",
+      "resolution": "MA240:187146 abgeschlossen ohne hinreichend belegten direkten FSP-Wortanschluss. Der Inhaltsanschluss aufMA161 benennt zulässige geometrische Anordnungen als didaktischen kombinatorischen Fall.37739 fordert unterstütztes umgangssprachliches Erklären; dies trägt die inhaltliche Beschreibung ohne die zusätzliche aktive Verwendung des Fachbegriffs Kombination.35415 beschränkt den einschlägigen Fachwortbezug auf Grundrechenarten und bekannte geometrische Objekte; Kombination bezeichnet hier die Anordnungsmöglichkeit, keine bekannte Figur.35580 beschreibt Wege, verlangt aber ebenfalls keinen speziellen kombinatorischen Benennungsbegriff. Die geprüften Muster-/Reihungsziele und Knobelziele definieren keinen entsprechenden Begriffsbezug. Die Entscheidung beruht auf Gegenstand und Sprachanspruch, nicht allein auf fehlendem identischen Wortlaut. Lehrkraftgewählte Begriffsarbeit bleibt möglich, ist jedoch kein bestätigter Lehrplananschluss. FSP1/2:37821/37844 Figuren/Muster,37981/37984 kreative Muster,38011/38015/38016 Ornamente/Reihung geprüft. Regelhaftes Fortsetzen oder freie Formgestaltung allein verlangt keine verschiedenen zulässigen Belegungen desselben endlichen Suchraums.38021/38022/38037 trägt dagegen den ausgewählten geometrischen Probierfall mit bildlicher Darstellung;37739 dessen unterstützte Beschreibung. FSP3/4:35521/35535 Fantasieformen,35571/35577/35578/35580 Knobelstrategien mit ausdrücklicher Lösungswegbeschreibung,35504/35509/35510 Sachverhaltsvarianten und35415 Sprachziele geprüft. Diese ermöglichen ebenfalls didaktische Fälle, liefern aber keine zusätzliche vollständige kombinatorische Aufzählung oder ein spezifisches Begriffsverwendungsziel. Stufengleicher Anschluss bevorzugt; ausdrücklichere Beschreibung35580 allein rechtfertigt keinen Bandwechsel. Kein Ausschluss wegen kleinerem Zahlenraum."
     }
   ],
   "learning_level_reviews": {
@@ -8345,6 +8404,28 @@
       ],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Keine vollständige GS-Fachwortdeckung. Spalte, Zeile, Zelle, Kopfspalte, Kopfzeile, Säulendiagramm, Balkendiagramm und Achse sind nach Einzelprüfung nicht als zusätzliche aktive Fachwortanschlüsse bestätigt. Vorstrukturierte Felder nutzen beziehungsweise Datenkörper darstellen ist nicht automatisch Fachbegriffe erklären oder aktiv verwenden. Kein Verbot dieser Wörter und kein Ausschluss allein wegen fehlender wörtlicher Nennung; bestätigte Inhaltsanschlüsse bleiben erhalten."
+    },
+    "page912_187144": {
+      "review": "MA-240",
+      "cards": [
+        "MA-161"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine vollständige GS-Zieldeckung: kein systematisches Finden aller Möglichkeiten, kein Vollständigkeitsnachweis, keine geordnete Liste oder Tabelle aller Fälle, keine Zählformel und keine Übertragung auf beliebige kombinatorische Fälle. Das aktive Fachwort Kombination wird nicht als FSP-Ziel belegt. Unterstützte umgangssprachliche Beschreibung ist keine selbstständige umfassende Strategieerklärung."
+    },
+    "page912_187145": {
+      "review": "MA-240",
+      "cards": [
+        "MA-161"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine vollständige GS-Zieldeckung: kein systematisches Finden aller Möglichkeiten, kein Vollständigkeitsnachweis, keine geordnete Liste oder Tabelle aller Fälle, keine Zählformel und keine Übertragung auf beliebige kombinatorische Fälle. Das aktive Fachwort Kombination wird nicht als FSP-Ziel belegt. Unterstützte umgangssprachliche Beschreibung ist keine selbstständige umfassende Strategieerklärung."
+    },
+    "page912_187146": {
+      "review": "MA-240",
+      "cards": [],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Aktive Verwendung des Fachbegriffs Kombination in FSP1/2 und3/4 nicht hinreichend belegt; umgangssprachliche Beschreibung aufMA161 ist davon getrennt. Keine neue offene Frage allein wegen fehlender GS-Vollabdeckung."
     }
   },
   "user_requested_priority": {
@@ -8374,16 +8455,16 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 77,
+      "decided_with_limits": 80,
       "closure_review_required": 172,
-      "open_connection_decision": 7,
-      "pending_row_decisions": 412,
+      "open_connection_decision": 4,
+      "pending_row_decisions": 409,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 41,
+          "decided_with_limits": 44,
           "closure_review_required": 107,
-          "open_connection_decision": 4
+          "open_connection_decision": 1
         },
         "3": {
           "closure_review_required": 63,
