@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-17.3",
+  "version": "MA-2026-12-17.4",
   "checked_on": "2026-12-17",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2258,6 +2258,18 @@
       "title": "FSP Lernen Mathematik1/2 · Lösen durch Skizze",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38037",
       "version": "2019"
+    },
+    {
+      "id": "Q-MA-page912_187147",
+      "title": "GS Mathematik1/2 · Einblick gewinnen in Zufallsexperimente",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187147",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187148",
+      "title": "GS Mathematik1/2 · Durchführen von einfachen Zufallsexperimenten",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187148",
+      "version": "2026"
     }
   ],
   "connections": [
@@ -15600,6 +15612,85 @@
         "area_id": "MA-page139_37750",
         "label": "Wahlbereich 4: Zahlenzauberei",
         "notice": "Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei."
+      }
+    },
+    {
+      "id": "MA-162",
+      "subject": "Mathematik",
+      "theme": "Ein zufallsabhängiger Spielvorgang und sein Ergebnis",
+      "app_area": "MA-page912_1755",
+      "status": "Begrenzter Erfahrungsanschluss · stufengleich · qualitativer Spielausschnitt",
+      "gs_anchor": "GS1/2 · Daten und Zufall · Durchführen einfacher Zufallsexperimente187148 unter Einblick gewinnen187147; spielerische erste Erfahrungen in der Bemerkung",
+      "fsp_anchor": "FSP1/2 · Wünsche, Träume, Fantasie · Kennen von Spielhandlungen mit mathematischen Inhalten37980; zufallsabhängiger Ausschnitt der Würfel-/Kartenspiele aus der Bemerkung",
+      "gs_operator": "Einblick gewinnen",
+      "fsp_operator": "Kennen",
+      "operator_relation": "GS: Einblick gewinnen · FSP: Kennen. Stufengleicher begrenzter Erfahrungsanschluss GS1/2 → FSP1/2 im Pflichtbereich. GS Einblick gewinnen aus187147; FSP Kennen unmittelbar aus37980.37980 nennt Würfel- und Kartenspiele in der Bemerkung. Deren zufallsabhängiger Spielvorgang wird als eng begrenzter didaktischer Einstieg ausgewählt: regelgerechter vertrauter Ablauf und zutreffendes Feststellen seines qualitativen Ergebnisses. Das ist kein ausdrücklich ausgewiesenes FSP-Stochastikziel. Der Ablauf muss tatsächlich zufallsabhängig sein; bloßes Regelwissen, Ablesen eines vorgegebenen Resultats oder Rechnen mit einem Ergebnis genügt nicht. Die Auswahl nichtnumerischer Resultate und des bekannten Einzelvorgangs ist didaktisch, kein amtliches Unterziel. Keine vollständige GS-Zieldeckung: kein selbstständiges Planen von Zufallsexperimenten, keine Häufigkeitsauswertung, keine Beurteilung von Gleichwahrscheinlichkeit, keine Verknüpfung geometrischer und frequentistischer Zugänge, keine Schlussfolgerungen über Ereignisse und kein aktiver Gebrauch der Fachbegriffe sicher, möglich, unmöglich oder Zufall als nachgewiesenes FSP-Ziel. Ein einzelnes beobachtetes Ergebnis erlaubt keine Aussage, welche Ergebnisse insgesamt möglich sind.",
+      "gs_target_ids": [
+        "page912_187147",
+        "page912_187148"
+      ],
+      "fsp_target_ids": [
+        "page139_37980"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187147",
+        "Q-MA-page912_187148",
+        "Q-MA-page139_37980"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "1/2"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher begrenzter Erfahrungsanschluss GS1/2 → FSP1/2 im Pflichtbereich. GS Einblick gewinnen aus187147; FSP Kennen unmittelbar aus37980.37980 nennt Würfel- und Kartenspiele in der Bemerkung. Deren zufallsabhängiger Spielvorgang wird als eng begrenzter didaktischer Einstieg ausgewählt: regelgerechter vertrauter Ablauf und zutreffendes Feststellen seines qualitativen Ergebnisses. Das ist kein ausdrücklich ausgewiesenes FSP-Stochastikziel. Der Ablauf muss tatsächlich zufallsabhängig sein; bloßes Regelwissen, Ablesen eines vorgegebenen Resultats oder Rechnen mit einem Ergebnis genügt nicht. Die Auswahl nichtnumerischer Resultate und des bekannten Einzelvorgangs ist didaktisch, kein amtliches Unterziel. Keine vollständige GS-Zieldeckung: kein selbstständiges Planen von Zufallsexperimenten, keine Häufigkeitsauswertung, keine Beurteilung von Gleichwahrscheinlichkeit, keine Verknüpfung geometrischer und frequentistischer Zugänge, keine Schlussfolgerungen über Ereignisse und kein aktiver Gebrauch der Fachbegriffe sicher, möglich, unmöglich oder Zufall als nachgewiesenes FSP-Ziel. Ein einzelnes beobachtetes Ergebnis erlaubt keine Aussage, welche Ergebnisse insgesamt möglich sind.",
+      "shared_object_suggestion": "Der Zusammenhang zwischen dem bekannten Ablauf eines zufallsabhängigen Spielvorgangs und seinem tatsächlich eingetretenen qualitativen Ergebnis.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind führt einen bekannten zufallsabhängigen Spielvorgang unter geklärten Bedingungen als einfachen experimentellen Erfahrungsfall durch und stellt sein tatsächlich eingetretenes qualitatives Ergebnis fest.",
+          "criterion": "Die geklärten Ablaufbedingungen werden eingehalten und das tatsächlich entstandene qualitative Ergebnis wird zutreffend festgestellt. Der Ausgang wird nicht gezielt ausgewählt. Ein bloß vorgegebenes Ergebnis abzulesen, eine Regel aufzusagen oder einen Punktwert zu berechnen reicht nicht. Verschiedene Ausgänge, eine bestimmte Ergebnisfolge, eine Vorhersage oder eine Aussage über alle möglichen Ergebnisse werden nicht verlangt. Auch wiederholt dasselbe Ergebnis ist mit regelgerechtem Vorgehen vereinbar.",
+          "status": "Didaktische Konkretisierung des spielerischen Erfahrungsaspekts187148 unter Einblick gewinnen187147; keine vollständige Zieldeckung."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind zeigt im vertrauten Spielkontext seine Kenntnis des bekannten zufallsabhängigen Spielvorgangs, indem es dessen geklärten Ablauf mit Unterstützung einhält und das tatsächlich eingetretene qualitative Ergebnis zutreffend feststellt.",
+          "criterion": "Mit Unterstützung: Die geklärten Ablaufbedingungen werden eingehalten und das tatsächlich entstandene qualitative Ergebnis wird zutreffend festgestellt. Der Ausgang wird nicht gezielt ausgewählt. Ein bloß vorgegebenes Ergebnis abzulesen, eine Regel aufzusagen oder einen Punktwert zu berechnen reicht nicht. Verschiedene Ausgänge, eine bestimmte Ergebnisfolge, eine Vorhersage oder eine Aussage über alle möglichen Ergebnisse werden nicht verlangt. Auch wiederholt dasselbe Ergebnis ist mit regelgerechtem Vorgehen vereinbar.",
+          "status": "Didaktische Konkretisierung von Kennen37980 mit Würfel-/Kartenspielbezug aus der Bemerkung; qualitativer Einzelvorgang didaktisch ausgewählt. Keine eigenständige FSP-Zielzeile zu Zufallsexperimenten und kein höherer Transferanspruch.",
+          "scope_status": "domain_specific"
+        }
+      ],
+      "fsp_scope": {
+        "status": "domain_specific",
+        "summary": "Fachspezifisch: qualitativer Spielausgang · keine numerische Grenze belegt",
+        "detail": "GS187148 und FSP37980 nennen keine eigene numerische Obergrenze. Das Feinziel betrifft ausschließlich qualitative Resultate. Die Grenze sechs der Mengenerfassung37817 sowie die arithmetischen Bandzahlenräume20/100 bestimmen weder Versuchszahl noch Ergebniszahl. Keine Gleichwahrscheinlichkeit oder Unabhängigkeit der Ausgänge aus der Spielbemerkung ableiten.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_37980"
+        ],
+        "planning_rule": "Der bekannte, vorab von der Lehrkraft festgelegte Spielvorgang muss tatsächlich einen nicht gezielt ausgewählten Einzelausgang erzeugen, unter denselben geklärten Ausgangs- und Ablaufbedingungen wiederholbar sein und ein eindeutig feststellbares qualitatives Ergebnis haben. Ergebnismerkmale und Gültigkeitsbedingungen sind bekannt. Nur nichtnumerische Ergebnisse; kein Punktwert, keine Augenzahl und keine Rechnung. Die Anzahl der Durchführungen ist didaktisch vorab festzulegen, ohne amtliche Obergrenze zu behaupten. Wiederholungen dürfen dasselbe Ergebnis liefern; verschiedene Ergebnisse oder ein bestimmtes Resultat sind kein Erfolgskriterium. Auch vorläufige Beobachtungen und Endergebnisse bleiben qualitativ; keine Zählung, Häufigkeit, Gewinnwahrscheinlichkeit oder numerische Zwischen- und Endergebnisse automatisch ergänzen. Unklare oder ungültige Ausgänge sind nach vorab geklärten Bedingungen zu behandeln, ohne willkürlich ein gewünschtes Ergebnis einzusetzen. Konkrete Aufgaben, Lernhandlungen und Hilfsmittel bleiben Lehrkraftentscheidung. Eigene Entwürfe gesondert prüfen; Freitext ist nicht automatisch fachlich validiert."
+      },
+      "evidence_classification": {
+        "gs": "187147 ist Hauptziel Einblick gewinnen,187148 dessen Unterziel. Spielerische erste Erfahrungen mit dem Zufall stehen in der Bemerkung187148.187149/187150 werden getrennt geprüft und nicht als gedeckt ausgegeben.",
+        "fsp": "37980 ist einzelnes Hauptziel Kennen im Pflichtbereich. Würfel-/Kartenspiele sind Bemerkungsbeispiele, keine eigenständige Zielzeile. Der tatsächlich zufallsabhängige qualitative Einzelvorgang ist didaktischer Ausschnitt dieser Spielhandlungen; weder vollständiges Spiel noch ausdrücklich ausgewiesenes Stochastikziel.",
+        "context_only_gs_ids": [
+          "page912_187147"
+        ],
+        "gs_remark_anchors": [
+          "page912_187148"
+        ],
+        "fsp_remark_anchors": [
+          "page139_37980"
+        ]
+      },
+      "fsp_single_row_evidence": {
+        "target_id": "page139_37980",
+        "source_id": "Q-MA-page139_37980",
+        "basis": "main_target_with_remark",
+        "remark_excerpt": "Würfel-, Domino-, Karten-, Labyrinthspiele"
       }
     }
   ]

@@ -1,8 +1,8 @@
 {
-  "last_batch": "MA-240",
+  "last_batch": "MA-241",
   "complete": false,
   "counts": {
-    "cards": 161,
+    "cards": 162,
     "cross_band": 36
   },
   "source_plans": {
@@ -4567,10 +4567,36 @@
       "area": "Wahlbereich 4: Zahlenzauberei",
       "operator": null,
       "version": "2019"
+    },
+    "page912_187147": {
+      "id": "page912_187147",
+      "level": 1,
+      "parent_target_id": "page912_187147",
+      "target": "Einblick gewinnen in Zufallsexperimente",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187147",
+      "grade": "1/2",
+      "area_id": "MA-page912_1755",
+      "area": "Lernbereich 4: Daten und Zufall",
+      "operator": "Einblick gewinnen",
+      "version": "2026"
+    },
+    "page912_187148": {
+      "id": "page912_187148",
+      "level": 2,
+      "parent_target_id": "page912_187147",
+      "target": "Durchführen von einfachen Zufallsexperimenten",
+      "remarks": "frequentistischer und geometrischer Zugang asymmetrische Zufallsgeneratoren wie Urne, Riemer Quader, Glücksschweine spielerische erste Erfahrungen mit dem Zufall",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187148",
+      "grade": "1/2",
+      "area_id": "MA-page912_1755",
+      "area": "Lernbereich 4: Daten und Zufall",
+      "operator": null,
+      "version": "2026"
     }
   },
-  "next_id": "page912_187148",
-  "next_step": "GS1/2-187148 einfache Zufallsexperimente gegen beide FSP-Bänder abschließen: zufälliger Vorgang und mögliche Ergebnisse von reinem Spiel/Probieren sowie kombinatorischem Anordnen trennen. Voraussetzungen und Grenzen belegter Anschlüsse im selben Paket integrieren. Danach187161,187168 und187197; anschließend172 Alt-Abschlussstatus und233 fehlende Einzelzeilenaudits systematisch prüfen. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187161",
+  "next_step": "GS3-187161 einander schneidende Geraden/Strecken abschließen:MA094 für gemeinsamen Endpunkt benachbarter Rechteckseiten prüfen und von inneren Schnittpunkten, beliebigen Winkeln und zusätzlichen FSP-Zeichenanforderungen trennen. Beide FSP-Bänder prüfen; belegten Teilanschluss im selben Paket integrieren. Danach187168 und187197, anschließend171 Alt-Abschlussstatus und233 fehlende Einzelzeilenaudits. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4965,51 +4991,8 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_240.json",
+  "last_review_file": "review_batch_241.json",
   "open_questions": [
-    {
-      "gs_id": "page912_187148",
-      "scope": "Begrenzter Einstieg in Zufallsexperimente aus ausdrücklich genannten Würfel-/Kartenspielhandlungen, abgegrenzt von Rechnen und bloßem Ergebnisablesen",
-      "status": "offen",
-      "reason": "FSP 1/2 Kennen von Spielhandlungen 37980 nennt Würfel- und Kartenspiele in der Bemerkung; Anwenden 38005 mit arithmetischen Spielen 38008 im Wahlbereich 2: Sport und Spiel nennt dieselben Spielformen. Das sind konkrete positive Bezüge zu Situationen mit zufälligem Ausgang. Umweltdaten 37959 unter Beherrschen 37931 und Mengen 37804/37811/37817 können das Erfassen eines Ergebnisses vorbereiten. Noch offen ist, ob der zufallsbezogene Teil einer Spielhandlung als enger didaktischer Einstieg in GS 187148 hinreichend getragen wird. Reines Spielen, Erfassen von Würfelpunkten oder Rechnen mit einem Ergebnis darf nicht automatisch als Zufallsexperiment gelten. FSP 3/4 Körpermerkmale 35456/35459, allgemeine Sachverhaltsbearbeitung 35504–35510 und Probieren 35571/35577 tragen keine gleich konkrete stochastische Zielaussage. Die GS-Bemerkung nennt verschiedene Zugänge und Zufallsgeneratoren; sie wird nicht als Aufgaben- oder Hilfsmittelvorschlag übernommen.",
-      "candidate_ids": [
-        "page139_37804",
-        "page139_37811",
-        "page139_37817",
-        "page139_37931",
-        "page139_37959",
-        "page139_37980",
-        "page139_38005",
-        "page139_38008",
-        "page139_38021",
-        "page139_38022",
-        "page139_38035",
-        "page139_37896",
-        "page139_37911",
-        "page139_37986",
-        "page139_37994",
-        "page139_35456",
-        "page139_35459",
-        "page139_35461",
-        "page139_35463",
-        "page139_35504",
-        "page139_35508",
-        "page139_35509",
-        "page139_35510",
-        "page139_35571",
-        "page139_35577",
-        "page139_35580",
-        "page139_37739",
-        "page139_35415"
-      ],
-      "review_file": "review_batch_079.json",
-      "follow_up_checks": [
-        "Den zufallsbezogenen Erfahrungsanteil der in 37980 belegten Spielhandlungen von Regeln, Rechnen und bloßem Ablesen trennen; prüfen, ob gerade dieser Anteil einen begrenzten didaktischen Anschluss trägt.",
-        "Keine stärkere FSP-Kompetenz zur Ergebnisvorhersage, Häufigkeitsauswertung oder Ereignisklassifikation in die Spielbemerkung hineinlesen. Nicht sämtliche GS-Zugänge zugleich verlangen, wenn ein Teilanschluss belegt werden kann.",
-        "Stufengleichen Pflichtbeleg 37980 zuerst prüfen; bei Verwendung 38005/38008 Wahlbereichsvoraussetzung erhalten. Ein einzelnes Hauptziel ohne Unterziel ist zulässiger Quellentyp und darf nicht allein wegen der derzeitigen Kartenstruktur verworfen werden.",
-        "Vor einem Feinziel numerische Ergebnisangaben, Anzahl der Durchführungen und nichtnumerische Resultate unterscheiden. Keine Grenze 6 aus Mengenerfassung oder 20/100 aus Bandzielen pauschal als Versuchszahl übernehmen. Keine Aufgaben, Lernhandlungen oder Hilfsmittel vorschlagen."
-      ]
-    },
     {
       "gs_id": "page912_187161",
       "scope": "Belegter Teilanschluss für das Zeichnen einander schneidender Geraden/Strecken; insbesondere Reichweite des gemeinsamen Endpunkts auf MA-094 gegenüber Schnittlagen im Inneren und nicht rechten Winkeln.",
@@ -7934,6 +7917,51 @@
       ],
       "last_review": "MA-240",
       "resolution": "MA240:187146 abgeschlossen ohne hinreichend belegten direkten FSP-Wortanschluss. Der Inhaltsanschluss aufMA161 benennt zulässige geometrische Anordnungen als didaktischen kombinatorischen Fall.37739 fordert unterstütztes umgangssprachliches Erklären; dies trägt die inhaltliche Beschreibung ohne die zusätzliche aktive Verwendung des Fachbegriffs Kombination.35415 beschränkt den einschlägigen Fachwortbezug auf Grundrechenarten und bekannte geometrische Objekte; Kombination bezeichnet hier die Anordnungsmöglichkeit, keine bekannte Figur.35580 beschreibt Wege, verlangt aber ebenfalls keinen speziellen kombinatorischen Benennungsbegriff. Die geprüften Muster-/Reihungsziele und Knobelziele definieren keinen entsprechenden Begriffsbezug. Die Entscheidung beruht auf Gegenstand und Sprachanspruch, nicht allein auf fehlendem identischen Wortlaut. Lehrkraftgewählte Begriffsarbeit bleibt möglich, ist jedoch kein bestätigter Lehrplananschluss. FSP1/2:37821/37844 Figuren/Muster,37981/37984 kreative Muster,38011/38015/38016 Ornamente/Reihung geprüft. Regelhaftes Fortsetzen oder freie Formgestaltung allein verlangt keine verschiedenen zulässigen Belegungen desselben endlichen Suchraums.38021/38022/38037 trägt dagegen den ausgewählten geometrischen Probierfall mit bildlicher Darstellung;37739 dessen unterstützte Beschreibung. FSP3/4:35521/35535 Fantasieformen,35571/35577/35578/35580 Knobelstrategien mit ausdrücklicher Lösungswegbeschreibung,35504/35509/35510 Sachverhaltsvarianten und35415 Sprachziele geprüft. Diese ermöglichen ebenfalls didaktische Fälle, liefern aber keine zusätzliche vollständige kombinatorische Aufzählung oder ein spezifisches Begriffsverwendungsziel. Stufengleicher Anschluss bevorzugt; ausdrücklichere Beschreibung35580 allein rechtfertigt keinen Bandwechsel. Kein Ausschluss wegen kleinerem Zahlenraum."
+    },
+    {
+      "gs_id": "page912_187148",
+      "scope": "Begrenzter Einstieg in Zufallsexperimente aus ausdrücklich genannten Würfel-/Kartenspielhandlungen, abgegrenzt von Rechnen und bloßem Ergebnisablesen",
+      "status": "resolved_with_documented_limits",
+      "reason": "FSP 1/2 Kennen von Spielhandlungen 37980 nennt Würfel- und Kartenspiele in der Bemerkung; Anwenden 38005 mit arithmetischen Spielen 38008 im Wahlbereich 2: Sport und Spiel nennt dieselben Spielformen. Das sind konkrete positive Bezüge zu Situationen mit zufälligem Ausgang. Umweltdaten 37959 unter Beherrschen 37931 und Mengen 37804/37811/37817 können das Erfassen eines Ergebnisses vorbereiten. Noch offen ist, ob der zufallsbezogene Teil einer Spielhandlung als enger didaktischer Einstieg in GS 187148 hinreichend getragen wird. Reines Spielen, Erfassen von Würfelpunkten oder Rechnen mit einem Ergebnis darf nicht automatisch als Zufallsexperiment gelten. FSP 3/4 Körpermerkmale 35456/35459, allgemeine Sachverhaltsbearbeitung 35504–35510 und Probieren 35571/35577 tragen keine gleich konkrete stochastische Zielaussage. Die GS-Bemerkung nennt verschiedene Zugänge und Zufallsgeneratoren; sie wird nicht als Aufgaben- oder Hilfsmittelvorschlag übernommen.",
+      "candidate_ids": [
+        "page139_37804",
+        "page139_37811",
+        "page139_37817",
+        "page139_37931",
+        "page139_37959",
+        "page139_37980",
+        "page139_38005",
+        "page139_38008",
+        "page139_38021",
+        "page139_38022",
+        "page139_38035",
+        "page139_37896",
+        "page139_37911",
+        "page139_37986",
+        "page139_37994",
+        "page139_35456",
+        "page139_35459",
+        "page139_35461",
+        "page139_35463",
+        "page139_35504",
+        "page139_35508",
+        "page139_35509",
+        "page139_35510",
+        "page139_35571",
+        "page139_35577",
+        "page139_35580",
+        "page139_37739",
+        "page139_35415"
+      ],
+      "review_file": "review_batch_079.json",
+      "follow_up_checks": [
+        "Den zufallsbezogenen Erfahrungsanteil der in 37980 belegten Spielhandlungen von Regeln, Rechnen und bloßem Ablesen trennen; prüfen, ob gerade dieser Anteil einen begrenzten didaktischen Anschluss trägt.",
+        "Keine stärkere FSP-Kompetenz zur Ergebnisvorhersage, Häufigkeitsauswertung oder Ereignisklassifikation in die Spielbemerkung hineinlesen. Nicht sämtliche GS-Zugänge zugleich verlangen, wenn ein Teilanschluss belegt werden kann.",
+        "Stufengleichen Pflichtbeleg 37980 zuerst prüfen; bei Verwendung 38005/38008 Wahlbereichsvoraussetzung erhalten. Ein einzelnes Hauptziel ohne Unterziel ist zulässiger Quellentyp und darf nicht allein wegen der derzeitigen Kartenstruktur verworfen werden.",
+        "Vor einem Feinziel numerische Ergebnisangaben, Anzahl der Durchführungen und nichtnumerische Resultate unterscheiden. Keine Grenze 6 aus Mengenerfassung oder 20/100 aus Bandzielen pauschal als Versuchszahl übernehmen. Keine Aufgaben, Lernhandlungen oder Hilfsmittel vorschlagen."
+      ],
+      "last_review": "MA-241",
+      "resolution": "MA241:187148 mit begrenztem ErfahrungsanschlussMA162 abgeschlossen. Stufengleicher begrenzter Erfahrungsanschluss GS1/2 → FSP1/2 im Pflichtbereich. GS Einblick gewinnen aus187147; FSP Kennen unmittelbar aus37980.37980 nennt Würfel- und Kartenspiele in der Bemerkung. Deren zufallsabhängiger Spielvorgang wird als eng begrenzter didaktischer Einstieg ausgewählt: regelgerechter vertrauter Ablauf und zutreffendes Feststellen seines qualitativen Ergebnisses. Das ist kein ausdrücklich ausgewiesenes FSP-Stochastikziel. Der Ablauf muss tatsächlich zufallsabhängig sein; bloßes Regelwissen, Ablesen eines vorgegebenen Resultats oder Rechnen mit einem Ergebnis genügt nicht. Die Auswahl nichtnumerischer Resultate und des bekannten Einzelvorgangs ist didaktisch, kein amtliches Unterziel. Keine vollständige GS-Zieldeckung: kein selbstständiges Planen von Zufallsexperimenten, keine Häufigkeitsauswertung, keine Beurteilung von Gleichwahrscheinlichkeit, keine Verknüpfung geometrischer und frequentistischer Zugänge, keine Schlussfolgerungen über Ereignisse und kein aktiver Gebrauch der Fachbegriffe sicher, möglich, unmöglich oder Zufall als nachgewiesenes FSP-Ziel. Ein einzelnes beobachtetes Ergebnis erlaubt keine Aussage, welche Ergebnisse insgesamt möglich sind. Der bekannte, vorab von der Lehrkraft festgelegte Spielvorgang muss tatsächlich einen nicht gezielt ausgewählten Einzelausgang erzeugen, unter denselben geklärten Ausgangs- und Ablaufbedingungen wiederholbar sein und ein eindeutig feststellbares qualitatives Ergebnis haben. Ergebnismerkmale und Gültigkeitsbedingungen sind bekannt. Nur nichtnumerische Ergebnisse; kein Punktwert, keine Augenzahl und keine Rechnung. Die Anzahl der Durchführungen ist didaktisch vorab festzulegen, ohne amtliche Obergrenze zu behaupten. Wiederholungen dürfen dasselbe Ergebnis liefern; verschiedene Ergebnisse oder ein bestimmtes Resultat sind kein Erfolgskriterium. FSP1/2:37980 ist der passende Pflichtbeleg für die vertraute Spielhandlung. Nicht jede dort genannte Spielform und nicht jede Handlung darin ist zufallsabhängig; nur der tatsächlich zufallserzeugende Teil der konkret genannten Würfel-/Kartenspiele trägt den ausgewählten Erfahrungsfall.38005/38008 im Wahlbereich nennt dieselben Spielformen, bindet sie jedoch an arithmetische Inhalte; für den qualitativen Ausschnitt weder nötig noch als umfassender Stochastikbeleg verwendet.37804/37811/37817 Mengen,37931/37959 Zählen/Umweltdaten tragen das Erfassen vorhandener Resultate, aber allein keinen zufälligen Vorgang.38021/38022/38035 Knobeln/Probehandeln/rechnerische Lösbarkeit ist gezielte Lösungssuche, keine Zufallserzeugung.37896/37911 Sachaufgaben/Ergebnisprüfung und37986/37994 Zeitereignisse sind davon getrennt. FSP3/4:35456/35459 Körper/Bauen,35461/35463 Mengen/Zahlen,35504/35508/35509/35510 Sachverhaltsbearbeitung und35571/35577/35580 Knobelwege liefern keinen spezifischeren Beleg für den zufallsabhängigen Einzelvorgang.37739/35415 übergreifende Sprache ersetzt keine Stochastik-Zielzeile. Stufengleicher Pflichtanschluss bevorzugt; kein Ausschluss wegen kleinerer Zahlenräume."
     }
   ],
   "learning_level_reviews": {
@@ -8426,6 +8454,20 @@
       "cards": [],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Aktive Verwendung des Fachbegriffs Kombination in FSP1/2 und3/4 nicht hinreichend belegt; umgangssprachliche Beschreibung aufMA161 ist davon getrennt. Keine neue offene Frage allein wegen fehlender GS-Vollabdeckung."
+    },
+    "page912_187147": {
+      "review": "MA-241",
+      "cards": [],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine vollständige GS-Zieldeckung: kein selbstständiges Planen von Zufallsexperimenten, keine Häufigkeitsauswertung, keine Beurteilung von Gleichwahrscheinlichkeit, keine Verknüpfung geometrischer und frequentistischer Zugänge, keine Schlussfolgerungen über Ereignisse und kein aktiver Gebrauch der Fachbegriffe sicher, möglich, unmöglich oder Zufall als nachgewiesenes FSP-Ziel. Ein einzelnes beobachtetes Ergebnis erlaubt keine Aussage, welche Ergebnisse insgesamt möglich sind."
+    },
+    "page912_187148": {
+      "review": "MA-241",
+      "cards": [
+        "MA-162"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine vollständige GS-Zieldeckung: kein selbstständiges Planen von Zufallsexperimenten, keine Häufigkeitsauswertung, keine Beurteilung von Gleichwahrscheinlichkeit, keine Verknüpfung geometrischer und frequentistischer Zugänge, keine Schlussfolgerungen über Ereignisse und kein aktiver Gebrauch der Fachbegriffe sicher, möglich, unmöglich oder Zufall als nachgewiesenes FSP-Ziel. Ein einzelnes beobachtetes Ergebnis erlaubt keine Aussage, welche Ergebnisse insgesamt möglich sind."
     }
   },
   "user_requested_priority": {
@@ -8455,16 +8497,15 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 80,
-      "closure_review_required": 172,
-      "open_connection_decision": 4,
-      "pending_row_decisions": 409,
+      "decided_with_limits": 82,
+      "closure_review_required": 171,
+      "open_connection_decision": 3,
+      "pending_row_decisions": 407,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 44,
-          "closure_review_required": 107,
-          "open_connection_decision": 1
+          "decided_with_limits": 46,
+          "closure_review_required": 106
         },
         "3": {
           "closure_review_required": 63,

@@ -1,0 +1,427 @@
+{
+  "id": "MA-241",
+  "date": "2026-12-17",
+  "base_commit": "cb1bfe9347588e0e567363bb9d66b66f82ead99e",
+  "status": "resolved_with_documented_limits",
+  "scope": "187148 Anschlussfrage und187147 alter Hauptzielstatus;187149/187150 erneut bestätigt ohne erneute Zählung.",
+  "source_review": {
+    "checked_online": true,
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187147",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37980",
+    "method": "Amtliche HTML2026/2019, Definitionen Einblick gewinnen/Kennen und beide Bandkontexte samt Bemerkungsspalten gegenMA079 erneut geprüft. Keine neue PDF-Bildprüfung.",
+    "candidate_decision": "FSP1/2:37980 ist der passende Pflichtbeleg für die vertraute Spielhandlung. Nicht jede dort genannte Spielform und nicht jede Handlung darin ist zufallsabhängig; nur der tatsächlich zufallserzeugende Teil der konkret genannten Würfel-/Kartenspiele trägt den ausgewählten Erfahrungsfall.38005/38008 im Wahlbereich nennt dieselben Spielformen, bindet sie jedoch an arithmetische Inhalte; für den qualitativen Ausschnitt weder nötig noch als umfassender Stochastikbeleg verwendet.37804/37811/37817 Mengen,37931/37959 Zählen/Umweltdaten tragen das Erfassen vorhandener Resultate, aber allein keinen zufälligen Vorgang.38021/38022/38035 Knobeln/Probehandeln/rechnerische Lösbarkeit ist gezielte Lösungssuche, keine Zufallserzeugung.37896/37911 Sachaufgaben/Ergebnisprüfung und37986/37994 Zeitereignisse sind davon getrennt. FSP3/4:35456/35459 Körper/Bauen,35461/35463 Mengen/Zahlen,35504/35508/35509/35510 Sachverhaltsbearbeitung und35571/35577/35580 Knobelwege liefern keinen spezifischeren Beleg für den zufallsabhängigen Einzelvorgang.37739/35415 übergreifende Sprache ersetzt keine Stochastik-Zielzeile. Stufengleicher Pflichtanschluss bevorzugt; kein Ausschluss wegen kleinerer Zahlenräume."
+  },
+  "source_excerpts": [
+    {
+      "id": "page912_187147",
+      "level": 1,
+      "parent_target_id": "page912_187147",
+      "target": "Einblick gewinnen in Zufallsexperimente",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187147",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Lernbereich 4: Daten und Zufall"
+    },
+    {
+      "id": "page912_187148",
+      "level": 2,
+      "parent_target_id": "page912_187147",
+      "target": "Durchführen von einfachen Zufallsexperimenten",
+      "remarks": "frequentistischer und geometrischer Zugang asymmetrische Zufallsgeneratoren wie Urne, Riemer Quader, Glücksschweine spielerische erste Erfahrungen mit dem Zufall",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187148",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Lernbereich 4: Daten und Zufall"
+    },
+    {
+      "id": "page912_187149",
+      "level": 2,
+      "parent_target_id": "page912_187147",
+      "target": "Ziehen von eindeutigen Schlüssen zu Ereignissen",
+      "remarks": "mögliche Ziehungen begründen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187149",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Lernbereich 4: Daten und Zufall"
+    },
+    {
+      "id": "page912_187150",
+      "level": 2,
+      "parent_target_id": "page912_187147",
+      "target": "Verwenden der Fachbegriffe: sicher, möglich, unmöglich, Zufall",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187150",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Lernbereich 4: Daten und Zufall"
+    },
+    {
+      "id": "page139_37804",
+      "level": 1,
+      "parent_target_id": "page139_37804",
+      "target": "Kennen des Umgangs mit Mengen im Alltag",
+      "remarks": "Klasse, Familie, Freundeskreis Würfel, Domino, Nutzen digitaler Medien ⇒ Förderung der Lern- und Leistungsvoraussetzungen ⇒ Sprachförderung",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37804",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Lernbereich 1: Jeder ist etwas Besonderes                    80 Ustd."
+    },
+    {
+      "id": "page139_37811",
+      "level": 2,
+      "parent_target_id": "page139_37804",
+      "target": "Untersuchen von Objekten nach ihren Eigenschaften",
+      "remarks": "Realobjekte, Applikationen und strukturiertes Material einsetzen, Objekte nach vorgegebenen Merkmalen auswählen Gleichheit, Ähnlichkeit, Verschiedenheit Gliedern, Ordnen, Zuordnen und Bilden von Mengen; Punktmengen Begriffe: viel, wenig",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37811",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Lernbereich 1: Jeder ist etwas Besonderes                    80 Ustd."
+    },
+    {
+      "id": "page139_37817",
+      "level": 3,
+      "parent_target_id": "page139_37804",
+      "target": "Erfassen von strukturierten Mengen mit bis zu sechs Elementen ohne Abzählen",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37817",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Lernbereich 1: Jeder ist etwas Besonderes                    80 Ustd."
+    },
+    {
+      "id": "page139_37931",
+      "level": 1,
+      "parent_target_id": "page139_37931",
+      "target": "Beherrschen von Zählhandlungen beim Erkunden der Natur",
+      "remarks": "Naturmaterialien, Applikationen ⇒ Sprachförderung ⇒ Bildung für nachhaltige Entwicklung",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37931",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Lernbereich 3: Natur entdecken und erleben                    50 Ustd."
+    },
+    {
+      "id": "page139_37959",
+      "level": 2,
+      "parent_target_id": "page139_37931",
+      "target": "Herausfinden, Veranschaulichen, Darstellen und Deuten von Daten in der Umwelt",
+      "remarks": "Uhr, Kalender, Straßenbahn- und Buslinien, Würfel, Farbkasten",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37959",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Lernbereich 3: Natur entdecken und erleben                    50 Ustd."
+    },
+    {
+      "id": "page139_37980",
+      "level": 1,
+      "parent_target_id": "page139_37980",
+      "target": "Kennen von Spielhandlungen mit mathematischen Inhalten",
+      "remarks": "Würfel-, Domino-, Karten-, Labyrinthspiele Memory, Puzzle, Bausteine",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37980",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Lernbereich 4: Wünsche, Träume, Fantasie                    30 Ustd."
+    },
+    {
+      "id": "page139_38005",
+      "level": 1,
+      "parent_target_id": "page139_38005",
+      "target": "Anwenden mathematischer Sachverhalte im Spiel",
+      "remarks": "Schule und Freizeit Arbeit an Stationen, Mathematikolympiade ⇒ Förderung des sozial-emotionalen Verhaltens",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38005",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Wahlbereich 2: Sport und Spiel"
+    },
+    {
+      "id": "page139_38008",
+      "level": 2,
+      "parent_target_id": "page139_38005",
+      "target": "Spiele mit arithmetischen Inhalten",
+      "remarks": "Würfel- und Kartenspiele Herstellen von Rechenspielen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38008",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Wahlbereich 2: Sport und Spiel"
+    },
+    {
+      "id": "page139_38021",
+      "level": 1,
+      "parent_target_id": "page139_38021",
+      "target": "Einblick gewinnen in Strategien beim Lösen von Knobel- und Denkaufgaben",
+      "remarks": "Rätselzeitungen, Kinderzeitschriften Einsatz von digitalen Lernspielen Kettenaufgaben",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38021",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Wahlbereich 4: Zahlenzauberei"
+    },
+    {
+      "id": "page139_38022",
+      "level": 2,
+      "parent_target_id": "page139_38021",
+      "target": "Lösen durch Probieren und Probehandeln",
+      "remarks": "Tangram",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38022",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Wahlbereich 4: Zahlenzauberei"
+    },
+    {
+      "id": "page139_38035",
+      "level": 2,
+      "parent_target_id": "page139_38021",
+      "target": "Prüfen, ob das Problem rechnerisch lösbar ist",
+      "remarks": "Scherzaufgaben",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38035",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Wahlbereich 4: Zahlenzauberei"
+    },
+    {
+      "id": "page139_37896",
+      "level": 1,
+      "parent_target_id": "page139_37896",
+      "target": "Einblick gewinnen in Strategien zum Lösen von Sachaufgaben",
+      "remarks": "Suchen nach mathematischen Inhalten in Handlungen, Situationsbildern und Texten",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37896",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Lernbereich 2: Die Welt um mich herum                    90 Ustd."
+    },
+    {
+      "id": "page139_37911",
+      "level": 2,
+      "parent_target_id": "page139_37896",
+      "target": "Prüfen und Formulieren des Ergebnisses",
+      "remarks": "Kontrollverfahren und Antwort vorwiegend mündlich, Taschenrechner als Kontrollinstrumen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37911",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Lernbereich 2: Die Welt um mich herum                    90 Ustd."
+    },
+    {
+      "id": "page139_37986",
+      "level": 1,
+      "parent_target_id": "page139_37986",
+      "target": "Einblick gewinnen in den Umgang mit der Zeit in Alltagssituationen",
+      "remarks": "➔ MU, Kl. 1/2, LB 1",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37986",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Lernbereich 4: Wünsche, Träume, Fantasie                    30 Ustd."
+    },
+    {
+      "id": "page139_37994",
+      "level": 2,
+      "parent_target_id": "page139_37986",
+      "target": "Dauer von Ereignissen, deren Anfang und Ende",
+      "remarks": "Zeitspanne, -punkt ermitteln Ferien, Schultag, Unterrichtsstunde",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37994",
+      "verified_band_heading": "Klassenstufen 1/2",
+      "verified_area_heading": "Lernbereich 4: Wünsche, Träume, Fantasie                    30 Ustd."
+    },
+    {
+      "id": "page139_35456",
+      "level": 1,
+      "parent_target_id": "page139_35456",
+      "target": "Merkmale von Würfel, Quader und Kugel",
+      "remarks": "Wiedererkennen von Rechteck und Quadrat als Seitenbegrenzung Anzahl von Ecken und Kanten",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35456",
+      "verified_band_heading": "Klassenstufen 3/4",
+      "verified_area_heading": "Lernbereich 2: Die Welt um mich herum                     100 Ustd."
+    },
+    {
+      "id": "page139_35459",
+      "level": 2,
+      "parent_target_id": "page139_35456",
+      "target": "Nachformen und Bauen",
+      "remarks": "freies Bauen, Bauen von Würfeltürmen nach Plänen Differenzierung: Bauen nach verbaler Vorschrift, Umbauen, Finden eigener Baupläne ⇒ Förderung kognitiver Fähigkeiten",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35459",
+      "verified_band_heading": "Klassenstufen 3/4",
+      "verified_area_heading": "Lernbereich 2: Die Welt um mich herum                     100 Ustd."
+    },
+    {
+      "id": "page139_35461",
+      "level": 1,
+      "parent_target_id": "page139_35461",
+      "target": "Beherrschen der Zahlen bis 100 in Alltagssituationen",
+      "remarks": "Darstellen auf gegenständlich-praktischer, anschaulich-bildlicher und symbolisch-sprachlicher Ebene Seitenzahlen von Büchern, Schülerzahlen, Entfernungen, Preise, Kalender, Zeitangaben",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35461",
+      "verified_band_heading": "Klassenstufen 3/4",
+      "verified_area_heading": "Lernbereich 2: Die Welt um mich herum                     100 Ustd."
+    },
+    {
+      "id": "page139_35463",
+      "level": 2,
+      "parent_target_id": "page139_35461",
+      "target": "Entdecken, Vergleichen und Ordnen von Mengen und Zahlen",
+      "remarks": "Mengen aus verschiedenen Darstellungsformen herauslösen und Zahlen zuordnen und umgekehrt Lesen und Schreiben von Zahlen kardinaler und ordinaler Aspekt der Zahlen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35463",
+      "verified_band_heading": "Klassenstufen 3/4",
+      "verified_area_heading": "Lernbereich 2: Die Welt um mich herum                     100 Ustd."
+    },
+    {
+      "id": "page139_35504",
+      "level": 1,
+      "parent_target_id": "page139_35504",
+      "target": "Einblick gewinnen in Strategien zum Bearbeiten von Sachverhalten mit mathematischen Mitteln",
+      "remarks": "Handlungen, Situationsbilder, Texte aus dem aktuellen Geschehen und dem Erfahrungsbereich der Schüler Einbeziehung aller Grundrechenarten Aufgaben mit bis zu zwei Rechenschritten mit und ohne Fragestellung",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35504",
+      "verified_band_heading": "Klassenstufen 3/4",
+      "verified_area_heading": "Lernbereich 3: Natur entdecken und erleben                    40 Ustd."
+    },
+    {
+      "id": "page139_35508",
+      "level": 2,
+      "parent_target_id": "page139_35504",
+      "target": "Unterscheiden von wesentlichen und unwesentlichen Informationen",
+      "remarks": "mögliche Fragen formulieren, notieren Scherz- und Denkaufgaben",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35508",
+      "verified_band_heading": "Klassenstufen 3/4",
+      "verified_area_heading": "Lernbereich 3: Natur entdecken und erleben                    40 Ustd."
+    },
+    {
+      "id": "page139_35509",
+      "level": 2,
+      "parent_target_id": "page139_35504",
+      "target": "Abwägen von Lösungsvarianten und mathematisches Darstellen",
+      "remarks": "Skizzieren, Probieren, Überschlagen oder mündliches Rechnen schriftliches Rechnen: Term oder Gleichung mit Platzhalter, Pfeilschreibweise, Kettenaufgabe, Tabelle Taschenrechner als Rechenhilfsmittel",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35509",
+      "verified_band_heading": "Klassenstufen 3/4",
+      "verified_area_heading": "Lernbereich 3: Natur entdecken und erleben                    40 Ustd."
+    },
+    {
+      "id": "page139_35510",
+      "level": 2,
+      "parent_target_id": "page139_35504",
+      "target": "Rückschau auf den gesamten Lösungsweg und Formulieren der Antwort",
+      "remarks": "Vergleichen mit Erfahrungswerten Prüfen des Lösungsansatzes Prüfen des Ergebnisses durch bekannte Kontrollverfahren",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35510",
+      "verified_band_heading": "Klassenstufen 3/4",
+      "verified_area_heading": "Lernbereich 3: Natur entdecken und erleben                    40 Ustd."
+    },
+    {
+      "id": "page139_35571",
+      "level": 1,
+      "parent_target_id": "page139_35571",
+      "target": "Kennen von ausgewählten Lösungsstrategien bei Knobel- und Denkaufgaben",
+      "remarks": "Informationen aus verschiedenen traditionellen und digitalen Medien entnehmen ⇒ Förderung kognitiver Fähigkeiten ⇒ Förderung der Lern- und Leistungsvoraussetzungen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "verified_band_heading": "Klassenstufen 3/4",
+      "verified_area_heading": "Wahlbereich 2: Zahlenzauberei"
+    },
+    {
+      "id": "page139_35577",
+      "level": 2,
+      "parent_target_id": "page139_35571",
+      "target": "Probieren",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35577",
+      "verified_band_heading": "Klassenstufen 3/4",
+      "verified_area_heading": "Wahlbereich 2: Zahlenzauberei"
+    },
+    {
+      "id": "page139_35580",
+      "level": 2,
+      "parent_target_id": "page139_35571",
+      "target": "Beschreiben eigener Lösungswege",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35580",
+      "verified_band_heading": "Klassenstufen 3/4",
+      "verified_area_heading": "Wahlbereich 2: Zahlenzauberei"
+    }
+  ],
+  "decisions": {
+    "page912_187147": "MA241:187147 als Hauptziel gesondert abschließend eingeordnet. Einblick gewinnen verlangt grundlegende Begegnung ohne tiefere Reflexion. Der belegte Spielkontext37980 trägt den didaktisch ausgewählten tatsächlichen Zufallsvorgang aufMA162 als begrenzte Begegnung; keine vollständige GS-Zieldeckung oder allgemeine FSP-Stochastikkompetenz.187148 damit begrenzt zugeordnet;187149 Ereignisschlüsse und187150 Fachwörter bleiben nach erneuter fachlicher Gegenprüfung ohne hinreichenden direkten Anschluss. Der frühere offene Rahmenvermerk ist damit geschlossen. Hauptziel auf der Karte nur Kontext, nicht als zusätzlich gedeckte Unterzeile zählen.",
+    "page912_187148": "MA241:187148 mit begrenztem ErfahrungsanschlussMA162 abgeschlossen. Stufengleicher begrenzter Erfahrungsanschluss GS1/2 → FSP1/2 im Pflichtbereich. GS Einblick gewinnen aus187147; FSP Kennen unmittelbar aus37980.37980 nennt Würfel- und Kartenspiele in der Bemerkung. Deren zufallsabhängiger Spielvorgang wird als eng begrenzter didaktischer Einstieg ausgewählt: regelgerechter vertrauter Ablauf und zutreffendes Feststellen seines qualitativen Ergebnisses. Das ist kein ausdrücklich ausgewiesenes FSP-Stochastikziel. Der Ablauf muss tatsächlich zufallsabhängig sein; bloßes Regelwissen, Ablesen eines vorgegebenen Resultats oder Rechnen mit einem Ergebnis genügt nicht. Die Auswahl nichtnumerischer Resultate und des bekannten Einzelvorgangs ist didaktisch, kein amtliches Unterziel. Keine vollständige GS-Zieldeckung: kein selbstständiges Planen von Zufallsexperimenten, keine Häufigkeitsauswertung, keine Beurteilung von Gleichwahrscheinlichkeit, keine Verknüpfung geometrischer und frequentistischer Zugänge, keine Schlussfolgerungen über Ereignisse und kein aktiver Gebrauch der Fachbegriffe sicher, möglich, unmöglich oder Zufall als nachgewiesenes FSP-Ziel. Ein einzelnes beobachtetes Ergebnis erlaubt keine Aussage, welche Ergebnisse insgesamt möglich sind. Der bekannte, vorab von der Lehrkraft festgelegte Spielvorgang muss tatsächlich einen nicht gezielt ausgewählten Einzelausgang erzeugen, unter denselben geklärten Ausgangs- und Ablaufbedingungen wiederholbar sein und ein eindeutig feststellbares qualitatives Ergebnis haben. Ergebnismerkmale und Gültigkeitsbedingungen sind bekannt. Nur nichtnumerische Ergebnisse; kein Punktwert, keine Augenzahl und keine Rechnung. Die Anzahl der Durchführungen ist didaktisch vorab festzulegen, ohne amtliche Obergrenze zu behaupten. Wiederholungen dürfen dasselbe Ergebnis liefern; verschiedene Ergebnisse oder ein bestimmtes Resultat sind kein Erfolgskriterium. FSP1/2:37980 ist der passende Pflichtbeleg für die vertraute Spielhandlung. Nicht jede dort genannte Spielform und nicht jede Handlung darin ist zufallsabhängig; nur der tatsächlich zufallserzeugende Teil der konkret genannten Würfel-/Kartenspiele trägt den ausgewählten Erfahrungsfall.38005/38008 im Wahlbereich nennt dieselben Spielformen, bindet sie jedoch an arithmetische Inhalte; für den qualitativen Ausschnitt weder nötig noch als umfassender Stochastikbeleg verwendet.37804/37811/37817 Mengen,37931/37959 Zählen/Umweltdaten tragen das Erfassen vorhandener Resultate, aber allein keinen zufälligen Vorgang.38021/38022/38035 Knobeln/Probehandeln/rechnerische Lösbarkeit ist gezielte Lösungssuche, keine Zufallserzeugung.37896/37911 Sachaufgaben/Ergebnisprüfung und37986/37994 Zeitereignisse sind davon getrennt. FSP3/4:35456/35459 Körper/Bauen,35461/35463 Mengen/Zahlen,35504/35508/35509/35510 Sachverhaltsbearbeitung und35571/35577/35580 Knobelwege liefern keinen spezifischeren Beleg für den zufallsabhängigen Einzelvorgang.37739/35415 übergreifende Sprache ersetzt keine Stochastik-Zielzeile. Stufengleicher Pflichtanschluss bevorzugt; kein Ausschluss wegen kleinerer Zahlenräume.",
+    "page912_187149": "MA-079: Einzeln geprüft. Kein hinreichend belegter direkter Anschluss für Schlussfolgerungen über Zufallsereignisse. FSP 1/2 Mengenuntersuchung 37811 betrifft Eigenschaften und Zuordnungen vorhandener Objekte; Umweltdaten deuten 37959 betrifft Angaben im Kontext; Spielhandlungen 37980 und arithmetische Spiele 38008 benennen keine Schlussfolgerungen über mögliche Ergebnisse eines Zufallsprozesses. Ergebnisprüfung 37911 und FSP 3/4 Rückschau/Ergebniskontrolle 35510 prüfen Sachlösungen, nicht den Bezug zwischen Versuchsbedingungen und möglichen Ereignissen. Knobel-Probieren 38022/35577 ist ein Suchverfahren, keine Ereignisvorhersage. Auch ein enger qualitativer Ausschnitt sicher/unmöglich würde diesen zusätzlichen Gegenstandsbezug benötigen. Fehlende Gesamtdeckung oder fehlende Häufigkeitsrechnung sind nicht der Ablehnungsgrund. 37994 verwendet Ereignis im zeitlichen Sinn, nicht als stochastischen Begriff. Der begrenzte Erfahrungsanschluss zu187148 aufMA162 bleibt davon getrennt. MA241: Gegenprüfung bestätigt;MA162 trägt nur den tatsächlichen qualitativen Einzelausgang. Weder Schlussfolgerungen über die Gesamtheit möglicher Ereignisse noch deren stochastische Benennung sind dadurch belegt. Keine neue Abschlusszählung.",
+    "page912_187150": "MA-079: Einzeln geprüft. Kein hinreichend belegter direkter Anschluss für die vier Fachbegriffe im stochastischen Sinn. Sicher bezeichnet hier ein unter den geklärten Bedingungen stets eintretendes Ereignis, möglich ein zulässiges Ergebnis/Ereignis und unmöglich ein ausgeschlossenes; Zufall betrifft den nicht sicher vorhersagbaren Einzelausgang. Diese fachliche Einordnung dient dem Abgleich, nicht als amtliches Definitionszitat oder Feinziel. Allgemeine sichere Handhabung, mögliche Fragen 35508, Mengenmerkmale und das Prüfen rechnerischer Lösbarkeit 38035 tragen diese Bedeutungen nicht. Übergreifende Sprachbegleitung 37739 und Sachverhaltsbeschreibung 35415 ersetzen den fehlenden stochastischen Inhaltsbeleg nicht; Fachwortverständnis in 35415 bezieht sich auf Grundrechenarten und bekannte geometrische Objekte. Jeder der vier Begriffe wurde getrennt auf diese Bedeutungsgrenze geprüft. Kein Ausschluss allein wegen fehlender identischer Wörter. MA241: Gegenprüfung bestätigt;MA162 trägt nur den tatsächlichen qualitativen Einzelausgang. Weder Schlussfolgerungen über die Gesamtheit möglicher Ereignisse noch deren stochastische Benennung sind dadurch belegt. Keine neue Abschlusszählung."
+  },
+  "prerequisites": "Der bekannte, vorab von der Lehrkraft festgelegte Spielvorgang muss tatsächlich einen nicht gezielt ausgewählten Einzelausgang erzeugen, unter denselben geklärten Ausgangs- und Ablaufbedingungen wiederholbar sein und ein eindeutig feststellbares qualitatives Ergebnis haben. Ergebnismerkmale und Gültigkeitsbedingungen sind bekannt. Nur nichtnumerische Ergebnisse; kein Punktwert, keine Augenzahl und keine Rechnung. Die Anzahl der Durchführungen ist didaktisch vorab festzulegen, ohne amtliche Obergrenze zu behaupten. Wiederholungen dürfen dasselbe Ergebnis liefern; verschiedene Ergebnisse oder ein bestimmtes Resultat sind kein Erfolgskriterium.",
+  "existing_card_review": {
+    "MA-091": "Unverändert:anderer Ausschnitt derselben FSP-Hauptzeile37980, qualitatives Lesen eines Labyrinthwegs, kein Zufallsbeleg.",
+    "MA-161": "Unverändert:gezieltes geometrisches Probieren und zulässige Anordnungen; keine zufällige Auswahl.",
+    "Datenkarten": "Ergebnisdarstellung allein belegt keinen Zufallsprozess; keine bestehenden Datenkarten pauschal umgedeutet."
+  },
+  "new_cards": [
+    "MA-162"
+  ],
+  "modified_cards": [],
+  "limits": "Keine vollständige GS-Zieldeckung: kein selbstständiges Planen von Zufallsexperimenten, keine Häufigkeitsauswertung, keine Beurteilung von Gleichwahrscheinlichkeit, keine Verknüpfung geometrischer und frequentistischer Zugänge, keine Schlussfolgerungen über Ereignisse und kein aktiver Gebrauch der Fachbegriffe sicher, möglich, unmöglich oder Zufall als nachgewiesenes FSP-Ziel. Ein einzelnes beobachtetes Ergebnis erlaubt keine Aussage, welche Ergebnisse insgesamt möglich sind.",
+  "scope_review": {
+    "status": "domain_specific",
+    "summary": "Fachspezifisch: qualitativer Spielausgang · keine numerische Grenze belegt",
+    "detail": "GS187148 und FSP37980 nennen keine eigene numerische Obergrenze. Das Feinziel betrifft ausschließlich qualitative Resultate. Die Grenze sechs der Mengenerfassung37817 sowie die arithmetischen Bandzahlenräume20/100 bestimmen weder Versuchszahl noch Ergebniszahl. Keine Gleichwahrscheinlichkeit oder Unabhängigkeit der Ausgänge aus der Spielbemerkung ableiten.",
+    "max_value": null,
+    "source_ids": [
+      "Q-MA-page139_37980"
+    ],
+    "planning_rule": "Der bekannte, vorab von der Lehrkraft festgelegte Spielvorgang muss tatsächlich einen nicht gezielt ausgewählten Einzelausgang erzeugen, unter denselben geklärten Ausgangs- und Ablaufbedingungen wiederholbar sein und ein eindeutig feststellbares qualitatives Ergebnis haben. Ergebnismerkmale und Gültigkeitsbedingungen sind bekannt. Nur nichtnumerische Ergebnisse; kein Punktwert, keine Augenzahl und keine Rechnung. Die Anzahl der Durchführungen ist didaktisch vorab festzulegen, ohne amtliche Obergrenze zu behaupten. Wiederholungen dürfen dasselbe Ergebnis liefern; verschiedene Ergebnisse oder ein bestimmtes Resultat sind kein Erfolgskriterium. Auch vorläufige Beobachtungen und Endergebnisse bleiben qualitativ; keine Zählung, Häufigkeit, Gewinnwahrscheinlichkeit oder numerische Zwischen- und Endergebnisse automatisch ergänzen. Unklare oder ungültige Ausgänge sind nach vorab geklärten Bedingungen zu behandeln, ohne willkürlich ein gewünschtes Ergebnis einzusetzen. Konkrete Aufgaben, Lernhandlungen und Hilfsmittel bleiben Lehrkraftentscheidung. Eigene Entwürfe gesondert prüfen; Freitext ist nicht automatisch fachlich validiert."
+  },
+  "counts": {
+    "cards": 162,
+    "sources": 360,
+    "open_questions": 3,
+    "new_first_reviews": 0,
+    "newly_closed_row_decisions": 2,
+    "newly_closed_subtargets": 1,
+    "newly_closed_main_statuses": 1,
+    "previously_closed_rechecks_not_recounted": 2
+  },
+  "individual_review_counts_before": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 80,
+    "closure_review_required": 172,
+    "open_connection_decision": 4,
+    "pending_row_decisions": 409,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 44,
+        "closure_review_required": 107,
+        "open_connection_decision": 1
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "individual_review_counts_after": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 82,
+    "closure_review_required": 171,
+    "open_connection_decision": 3,
+    "pending_row_decisions": 407,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 46,
+        "closure_review_required": 106
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "next_step": "GS3-187161 einander schneidende Geraden/Strecken abschließen:MA094 für gemeinsamen Endpunkt benachbarter Rechteckseiten prüfen und von inneren Schnittpunkten, beliebigen Winkeln und zusätzlichen FSP-Zeichenanforderungen trennen. Beide FSP-Bänder prüfen; belegten Teilanschluss im selben Paket integrieren. Danach187168 und187197, anschließend171 Alt-Abschlussstatus und233 fehlende Einzelzeilenaudits. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "passed",
+    "commands": [
+      "scripts/update-mathematik.py",
+      "scripts/check-deutsch.py",
+      "scripts/prepare-pages.py",
+      "scripts/check-mathematik.py",
+      "scripts/test-mathematik-scope.py",
+      "scripts/check-mathematik-browser.cjs",
+      "scripts/check-mathematik-live-ma-241.cjs"
+    ],
+    "result": "162 Mathematikkarten/360 Quellenlinks geprüft. Vollständiger lokaler Browserlauf plus MA162-Ziellauf einschließlich Karten/Ziele/Output, Quellen, unveränderte Lehrkrafttexte, leere Aufgaben/Hilfsmittel, Fächertrennung und Mobilbreiten320/390 erfolgreich.161 Bestandskarten inhaltlich unverändert; Deutsch178 Karten/117 Blöcke bestanden.",
+    "correction_during_validation": "Prüfung verhinderte Karten-Deckungszählung der reinen Hauptziel-Kontextzeile187147. Kartenfeld dort entfernt; separate Abschlussentscheidung im Inventar erhalten. Anschließend Mathematik- und Geltungsbereichstests bestanden.",
+    "inventory": "489 eindeutigeGS-Zeilen; genau187147/187148 neu im Abschlussstatus.187149/187150 unverändert abgeschlossen und nicht erneut gezählt.",
+    "live_browser": "pending"
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.508"
+  }
+}
