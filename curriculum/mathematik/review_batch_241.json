@@ -418,10 +418,21 @@
     "result": "162 Mathematikkarten/360 Quellenlinks geprüft. Vollständiger lokaler Browserlauf plus MA162-Ziellauf einschließlich Karten/Ziele/Output, Quellen, unveränderte Lehrkrafttexte, leere Aufgaben/Hilfsmittel, Fächertrennung und Mobilbreiten320/390 erfolgreich.161 Bestandskarten inhaltlich unverändert; Deutsch178 Karten/117 Blöcke bestanden.",
     "correction_during_validation": "Prüfung verhinderte Karten-Deckungszählung der reinen Hauptziel-Kontextzeile187147. Kartenfeld dort entfernt; separate Abschlussentscheidung im Inventar erhalten. Anschließend Mathematik- und Geltungsbereichstests bestanden.",
     "inventory": "489 eindeutigeGS-Zeilen; genau187147/187148 neu im Abschlussstatus.187149/187150 unverändert abgeschlossen und nicht erneut gezählt.",
-    "live_browser": "pending"
+    "live_browser": "passed",
+    "upload_integrity": "Alle12 Git-Blobs entsprechen bytegenau den geprüften lokalen Dateien."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.508"
+    "batch": "MA-241",
+    "status": "published_and_verified",
+    "commit": "07180bf3ac5e26fe096b817517a4622c37efd421",
+    "branch": "main",
+    "pages_run": 50015167065,
+    "pages_status": "success",
+    "app_changed": true,
+    "app_version": "1.508",
+    "live_sha256": "c1c27c774dd21eeb264fdd759d3ee978603d7bac365c20986cb859d7a83ffd4a",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Vollständiger lokaler Lauf162 Karten bestanden; MA162-Ziellauf lokal und live bestanden, einschließlich Geltungsbereich in Karte/Zielen/Output, Quellen, mobilen Breiten320/390, unveränderten Lehrkraftentwürfen und leeren Aufgaben/Hilfsmitteln.",
+    "source_limit": "Amtliche HTML-Fassungen erneut geprüft; keine neue PDF-Bildprüfung."
   }
 }
