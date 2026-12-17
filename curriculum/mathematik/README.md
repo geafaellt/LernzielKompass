@@ -1,14 +1,14 @@
-# Mathematik-Abgleich · MA-237
+# Mathematik-Abgleich · MA-238
 
-**Aktueller Fortsetzungspunkt MA-237:** GS1/2-1962 Säulen- und Balkendiagramme abschließen: FSP1/2 Umweltdaten darstellen37959 gegen quantitative Längenkodierung, gemeinsame Grundlinie und Kategorienzuordnung prüfen; einen didaktisch begrenzten Einerschritt-Ausschnitt nicht allein wegen fehlender wörtlicher Diagrammnennung verwerfen. Beide FSP-Bänder prüfen; bei Beleg Kartenintegration und Tests im selben Paket, sonst begründete Grenze. Danach Fachbegriffe1963. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-238:** GS1/2-1963 neun Tabellen-/Diagrammbegriffe einzeln abschließen. Tabelle zuMA080 und Säulen-/Balkendiagramm zuMA160 in ihrer tatsächlichen Belegart prüfen; Inhaltsanschluss nicht automatisch als amtliche Fachwortpflicht ausgeben. Spalte, Zeile, Zelle, Kopfspalte, Kopfzeile und Achse gesondert prüfen; Spiegelachse ist keine Diagrammachse. Beide FSP-Bänder, Sprachziele und notwendige Kartenintegration im selben Paket. Deutsch bleibt abgeschlossen.
 
-MA237 schließt187138 ab: Minutenberechnung innerhalb derselben Stunde nach Prüfung beider FSP-Bänder ohne hinreichend spezifischen direkten Beleg entschieden; Dauer-, Ablese-, Mess- und Stundenanschlüsse bleiben erhalten.159 Karten und352 Quellenanker,App1.504 unverändert. Registerfragen10→9; ausstehende Zeilenentscheidungen415→414 (233 ohne Einzelzeilenaudit,9 konkrete Fragen,172 Alt-Abschlussstatus).75 von489 Zeilen abschließend entschieden.
+MA238 schließt1962 ab:MA160 stellt Anzahldaten im geklärten Säulen-/Balkendiagrammrahmen dar; Diagrammform didaktisch konkretisiert, FSP1/2 bis20 aus Bandziel abgeleitet.160 Karten,124 stufengleich/36 stufenübergreifend,353 Quellenanker. Registerfragen9→8; ausstehende Zeilenentscheidungen414→413 (233 ohne Einzelzeilenaudit,8 konkrete Fragen,172 Alt-Abschlussstatus).76 von489 Zeilen abschließend entschieden. App1.505.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
-Einhundertneunundfünfzig Karten dokumentieren begrenzte Anschlüsse. Einhundertdreiundzwanzig liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143, MA-144 MA-158 und MA-159 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
+Einhundertsechzig Karten dokumentieren begrenzte Anschlüsse. Einhundertvierundzwanzig liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143, MA-144 MA-158 und MA-159 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
 
 | Karten | Geprüfte Ausschnitte |
 | --- | --- |
@@ -2842,3 +2842,10 @@ GS1/2-187138 Zeitspannenberechnung innerhalb derselben Stunde abschließen: Minu
 MA237 schließt187138 ab: Minutenberechnung innerhalb derselben Stunde nach Prüfung beider FSP-Bänder ohne hinreichend spezifischen direkten Beleg entschieden; Dauer-, Ablese-, Mess- und Stundenanschlüsse bleiben erhalten.159 Karten und352 Quellenanker,App1.504 unverändert. Registerfragen10→9; ausstehende Zeilenentscheidungen415→414 (233 ohne Einzelzeilenaudit,9 konkrete Fragen,172 Alt-Abschlussstatus).75 von489 Zeilen abschließend entschieden.
 
 GS1/2-1962 Säulen- und Balkendiagramme abschließen: FSP1/2 Umweltdaten darstellen37959 gegen quantitative Längenkodierung, gemeinsame Grundlinie und Kategorienzuordnung prüfen; einen didaktisch begrenzten Einerschritt-Ausschnitt nicht allein wegen fehlender wörtlicher Diagrammnennung verwerfen. Beide FSP-Bänder prüfen; bei Beleg Kartenintegration und Tests im selben Paket, sonst begründete Grenze. Danach Fachbegriffe1963. Deutsch bleibt abgeschlossen.
+
+
+## MA-238 · Anzahldaten in einem geklärten Diagrammrahmen
+
+MA238 schließt1962 ab:MA160 stellt Anzahldaten im geklärten Säulen-/Balkendiagrammrahmen dar; Diagrammform didaktisch konkretisiert, FSP1/2 bis20 aus Bandziel abgeleitet.160 Karten,124 stufengleich/36 stufenübergreifend,353 Quellenanker. Registerfragen9→8; ausstehende Zeilenentscheidungen414→413 (233 ohne Einzelzeilenaudit,8 konkrete Fragen,172 Alt-Abschlussstatus).76 von489 Zeilen abschließend entschieden. App1.505.
+
+GS1/2-1963 neun Tabellen-/Diagrammbegriffe einzeln abschließen. Tabelle zuMA080 und Säulen-/Balkendiagramm zuMA160 in ihrer tatsächlichen Belegart prüfen; Inhaltsanschluss nicht automatisch als amtliche Fachwortpflicht ausgeben. Spalte, Zeile, Zelle, Kopfspalte, Kopfzeile und Achse gesondert prüfen; Spiegelachse ist keine Diagrammachse. Beide FSP-Bänder, Sprachziele und notwendige Kartenintegration im selben Paket. Deutsch bleibt abgeschlossen.

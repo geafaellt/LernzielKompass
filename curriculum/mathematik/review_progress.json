@@ -1,8 +1,8 @@
 {
-  "last_batch": "MA-237",
+  "last_batch": "MA-238",
   "complete": false,
   "counts": {
-    "cards": 159,
+    "cards": 160,
     "cross_band": 36
   },
   "source_plans": {
@@ -4489,10 +4489,23 @@
       "area": "Lernbereich 3: Größen und Messen",
       "operator": null,
       "version": "2026"
+    },
+    "page912_1962": {
+      "id": "page912_1962",
+      "level": 2,
+      "parent_target_id": "page912_1959",
+      "target": "Erstellen von Säulendiagramm und Balkendiagramm",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1962",
+      "grade": "1/2",
+      "area_id": "MA-page912_1755",
+      "area": "Lernbereich 4: Daten und Zufall",
+      "operator": null,
+      "version": "2026"
     }
   },
-  "next_id": "page912_1962",
-  "next_step": "GS1/2-1962 Säulen- und Balkendiagramme abschließen: FSP1/2 Umweltdaten darstellen37959 gegen quantitative Längenkodierung, gemeinsame Grundlinie und Kategorienzuordnung prüfen; einen didaktisch begrenzten Einerschritt-Ausschnitt nicht allein wegen fehlender wörtlicher Diagrammnennung verwerfen. Beide FSP-Bänder prüfen; bei Beleg Kartenintegration und Tests im selben Paket, sonst begründete Grenze. Danach Fachbegriffe1963. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_1963",
+  "next_step": "GS1/2-1963 neun Tabellen-/Diagrammbegriffe einzeln abschließen. Tabelle zuMA080 und Säulen-/Balkendiagramm zuMA160 in ihrer tatsächlichen Belegart prüfen; Inhaltsanschluss nicht automatisch als amtliche Fachwortpflicht ausgeben. Spalte, Zeile, Zelle, Kopfspalte, Kopfzeile und Achse gesondert prüfen; Spiegelachse ist keine Diagrammachse. Beide FSP-Bänder, Sprachziele und notwendige Kartenintegration im selben Paket. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -4887,42 +4900,8 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_237.json",
+  "last_review_file": "review_batch_238.json",
   "open_questions": [
-    {
-      "gs_id": "page912_1962",
-      "scope": "Erstellen von Säulen- und Balkendiagrammen: Grenze zwischen vorbereitender Mengendarstellung und einem fachlich belegten didaktischen Diagrammausschnitt",
-      "status": "offen",
-      "reason": "FSP 1/2 belegt Umweltdaten darstellen 37959 unter Beherrschen 37931 sowie Mengendarstellungen 37937 und Mächtigkeitsfolgen 37818 unter Kennen 37804. Diese positiven Bezüge erlauben vorbereitende Darstellungen, legen aber die quantitative Kodierung als Säulen-/Balkenlänge, gemeinsame Bezugsgrundlinie und Zuordnung der Kategorien nicht fest. 3/4-Zahldarstellungen 35461/35463, Sachverhaltsdarstellungen 35509 und Tabellen im Tierwelt-Wahlbereich 35586 ergänzen mögliche Gegenbezüge, belegen diese Diagrammkonventionen ebenfalls nicht ausdrücklich. Es bleibt zu klären, ob ein enger, didaktisch ausgewählter Einerschritt-Diagrammausschnitt aus 37959 hinreichend getragen wird oder nur eine Vorläuferdarstellung ohne Diagramm-Zieldeckung. Fehlender identischer Wortlaut, fehlende Karte und kleinerer Zahlenraum sind für sich kein Ausschluss. Keine pauschale Nichtanschlussentscheidung.",
-      "candidate_ids": [
-        "page139_37804",
-        "page139_37818",
-        "page139_37931",
-        "page139_37937",
-        "page139_37959",
-        "page139_37896",
-        "page139_37898",
-        "page139_37908",
-        "page139_38017",
-        "page139_38019",
-        "page139_35432",
-        "page139_35434",
-        "page139_35461",
-        "page139_35463",
-        "page139_35504",
-        "page139_35509",
-        "page139_35582",
-        "page139_35586",
-        "page139_37739",
-        "page139_35415"
-      ],
-      "review_file": "review_batch_075.json",
-      "follow_up_checks": [
-        "Säule und Balken getrennt prüfen: Zuordnung von Kategorie und Häufigkeit, einheitliche quantitative Längenkodierung und gemeinsame Bezugsgrundlinie müssen als Diagrammmerkmale erhalten bleiben.",
-        "Prüfen, ob ein auf vorgegebene Kategorien und Einerschritte begrenzter Darstellungswechsel bereits ein belegter Teilanschluss von 37959 ist; die Auswahl ausdrücklich didaktisch kennzeichnen. Reines Zählen/Ordnen oder Mengenbilder nicht als Erstellen eines Diagramms zählen.",
-        "Bei belegtem Feinziel Zahlgrenze erst dann aus Zielzeile oder ausdrücklich aus Bandziel ableiten; alle Daten-, Skalen- und relevanten Zwischen-/Endwerte berücksichtigen. Keine Zahlenraumgrenze für das allgemeine Datenziel erfinden."
-      ]
-    },
     {
       "gs_id": "page912_1963",
       "scope": "Aktive Verwendung der neun Tabellen-/Diagrammbegriffe; Tabelle und acht übrige Begriffe getrennt entscheiden",
@@ -7843,6 +7822,42 @@
       ],
       "last_review": "MA-237",
       "resolution": "MA-237: Anschlussentscheidung187138 nach Prüfung beider FSP-Bänder abgeschlossen. Dauer, Anfang und Ende sowie das Ermitteln von Zeitspanne und Zeitpunkt sind positive zeitliche Voraussetzungen. Das Zeitermitteln ist nicht pauschal auf qualitative Leistungen beschränkt; der Text legt hierfür aber keine Minutenrechnung fest. Volle Uhrstunden und die umgangssprachliche Differenzierung halb/viertel/dreiviertel tragen keine allgemeine Minutenwert-Differenzbildung innerhalb einer Stunde. Allgemeine Subtraktion und Sachaufgabenstrategien tragen die Rechenoperation, belegen aber noch nicht die notwendige Übersetzung zweier Minutenpositionen in eine Dauer. Der qualitative Vorbezug bleibt MA-069 zugeordnet; keine erneute Zuordnung zur engeren Berechnungszeile allein durch Umbenennung. Minutengenaues Uhrablesen, Minutenmessung und die Beziehung 1h=60min sind konkret belegt. Uhrzeitpunkte, unmittelbar gemessene Dauern und berechnete Differenzen sind jedoch verschiedene Leistungen. Die ausdrücklich genannte Berechnung von Zeitspannen steht mit der Bemerkung in vollen Stunden. Diese Bemerkung ist eine empfohlene Konkretisierung, kein Verbot weiteren Unterrichts; sie liefert hier aber nur einen konkreten Beleg für Stundenrechnung. Eine zusätzliche Minutenberechnung wird nicht als amtlich gesichert ausgewiesen. MA-072, MA-075, MA-077 und MA-078 behalten ihre unterschiedlichen Gegenstände und Grenzen. Subtraktion bis100 und mathematische Sachverhaltsbearbeitung sind positive Voraussetzungen, ebenso Größenvorstellungen zur Zeit. Auch bei kleinen vorgegebenen Minutenwerten wäre die Differenz mathematisch berechenbar. Daraus folgt jedoch kein hinreichend spezifischer curricularer Nachweis für die zusätzlich erforderliche Deutung von Minutenpositionen als Dauer: Die Kombination würde den konkret belegten Stundenfall erweitern. Ein kleinerer Zahlenraum, fehlender identischer Wortlaut oder fehlende Karte sind ausdrücklich keine Ablehnungsgründe. Kein neuer direkter Anschluss bestätigt; die Vorleistungen bleiben eigenständig erhalten. Kein hinreichend spezifisch belegter direkter Anschluss für GS187138 in FSP1/2 oder3/4 bestätigt. Keine Behauptung, Minutenrechnung sei unzulässig oder für Lernende unmöglich. Dauererfassung, Uhrablesen, Dauermessung und Stundenrechnung bleiben belegte Vorleistungen; sie ersetzen den konkreten Minuten-Rechengegenstand nicht. Keine neue Zahlengrenze oder Aufgabenfolge abgeleitet."
+    },
+    {
+      "gs_id": "page912_1962",
+      "scope": "Erstellen von Säulen- und Balkendiagrammen: Grenze zwischen vorbereitender Mengendarstellung und einem fachlich belegten didaktischen Diagrammausschnitt",
+      "status": "resolved_with_documented_limits",
+      "reason": "FSP 1/2 belegt Umweltdaten darstellen 37959 unter Beherrschen 37931 sowie Mengendarstellungen 37937 und Mächtigkeitsfolgen 37818 unter Kennen 37804. Diese positiven Bezüge erlauben vorbereitende Darstellungen, legen aber die quantitative Kodierung als Säulen-/Balkenlänge, gemeinsame Bezugsgrundlinie und Zuordnung der Kategorien nicht fest. 3/4-Zahldarstellungen 35461/35463, Sachverhaltsdarstellungen 35509 und Tabellen im Tierwelt-Wahlbereich 35586 ergänzen mögliche Gegenbezüge, belegen diese Diagrammkonventionen ebenfalls nicht ausdrücklich. Es bleibt zu klären, ob ein enger, didaktisch ausgewählter Einerschritt-Diagrammausschnitt aus 37959 hinreichend getragen wird oder nur eine Vorläuferdarstellung ohne Diagramm-Zieldeckung. Fehlender identischer Wortlaut, fehlende Karte und kleinerer Zahlenraum sind für sich kein Ausschluss. Keine pauschale Nichtanschlussentscheidung.",
+      "candidate_ids": [
+        "page139_37804",
+        "page139_37818",
+        "page139_37931",
+        "page139_37937",
+        "page139_37959",
+        "page139_37896",
+        "page139_37898",
+        "page139_37908",
+        "page139_38017",
+        "page139_38019",
+        "page139_35432",
+        "page139_35434",
+        "page139_35461",
+        "page139_35463",
+        "page139_35504",
+        "page139_35509",
+        "page139_35582",
+        "page139_35586",
+        "page139_37739",
+        "page139_35415"
+      ],
+      "review_file": "review_batch_075.json",
+      "follow_up_checks": [
+        "Säule und Balken getrennt prüfen: Zuordnung von Kategorie und Häufigkeit, einheitliche quantitative Längenkodierung und gemeinsame Bezugsgrundlinie müssen als Diagrammmerkmale erhalten bleiben.",
+        "Prüfen, ob ein auf vorgegebene Kategorien und Einerschritte begrenzter Darstellungswechsel bereits ein belegter Teilanschluss von 37959 ist; die Auswahl ausdrücklich didaktisch kennzeichnen. Reines Zählen/Ordnen oder Mengenbilder nicht als Erstellen eines Diagramms zählen.",
+        "Bei belegtem Feinziel Zahlgrenze erst dann aus Zielzeile oder ausdrücklich aus Bandziel ableiten; alle Daten-, Skalen- und relevanten Zwischen-/Endwerte berücksichtigen. Keine Zahlenraumgrenze für das allgemeine Datenziel erfinden."
+      ],
+      "last_review": "MA-238",
+      "resolution": "MA-238:1962 mit didaktisch begrenztem AnschlussMA160 abgeschlossen. Stufenbandpassender Teilanschluss GS1/2 → FSP1/2: bereits geklärte Anzahldaten im Naturkontext in einem vollständig geklärten Diagrammrahmen durch passende Säulenhöhen oder Balkenlängen darstellen. GS1962 unter Kennen1959; FSP37959 unter Beherrschen37931. Die quantitative Darstellung ist ausdrücklich belegt, die konkrete Diagrammform didaktisch gewählt. Kategorien, gemeinsame Nullgrundlinie, einheitliche Einerschrittskala und Orientierung sind Voraussetzungen; erst die vom Kind hergestellten passenden Höhen/Längen bilden die Daten ab. Dadurch entsteht ein echter Diagrammausschnitt, nicht bloß eine sortierte Menge. GS-Zielzeile1962 und FSP37959 nennen keine eigene Zahlengrenze. FSP bis20 wird aus Bandziel37739 didaktisch abgeleitet; GS bis20 ist hier didaktisch gewählt, keine amtliche GS-Datengrenze. Keine vollständige GS-Zieldeckung: keine selbstständige Wahl oder Konstruktion von Achsen, Skala, Kategorien oder Diagrammtyp, keine anderen Skalierungen, relativen Häufigkeiten, eigenen Erhebungen oder Fachwortpflichten. FSP37959 nennt keine Diagrammform ausdrücklich; das ausgewählte Einerschritt-Diagramm ist eine didaktische Konkretisierung des Darstellens von Anzahldaten, keine amtliche Forderung nach Säulen- und Balkendiagrammen. FSP1/2-37959 ist der stufengleiche Hauptbeleg;37937 und37818 stützen Mengenrepräsentation/Vergleich, reichen allein aber nicht als Diagrammnachweis.37908 nennt Tabelle als Bemerkung,38019 grafische Rechenformate, nicht automatisch Daten-Diagramme. FSP3/4-35461/35463 stützen Zahldarstellungen,35504/35509 mathematisches Darstellen und35582/35586 Tierweltdaten/Tabellen; diese weiterführenden Kandidaten werden nicht benötigt, weil der eng eingegrenzte Daten-Darstellungsanschluss bereits im Band1/2 getragen wird. Spiegelachse35434 ist keine Diagrammachse. Spätere Diagramm-/Statistikziele37723/39003 werden nicht auf1/2 oder3/4 vorgezogen. Der fehlende ausdrückliche Diagrammname schließt eine gekennzeichnete didaktische Darstellungsauswahl nicht aus. Die Konventionen werden als geklärte Voraussetzungen ausgewiesen; frei konstruierte Diagramme bleiben außerhalb der belegten Teildeckung."
     }
   ],
   "learning_level_reviews": {
@@ -8297,6 +8312,14 @@
       "cards": [],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Kein hinreichend spezifisch belegter direkter Anschluss für GS187138 in FSP1/2 oder3/4 bestätigt. Keine Behauptung, Minutenrechnung sei unzulässig oder für Lernende unmöglich. Dauererfassung, Uhrablesen, Dauermessung und Stundenrechnung bleiben belegte Vorleistungen; sie ersetzen den konkreten Minuten-Rechengegenstand nicht. Keine neue Zahlengrenze oder Aufgabenfolge abgeleitet."
+    },
+    "page912_1962": {
+      "review": "MA-238",
+      "cards": [
+        "MA-160"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine vollständige GS-Zieldeckung: keine selbstständige Wahl oder Konstruktion von Achsen, Skala, Kategorien oder Diagrammtyp, keine anderen Skalierungen, relativen Häufigkeiten, eigenen Erhebungen oder Fachwortpflichten. FSP37959 nennt keine Diagrammform ausdrücklich; das ausgewählte Einerschritt-Diagramm ist eine didaktische Konkretisierung des Darstellens von Anzahldaten, keine amtliche Forderung nach Säulen- und Balkendiagrammen."
     }
   },
   "user_requested_priority": {
@@ -8326,16 +8349,16 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 75,
+      "decided_with_limits": 76,
       "closure_review_required": 172,
-      "open_connection_decision": 9,
-      "pending_row_decisions": 414,
+      "open_connection_decision": 8,
+      "pending_row_decisions": 413,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 39,
+          "decided_with_limits": 40,
           "closure_review_required": 107,
-          "open_connection_decision": 6
+          "open_connection_decision": 5
         },
         "3": {
           "closure_review_required": 63,

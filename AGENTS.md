@@ -1051,3 +1051,10 @@ GS1/2-187138 Zeitspannenberechnung innerhalb derselben Stunde abschließen: Minu
 MA237 schließt187138 ab: Minutenberechnung innerhalb derselben Stunde nach Prüfung beider FSP-Bänder ohne hinreichend spezifischen direkten Beleg entschieden; Dauer-, Ablese-, Mess- und Stundenanschlüsse bleiben erhalten.159 Karten und352 Quellenanker,App1.504 unverändert. Registerfragen10→9; ausstehende Zeilenentscheidungen415→414 (233 ohne Einzelzeilenaudit,9 konkrete Fragen,172 Alt-Abschlussstatus).75 von489 Zeilen abschließend entschieden.
 
 GS1/2-1962 Säulen- und Balkendiagramme abschließen: FSP1/2 Umweltdaten darstellen37959 gegen quantitative Längenkodierung, gemeinsame Grundlinie und Kategorienzuordnung prüfen; einen didaktisch begrenzten Einerschritt-Ausschnitt nicht allein wegen fehlender wörtlicher Diagrammnennung verwerfen. Beide FSP-Bänder prüfen; bei Beleg Kartenintegration und Tests im selben Paket, sonst begründete Grenze. Danach Fachbegriffe1963. Deutsch bleibt abgeschlossen.
+
+
+## MA-238 · Anzahldaten in einem geklärten Diagrammrahmen
+
+MA238 schließt1962 ab:MA160 stellt Anzahldaten im geklärten Säulen-/Balkendiagrammrahmen dar; Diagrammform didaktisch konkretisiert, FSP1/2 bis20 aus Bandziel abgeleitet.160 Karten,124 stufengleich/36 stufenübergreifend,353 Quellenanker. Registerfragen9→8; ausstehende Zeilenentscheidungen414→413 (233 ohne Einzelzeilenaudit,8 konkrete Fragen,172 Alt-Abschlussstatus).76 von489 Zeilen abschließend entschieden. App1.505.
+
+GS1/2-1963 neun Tabellen-/Diagrammbegriffe einzeln abschließen. Tabelle zuMA080 und Säulen-/Balkendiagramm zuMA160 in ihrer tatsächlichen Belegart prüfen; Inhaltsanschluss nicht automatisch als amtliche Fachwortpflicht ausgeben. Spalte, Zeile, Zelle, Kopfspalte, Kopfzeile und Achse gesondert prüfen; Spiegelachse ist keine Diagrammachse. Beide FSP-Bänder, Sprachziele und notwendige Kartenintegration im selben Paket. Deutsch bleibt abgeschlossen.

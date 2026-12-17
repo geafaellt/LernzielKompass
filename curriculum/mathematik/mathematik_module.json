@@ -1,7 +1,7 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-16.2",
-  "checked_on": "2026-12-15",
+  "version": "MA-2026-12-17.1",
+  "checked_on": "2026-12-17",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
   "areas": [
@@ -2221,6 +2221,12 @@
       "id": "Q-MA-page912_187120",
       "title": "GS Mathematik1/2 · Einheitenwahl und Umrechnen mit Bemerkungsaspekten",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187120",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_1962",
+      "title": "GS Mathematik1/2 · Säulen- und Balkendiagramm erstellen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1962",
       "version": "2026"
     }
   ],
@@ -15398,6 +15404,82 @@
         "gs_remark_anchors": [
           "page912_187120"
         ]
+      }
+    },
+    {
+      "id": "MA-160",
+      "subject": "Mathematik",
+      "theme": "Anzahldaten als Säulenhöhen oder Balkenlängen darstellen",
+      "app_area": "MA-page912_1755",
+      "status": "Begrenzter Anschluss · vorstrukturierter Diagrammrahmen · didaktische Konkretisierung",
+      "gs_anchor": "GS1/2 · Daten und Zufall · Erstellen von Säulen- und Balkendiagramm1962 unter Kennen1959; nur Datenkörper im geklärten Rahmen",
+      "fsp_anchor": "FSP1/2 · Natur entdecken und erleben · Darstellen von Umweltdaten37959 unter Beherrschen37931; Diagrammform didaktisch ausgewählt",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Beherrschen",
+      "operator_relation": "GS: Kennen · FSP: Beherrschen. Stufenbandpassender Teilanschluss GS1/2 → FSP1/2: bereits geklärte Anzahldaten im Naturkontext in einem vollständig geklärten Diagrammrahmen durch passende Säulenhöhen oder Balkenlängen darstellen. GS1962 unter Kennen1959; FSP37959 unter Beherrschen37931. Die quantitative Darstellung ist ausdrücklich belegt, die konkrete Diagrammform didaktisch gewählt. Kategorien, gemeinsame Nullgrundlinie, einheitliche Einerschrittskala und Orientierung sind Voraussetzungen; erst die vom Kind hergestellten passenden Höhen/Längen bilden die Daten ab. Dadurch entsteht ein echter Diagrammausschnitt, nicht bloß eine sortierte Menge. GS-Zielzeile1962 und FSP37959 nennen keine eigene Zahlengrenze. FSP bis 20 wird aus Bandziel37739 didaktisch abgeleitet; GS bis 20 ist hier didaktisch gewählt, keine amtliche GS-Datengrenze. Keine vollständige GS-Zieldeckung: keine selbstständige Wahl oder Konstruktion von Achsen, Skala, Kategorien oder Diagrammtyp, keine anderen Skalierungen, relativen Häufigkeiten, eigenen Erhebungen oder Fachwortpflichten. FSP37959 nennt keine Diagrammform ausdrücklich; das ausgewählte Einerschritt-Diagramm ist eine didaktische Konkretisierung des Darstellens von Anzahldaten, keine amtliche Forderung nach Säulen- und Balkendiagrammen.",
+      "gs_target_ids": [
+        "page912_1959",
+        "page912_1962"
+      ],
+      "fsp_target_ids": [
+        "page139_37931",
+        "page139_37959"
+      ],
+      "context_source_ids": [
+        "Q-MA-page139_37739"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1959",
+        "Q-MA-page912_1962",
+        "Q-MA-page139_37931",
+        "Q-MA-page139_37959",
+        "Q-MA-page139_37739"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "1/2"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufenbandpassender Teilanschluss GS1/2 → FSP1/2: bereits geklärte Anzahldaten im Naturkontext in einem vollständig geklärten Diagrammrahmen durch passende Säulenhöhen oder Balkenlängen darstellen. GS1962 unter Kennen1959; FSP37959 unter Beherrschen37931. Die quantitative Darstellung ist ausdrücklich belegt, die konkrete Diagrammform didaktisch gewählt. Kategorien, gemeinsame Nullgrundlinie, einheitliche Einerschrittskala und Orientierung sind Voraussetzungen; erst die vom Kind hergestellten passenden Höhen/Längen bilden die Daten ab. Dadurch entsteht ein echter Diagrammausschnitt, nicht bloß eine sortierte Menge. GS-Zielzeile1962 und FSP37959 nennen keine eigene Zahlengrenze. FSP bis 20 wird aus Bandziel37739 didaktisch abgeleitet; GS bis 20 ist hier didaktisch gewählt, keine amtliche GS-Datengrenze. Keine vollständige GS-Zieldeckung: keine selbstständige Wahl oder Konstruktion von Achsen, Skala, Kategorien oder Diagrammtyp, keine anderen Skalierungen, relativen Häufigkeiten, eigenen Erhebungen oder Fachwortpflichten. FSP37959 nennt keine Diagrammform ausdrücklich; das ausgewählte Einerschritt-Diagramm ist eine didaktische Konkretisierung des Darstellens von Anzahldaten, keine amtliche Forderung nach Säulen- und Balkendiagrammen.",
+      "shared_object_suggestion": "Die eindeutige Zuordnung von Kategorien und Anzahlen zu Säulenhöhen oder Balkenlängen ab einer gemeinsamen Nullgrundlinie.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind stellt bereits geklärte Anzahldaten in einem vorstrukturierten Säulen- oder Balkendiagramm durch passende Höhen beziehungsweise Längen dar, im didaktisch gewählten Zahlenraum bis 20.",
+          "criterion": "Jede bekannte Kategorie erhält den passenden Datenkörper: bei Säulen entspricht die Höhe, bei Balken die horizontale Länge ihrer Anzahl. Alle beginnen an derselben Nullgrundlinie; die geklärte gleichmäßige Einerschrittskala gilt für alle Kategorien. Gleiche Anzahlen ergeben gleiche Höhen beziehungsweise Längen. Bei Anzahl 0 bleibt die Kategorie sichtbar, ohne positiven Datenkörper. Kategorienzuordnung und bereits geklärte gleichartige Breiten/Abstände bleiben erhalten. Alle Anzahlen, Skalenwerte, die Anzahl der Kategorien und relevante Zwischen-/Endwerte bleiben bis 20; auch der Gesamtumfang des geklärten Datensatzes beträgt höchstens 20 Objekte. Keine zusätzliche Summenberechnung, Umrechnung, Erhebung oder eigenständige Achsen-/Skalenkonstruktion verlangen.",
+          "status": "Didaktischer Teilbereich des Erstellens1962 unter Kennen1959; Diagrammrahmen vorab geklärt, bis 20 keine amtliche GS-Obergrenze."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind stellt bereits geklärte Anzahldaten im Naturkontext sicher durch passende Säulenhöhen oder Balkenlängen in einem geklärten Diagrammrahmen dar, bis 20.",
+          "criterion": "Jede bekannte Kategorie erhält den passenden Datenkörper: bei Säulen entspricht die Höhe, bei Balken die horizontale Länge ihrer Anzahl. Alle beginnen an derselben Nullgrundlinie; die geklärte gleichmäßige Einerschrittskala gilt für alle Kategorien. Gleiche Anzahlen ergeben gleiche Höhen beziehungsweise Längen. Bei Anzahl 0 bleibt die Kategorie sichtbar, ohne positiven Datenkörper. Kategorienzuordnung und bereits geklärte gleichartige Breiten/Abstände bleiben erhalten. Alle Anzahlen, Skalenwerte, die Anzahl der Kategorien und relevante Zwischen-/Endwerte bleiben bis 20; auch der Gesamtumfang des geklärten Datensatzes beträgt höchstens 20 Objekte. Keine zusätzliche Summenberechnung, Umrechnung, Erhebung oder eigenständige Achsen-/Skalenkonstruktion verlangen.",
+          "status": "Didaktische Konkretisierung des Darstellens37959 unter Beherrschen37931. Diagrammkonventionen vorab geklärt; keine ausdrücklich amtliche Diagrammkompetenz. Bis20 aus übergreifendem Bandziel37739 abgeleitet.",
+          "scope_status": "derived",
+          "range_max": 20
+        }
+      ],
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Anzahldaten bis 20 · didaktisch abgeleitet · geklärter Diagrammrahmen",
+        "detail": "FSP37959 und GS1962 nennen keine eigene Zahlenraumobergrenze. Das FSP-Bandziel37739 nennt Zahlaufbau bis 20; daraus wird der Zahlenrahmen didaktisch auf Anzahldaten und ihre Darstellung übertragen. Gesamtumfang, Kategorienzahl und Einerschrittskala sind zusätzliche didaktische Begrenzungen. GS bis 20 ist für dieses Feinziel gewählt, keine amtliche GS-Datengrenze.",
+        "max_value": 20,
+        "source_ids": [
+          "Q-MA-page139_37739",
+          "Q-MA-page139_37959"
+        ],
+        "planning_rule": "Vor Verwendung einen vertrauten Naturdatensatz mit eindeutig geklärten Kategorien und nichtnegativen ganzen Anzahlen festlegen. Jede Beobachtung gehört genau einer Kategorie an; gesamter Datensatz höchstens 20 Objekte, Kategorienzahl höchstens 20. Alle Daten-, Skalen- und relevanten Zwischen-/Endwerte bleiben bis 20. Orientierung, Kategorienbeschriftung, gemeinsame Nullgrundlinie, einheitliche Einerschrittskala sowie gleiche Breiten und Abstände sind bereits geklärt. Säule: Höhe; Balken: horizontale Länge; keine Flächen- oder Größenkodierung durch unterschiedliche Breiten. Nullhäufigkeit erhält die Kategorie ohne positiven Datenkörper. Keine neuen Rechnungen, Skalierungswahl, Umfragen, relativen Häufigkeiten oder selbstständige Achsenkonstruktion hinzufügen. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft. Eigene Entwürfe bleiben erhalten und sind gesondert fachlich zu prüfen; Freitext ist nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "1962 fordert beide Diagrammformen unter Kennen1959. Gewählt ist die Darstellung der Datenkörper im vorstrukturierten Rahmen, vertikal oder horizontal; kein vollständiges selbstständiges Erstellen.1959 nur Hauptzielkontext.",
+        "fsp": "37959 belegt Darstellen und Veranschaulichen von Umweltdaten unter Beherrschen37931. Die spezifische Kodierung als Säulenhöhe oder Balkenlänge steht nicht wörtlich im Plan und ist didaktisch konkretisiert. Vorgeklärte Kategorien, Nullgrundlinie und Einerschrittskala verhindern, dass zusätzliche selbstständige Diagrammkonventionen als amtliches Ziel ausgegeben werden.37739 begründet nur den abgeleiteten Zahlenrahmen.",
+        "context_only_gs_ids": [
+          "page912_1959"
+        ],
+        "fsp_remark_anchors": []
       }
     }
   ]

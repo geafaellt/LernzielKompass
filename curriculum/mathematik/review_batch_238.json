@@ -1,0 +1,125 @@
+{
+  "id": "MA-238",
+  "date": "2026-12-17",
+  "base_commit": "ee3a161a6c206e1179a791ad1564b2fd77756230",
+  "status": "resolved_with_documented_limits",
+  "decision": "MA-238:1962 mit didaktisch begrenztem AnschlussMA160 abgeschlossen. Stufenbandpassender Teilanschluss GS1/2 → FSP1/2: bereits geklärte Anzahldaten im Naturkontext in einem vollständig geklärten Diagrammrahmen durch passende Säulenhöhen oder Balkenlängen darstellen. GS1962 unter Kennen1959; FSP37959 unter Beherrschen37931. Die quantitative Darstellung ist ausdrücklich belegt, die konkrete Diagrammform didaktisch gewählt. Kategorien, gemeinsame Nullgrundlinie, einheitliche Einerschrittskala und Orientierung sind Voraussetzungen; erst die vom Kind hergestellten passenden Höhen/Längen bilden die Daten ab. Dadurch entsteht ein echter Diagrammausschnitt, nicht bloß eine sortierte Menge. GS-Zielzeile1962 und FSP37959 nennen keine eigene Zahlengrenze. FSP bis20 wird aus Bandziel37739 didaktisch abgeleitet; GS bis20 ist hier didaktisch gewählt, keine amtliche GS-Datengrenze. Keine vollständige GS-Zieldeckung: keine selbstständige Wahl oder Konstruktion von Achsen, Skala, Kategorien oder Diagrammtyp, keine anderen Skalierungen, relativen Häufigkeiten, eigenen Erhebungen oder Fachwortpflichten. FSP37959 nennt keine Diagrammform ausdrücklich; das ausgewählte Einerschritt-Diagramm ist eine didaktische Konkretisierung des Darstellens von Anzahldaten, keine amtliche Forderung nach Säulen- und Balkendiagrammen. FSP1/2-37959 ist der stufengleiche Hauptbeleg;37937 und37818 stützen Mengenrepräsentation/Vergleich, reichen allein aber nicht als Diagrammnachweis.37908 nennt Tabelle als Bemerkung,38019 grafische Rechenformate, nicht automatisch Daten-Diagramme. FSP3/4-35461/35463 stützen Zahldarstellungen,35504/35509 mathematisches Darstellen und35582/35586 Tierweltdaten/Tabellen; diese weiterführenden Kandidaten werden nicht benötigt, weil der eng eingegrenzte Daten-Darstellungsanschluss bereits im Band1/2 getragen wird. Spiegelachse35434 ist keine Diagrammachse. Spätere Diagramm-/Statistikziele37723/39003 werden nicht auf1/2 oder3/4 vorgezogen. Der fehlende ausdrückliche Diagrammname schließt eine gekennzeichnete didaktische Darstellungsauswahl nicht aus. Die Konventionen werden als geklärte Voraussetzungen ausgewiesen; frei konstruierte Diagramme bleiben außerhalb der belegten Teildeckung.",
+  "source_review": {
+    "checked_online": true,
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1962",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37959",
+    "method": "Amtliche HTML-Fassungen2026/2019, beide Stufenbänder, Zielhierarchie und Lernzieledefinitionen geprüft;MA075 gegengeprüft. Keine neue PDF-Bildprüfung.",
+    "candidate_decision": "FSP1/2-37959 ist der stufengleiche Hauptbeleg;37937 und37818 stützen Mengenrepräsentation/Vergleich, reichen allein aber nicht als Diagrammnachweis.37908 nennt Tabelle als Bemerkung,38019 grafische Rechenformate, nicht automatisch Daten-Diagramme. FSP3/4-35461/35463 stützen Zahldarstellungen,35504/35509 mathematisches Darstellen und35582/35586 Tierweltdaten/Tabellen; diese weiterführenden Kandidaten werden nicht benötigt, weil der eng eingegrenzte Daten-Darstellungsanschluss bereits im Band1/2 getragen wird. Spiegelachse35434 ist keine Diagrammachse. Spätere Diagramm-/Statistikziele37723/39003 werden nicht auf1/2 oder3/4 vorgezogen. Der fehlende ausdrückliche Diagrammname schließt eine gekennzeichnete didaktische Darstellungsauswahl nicht aus. Die Konventionen werden als geklärte Voraussetzungen ausgewiesen; frei konstruierte Diagramme bleiben außerhalb der belegten Teildeckung."
+  },
+  "aspects": [
+    {
+      "aspect": "Säulen",
+      "decision": "Kategorienzuordnung und Häufigkeit als Höhe ab gemeinsamer Nullgrundlinie; Einerschrittskala und Rahmen geklärt, Datenkörper vom Kind erstellt."
+    },
+    {
+      "aspect": "Balken",
+      "decision": "Kategorienzuordnung und Häufigkeit als horizontale Länge ab gemeinsamer Nullgrundlinie; Einerschrittskala und Rahmen geklärt, Datenkörper vom Kind erstellt."
+    },
+    {
+      "aspect": "Grenzen",
+      "decision": "Keine vollständige GS-Zieldeckung: keine selbstständige Wahl oder Konstruktion von Achsen, Skala, Kategorien oder Diagrammtyp, keine anderen Skalierungen, relativen Häufigkeiten, eigenen Erhebungen oder Fachwortpflichten. FSP37959 nennt keine Diagrammform ausdrücklich; das ausgewählte Einerschritt-Diagramm ist eine didaktische Konkretisierung des Darstellens von Anzahldaten, keine amtliche Forderung nach Säulen- und Balkendiagrammen."
+    }
+  ],
+  "existing_card_review": {
+    "MA-079": "Erhebung/Ordnung bleibt eigenständig; kein automatischer Diagrammabschluss.",
+    "MA-080": "Additiver Tabellenweg bleibt unverändert; Tabelle ist kein Diagramm."
+  },
+  "new_cards": [
+    "MA-160"
+  ],
+  "modified_cards": [],
+  "scope_review": {
+    "status": "derived",
+    "summary": "Anzahldaten bis 20 · didaktisch abgeleitet · geklärter Diagrammrahmen",
+    "detail": "FSP37959 und GS1962 nennen keine eigene Zahlenraumobergrenze. Das FSP-Bandziel37739 nennt Zahlaufbau bis 20; daraus wird der Zahlenrahmen didaktisch auf Anzahldaten und ihre Darstellung übertragen. Gesamtumfang, Kategorienzahl und Einerschrittskala sind zusätzliche didaktische Begrenzungen. GS bis 20 ist für dieses Feinziel gewählt, keine amtliche GS-Datengrenze.",
+    "max_value": 20,
+    "source_ids": [
+      "Q-MA-page139_37739",
+      "Q-MA-page139_37959"
+    ],
+    "planning_rule": "Vor Verwendung einen vertrauten Naturdatensatz mit eindeutig geklärten Kategorien und nichtnegativen ganzen Anzahlen festlegen. Jede Beobachtung gehört genau einer Kategorie an; gesamter Datensatz höchstens 20 Objekte, Kategorienzahl höchstens 20. Alle Daten-, Skalen- und relevanten Zwischen-/Endwerte bleiben bis 20. Orientierung, Kategorienbeschriftung, gemeinsame Nullgrundlinie, einheitliche Einerschrittskala sowie gleiche Breiten und Abstände sind bereits geklärt. Säule: Höhe; Balken: horizontale Länge; keine Flächen- oder Größenkodierung durch unterschiedliche Breiten. Nullhäufigkeit erhält die Kategorie ohne positiven Datenkörper. Keine neuen Rechnungen, Skalierungswahl, Umfragen, relativen Häufigkeiten oder selbstständige Achsenkonstruktion hinzufügen. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt die Lehrkraft. Eigene Entwürfe bleiben erhalten und sind gesondert fachlich zu prüfen; Freitext ist nicht automatisch validiert."
+  },
+  "counts": {
+    "cards": 160,
+    "sources": 353,
+    "open_questions": 8,
+    "new_first_reviews": 0,
+    "newly_closed_row_decisions": 1
+  },
+  "individual_review_counts_before": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 75,
+    "closure_review_required": 172,
+    "open_connection_decision": 9,
+    "pending_row_decisions": 414,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 39,
+        "closure_review_required": 107,
+        "open_connection_decision": 6
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "individual_review_counts_after": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 76,
+    "closure_review_required": 172,
+    "open_connection_decision": 8,
+    "pending_row_decisions": 413,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 40,
+        "closure_review_required": 107,
+        "open_connection_decision": 5
+      },
+      "3": {
+        "closure_review_required": 63,
+        "open_connection_decision": 3,
+        "decided_with_limits": 34,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "next_step": "GS1/2-1963 neun Tabellen-/Diagrammbegriffe einzeln abschließen. Tabelle zuMA080 und Säulen-/Balkendiagramm zuMA160 in ihrer tatsächlichen Belegart prüfen; Inhaltsanschluss nicht automatisch als amtliche Fachwortpflicht ausgeben. Spalte, Zeile, Zelle, Kopfspalte, Kopfzeile und Achse gesondert prüfen; Spiegelachse ist keine Diagrammachse. Beide FSP-Bänder, Sprachziele und notwendige Kartenintegration im selben Paket. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "scripts/update-mathematik.py": "passed",
+    "scripts/check-deutsch.py": "passed",
+    "scripts/prepare-pages.py": "passed",
+    "scripts/check-mathematik.py": "passed",
+    "scripts/test-mathematik-scope.py": "passed",
+    "scripts/check-mathematik-inventory.py": "passed",
+    "scripts/check-mathematik-live-ma-238.cjs (local)": "passed",
+    "existing_cards": "Alle159 Bestandskarten unverändert; Deutsch und Sachunterricht unverändert.",
+    "browser_scope": "Gesamtlauf160 Karten und gezielterMA160-Lauf lokal bestanden: Quellen, Ebenen, Scope auf Karte/Zielen/Output, Übernahme, leere Aufgaben/Hilfsmittel, Erhalt eigener Entwürfe, mobile320/390.",
+    "scripts/check-mathematik-browser.cjs": "passed:160 cards"
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.505"
+  }
+}
