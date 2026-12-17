@@ -313,10 +313,21 @@
     ],
     "result": "162 Mathematikkarten/361 Quellenlinks geprüft. Vollständiger lokaler Browserlauf plus MA094-Ziellauf einschließlich Karten/Ziele/Output, Quellen, unveränderte Lehrkrafttexte, leere Aufgaben/Hilfsmittel, Fächertrennung und Mobilbreiten320/390 erfolgreich.161 andere Bestandskarten inhaltlich unverändert; Deutsch178 Karten/117 Blöcke bestanden.",
     "inventory": "489 eindeutigeGS-Zeilen; nur187161 neu im Abschlussstatus. Hauptzielkontexte nicht zusätzlich gezählt.",
-    "live_browser": "pending"
+    "live_browser": "passed",
+    "upload_integrity": "Alle11 Git-Blobs entsprechen bytegenau den geprüften lokalen Dateien."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.509"
+    "batch": "MA-242",
+    "status": "published_and_verified",
+    "commit": "bc4200526d7c2beb34f0ac9ecd1e40e3fc241260",
+    "branch": "main",
+    "pages_run": 50025530667,
+    "pages_status": "success",
+    "app_changed": true,
+    "app_version": "1.509",
+    "live_sha256": "b15d9b06efa0a00711b18a33a48046647f429f2a4cb644a86c1f6b526ed8e203",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Vollständiger lokaler Lauf162 Karten bestanden; MA094-Ziellauf lokal und live bestanden, einschließlich Geltungsbereich in Karte/Zielen/Output, Quellen, mobilen Breiten320/390, unveränderten Lehrkraftentwürfen und leeren Aufgaben/Hilfsmitteln.",
+    "source_limit": "Amtliche HTML-Fassungen erneut geprüft; keine neue PDF-Bildprüfung."
   }
 }
