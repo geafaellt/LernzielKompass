@@ -363,10 +363,21 @@
       "scripts/check-mathematik-live-ma-240.cjs"
     ],
     "result": "161 Mathematikkarten/358 Quellenlinks geprüft. Vollständiger lokaler Browserlauf plus MA161-Ziellauf einschließlich Karten/Ziele/Output, Quellen, unveränderte Lehrkrafttexte, leere Aufgaben/Hilfsmittel, Fächertrennung und Mobilbreiten320/390 erfolgreich. 160 Bestandskarten inhaltlich unverändert; Deutsch178 Karten/117 Blöcke bestanden.",
-    "live_browser": "pending"
+    "live_browser": "passed",
+    "upload_integrity": "Alle12 Git-Blobs entsprechen den lokalen Dateien nach CSV-Zeilenendennormalisierung; Mathematikprüfung danach erneut bestanden."
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.507"
+    "batch": "MA-240",
+    "status": "published_and_verified",
+    "commit": "b8c556af91888c7d50fc848b419ad8a19597ef6d",
+    "branch": "main",
+    "pages_run": 50013884626,
+    "pages_status": "success",
+    "app_changed": true,
+    "app_version": "1.507",
+    "live_sha256": "2e2481b43714335545dc41469974fd1c4274f1c16ac298a5ff49a4fc24fefe67",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Vollständiger lokaler Lauf161 Karten bestanden; MA161-Ziellauf lokal und live bestanden, einschließlich Geltungsbereich in Karte/Zielen/Output, Quellen, mobilen Breiten320/390, unveränderten Lehrkraftentwürfen und leeren Aufgaben/Hilfsmitteln.",
+    "source_limit": "Amtliche HTML-Fassungen erneut geprüft; keine neue PDF-Bildprüfung."
   }
 }
