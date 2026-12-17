@@ -116,10 +116,21 @@
     "scripts/check-mathematik-live-ma-238.cjs (local)": "passed",
     "existing_cards": "Alle159 Bestandskarten unverändert; Deutsch und Sachunterricht unverändert.",
     "browser_scope": "Gesamtlauf160 Karten und gezielterMA160-Lauf lokal bestanden: Quellen, Ebenen, Scope auf Karte/Zielen/Output, Übernahme, leere Aufgaben/Hilfsmittel, Erhalt eigener Entwürfe, mobile320/390.",
-    "scripts/check-mathematik-browser.cjs": "passed:160 cards"
+    "scripts/check-mathematik-browser.cjs": "passed:160 cards",
+    "scripts/check-mathematik-live-ma-238.cjs (live)": "passed"
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.505"
+    "batch": "MA-238",
+    "status": "published_verified",
+    "commit": "c388dee9ba2a88036d6a90eab0473e2685376da0",
+    "branch": "main",
+    "pages_run": 49986930723,
+    "pages_status": "success",
+    "app_changed": true,
+    "app_version": "1.505",
+    "live_sha256": "395493ad2a60ac1ca6b360364aedbcb8f9b2303f8fbde091ac62e64a1fbc7812",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Gesamtlauf160 Karten lokal bestanden; gezielterMA160-Lauf lokal und live bestanden, einschließlich Scope auf Karte/Zielen/Output, Quellen, Ebenen, eigener Entwürfe und mobiler Anzeige.",
+    "source_limit": "Amtliche HTML-Fassungen geprüft; keine neue PDF-Bildprüfung."
   }
 }
