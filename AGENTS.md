@@ -1100,3 +1100,10 @@ GS3-187197 Beschreiben, Vergleichen und Bewerten verschiedener Rechenwege und No
 MA244 schließt die letzte Registerfrage187197 mit belegter Teildeckung aufMA120/121/122 und dokumentierten Grenzen des eigenständigen Notations-/Effizienzvergleichs ab. Keine neue Karte, keine App-Änderung:163 Mathematikkarten,362 Quellenanker,App1.510. Registerfragen1→0; tatsächlich ausstehende Einzelzeilenentscheidungen405→404:233 ohne Einzelzeilenaudit und171 mit noch zu klärendem Alt-Abschlussstatus.85 von489 Zeilen abschließend entschieden. Null Registerfragen bedeutet ausdrücklich nicht Abschluss des Gesamtabgleichs.
 
 GS1/2 Hauptziel1833 und Unterzeile1834 als erstes zusammenhängendes Paket der171 alten Abschlussstatus fachlich prüfen. Vorhandene Karten und alte Restangaben zu Zahlbedeutungen gegen beide FSP-Bänder abgleichen; Teildeckung, abgeschlossene Grenzen und wirklich ungeklärte Entscheidungen trennen. Danach weitere Zeilen des Zahlblocks, anschließend fehlende Einzelzeilenaudits; insgesamt404 ausstehende Entscheidungen. Keine neue Registerfrage allein wegen fehlender vollständiger Deckung. Deutsch bleibt abgeschlossen.
+
+
+## MA-245 · Zahlbedeutung und Zahlenschreibweise getrennt
+
+MA245 klärt zwei alte Abschlussstatus: Hauptziel1833 als Rahmenentscheidung ohne Mitabschluss seiner Kinderzeilen und1834 mit begrenzter Bedeutungsdeutung aufMA013. KarteMA013 präzisiert Zahlfunktion, Schreibweisen und fehlende allgemeine FSP-Obergrenze; GS bis100 ausdrücklich.163 Karten,362 Quellenanker unverändert. Ausstehende Entscheidungen404→402:233 ohne Einzelzeilenaudit,169 alte Abschlussstatus,0 Registerfragen.87 von489 Zeilen abschließend entschieden. App1.511; Deutsch bleibt abgeschlossen.
+
+GS1/2-187038 und187039 Lesen/Sprechen/Schreiben von Zahlen und Zahlwörtern als zusammenhängendes Alt-Abschlusspaket prüfen: bestehendeMA012, Zahlwortgrenzen ausMA112 und beide FSP-Bänder getrennt betrachten. Keine bloße Zeichenleseleistung als Bedeutungsdeutung1834 zählen. Danach1835/187041 Zahlaspekte. Noch402 Einzelzeilenentscheidungen:233 fehlende Audits,169 Alt-Abschlussstatus; Registerfragen0. Deutsch bleibt abgeschlossen.
