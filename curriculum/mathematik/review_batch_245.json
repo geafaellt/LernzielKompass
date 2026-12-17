@@ -106,7 +106,7 @@
   },
   "next_step": "GS1/2-187038 und187039 Lesen/Sprechen/Schreiben von Zahlen und Zahlwörtern als zusammenhängendes Alt-Abschlusspaket prüfen: bestehendeMA012, Zahlwortgrenzen ausMA112 und beide FSP-Bänder getrennt betrachten. Keine bloße Zeichenleseleistung als Bedeutungsdeutung1834 zählen. Danach1835/187041 Zahlaspekte. Noch402 Einzelzeilenentscheidungen:233 fehlende Audits,169 Alt-Abschlussstatus; Registerfragen0. Deutsch bleibt abgeschlossen.",
   "tests": {
-    "status": "local_passed",
+    "status": "local_and_live_passed",
     "data_checks": {
       "update-mathematik.py": {
         "exit": 0,
@@ -132,11 +132,22 @@
     "browser": "Vollständiger lokaler Mathematiklauf und gezielter MA013-Lauf einschließlich Quellen, Scope auf Karte/Zielen/Output, leeren Aufgaben/Hilfsmitteln, eigenen Entwürfen und mobilen Ansichten bestanden.",
     "correction": "Erster Prüflauf erkannte einen nicht unterstützten number_range_alignment-Typ für einen fachspezifischen Geltungsbereich. Das nur für numerisch reduzierte Bereiche vorgesehene Feld wurde entfernt; GS100/FSP ohne allgemeine Obergrenze stehen ausdrücklich im Scope und Kartenhinweis. Prüfregeln unverändert, erneuter vollständiger Datenlauf bestanden.",
     "inventory": "489 eindeutige Zeilen,87 entschieden,402 ausstehend; nur1833/1834 neu abgeschlossen, keine Kinderzeilen mitgezählt.",
-    "preservation": "NurMA013 geändert;162 übrige Mathematikkarten unverändert;Deutsch/Sachunterricht geprüft;root/dist bytegleich."
+    "preservation": "NurMA013 geändert;162 übrige Mathematikkarten unverändert;Deutsch/Sachunterricht geprüft;root/dist bytegleich.",
+    "live_browser": "PASS MA013: Quellen, Ebenen, Scope, Übernahme/Output, leere Aufgaben/Hilfsmittel, Erhalt eigener Entwürfe und mobile Ansichten.",
+    "upload_integrity": "Alle elf Git-Blobs bytegleich zu lokalen Dateien; main mit expected_sha gegen zwischenzeitliche Änderungen geschützt."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-245",
+    "status": "published_and_verified",
+    "commit": "9c4c8df992a4925a42578496cfe091437fadb69a",
+    "branch": "main",
+    "pages_run": 50058547204,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.511"
+    "app_version": "1.511",
+    "live_sha256": "71fda204f39963922d0905d855cbb00db4f3558c628a80a130ddad655820af1a",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Vollständiger lokaler Lauf163 Karten sowie gezielte MA013-Prüfung lokal und live bestanden; Scope auf Karte, bei FSP-Zielen und im Planungsoutput sichtbar.",
+    "source_limit": "Amtliche HTML-Fassungen erneut geprüft; keine neue PDF-Bildprüfung."
   }
 }
