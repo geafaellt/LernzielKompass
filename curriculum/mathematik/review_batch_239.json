@@ -220,10 +220,21 @@
     "scripts/check-mathematik-inventory.py": "passed",
     "scripts/check-mathematik-live-ma-239.cjs (local)": "passed",
     "existing_cards": "159 übrige Karten unverändert; Deutsch und Sachunterricht unverändert.",
-    "scripts/check-mathematik-browser.cjs": "passed:160 cards"
+    "scripts/check-mathematik-browser.cjs": "passed:160 cards",
+    "scripts/check-mathematik-live-ma-239.cjs (live)": "passed"
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.506"
+    "batch": "MA-239",
+    "status": "published_verified",
+    "commit": "139883dfcead41e2d3fd506c1f0ad8865b70cabc",
+    "branch": "main",
+    "pages_run": 49987709432,
+    "pages_status": "success",
+    "app_changed": true,
+    "app_version": "1.506",
+    "live_sha256": "bdae2234a9ecd8e9999695c90c07930fa201341ac5147bb923d9296da5cafc52",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Gesamtlauf160 Karten lokal bestanden; gezielterMA080-Lauf lokal und live bestanden, einschließlich Scope auf Karte/Zielen/Output, Quellen, Ebenen, eigener Entwürfe und mobiler Anzeige.",
+    "source_limit": "Amtliche HTML-Fassungen geprüft; keine neue PDF-Bildprüfung."
   }
 }
