@@ -105,11 +105,22 @@
       }
     },
     "inventory": "489 unique;89 decided;400 pending =233 missing +167 legacy closure;zero register questions. Only187038/187039 closed.",
-    "unchanged_app": "root/dist/module/learning_levels byte-equal to MA245. No new browser run because no app/UI change; previous MA245 full local and targeted live verification remains applicable."
+    "unchanged_app": "root/dist/module/learning_levels byte-equal to MA245. No new browser run because no app/UI change; previous MA245 full local and targeted live verification remains applicable.",
+    "upload_integrity": "Alle sieben Git-Blobs bytegleich mit lokalen Dateien; main mit expected_sha geschützt aktualisiert."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-246",
+    "status": "published_and_verified",
+    "commit": "6b1b14dfd7e3e9a330889b8ef9eb65db5f481161",
+    "branch": "main",
+    "pages_run": 50217589033,
+    "pages_status": "success",
+    "verified_on": "2026-12-18",
     "app_changed": false,
-    "app_version": "1.511"
+    "app_version": "1.511",
+    "live_sha256": "71fda204f39963922d0905d855cbb00db4f3558c628a80a130ddad655820af1a",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Kein neuer Browserlauf: reine Auditänderung; App bytegleich zu MA245 mit dort bestandenem vollständigem lokalen und gezielten Live-Browserlauf.",
+    "source_limit": "Amtliche HTML-Fassungen erneut geprüft; keine neue PDF-Bildprüfung."
   }
 }
