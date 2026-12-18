@@ -1,5 +1,5 @@
 {
-  "version": "MA-250",
+  "version": "MA-251",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,15 +41,15 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 96,
-    "closure_review_required": 160,
+    "decided_with_limits": 97,
+    "closure_review_required": 159,
     "open_connection_decision": 0,
-    "pending_row_decisions": 393,
+    "pending_row_decisions": 392,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 57,
-        "closure_review_required": 95
+        "decided_with_limits": 58,
+        "closure_review_required": 94
       },
       "3": {
         "closure_review_required": 63,
@@ -1257,12 +1257,12 @@
       "target": "gerade und ungerade Zahlen",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1848",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-251:1848 nach erneuter Prüfung beider FSP-Bänder aufMA023 mit dokumentierter Teildeckung abgeschlossen. FSP1/2-Mengenvergleich durch paarweise Zuordnung meint eine Beziehung zwischen Mengen; er ist nicht gleichbedeutend mit vollständiger Paarzerlegung einer einzigen Menge und Zahlklassifikation gerade/ungerade. Strukturieren und Zweierschritte können diese Entwicklung vorbereiten, fordern für sich aber weder Restunterscheidung noch Paritätsklassifikation. FSP3/4-35444 nennt Teilbarkeitsregeln verbindlich und gerade/ungerade in der Bemerkung unterKennen35439. Dies ist der direkte inhaltliche Beleg fürMA023. Der Wechsel nach3/4 bleibt ausgewiesen; nicht wegen eines kleineren Zahlenraums, sondern wegen der konkreten Inhaltsdeckung. Die bestehende Karte umfasst nichtnegative ganze Zahlen und damit0. Null ist gerade, weil0=2·0 und die Division durch2 keinen Rest lässt. Das ist eine mathematische Konsequenz des gewählten Teilbarkeitskriteriums, keine zusätzliche wörtliche Lehrplanforderung oder erfundene neue Zahlenraumgrenze. Ungerade nichtnegative Zahlen haben bei ganzzahliger Division durch2 Rest1; keine Division durch0 und keine Forderung nach einem gebrochenen Quotienten. Die vorhandenen Kriterien sind damit konsistent; ein Ausschluss von0 oder die Einordnung als weder gerade noch ungerade wäre sachlich falsch. GS100 ist ausdrücklich aus1842; FSP100 didaktisch aus dem übergreifenden Bandziel35415, nicht ausdrücklich aus35444. Alle beurteilten Zahlen sowie relevante Zwischenwerte und ganzzahlige Ergebnisse bleiben im Kartenrahmen. Die gewählte numerische Gleichheit beseitigt den Unterschied Beherrschen/Kennen nicht. Vorausgesetzt sind Zahlwertverständnis, geklärte Bedeutung von Teilbarkeit ohne Rest und passende Bezeichnungen. Für den Nullfall ist das Nullverständnis zu klären. Keine zusätzliche Beherrschung sämtlicher Divisionsverfahren oder formale Beweisführung aus dieser Karte ableiten. GSBeherrschen stammt aus1842, FSPKennen aus35439: Kenntnisse im gelernten Kontext, nicht routinierte vollständige GS-Deckung. Unterscheiden und Benennen sind konkrete Zielhandlungen. Teilbarkeit durch5/10, allgemeine Endziffernregeln, negative Zahlen, Brüche und sämtliche Darstellungswechsel werden nicht als mitgeprüfte Leistung beansprucht. Die alte allgemeine Restangabe weitere Strukturen/Darstellungen wird als Grenze dieser Teildeckung abgeschlossen; es besteht keine konkrete ungeklärte Anschlussentscheidung innerhalb des gewählten Gegenstands. Die Sprachentscheidung187049 bleibt gemäßMA227 abgeschlossen, keine erneute Zählung und keine neue Karte. Aufgaben, Lernhandlungen und Hilfsmittel bleiben Lehrkraftentscheidung. Abgeschlossener stufenübergreifender TeilanschlussMA023 für gerade/ungerade anhand Teilbarkeit durch2. GSBeherrschen100 ausdrücklich/FSPKennen100 didaktisch aus35415. Null im gewählten nichtnegativen Zahlenbereich eingeschlossen und gerade. Keine volle GS-Struktur-/Darstellungsdeckung; Regeln für5/10 und andere Zahlbereiche nicht mitabgedeckt. Keine unbestimmte neue Frage allein aus diesen Grenzen.",
       "audit_present": true,
       "audit_cards": "MA-023",
-      "audit_evidence": "MA-012: stufenübergreifender Teilanschluss an FSP3/4 Teilbarkeit durch 2; gerade/ungerade aus Bemerkung; GS Beherrschen / FSP Kennen. FSP-Feinziel didaktisch bis 100 aus Bandziel, keine eigene Obergrenze der Zielzeile; weitere Strukturen/Darstellungen offen.; MA-015: bestehender mathematischer Ausschnitt bestätigt, begrenzter Sprachbezug ergänzt; Grenzen und bisheriger Restumfang erhalten",
-      "remaining_scope": "Weitere Struktur- und Darstellungsbezüge des übergeordneten GS-Ziels; der Anschluss an FSP-Kennen ersetzt kein vollständiges GS-Beherrschen."
+      "audit_evidence": "MA-251:1848 nach erneuter Prüfung beider FSP-Bänder aufMA023 mit dokumentierter Teildeckung abgeschlossen. FSP1/2-Mengenvergleich durch paarweise Zuordnung meint eine Beziehung zwischen Mengen; er ist nicht gleichbedeutend mit vollständiger Paarzerlegung einer einzigen Menge und Zahlklassifikation gerade/ungerade. Strukturieren und Zweierschritte können diese Entwicklung vorbereiten, fordern für sich aber weder Restunterscheidung noch Paritätsklassifikation. FSP3/4-35444 nennt Teilbarkeitsregeln verbindlich und gerade/ungerade in der Bemerkung unterKennen35439. Dies ist der direkte inhaltliche Beleg fürMA023. Der Wechsel nach3/4 bleibt ausgewiesen; nicht wegen eines kleineren Zahlenraums, sondern wegen der konkreten Inhaltsdeckung. Die bestehende Karte umfasst nichtnegative ganze Zahlen und damit0. Null ist gerade, weil0=2·0 und die Division durch2 keinen Rest lässt. Das ist eine mathematische Konsequenz des gewählten Teilbarkeitskriteriums, keine zusätzliche wörtliche Lehrplanforderung oder erfundene neue Zahlenraumgrenze. Ungerade nichtnegative Zahlen haben bei ganzzahliger Division durch2 Rest1; keine Division durch0 und keine Forderung nach einem gebrochenen Quotienten. Die vorhandenen Kriterien sind damit konsistent; ein Ausschluss von0 oder die Einordnung als weder gerade noch ungerade wäre sachlich falsch. GS100 ist ausdrücklich aus1842; FSP100 didaktisch aus dem übergreifenden Bandziel35415, nicht ausdrücklich aus35444. Alle beurteilten Zahlen sowie relevante Zwischenwerte und ganzzahlige Ergebnisse bleiben im Kartenrahmen. Die gewählte numerische Gleichheit beseitigt den Unterschied Beherrschen/Kennen nicht. Vorausgesetzt sind Zahlwertverständnis, geklärte Bedeutung von Teilbarkeit ohne Rest und passende Bezeichnungen. Für den Nullfall ist das Nullverständnis zu klären. Keine zusätzliche Beherrschung sämtlicher Divisionsverfahren oder formale Beweisführung aus dieser Karte ableiten. GSBeherrschen stammt aus1842, FSPKennen aus35439: Kenntnisse im gelernten Kontext, nicht routinierte vollständige GS-Deckung. Unterscheiden und Benennen sind konkrete Zielhandlungen. Teilbarkeit durch5/10, allgemeine Endziffernregeln, negative Zahlen, Brüche und sämtliche Darstellungswechsel werden nicht als mitgeprüfte Leistung beansprucht. Die alte allgemeine Restangabe weitere Strukturen/Darstellungen wird als Grenze dieser Teildeckung abgeschlossen; es besteht keine konkrete ungeklärte Anschlussentscheidung innerhalb des gewählten Gegenstands. Die Sprachentscheidung187049 bleibt gemäßMA227 abgeschlossen, keine erneute Zählung und keine neue Karte. Aufgaben, Lernhandlungen und Hilfsmittel bleiben Lehrkraftentscheidung. Abgeschlossener stufenübergreifender TeilanschlussMA023 für gerade/ungerade anhand Teilbarkeit durch2. GSBeherrschen100 ausdrücklich/FSPKennen100 didaktisch aus35415. Null im gewählten nichtnegativen Zahlenbereich eingeschlossen und gerade. Keine volle GS-Struktur-/Darstellungsdeckung; Regeln für5/10 und andere Zahlbereiche nicht mitabgedeckt. Keine unbestimmte neue Frage allein aus diesen Grenzen.",
+      "remaining_scope": "Abgeschlossener stufenübergreifender TeilanschlussMA023 für gerade/ungerade anhand Teilbarkeit durch2. GSBeherrschen100 ausdrücklich/FSPKennen100 didaktisch aus35415. Null im gewählten nichtnegativen Zahlenbereich eingeschlossen und gerade. Keine volle GS-Struktur-/Darstellungsdeckung; Regeln für5/10 und andere Zahlbereiche nicht mitabgedeckt. Keine unbestimmte neue Frage allein aus diesen Grenzen."
     },
     {
       "gs_id": "page912_1849",
