@@ -3438,12 +3438,12 @@
       "subject": "Mathematik",
       "theme": "Teilmengen und Gesamtmenge",
       "app_area": "MA-page912_1751",
-      "status": "Begrenzter Anschluss · Zerlegung aus FSP-Bemerkung",
+      "status": "Begrenzter Anschluss · mehrere Mengenzerlegungen aus FSP-Bemerkung",
       "gs_anchor": "GS Mathematik Kl. 1/2 · Lernbereich 2: Zahl und Operation · Teil-Ganzes-Beziehung beim Zerlegen einer Menge",
-      "fsp_anchor": "FSP Lernen Mathematik Kl. 1/2 · Lernbereich 2: Die Welt um mich herum · Vereinigungs- und Differenzmengen, Zerlegen in Teilmengen als Konkretisierung aus Bemerkung",
+      "fsp_anchor": "FSP Lernen Mathematik Kl. 1/2 · Lernbereich 2: Die Welt um mich herum · Vereinigungs-/Differenzmengen und verschiedene Rechenwege bis20; Mengenzerlegungen in den Bemerkungen",
       "gs_operator": "Beherrschen",
       "fsp_operator": "Einblick gewinnen",
-      "operator_relation": "GS: Beherrschen · FSP: Einblick gewinnen. Stufenbandpassender Teilanschluss. GS fordert Beherrschen, FSP Einblick gewinnen. Die Beziehung zwischen Teilmengen und Gesamtmenge ist auf FSP-Seite durch den verbindlichen Mengen-Unterpunkt und die Bemerkung zur Zerlegung gestützt. Die Karte konkretisiert eine Zerlegung in zwei disjunkte Teilmengen. Alle möglichen Zerlegungen, der gesamte GS-Zahlenraum bis 100 und quasi-simultanes Erfassen sind damit nicht abgedeckt.",
+      "operator_relation": "GS: Beherrschen aus1833; FSP: Einblick gewinnen aus37851 (grundlegende Orientierung, keine routinierte vollständige Strategie). Stufenbandpassender Teilanschluss. Finden und Erkennen sind Zielhandlungen, keine Lernzielebenen. GS: bis 100 ausdrücklich in Hauptziel1833. FSP1/2: bis 20 ausdrücklich in37885 für verschiedene Rechenwege; dessen Bemerkung nennt Möglichkeiten der Mengenzerlegung.37859 selbst nennt keine eigene Obergrenze. Keine vollständige GS-Zieldeckung: größerer GS-Zahlenraum, alle Zerlegungen und sämtliche Darstellungen sind nicht durch diesen Teilanschluss abgedeckt.",
       "gs_target_ids": [
         "page912_1833",
         "page912_1836",
@@ -3451,7 +3451,8 @@
       ],
       "fsp_target_ids": [
         "page139_37851",
-        "page139_37859"
+        "page139_37859",
+        "page139_37885"
       ],
       "source_ids": [
         "Q-MA-page912_1833",
@@ -3459,7 +3460,8 @@
         "Q-MA-page912_187046",
         "Q-MA-page139_37851",
         "Q-MA-page139_37859",
-        "Q-MA-page139_37739"
+        "Q-MA-page139_37739",
+        "Q-MA-page139_37885"
       ],
       "stage_alignment": {
         "gs_anchor_grade": "1/2",
@@ -3470,40 +3472,55 @@
         "relation": "same-band"
       },
       "content_review_required": true,
-      "app_review_message": "Stufenbandpassender Teilanschluss. GS fordert Beherrschen, FSP Einblick gewinnen. Die Beziehung zwischen Teilmengen und Gesamtmenge ist auf FSP-Seite durch den verbindlichen Mengen-Unterpunkt und die Bemerkung zur Zerlegung gestützt. Die Karte konkretisiert eine Zerlegung in zwei disjunkte Teilmengen. Alle möglichen Zerlegungen, der gesamte GS-Zahlenraum bis 100 und quasi-simultanes Erfassen sind damit nicht abgedeckt.",
-      "shared_object_suggestion": "Eine Menge besteht aus zwei getrennten Teilen: Teilanzahlen und Gesamtanzahl gehören zusammen.",
+      "app_review_message": "GS: Beherrschen aus1833; FSP: Einblick gewinnen aus37851 (grundlegende Orientierung, keine routinierte vollständige Strategie). Stufenbandpassender Teilanschluss. Finden und Erkennen sind Zielhandlungen, keine Lernzielebenen. GS: bis 100 ausdrücklich in Hauptziel1833. FSP1/2: bis 20 ausdrücklich in37885 für verschiedene Rechenwege; dessen Bemerkung nennt Möglichkeiten der Mengenzerlegung.37859 selbst nennt keine eigene Obergrenze. Keine vollständige GS-Zieldeckung: größerer GS-Zahlenraum, alle Zerlegungen und sämtliche Darstellungen sind nicht durch diesen Teilanschluss abgedeckt. Die Karte konkretisiert zwei verschiedene Zerlegungen derselben Gesamtanzahl in jeweils zwei disjunkte Teile. Zwei Möglichkeiten und zwei Teile sind didaktisch gewählt, keine amtliche Mindestzahl. Verschiedene Teilanzahlpaare sind gemeint; bloßes Vertauschen der beiden Teile oder Umordnen gleicher Teilanzahlen zählt nicht als zweite Möglichkeit. Die Gesamtmenge muss im gewählten Verständnis zwei solche Möglichkeiten zulassen. Der Umgang mit einer leeren Teilmenge setzt ein geklärtes Nullverständnis voraus; weder ein pauschales Verbot noch eine zusätzliche amtliche Untergrenze wird erfunden. Keine systematische vollständige Liste, Vollständigkeitsbegründung, optimale Strategie, allgemeine Zerlegung in beliebig viele Teile oder quasi-simultane Erfassungsstrategie beansprucht.",
+      "shared_object_suggestion": "Dieselbe Gesamtanzahl kann aus unterschiedlichen Paaren von Teilanzahlen bestehen; bei jeder Zerlegung bleibt das Ganze erhalten.",
       "fine_goals": [
         {
           "track": "Grundschule",
-          "goal": "Das Kind erkennt sicher die Beziehung zwischen einer Gesamtmenge und zwei Teilmengen, aus denen sie vollständig besteht.",
-          "criterion": "Die Teilmengen enthalten zusammen genau alle Elemente der Gesamtmenge, kein Element wird doppelt zugeordnet."
+          "goal": "Das Kind findet sicher zwei verschiedene Zerlegungen einer festgelegten Gesamtmenge bis 100 in jeweils zwei disjunkte Teilmengen und erkennt bei beiden das gleiche Ganze.",
+          "criterion": "Bei jeder Zerlegung gehören alle Elemente genau einem Teil an. Beide Teilanzahlen ergeben jeweils dieselbe Gesamtanzahl. Die beiden Teilanzahlpaare unterscheiden sich über bloßes Vertauschen hinaus. Alle Teilanzahlen, Gesamtanzahlen sowie relevante Zwischen- und Endergebnisse bleiben bis 100. Die ausgewählte Gesamtmenge lässt zwei solche Zerlegungen zu; zwei ist eine didaktische Auswahl, keine amtliche Mindestzahl.",
+          "status": "Didaktische Konkretisierung; zwei Möglichkeiten statt vollständiger Zerlegungssystematik."
         },
         {
           "track": "FSP Lernen",
-          "goal": "Das Kind erkennt bei einer Gesamtmenge mit bis 20 Elementen die Beziehung zu zwei getrennten Teilmengen.",
-          "criterion": "Beide Teilmengen ergeben zusammen genau die Gesamtmenge; jede Teilmenge und die Gesamtmenge haben bis 20 Elemente.",
-          "scope_status": "derived",
+          "goal": "Das Kind erkennt bei zwei verschiedenen Zerlegungen einer festgelegten Gesamtmenge bis 20 in jeweils zwei disjunkte Teilmengen die unveränderte Gesamtanzahl.",
+          "criterion": "Jede der beiden Zerlegungen umfasst alle Elemente genau einmal. Die Teilanzahlpaare unterscheiden sich über bloßes Vertauschen hinaus; beide ergeben dieselbe Gesamtanzahl. Die Teilanzahlen, die Gesamtanzahl und alle relevanten Zwischen- und Endergebnisse bleiben bis 20. Zwei geeignete Möglichkeiten und ein geklärtes Verständnis der Teilmengen sind Voraussetzung; keine selbstständige vollständige Aufzählung wird verlangt.",
+          "scope_status": "explicit",
           "range_max": 20,
-          "status": "Didaktische Konkretisierung; Geltungsbereich beachten."
+          "status": "Didaktische Konkretisierung der Bemerkung zu37885: zwei Möglichkeiten und zwei Teile sind gewählt; Einblick, kein Beherrschen aller Zerlegungen."
         }
       ],
       "evidence_classification": {
-        "gs": "verbindlicher Teil-Ganzes-Aspekt mit Zerlegungskontext",
-        "fsp": "verbindlicher Mengen-Unterpunkt mit Zerlegung aus Bemerkung",
-        "fsp_remark_anchor": "page139_37859"
+        "gs": "187046 verbindlicher Teil-Ganzes-Inhalt unter1833 Beherrschen bis100; Möglichkeitenfinden in der Bemerkung.1836 ist übergeordneter Mengenkontext.",
+        "fsp": "37859 verbindlicher Mengeninhalt mit Teilmengenbemerkung;37885 verbindliche verschiedene Rechenwege bis20 mit Mengenzerlegungen in der Bemerkung. Beide unter37851 Einblick gewinnen. Zwei unterschiedliche Teilanzahlpaare sind didaktische Konkretisierung, keine neue amtliche Pflichtzahl.",
+        "context_only_gs_ids": [
+          "page912_1833",
+          "page912_1836"
+        ],
+        "fsp_remark_anchor": "page139_37885"
       },
       "context_source_ids": [
         "Q-MA-page139_37739"
       ],
       "fsp_scope": {
-        "status": "derived",
-        "summary": "Bis 20 · didaktisch aus dem Stufenbandziel abgeleitet",
-        "detail": "Die Unterzielzeile nennt keine eigene Obergrenze. Der Rahmen stammt aus dem übergreifenden Ziel zu Zahlaufbau bis 20; er ist eine didaktische Eingrenzung dieses Feinziels.",
+        "status": "explicit",
+        "summary": "Bis 20 · ausdrücklich im Ziel zu verschiedenen Rechenwegen",
+        "detail": "GS: bis 100 ausdrücklich in Hauptziel1833. FSP1/2: bis 20 ausdrücklich in37885 für verschiedene Rechenwege; dessen Bemerkung nennt Möglichkeiten der Mengenzerlegung.37859 selbst nennt keine eigene Obergrenze. Keine vollständige GS-Zieldeckung: größerer GS-Zahlenraum, alle Zerlegungen und sämtliche Darstellungen sind nicht durch diesen Teilanschluss abgedeckt. Der bisherige allgemeine Rahmen aus37739 bleibt Kontext; für den jetzt belegten Variantenbezug ist37885 die unmittelbare Zahlenraumquelle. Die Zerlegung in genau zwei Teile und die Auswahl zweier Möglichkeiten sind didaktisch.",
         "max_value": 20,
         "source_ids": [
-          "Q-MA-page139_37739"
+          "Q-MA-page139_37885"
         ],
-        "planning_rule": "Ausgangszahlen, Anzahlen sowie relevante Zwischen- und Endergebnisse bleiben bis 20."
+        "planning_rule": "Alle Mengenanzahlen und relevante Zwischen- und Endergebnisse bleiben bis 20: jedes Teil, das jeweilige Ganze und gegebenenfalls Kontrollsummen. Verschiedene Zerlegungen beziehen sich auf dieselbe Gesamtmenge; ihre Gesamtanzahlen werden nicht miteinander addiert. Beide Teilanzahlpaare müssen gültig und verschieden sein; bloße Reihenfolgeänderung genügt nicht. Die Karte konkretisiert zwei verschiedene Zerlegungen derselben Gesamtanzahl in jeweils zwei disjunkte Teile. Zwei Möglichkeiten und zwei Teile sind didaktisch gewählt, keine amtliche Mindestzahl. Verschiedene Teilanzahlpaare sind gemeint; bloßes Vertauschen der beiden Teile oder Umordnen gleicher Teilanzahlen zählt nicht als zweite Möglichkeit. Die Gesamtmenge muss im gewählten Verständnis zwei solche Möglichkeiten zulassen. Der Umgang mit einer leeren Teilmenge setzt ein geklärtes Nullverständnis voraus; weder ein pauschales Verbot noch eine zusätzliche amtliche Untergrenze wird erfunden. Keine systematische vollständige Liste, Vollständigkeitsbegründung, optimale Strategie, allgemeine Zerlegung in beliebig viele Teile oder quasi-simultane Erfassungsstrategie beansprucht. Aufgaben, Lernhandlungen und Hilfsmittel legt ausschließlich die Lehrkraft fest. Eigene Entwürfe bleiben erhalten; Freitext ist nicht automatisch fachlich validiert."
+      },
+      "number_range_alignment": {
+        "relation": "reduced-fsp",
+        "gs_max": 100,
+        "fsp_max": 20,
+        "gs_source_id": "page912_1833",
+        "fsp_source_id": "page139_37885",
+        "fsp_basis": "target_row",
+        "notice": "GS: bis 100 ausdrücklich in Hauptziel1833. FSP1/2: bis 20 ausdrücklich in37885 für verschiedene Rechenwege; dessen Bemerkung nennt Möglichkeiten der Mengenzerlegung.37859 selbst nennt keine eigene Obergrenze. Keine vollständige GS-Zieldeckung: größerer GS-Zahlenraum, alle Zerlegungen und sämtliche Darstellungen sind nicht durch diesen Teilanschluss abgedeckt.",
+        "full_gs_goal_covered": false
       }
     },
     {

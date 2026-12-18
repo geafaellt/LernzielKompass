@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-247",
+  "last_batch": "MA-248",
   "complete": false,
   "counts": {
     "cards": 163,
@@ -4621,8 +4621,8 @@
       "version": "2026"
     }
   },
-  "next_id": "page912_1836",
-  "next_step": "GS1/2-1836 Erfassen/Darstellen/Zerlegen von Mengen und187046 Teil-Ganzes-Beziehung als zusammenhängendes Alt-Abschlusspaket prüfen. BestehendeMA008/MA009/MA010/MA015 und weitere bereits entschiedene Unterzeilen berücksichtigen; feste Teilung, mehrere Zerlegungen und systematische Vollständigkeit getrennt gegen beide FSP-Bänder beurteilen. Keine bereits entschiedenen Zeilen nochmals zählen. Noch398 Entscheidungen:233 fehlende Einzelzeilenaudits und165 Alt-Abschlussstatus; Registerfragen0. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_1842",
+  "next_step": "GS1/2-1842 Zahlbeziehungen/Orientierung und1843 Strukturen in Zahldarstellungen als zusammenhängendes Alt-Abschlusspaket prüfen. Vorhandene Karten und bereits entschiedene Unterzeilen auseinanderhalten; keine pauschale Blockdeckung oder erneute Zählung. Beide FSP-Bänder, insbesondere1/2-Zählhandlungen und3/4-Zahlenaufbau, prüfen. Noch396 Einzelzeilenentscheidungen:233 fehlende Einzelzeilenaudits,163 Alt-Abschlussstatus,0 konkrete offene Anschlussentscheidungen; Registerfragen0. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -5017,7 +5017,7 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_247.json",
+  "last_review_file": "review_batch_248.json",
   "open_questions": [],
   "remaining_scopes": [
     {
@@ -5034,8 +5034,9 @@
     },
     {
       "gs_id": "page912_187046",
-      "scope": "Weitere Zerlegungen und systematisches Finden von Zerlegungsmöglichkeiten jenseits der einzelnen Teil-Ganzes-Beziehung",
-      "status": "offen"
+      "scope": "Die Karte konkretisiert zwei verschiedene Zerlegungen derselben Gesamtanzahl in jeweils zwei disjunkte Teile. Zwei Möglichkeiten und zwei Teile sind didaktisch gewählt, keine amtliche Mindestzahl. Verschiedene Teilanzahlpaare sind gemeint; bloßes Vertauschen der beiden Teile oder Umordnen gleicher Teilanzahlen zählt nicht als zweite Möglichkeit. Die Gesamtmenge muss im gewählten Verständnis zwei solche Möglichkeiten zulassen. Der Umgang mit einer leeren Teilmenge setzt ein geklärtes Nullverständnis voraus; weder ein pauschales Verbot noch eine zusätzliche amtliche Untergrenze wird erfunden. Keine systematische vollständige Liste, Vollständigkeitsbegründung, optimale Strategie, allgemeine Zerlegung in beliebig viele Teile oder quasi-simultane Erfassungsstrategie beansprucht.",
+      "status": "documented_limits_not_open",
+      "review_file": "review_batch_248.json"
     },
     {
       "gs_id": "page912_1846",
@@ -8571,6 +8572,20 @@
       ],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Abgeschlossen als begrenzte Entscheidung, keine vollständige GS-Deckung bis100 oder sämtlicher Ordnungszahlkontexte/Darstellungen. Zahlposition in der Zahlwortreihe bleibt belegt; andere ordinale Kontexte werden nicht pauschal verneint. Aus nicht beanspruchter Vollständigkeit entsteht keine unbestimmte neue Anschlussfrage. MA014 bleibt auf unmittelbare Nachbarzahlen und deren Zwischen-Beziehung begrenzt; selbstständige Skalierung, allgemeine Rangzuordnung und Ordinalwortschreibung werden nicht automatisch als erreicht ausgegeben."
+    },
+    "page912_1836": {
+      "review": "MA-248",
+      "cards": [],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine vollständige Blockdeckung; Kinderzeilen behalten eigene Status."
+    },
+    "page912_187046": {
+      "review": "MA-248",
+      "cards": [
+        "MA-015"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Die Karte konkretisiert zwei verschiedene Zerlegungen derselben Gesamtanzahl in jeweils zwei disjunkte Teile. Zwei Möglichkeiten und zwei Teile sind didaktisch gewählt, keine amtliche Mindestzahl. Verschiedene Teilanzahlpaare sind gemeint; bloßes Vertauschen der beiden Teile oder Umordnen gleicher Teilanzahlen zählt nicht als zweite Möglichkeit. Die Gesamtmenge muss im gewählten Verständnis zwei solche Möglichkeiten zulassen. Der Umgang mit einer leeren Teilmenge setzt ein geklärtes Nullverständnis voraus; weder ein pauschales Verbot noch eine zusätzliche amtliche Untergrenze wird erfunden. Keine systematische vollständige Liste, Vollständigkeitsbegründung, optimale Strategie, allgemeine Zerlegung in beliebig viele Teile oder quasi-simultane Erfassungsstrategie beansprucht."
     }
   },
   "user_requested_priority": {
@@ -8600,15 +8615,15 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 91,
-      "closure_review_required": 165,
+      "decided_with_limits": 93,
+      "closure_review_required": 163,
       "open_connection_decision": 0,
-      "pending_row_decisions": 398,
+      "pending_row_decisions": 396,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 52,
-          "closure_review_required": 100
+          "decided_with_limits": 54,
+          "closure_review_required": 98
         },
         "3": {
           "closure_review_required": 63,

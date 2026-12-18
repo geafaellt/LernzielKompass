@@ -1360,3 +1360,10 @@ GS1/2-1835 grundlegende Zahlaspekte und187041 Ordinalzahl fachlich abschließen:
 MA247 klärt1835 als übergeordnete Zahlaspektentscheidung und187041 mit begrenzter Deckung aufMA014. Anzahl, Zahlposition, Rang und Zahlengerade getrennt;187040 nicht erneut gezählt.163 Karten,362 Quellenanker undApp1.511 unverändert. Ausstehende Entscheidungen400→398:233 fehlende Audits,165 Alt-Abschlussstatus,0 Registerfragen.91 von489 Zeilen abschließend entschieden; zwei Statusklärungen, keine neuen Erstprüfungen. Deutsch bleibt abgeschlossen.
 
 GS1/2-1836 Erfassen/Darstellen/Zerlegen von Mengen und187046 Teil-Ganzes-Beziehung als zusammenhängendes Alt-Abschlusspaket prüfen. BestehendeMA008/MA009/MA010/MA015 und weitere bereits entschiedene Unterzeilen berücksichtigen; feste Teilung, mehrere Zerlegungen und systematische Vollständigkeit getrennt gegen beide FSP-Bänder beurteilen. Keine bereits entschiedenen Zeilen nochmals zählen. Noch398 Entscheidungen:233 fehlende Einzelzeilenaudits und165 Alt-Abschlussstatus; Registerfragen0. Deutsch bleibt abgeschlossen.
+
+
+## MA-248 · Mehrere Teil-Ganzes-Zerlegungen
+
+MA248 schließt1836 als Mengenkontext und187046 Teil-Ganzes mit dokumentierter Teildeckung. MA015 um zwei verschiedene Zerlegungen derselben Gesamtanzahl präzisiert;37885 belegt Varianten und ausdrücklich bis20, GS bis100. Keine Vollständigkeitsforderung erfunden.163 Karten,362 Quellenanker unverändert. Ausstehende Entscheidungen398→396:233 fehlende Audits,163 Alt-Abschlussstatus,0 Registerfragen.93 von489 Zeilen abschließend entschieden; zwei Statusklärungen, keine neuen Erstprüfungen. App1.512; Deutsch bleibt abgeschlossen.
+
+GS1/2-1842 Zahlbeziehungen/Orientierung und1843 Strukturen in Zahldarstellungen als zusammenhängendes Alt-Abschlusspaket prüfen. Vorhandene Karten und bereits entschiedene Unterzeilen auseinanderhalten; keine pauschale Blockdeckung oder erneute Zählung. Beide FSP-Bänder, insbesondere1/2-Zählhandlungen und3/4-Zahlenaufbau, prüfen. Noch396 Einzelzeilenentscheidungen:233 fehlende Einzelzeilenaudits,163 Alt-Abschlussstatus,0 konkrete offene Anschlussentscheidungen; Registerfragen0. Deutsch bleibt abgeschlossen.
