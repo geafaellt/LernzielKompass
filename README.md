@@ -1374,3 +1374,10 @@ GS1/2-1842 Zahlbeziehungen/Orientierung und1843 Strukturen in Zahldarstellungen 
 MA249 schließt1842/1843 als Hauptziel-/Strukturkontext nach fachlicher Gegenprüfung beider FSP-Bänder. Zahlordnung, Zählschritte, Nachbarzehner, Teilbarkeit und Stellenwertstruktur getrennt; keine pauschale Darstellungs- oder Blockdeckung. Kinderzeilen nicht mitgeschlossen.163 Karten,362 Quellenanker undApp1.512 unverändert. Ausstehende Entscheidungen396→394:233 fehlende Audits,161 Alt-Abschlussstatus,0 Registerfragen.95 von489 Zeilen abschließend entschieden; zwei Statusklärungen, keine neuen Erstprüfungen. Deutsch bleibt abgeschlossen.
 
 GS1/2-1846 Vorgänger/Nachfolger/Nachbarzehner als Alt-Abschlusspaket prüfen: bestehendeMA014/MA022, genaue Zehnerzahlen, Darstellungsgrenzen und beide FSP-Bänder.1844/1845 sowie Sprachentscheidung187049 nicht erneut zählen. Danach1848 gerade/ungerade und1850 Zahlenzerlegung. Noch394 Entscheidungen:233 fehlende Einzelzeilenaudits,161 Alt-Abschlussstatus,0 konkrete offene Anschlussentscheidungen; Registerfragen0. Deutsch bleibt abgeschlossen.
+
+
+## MA-250 · Nachbarzahlen und Nachbarzehner
+
+MA250 schließt1846 Vorgänger/Nachfolger/Nachbarzehner nach Prüfung beider FSP-Bänder mitMA014/MA022 ab. Volle Zehner als didaktische Grenze der gewählten Nachbarzehnerkarte geklärt, kein pauschaler Nichtanschluss. Eine Zeile trotz zweier Karten nur einmal gezählt.163 Karten,362 Quellenanker undApp1.512 unverändert. Ausstehende Entscheidungen394→393:233 fehlende Audits,160 Alt-Abschlussstatus,0 Registerfragen.96 von489 Zeilen abschließend entschieden; eine Statusklärung, keine neue Erstprüfung. Deutsch bleibt abgeschlossen.
+
+GS1/2-1848 gerade/ungerade als Alt-Abschlusspaket prüfen: bestehendeMA023, Teilbarkeit durch2 gegenüber Paarbildung/Schrittzählen, beide FSP-Bänder, Null und Zahlenraumgrenzen. Bereits entschiedene Sprachzeile187049 nicht erneut zählen. Danach1850 Zahlenzerlegung. Noch393 Entscheidungen:233 fehlende Einzelzeilenaudits,160 Alt-Abschlussstatus,0 konkrete offene Anschlussentscheidungen; Registerfragen0. Deutsch bleibt abgeschlossen.
