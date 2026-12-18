@@ -1,5 +1,5 @@
 {
-  "version": "MA-246",
+  "version": "MA-247",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,15 +41,15 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 89,
-    "closure_review_required": 167,
+    "decided_with_limits": 91,
+    "closure_review_required": 165,
     "open_connection_decision": 0,
-    "pending_row_decisions": 400,
+    "pending_row_decisions": 398,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 50,
-        "closure_review_required": 102
+        "decided_with_limits": 52,
+        "closure_review_required": 100
       },
       "3": {
         "closure_review_required": 63,
@@ -1001,12 +1001,12 @@
       "target": "Erfassen und Nutzen von grundlegenden Zahlaspekten",
       "remarks": "Zahl- und Größenbegriff parallel entwickeln ➔ LB Größen und Messen",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1835",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-247:1835 grundlegende Zahlaspekte als übergeordnete Inhaltszeile unterBeherrschen1833 mit begrenzten Anschlüssen entschieden. Kardinaler Aspekt bezeichnet die Anzahl einer Menge; ordinaler Aspekt die Position innerhalb einer festgelegten Ordnung. FSP1/2-37937 nennt beide Aspekte in der Bemerkung zur verbindlichen Zahlbegriffsbildung unterBeherrschen37931.37941/37944 konkretisieren Anzahl-Zahl-Zuordnung und Abzählen;37947 die unmittelbaren Nachbarzahlen. MA010 undMA014 bewahren diese unterschiedlichen Gegenstände. FSP3/4-35461/35463/35466 bietet ebenfalls kardinalen/ordinalen Kontext und Nachbarzahlen bis100; für die vorhandenen Teilanschlüsse wird das passende Band1/2 bevorzugt. Die GS-Bemerkung zum parallelen Zahl-/Größenbegriffsaufbau ist kein eigener Operator und kein Nachweis sämtlicher Maßzahl- oder Größenleistungen.1835 erhält keine zusätzliche Sammelkarte und keine volle Blockdeckung.187040 ist bereits entschieden und wird nicht erneut als Fortschritt gezählt.",
       "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "Kontextziel, weitere Ausschnitte offen",
-      "remaining_scope": ""
+      "audit_evidence": "MA-247:1835 grundlegende Zahlaspekte als übergeordnete Inhaltszeile unterBeherrschen1833 mit begrenzten Anschlüssen entschieden. Kardinaler Aspekt bezeichnet die Anzahl einer Menge; ordinaler Aspekt die Position innerhalb einer festgelegten Ordnung. FSP1/2-37937 nennt beide Aspekte in der Bemerkung zur verbindlichen Zahlbegriffsbildung unterBeherrschen37931.37941/37944 konkretisieren Anzahl-Zahl-Zuordnung und Abzählen;37947 die unmittelbaren Nachbarzahlen. MA010 undMA014 bewahren diese unterschiedlichen Gegenstände. FSP3/4-35461/35463/35466 bietet ebenfalls kardinalen/ordinalen Kontext und Nachbarzahlen bis100; für die vorhandenen Teilanschlüsse wird das passende Band1/2 bevorzugt. Die GS-Bemerkung zum parallelen Zahl-/Größenbegriffsaufbau ist kein eigener Operator und kein Nachweis sämtlicher Maßzahl- oder Größenleistungen.1835 erhält keine zusätzliche Sammelkarte und keine volle Blockdeckung.187040 ist bereits entschieden und wird nicht erneut als Fortschritt gezählt.",
+      "remaining_scope": "Abgeschlossen als begrenzte Entscheidung, keine vollständige GS-Deckung bis100 oder sämtlicher Ordnungszahlkontexte/Darstellungen. Zahlposition in der Zahlwortreihe bleibt belegt; andere ordinale Kontexte werden nicht pauschal verneint. Aus nicht beanspruchter Vollständigkeit entsteht keine unbestimmte neue Anschlussfrage. MA014 bleibt auf unmittelbare Nachbarzahlen und deren Zwischen-Beziehung begrenzt; selbstständige Skalierung, allgemeine Rangzuordnung und Ordinalwortschreibung werden nicht automatisch als erreicht ausgegeben."
     },
     {
       "gs_id": "page912_187040",
@@ -1033,12 +1033,12 @@
       "target": "Ordinalzahl",
       "remarks": "Position von Zahlen in einer Zahlwortreihe, schrittweises Vorwärts- und Rückwärtszählen, Zahlenstrahl, Zahlenstrich, lineare Darstellung",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187041",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-247:187041 Ordinalzahl nach erneuter Prüfung beider FSP-Bänder mit begrenzter Deckung aufMA014 abgeschlossen. GS nennt die Position in der Zahlwortreihe und weitere lineare Darstellungen in der Bemerkung. FSP1/2-37937 nennt den ordinalen Aspekt in der Bemerkung,37947 verbindlich das Benennen von Nachbarzahlen mit sprachlichen Positionshilfen. Der Zusammenhang vor/nach/zwischen trägt die vorhandene Zahlposition, nicht bloß eine Anzahl. Der Bezug ist die geordnete Zahlwortreihe; bei anderen geordneten Folgen müssten Ordnung, Anfang und Richtung geklärt sein. Ein Rang ist nicht mit der Gesamtanzahl einer Menge gleichzusetzen. Das FeinzielMA014 verlangt keine allgemeine Rangermittlung in beliebigen Reihen, schriftliche Ordinalzahlzeichen oder Wechsel zwischen sämtlichen Darstellungen. Diese Grenzen bleiben sichtbar. Beide Bänder stützen den ordinalen Zahlaspekt allgemein. Andere vertraute geordnete Kontexte sind damit nicht pauschal als Nichtanschluss verworfen. Die bestehende Karte wählt die ausdrücklich konkretisierte Zahlwortreihe/Nachbarbeziehung. Eine vollständige Liste möglicher Ordnungszahlkontexte ist weder ein endlicher zusätzlicher Prüfauftrag noch eine Voraussetzung für den Abschluss dieser begrenzten Entscheidung. Keine zusätzliche Karte nur zur Verdopplung desselben ordinalen Kerns. Vorwärts-/Rückwärtszählen und Zählschritte sind positive eigenständige Inhalte; eine fortlaufende Zahlwortreihe ist nicht identisch mit der räumlichen metrischen Skalierung einer Zahlengeraden. Schritte an der Geraden stehen bei38037 als Bemerkungsbeispiel einer Skizzenstrategie im Knobel-Wahlbereich; daraus folgt keine allgemeine verpflichtende Achsen-, Skalen- oder Abstandsleistung aufMA014. Die Verwendung einer Darstellung ist Lehrkraftentscheidung. Vollständige Darstellungswechsel oder selbstständige Skalierung werden durch die vorhandene Karte nicht beansprucht und nicht aus dieser Bemerkung als neue Forderung konstruiert. GS bis100 ausdrücklich; MA010/MA014 FSP bis20 didaktisch aus dem übergreifenden Bandziel37739 abgeleitet.37937/37947 haben keine eigene Obergrenze. MA014 umfasst Ausgangszahl und beide Nachbarzahlen; liegt einer außerhalb des Rahmens, erfüllt der Fall nicht dieses begrenzte Feinziel. Keine erfundene amtliche Untergrenze. FSP3/4 bis100 ist ein positiver Kandidat, wird jedoch nicht aufBand1/2 übertragen. Beide bestehenden Karten verwenden Beherrschen aus1833/37931. Erfassen, Nutzen, Benennen und Beschreiben sind Zielhandlungen; der ordinale Kontext aus der Bemerkung erzeugt keine neue Lernzielebene. Abgeschlossen als begrenzte Entscheidung, keine vollständige GS-Deckung bis100 oder sämtlicher Ordnungszahlkontexte/Darstellungen. Zahlposition in der Zahlwortreihe bleibt belegt; andere ordinale Kontexte werden nicht pauschal verneint. Aus nicht beanspruchter Vollständigkeit entsteht keine unbestimmte neue Anschlussfrage. MA014 bleibt auf unmittelbare Nachbarzahlen und deren Zwischen-Beziehung begrenzt; selbstständige Skalierung, allgemeine Rangzuordnung und Ordinalwortschreibung werden nicht automatisch als erreicht ausgegeben.",
       "audit_present": true,
       "audit_cards": "MA-014",
-      "audit_evidence": "MA-004: Zahlposition über Nachbarzahlen begrenzt geprüft; weitere Ordnungszahlkontexte offen; MA-009: FSP-Geltungsbereich der zugeordneten Karte und Feinziele/Kriterien geprüft; bisheriger Restumfang bleibt bestehen",
-      "remaining_scope": "Weitere Ordnungszahlkontexte und Darstellungsmittel jenseits der Zahlposition über Nachbarzahlen"
+      "audit_evidence": "MA-247:187041 Ordinalzahl nach erneuter Prüfung beider FSP-Bänder mit begrenzter Deckung aufMA014 abgeschlossen. GS nennt die Position in der Zahlwortreihe und weitere lineare Darstellungen in der Bemerkung. FSP1/2-37937 nennt den ordinalen Aspekt in der Bemerkung,37947 verbindlich das Benennen von Nachbarzahlen mit sprachlichen Positionshilfen. Der Zusammenhang vor/nach/zwischen trägt die vorhandene Zahlposition, nicht bloß eine Anzahl. Der Bezug ist die geordnete Zahlwortreihe; bei anderen geordneten Folgen müssten Ordnung, Anfang und Richtung geklärt sein. Ein Rang ist nicht mit der Gesamtanzahl einer Menge gleichzusetzen. Das FeinzielMA014 verlangt keine allgemeine Rangermittlung in beliebigen Reihen, schriftliche Ordinalzahlzeichen oder Wechsel zwischen sämtlichen Darstellungen. Diese Grenzen bleiben sichtbar. Beide Bänder stützen den ordinalen Zahlaspekt allgemein. Andere vertraute geordnete Kontexte sind damit nicht pauschal als Nichtanschluss verworfen. Die bestehende Karte wählt die ausdrücklich konkretisierte Zahlwortreihe/Nachbarbeziehung. Eine vollständige Liste möglicher Ordnungszahlkontexte ist weder ein endlicher zusätzlicher Prüfauftrag noch eine Voraussetzung für den Abschluss dieser begrenzten Entscheidung. Keine zusätzliche Karte nur zur Verdopplung desselben ordinalen Kerns. Vorwärts-/Rückwärtszählen und Zählschritte sind positive eigenständige Inhalte; eine fortlaufende Zahlwortreihe ist nicht identisch mit der räumlichen metrischen Skalierung einer Zahlengeraden. Schritte an der Geraden stehen bei38037 als Bemerkungsbeispiel einer Skizzenstrategie im Knobel-Wahlbereich; daraus folgt keine allgemeine verpflichtende Achsen-, Skalen- oder Abstandsleistung aufMA014. Die Verwendung einer Darstellung ist Lehrkraftentscheidung. Vollständige Darstellungswechsel oder selbstständige Skalierung werden durch die vorhandene Karte nicht beansprucht und nicht aus dieser Bemerkung als neue Forderung konstruiert. GS bis100 ausdrücklich; MA010/MA014 FSP bis20 didaktisch aus dem übergreifenden Bandziel37739 abgeleitet.37937/37947 haben keine eigene Obergrenze. MA014 umfasst Ausgangszahl und beide Nachbarzahlen; liegt einer außerhalb des Rahmens, erfüllt der Fall nicht dieses begrenzte Feinziel. Keine erfundene amtliche Untergrenze. FSP3/4 bis100 ist ein positiver Kandidat, wird jedoch nicht aufBand1/2 übertragen. Beide bestehenden Karten verwenden Beherrschen aus1833/37931. Erfassen, Nutzen, Benennen und Beschreiben sind Zielhandlungen; der ordinale Kontext aus der Bemerkung erzeugt keine neue Lernzielebene. Abgeschlossen als begrenzte Entscheidung, keine vollständige GS-Deckung bis100 oder sämtlicher Ordnungszahlkontexte/Darstellungen. Zahlposition in der Zahlwortreihe bleibt belegt; andere ordinale Kontexte werden nicht pauschal verneint. Aus nicht beanspruchter Vollständigkeit entsteht keine unbestimmte neue Anschlussfrage. MA014 bleibt auf unmittelbare Nachbarzahlen und deren Zwischen-Beziehung begrenzt; selbstständige Skalierung, allgemeine Rangzuordnung und Ordinalwortschreibung werden nicht automatisch als erreicht ausgegeben.",
+      "remaining_scope": "Abgeschlossen als begrenzte Entscheidung, keine vollständige GS-Deckung bis100 oder sämtlicher Ordnungszahlkontexte/Darstellungen. Zahlposition in der Zahlwortreihe bleibt belegt; andere ordinale Kontexte werden nicht pauschal verneint. Aus nicht beanspruchter Vollständigkeit entsteht keine unbestimmte neue Anschlussfrage. MA014 bleibt auf unmittelbare Nachbarzahlen und deren Zwischen-Beziehung begrenzt; selbstständige Skalierung, allgemeine Rangzuordnung und Ordinalwortschreibung werden nicht automatisch als erreicht ausgegeben."
     },
     {
       "gs_id": "page912_1836",

@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-246
+# Mathematik-Abgleich · MA-247
 
-**Aktueller Fortsetzungspunkt MA-246:** GS1/2-1835 grundlegende Zahlaspekte und187041 Ordinalzahl fachlich abschließen: vorhandeneMA010/MA014 und beide FSP-Bänder prüfen; Kardinalität, Rangposition, Zahlwortreihe und andere Ordnungszahlkontexte trennen. Keine gemeinsame Hauptzieldeckung aus einzelnen Karten ableiten,187040 nicht ungeprüft mitzählen. Noch400 Entscheidungen:233 fehlende Einzelzeilenaudits und167 Alt-Abschlussstatus; Registerfragen0. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-247:** GS1/2-1836 Erfassen/Darstellen/Zerlegen von Mengen und187046 Teil-Ganzes-Beziehung als zusammenhängendes Alt-Abschlusspaket prüfen. BestehendeMA008/MA009/MA010/MA015 und weitere bereits entschiedene Unterzeilen berücksichtigen; feste Teilung, mehrere Zerlegungen und systematische Vollständigkeit getrennt gegen beide FSP-Bänder beurteilen. Keine bereits entschiedenen Zeilen nochmals zählen. Noch398 Entscheidungen:233 fehlende Einzelzeilenaudits und165 Alt-Abschlussstatus; Registerfragen0. Deutsch bleibt abgeschlossen.
 
-MA246 schließt187038/187039 nach erneuter fachlicher Prüfung beider FSP-Bänder ab: bestehendeMA012 für Ziffernschreibweise und gesprochenen Zahlwert bestätigt; alphabetische Zahlwortformen bleiben dokumentierte Grenze, keine offene Frage.163 Karten,362 Quellenanker undApp1.511 unverändert. Ausstehende Entscheidungen402→400:233 ohne Einzelzeilenaudit,167 Alt-Abschlussstatus,0 Registerfragen.89 von489 Zeilen abschließend entschieden; zwei Statusklärungen, keine neuen Erstprüfungen. Deutsch bleibt abgeschlossen.
+MA247 klärt1835 als übergeordnete Zahlaspektentscheidung und187041 mit begrenzter Deckung aufMA014. Anzahl, Zahlposition, Rang und Zahlengerade getrennt;187040 nicht erneut gezählt.163 Karten,362 Quellenanker undApp1.511 unverändert. Ausstehende Entscheidungen400→398:233 fehlende Audits,165 Alt-Abschlussstatus,0 Registerfragen.91 von489 Zeilen abschließend entschieden; zwei Statusklärungen, keine neuen Erstprüfungen. Deutsch bleibt abgeschlossen.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -2905,3 +2905,10 @@ GS1/2-187038 und187039 Lesen/Sprechen/Schreiben von Zahlen und Zahlwörtern als 
 MA246 schließt187038/187039 nach erneuter fachlicher Prüfung beider FSP-Bänder ab: bestehendeMA012 für Ziffernschreibweise und gesprochenen Zahlwert bestätigt; alphabetische Zahlwortformen bleiben dokumentierte Grenze, keine offene Frage.163 Karten,362 Quellenanker undApp1.511 unverändert. Ausstehende Entscheidungen402→400:233 ohne Einzelzeilenaudit,167 Alt-Abschlussstatus,0 Registerfragen.89 von489 Zeilen abschließend entschieden; zwei Statusklärungen, keine neuen Erstprüfungen. Deutsch bleibt abgeschlossen.
 
 GS1/2-1835 grundlegende Zahlaspekte und187041 Ordinalzahl fachlich abschließen: vorhandeneMA010/MA014 und beide FSP-Bänder prüfen; Kardinalität, Rangposition, Zahlwortreihe und andere Ordnungszahlkontexte trennen. Keine gemeinsame Hauptzieldeckung aus einzelnen Karten ableiten,187040 nicht ungeprüft mitzählen. Noch400 Entscheidungen:233 fehlende Einzelzeilenaudits und167 Alt-Abschlussstatus; Registerfragen0. Deutsch bleibt abgeschlossen.
+
+
+## MA-247 · Anzahl und ordinale Zahlposition getrennt
+
+MA247 klärt1835 als übergeordnete Zahlaspektentscheidung und187041 mit begrenzter Deckung aufMA014. Anzahl, Zahlposition, Rang und Zahlengerade getrennt;187040 nicht erneut gezählt.163 Karten,362 Quellenanker undApp1.511 unverändert. Ausstehende Entscheidungen400→398:233 fehlende Audits,165 Alt-Abschlussstatus,0 Registerfragen.91 von489 Zeilen abschließend entschieden; zwei Statusklärungen, keine neuen Erstprüfungen. Deutsch bleibt abgeschlossen.
+
+GS1/2-1836 Erfassen/Darstellen/Zerlegen von Mengen und187046 Teil-Ganzes-Beziehung als zusammenhängendes Alt-Abschlusspaket prüfen. BestehendeMA008/MA009/MA010/MA015 und weitere bereits entschiedene Unterzeilen berücksichtigen; feste Teilung, mehrere Zerlegungen und systematische Vollständigkeit getrennt gegen beide FSP-Bänder beurteilen. Keine bereits entschiedenen Zeilen nochmals zählen. Noch398 Entscheidungen:233 fehlende Einzelzeilenaudits und165 Alt-Abschlussstatus; Registerfragen0. Deutsch bleibt abgeschlossen.
