@@ -1346,3 +1346,10 @@ GS1/2 Hauptziel1833 und Unterzeile1834 als erstes zusammenhängendes Paket der17
 MA245 klärt zwei alte Abschlussstatus: Hauptziel1833 als Rahmenentscheidung ohne Mitabschluss seiner Kinderzeilen und1834 mit begrenzter Bedeutungsdeutung aufMA013. KarteMA013 präzisiert Zahlfunktion, Schreibweisen und fehlende allgemeine FSP-Obergrenze; GS bis100 ausdrücklich.163 Karten,362 Quellenanker unverändert. Ausstehende Entscheidungen404→402:233 ohne Einzelzeilenaudit,169 alte Abschlussstatus,0 Registerfragen.87 von489 Zeilen abschließend entschieden. App1.511; Deutsch bleibt abgeschlossen.
 
 GS1/2-187038 und187039 Lesen/Sprechen/Schreiben von Zahlen und Zahlwörtern als zusammenhängendes Alt-Abschlusspaket prüfen: bestehendeMA012, Zahlwortgrenzen ausMA112 und beide FSP-Bänder getrennt betrachten. Keine bloße Zeichenleseleistung als Bedeutungsdeutung1834 zählen. Danach1835/187041 Zahlaspekte. Noch402 Einzelzeilenentscheidungen:233 fehlende Audits,169 Alt-Abschlussstatus; Registerfragen0. Deutsch bleibt abgeschlossen.
+
+
+## MA-246 · Ziffernschreibweise und alphabetische Zahlwörter
+
+MA246 schließt187038/187039 nach erneuter fachlicher Prüfung beider FSP-Bänder ab: bestehendeMA012 für Ziffernschreibweise und gesprochenen Zahlwert bestätigt; alphabetische Zahlwortformen bleiben dokumentierte Grenze, keine offene Frage.163 Karten,362 Quellenanker undApp1.511 unverändert. Ausstehende Entscheidungen402→400:233 ohne Einzelzeilenaudit,167 Alt-Abschlussstatus,0 Registerfragen.89 von489 Zeilen abschließend entschieden; zwei Statusklärungen, keine neuen Erstprüfungen. Deutsch bleibt abgeschlossen.
+
+GS1/2-1835 grundlegende Zahlaspekte und187041 Ordinalzahl fachlich abschließen: vorhandeneMA010/MA014 und beide FSP-Bänder prüfen; Kardinalität, Rangposition, Zahlwortreihe und andere Ordnungszahlkontexte trennen. Keine gemeinsame Hauptzieldeckung aus einzelnen Karten ableiten,187040 nicht ungeprüft mitzählen. Noch400 Entscheidungen:233 fehlende Einzelzeilenaudits und167 Alt-Abschlussstatus; Registerfragen0. Deutsch bleibt abgeschlossen.
