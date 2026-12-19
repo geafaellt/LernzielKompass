@@ -1,9 +1,9 @@
 {
-  "last_batch": "MA-252",
+  "last_batch": "MA-253",
   "complete": false,
   "counts": {
-    "cards": 163,
-    "cross_band": 36
+    "cards": 164,
+    "cross_band": 37
   },
   "source_plans": {
     "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
@@ -4621,8 +4621,8 @@
       "version": "2026"
     }
   },
-  "next_id": "page912_187047",
-  "next_step": "GS1/2-187047 flexibles Wechseln zwischen Handlung/Bild/Sprache/Symbol/Sachsituation als Alt-Abschlusspaket prüfen: bestehendeMA010 und direkte Umkehrrichtungsbelege beider FSP-Bänder, insbesondere37941 und35463. Kontext1851 und Begründungszeile187048 sind bereits entschieden, nicht erneut zählen. Noch391 Entscheidungen:233 fehlende Einzelzeilenaudits,158 Alt-Abschlussstatus,0 konkrete offene Anschlussentscheidungen; Registerfragen0. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_1852",
+  "next_step": "GS1/2-1852/1853 Positionssystem und Zahldarstellung als zusammenhängendes Alt-Abschlusspaket prüfen: Hauptziel-/Kontextdeckung von den eigenständigen Unterzeilen187050/1854/187051/187052 trennen. BestehendeMA024/025/026 und beide FSP-Bänder auf Stellenwert-, Bündelungs- und Darstellungsbelege prüfen. Kinder nicht ohne eigene Prüfung mitschließen. Noch390 Einzelzeilenentscheidungen:233 fehlende Audits,157 Alt-Abschlussstatus,0 konkrete offene Anschlussentscheidungen; Registerfragen0. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -5017,7 +5017,7 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_252.json",
+  "last_review_file": "review_batch_253.json",
   "open_questions": [],
   "remaining_scopes": [
     {
@@ -5066,8 +5066,9 @@
     },
     {
       "gs_id": "page912_187047",
-      "scope": "Umkehrrichtung und flexibler Wechsel aller Darstellungsarten einschließlich Handlung, Bild, Sprache, Symbol und Sachsituation; MA-010 belegt nur Menge → Zahlwort/Zahl bis didaktisch20.",
-      "status": "offen"
+      "scope": "Keine vollständige GS-Zieldeckung: Bild ↔ Ziffernschreibweise im vertrauten Alltagsbezug ist ein begrenzter Ausschnitt, kein flexibler Wechsel sämtlicher fünf Darstellungsarten. Eigenständiges Erschließen neuer Sachsituationen, allgemeine Passungsbegründungen, ausgeschriebene Zahlwörter, Einheiten, besondere Kodierungen, Stellenwertmodelle und Rechenoperationen bleiben außerhalb. Gleiche Zahlenraumgrenzen bis100 bedeuten keine vollständige inhaltliche Entsprechung.",
+      "status": "documented_limits_not_open",
+      "review_file": "review_batch_253.json"
     },
     {
       "gs_id": "page912_187050",
@@ -8625,6 +8626,15 @@
       ],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Mit dokumentierter Teildeckung aufMA024 abgeschlossen. Gewählter Ausschnitt: zweistellige Zahlen in Zehner-/Einerwert zerlegen; FSP bis20 didaktisch, GS bis100 ausdrücklich im Hauptziel, ohne volle GS-Deckung. Andere additive Zerlegungen in Rechenwegen sind positiv belegt und auf eigenen Strategiekarten berücksichtigt, nicht generell verneint. Keine sämtliche Zerlegungsarten oder vollständige Aufzählung beansprucht. MengenkarteMA015 bleibt getrennt;187046/1854/187052/187053 und Strategiezielzeilen nicht erneut gezählt."
+    },
+    "page912_187047": {
+      "review": "MA-253",
+      "cards": [
+        "MA-010",
+        "MA-164"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine vollständige GS-Zieldeckung: Bild ↔ Ziffernschreibweise im vertrauten Alltagsbezug ist ein begrenzter Ausschnitt, kein flexibler Wechsel sämtlicher fünf Darstellungsarten. Eigenständiges Erschließen neuer Sachsituationen, allgemeine Passungsbegründungen, ausgeschriebene Zahlwörter, Einheiten, besondere Kodierungen, Stellenwertmodelle und Rechenoperationen bleiben außerhalb. Gleiche Zahlenraumgrenzen bis100 bedeuten keine vollständige inhaltliche Entsprechung."
     }
   },
   "user_requested_priority": {
@@ -8654,15 +8664,15 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 98,
-      "closure_review_required": 158,
+      "decided_with_limits": 99,
+      "closure_review_required": 157,
       "open_connection_decision": 0,
-      "pending_row_decisions": 391,
+      "pending_row_decisions": 390,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 59,
-          "closure_review_required": 93
+          "decided_with_limits": 60,
+          "closure_review_required": 92
         },
         "3": {
           "closure_review_required": 63,
