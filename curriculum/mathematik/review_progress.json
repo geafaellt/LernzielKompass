@@ -6748,18 +6748,18 @@
     "transport_note": "update_ref returned Transport closed; independent subsequent ref read confirmed intended commit onmain. No duplicate mutation."
   },
   "latest_audit_publication": {
-    "batch": "MA-252",
+    "batch": "MA-254",
     "status": "published_and_verified",
-    "commit": "506f0664b5bbb5e2c8bb5bed376cc86f68455971",
+    "commit": "df310b6af2ae2104dbf791ad0ee9b7b9e509cc99",
     "branch": "main",
-    "pages_run": 50388301472,
+    "pages_run": 50510503041,
     "pages_status": "success",
     "app_changed": false,
-    "app_version": "1.512",
-    "live_sha256": "58a71737febe5f84c9faa17bdbb09e52389e9bb8eb7cfc5e47f6ea4bcf201987",
+    "app_version": "1.513",
+    "live_sha256": "f2d23005d58c44a3f77524212fd6cf617ecc2ddd528b0e03787b492a80c41969",
     "live_byte_equal_to_root_and_dist": true,
-    "browser": "Keine neue Browserprüfung: App unverändert; MA248 vollständiger lokaler Lauf und gezielter Live-Lauf bleiben anwendbar.",
-    "source_limit": "Amtliche HTML-Fassungen erneut geprüft; keine neue PDF-Bildprüfung."
+    "browser": "No new browser run: audit-only; MA253 prior full164/local and targetlive validation preserved.",
+    "source_limit": "Fresh official HTML2026/2019, no new PDF image inspection."
   },
   "continuation_correction": {
     "batch": "MA-067",
