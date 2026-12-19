@@ -6733,18 +6733,19 @@
     "browser_live": "targeted MA-054 passed"
   },
   "latest_publication": {
-    "batch": "MA-248",
+    "batch": "MA-253",
     "status": "published_and_verified",
-    "commit": "96fe5c69c90dfb9e429a1868a60201cc4427c3e5",
+    "commit": "7391bdbb643f8cef1e599e8826bdd28a5845c623",
     "branch": "main",
-    "pages_run": 50261250135,
+    "pages_run": 50500679390,
     "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.512",
-    "live_sha256": "58a71737febe5f84c9faa17bdbb09e52389e9bb8eb7cfc5e47f6ea4bcf201987",
+    "app_version": "1.513",
+    "live_sha256": "f2d23005d58c44a3f77524212fd6cf617ecc2ddd528b0e03787b492a80c41969",
     "live_byte_equal_to_root_and_dist": true,
-    "browser": "Vollständiger lokaler Lauf163 Karten sowie gezielte MA015-Prüfung lokal und live bestanden; Scope auf Karte, bei FSP-Zielen und im Planungsoutput sichtbar.",
-    "source_limit": "Amtliche HTML-Fassungen erneut geprüft; keine neue PDF-Bildprüfung."
+    "browser": "Full local164 cards and targetedMA164 local/live passed; scopes, learning levels, output, teacher drafts and mobile320/390 checked.",
+    "source_limit": "Fresh official HTML2026/2019 checked; no new PDF image inspection.",
+    "transport_note": "update_ref returned Transport closed; independent subsequent ref read confirmed intended commit onmain. No duplicate mutation."
   },
   "latest_audit_publication": {
     "batch": "MA-252",
