@@ -1,0 +1,37 @@
+{
+  "id": "MA-256-preparation",
+  "status": "in_progress_not_counted",
+  "base_commit": "91864be17df2c24dc6c039580b1387d58a5451eb",
+  "gs_id": "page912_1854",
+  "resume": "review_progress.json bleibt maßgeblich;1854 nicht geschlossen. Diesen Quellenzwischenstand vor Kartenintegration lesen.",
+  "findings": [
+    "MA024 bestätigt stufengleiche Zehner-Einer-Struktur unterEinblick gewinnen37851/37871; bis20 didaktisch aus37739. Kein amtlicher20-Grenzwert der Unterzeile.",
+    "FSP3/4-35461/35468 trägt dekadische Stellenwertzuordnung ausdrücklich bis100 unterBeherrschen. Hunderter nicht pauschal als unbelegt ablehnen; innerhalb dieses Rahmens ist100 der relevante dreistellige Grenzfall.",
+    "MA118 hat bereits Stellenanteil-/Nullfunktion bis100 aufFSP-Seite, aber GS3-Anwenden2052 bis1000. Diese Karte darf nicht unverändert als GS1/2-Beherrschen1852 ausgegeben werden.",
+    "GS1854-Bemerkung umfasst Veränderungsbeschreibung beim Hinzugeben/Wegnehmen/Verschieben.35485 nennt Rechenweg-/Zahlbildungsbeispiele unter eigenem Übertragen-Hauptziel; kein automatischer Beleg aller Stellenverschiebungen oder fremder Lernzielebene."
+  ],
+  "next_actions": [
+    "Hunderter-/Ziffernpositionsanschluss fürGS1/2 mit korrektem Beherrschen1852 und FSPBeherrschen35461 bis100 konkret integrieren; MA024 stufengleich bewahren.",
+    "Veränderungsbeschreibung gesondert abschließend abgrenzen; keine Aufgaben/Lernhandlungen/Hilfsmittel vorgeben.",
+    "Erst nach Integration, Pflicht- und Browserprüfungen1854 abschließen und Zähler vermindern."
+  ],
+  "source_review": {
+    "method": "Amtliche HTML beider Pläne frisch gelesen; keine neue PDF-Bildprüfung.",
+    "urls": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1854",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37871",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35461",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35468",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35485"
+    ]
+  },
+  "counts_unchanged": {
+    "cards": 164,
+    "pending_row_decisions": 387,
+    "not_individually_audited": 233,
+    "closure_review_required": 154,
+    "register_questions": 0
+  },
+  "validation": "test-mathematik-scope.py am unveränderten MA255-Bestand bestanden; kein Nachweis für noch nicht integrierte neue Karte. Keine neue App-/Browserprüfung.",
+  "publication": "Nur vorbereitender Quellenstand; keine neue fachliche Abschlusszählung, App1.513 unverändert."
+}
