@@ -68,10 +68,20 @@
     "prepare_pages": "passed root/dist synchronized",
     "check_mathematik": "passed165cards362sources",
     "test_mathematik_scope": "passed",
-    "browser_live": "pending"
+    "browser_live": "passed165cards"
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.514"
+    "batch": "MA-256",
+    "status": "published_and_verified",
+    "commit": "169d266a26f977bb6b3bf01e6857ea3e00f540ea",
+    "branch": "main",
+    "pages_run": 50614749980,
+    "pages_status": "success",
+    "app_changed": true,
+    "app_version": "1.514",
+    "live_sha256": "96bcc328ed848bea2c9670b90aed75cdc92f87b873a96a6ca635c48bf396899d",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Full165 local and live passed; scopes, levels, goals/output, preserved drafts and mobile.",
+    "source_limit": "HTML checked; no new PDF image inspection."
   }
 }

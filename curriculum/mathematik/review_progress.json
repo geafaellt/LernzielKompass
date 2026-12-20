@@ -6735,19 +6735,18 @@
     "browser_live": "targeted MA-054 passed"
   },
   "latest_publication": {
-    "batch": "MA-253",
+    "batch": "MA-256",
     "status": "published_and_verified",
-    "commit": "7391bdbb643f8cef1e599e8826bdd28a5845c623",
+    "commit": "169d266a26f977bb6b3bf01e6857ea3e00f540ea",
     "branch": "main",
-    "pages_run": 50500679390,
+    "pages_run": 50614749980,
     "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.513",
-    "live_sha256": "f2d23005d58c44a3f77524212fd6cf617ecc2ddd528b0e03787b492a80c41969",
+    "app_version": "1.514",
+    "live_sha256": "96bcc328ed848bea2c9670b90aed75cdc92f87b873a96a6ca635c48bf396899d",
     "live_byte_equal_to_root_and_dist": true,
-    "browser": "Full local164 cards and targetedMA164 local/live passed; scopes, learning levels, output, teacher drafts and mobile320/390 checked.",
-    "source_limit": "Fresh official HTML2026/2019 checked; no new PDF image inspection.",
-    "transport_note": "update_ref returned Transport closed; independent subsequent ref read confirmed intended commit onmain. No duplicate mutation."
+    "browser": "Full165 local and live passed; scopes, levels, goals/output, preserved drafts and mobile.",
+    "source_limit": "HTML checked; no new PDF image inspection."
   },
   "latest_audit_publication": {
     "batch": "MA-255",
