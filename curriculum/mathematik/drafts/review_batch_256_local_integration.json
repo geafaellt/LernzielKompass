@@ -1,0 +1,89 @@
+{
+  "status": "locally_integrated_tested_not_published",
+  "base_commit": "68916bfd810097b465663736c6f0208acd62277b",
+  "card": {
+    "id": "MA-165",
+    "subject": "Mathematik",
+    "theme": "Ziffer, Stelle und Stellenwert bis100",
+    "app_area": "MA-page912_1751",
+    "status": "Begrenzter Anschluss · Stellenwertzuordnung bis100",
+    "gs_anchor": "GS1/2 Stellenwertprinzip1854 unter Darstellen1853/Beherrschen1852",
+    "fsp_anchor": "FSP3/4 Zahlenaufbau35468 unter Beherrschen35461; Positionssystem und Stellentafel aus Bemerkung",
+    "gs_operator": "Beherrschen",
+    "fsp_operator": "Beherrschen",
+    "operator_relation": "Stufenübergreifender Anschluss GS1/2 → FSP3/4. GS Beherrschen aus1852, FSP Beherrschen aus35461, beide ausdrücklich bis100. Ziffern-/Stellenanteilzuordnung und Nullfunktion sind didaktische Konkretisierungen des Strukturbelegs, keine zusätzlichen amtlichen Lernzielebenen. MA024 bleibt stufengleicher Zehner-Einer-Ausschnitt bis20 didaktisch aus37739 unterEinblick gewinnen37851. Der ergänzende Hunderterfall darf nicht in diese Karte hineinverlegt werden. Keine vollständige GS-Deckung: allgemeine Beschreibung von Wertveränderungen beim Hinzufügen/Wegnehmen/Verschieben sowie sämtliche Darstellungen sind nicht beansprucht. Gleicher Zahlenrahmen begründet keine vollständige Zielentsprechung. Zuordnen und Erkennen sind Zielhandlungen, keine Lernzielebenen.",
+    "gs_target_ids": [
+      "page912_1852",
+      "page912_1853",
+      "page912_1854"
+    ],
+    "fsp_target_ids": [
+      "page139_35461",
+      "page139_35468"
+    ],
+    "source_ids": [
+      "Q-MA-page912_1852",
+      "Q-MA-page912_1853",
+      "Q-MA-page912_1854",
+      "Q-MA-page139_35461",
+      "Q-MA-page139_35468"
+    ],
+    "stage_alignment": {
+      "gs_anchor_grade": "1/2",
+      "gs_curriculum_band": "1/2",
+      "fsp_curriculum_bands": [
+        "3/4"
+      ],
+      "relation": "cross-band"
+    },
+    "content_review_required": true,
+    "app_review_message": "Stufenübergreifender Anschluss GS1/2 → FSP3/4. GS Beherrschen aus1852, FSP Beherrschen aus35461, beide ausdrücklich bis100. Ziffern-/Stellenanteilzuordnung und Nullfunktion sind didaktische Konkretisierungen des Strukturbelegs, keine zusätzlichen amtlichen Lernzielebenen. MA024 bleibt stufengleicher Zehner-Einer-Ausschnitt bis20 didaktisch aus37739 unterEinblick gewinnen37851. Der ergänzende Hunderterfall darf nicht in diese Karte hineinverlegt werden. Keine vollständige GS-Deckung: allgemeine Beschreibung von Wertveränderungen beim Hinzufügen/Wegnehmen/Verschieben sowie sämtliche Darstellungen sind nicht beansprucht. Gleicher Zahlenrahmen begründet keine vollständige Zielentsprechung. Zuordnen und Erkennen sind Zielhandlungen, keine Lernzielebenen.",
+    "shared_object_suggestion": "Ziffer, Position und Wert des Stellenanteils in gewöhnlicher dezimaler Zahlschreibweise.",
+    "fine_goals": [
+      {
+        "track": "Grundschule",
+        "goal": "Das Kind ordnet bei natürlichen Zahlen bis 100 jeder Ziffer ihre Stelle und den Wert ihres Stellenanteils sicher zu; erforderliche Nullen bewahren unbesetzte Stellen.",
+        "criterion": "Ziffer, Stellenbezeichnung und Stellenanteilwert stimmen überein; alle Stellenanteile ergeben zusammen den Zahlwert. Bei100 werden ein Hunderter sowie null Zehner und null Einer korrekt zugeordnet. Sämtliche Zahlwerte, Stellenanteile, Teilsummen und relevanten Zwischen-/Endergebnisse bleiben bis 100.",
+        "status": "Ziffern-/Stellenanteilzuordnung und Nullfunktion sind didaktische Konkretisierungen des Strukturbelegs, keine zusätzlichen amtlichen Lernzielebenen."
+      },
+      {
+        "track": "FSP Lernen",
+        "goal": "Das Kind ordnet bei natürlichen Zahlen bis 100 jeder Ziffer ihre Stelle und den Wert ihres Stellenanteils sicher zu; erforderliche Nullen bewahren unbesetzte Stellen.",
+        "criterion": "Ziffer, Stellenbezeichnung und Stellenanteilwert stimmen überein; alle Stellenanteile ergeben zusammen den Zahlwert. Bei100 werden ein Hunderter sowie null Zehner und null Einer korrekt zugeordnet. Sämtliche Zahlwerte, Stellenanteile, Teilsummen und relevanten Zwischen-/Endergebnisse bleiben bis 100.",
+        "status": "Ziffern-/Stellenanteilzuordnung und Nullfunktion sind didaktische Konkretisierungen des Strukturbelegs, keine zusätzlichen amtlichen Lernzielebenen.",
+        "scope_status": "explicit",
+        "range_max": 100
+      }
+    ],
+    "evidence_classification": {
+      "gs": "1854 verbindliches Stellenwertprinzip; Positionsabhängigkeit in Bemerkung.1852/1853 nur Kontext.",
+      "fsp": "35468 Strukturziel unterBeherrschen35461; Positionssystem/Stellentafel in Bemerkung, Stellenanteile/Null didaktisch konkretisiert.",
+      "fsp_remark_anchor": "page139_35468",
+      "context_only_gs_ids": [
+        "page912_1852",
+        "page912_1853"
+      ]
+    },
+    "fsp_scope": {
+      "status": "explicit",
+      "summary": "Zahlwerte und Stellenanteile bis100 · ausdrücklich belegt",
+      "detail": "Bis100 ausdrücklich in35461; Stellenanteil-/Nullfunktion didaktisch aus35468. GS1852 ebenfalls bis100. Keine vollständige GS-Deckung: allgemeine Beschreibung von Wertveränderungen beim Hinzufügen/Wegnehmen/Verschieben sowie sämtliche Darstellungen sind nicht beansprucht. Gleicher Zahlenrahmen begründet keine vollständige Zielentsprechung.",
+      "max_value": 100,
+      "source_ids": [
+        "Q-MA-page139_35461",
+        "Q-MA-page139_35468"
+      ],
+      "planning_rule": "Gewöhnliche gebündelte dezimale Schreibweise natürlicher Zahlen bis100 einschließlich100. Ziffer, Bündelanzahl, Bündelwert und Gesamtzahl unterscheiden. Keine Kennnummern, Dezimalbrüche, Einheiten oder ungebündelten Zwischenformen. Eigene Lehrkraftentwürfe erhalten; Freitext nicht automatisch validiert. Aufgaben, Lernhandlungen und Hilfsmittel nicht vorgeben. Alle relevanten Zahlen, Stellenanteile, Teilsummen und Zwischen-/Endergebnisse bleiben bis 100."
+    }
+  },
+  "local_checkout": "/tmp/lzk256",
+  "tests": {
+    "update_mathematik": "passed",
+    "check_deutsch": "passed178cards",
+    "prepare_pages": "passed2026-12-20",
+    "check_mathematik": "passed165cards362sources after local progress card count synchronized",
+    "scope": "passed",
+    "browser": "passed full165 local: scope card/goals/output, teacher drafts, empty task/aid fields, mobile320/390"
+  },
+  "remaining": "1854 Veränderungsaspekt abschließend prüfen; Audit/Inventar/Progress und App-Version aktualisieren, anschließend Gesamtpaket veröffentlichen und live prüfen. Noch keine Einzelzeile geschlossen. Aufmain weiterhin164 Karten/387 ausstehende Entscheidungen. Lokale App nicht als veröffentlichte1.513 ausgeben."
+}
