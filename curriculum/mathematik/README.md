@@ -1,14 +1,14 @@
-# Mathematik-Abgleich · MA-255
+# Mathematik-Abgleich · MA-256
 
-**Aktueller Fortsetzungspunkt MA-255:** GS1/2-1854 Stellenwertprinzip fachlich abschließen:MA024 und beide FSP-Bänder auf Ziffernposition/-wert, Hunderter und konkrete Stellenwertveränderungen prüfen. Bereits entschiedene Analogie1849 und Bündelungszeile187050 nicht erneut zählen; Darstellung187052 gesondert halten. Noch387 Entscheidungen:233 fehlende Einzelzeilenaudits,154 Alt-Abschlussstatus,0 konkrete offene Anschlussentscheidungen; Registerfragen0. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-256:** GS1/2-187051 Hunderterfeldstrukturen aufMA026 gegen beide FSP-Bänder abschließen; anschließend187052 Darstellungswechsel.1854 nicht erneut zählen.386 Entscheidungen:233 fehlende Audits,153 Alt-Abschlussprüfungen,0 Registerfragen. Deutsch bleibt abgeschlossen.
 
-MA255 schließt187050 Bündelungsprinzip aufMA025 mit dokumentierter Teildeckung ab. Dekadische Gleichwertigkeit von praktischen Austauschfolgen, Ergebnisnotation und Verfahrensentbündelung getrennt; positive Belege beider FSP-Bänder berücksichtigt.164 Karten,362 Quellenanker undApp1.513 unverändert. Ausstehende Entscheidungen388→387:233 fehlende Audits,154 Alt-Abschlussstatus,0 Registerfragen.102 von489 Zeilen abschließend entschieden; eine Statusklärung, keine neue Erstprüfung. Deutsch bleibt abgeschlossen.
+MA256 schließt1854 mitMA024 und neuerMA165 ab: Ziffer/Stelle/Stellenanteil einschließlich100, GS1/2/FSP3/4 beideBeherrschen.165 Karten,362 Quellenanker. Ausstehende Entscheidungen387→386:233 fehlende Audits,153 Alt-Abschlussprüfungen,0 Registerfragen.103/489 entschieden. App1.514; Deutsch abgeschlossen.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
 Erster Prüfstand vom 06.11.2026. Grundlage sind der [sächsische Fachlehrplan Mathematik für die Grundschule, Fassung 2026](https://www.schulportal.sachsen.de/lplandb/lehrplan/912), und der [sächsische Fachlehrplan Mathematik für den Förderschwerpunkt Lernen, Fassung 2019](https://www.schulportal.sachsen.de/lplandb/lehrplan/139). Verglichen werden GS 1/2, 3 und 4 mit den gebündelten FSP-Stufenbändern 1/2 und 3/4.
 
-Einhundertvierundsechzig Karten dokumentieren begrenzte Anschlüsse. Einhundertsiebenundzwanzig liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143, MA-144 MA-158, MA-159 und MA-164 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
+Einhundertfünfundsechzig Karten dokumentieren begrenzte Anschlüsse. Einhundertsiebenundzwanzig liegen im passenden Stufenband. MA-002, MA-011, MA-012, MA-022, MA-023, MA-025, MA-026, MA-044, MA-045, MA-046, MA-047, MA-048, MA-049, MA-050, MA-051, MA-054, MA-056, MA-059, MA-062, MA-064, MA-070, MA-072, MA-075, MA-076, MA-077, MA-078, MA-091, MA-097, MA-110, MA-139, MA-140, MA-142 MA-143, MA-144 MA-158, MA-159, MA-164 und MA-165 sind stufenübergreifend. Für Spiegelachsen wurde in FSP 1/2 das verwandte Ziel zu Mustern und Ornamenten geprüft. Der konkrete Spiegelachsenbezug ist in FSP 3/4 belegt.
 
 | Karten | Geprüfte Ausschnitte |
 | --- | --- |
@@ -2968,3 +2968,10 @@ GS1/2-187050 Bündelungsprinzip fachlich abschließen:MA025 und beide FSP-Bände
 MA255 schließt187050 Bündelungsprinzip aufMA025 mit dokumentierter Teildeckung ab. Dekadische Gleichwertigkeit von praktischen Austauschfolgen, Ergebnisnotation und Verfahrensentbündelung getrennt; positive Belege beider FSP-Bänder berücksichtigt.164 Karten,362 Quellenanker undApp1.513 unverändert. Ausstehende Entscheidungen388→387:233 fehlende Audits,154 Alt-Abschlussstatus,0 Registerfragen.102 von489 Zeilen abschließend entschieden; eine Statusklärung, keine neue Erstprüfung. Deutsch bleibt abgeschlossen.
 
 GS1/2-1854 Stellenwertprinzip fachlich abschließen:MA024 und beide FSP-Bänder auf Ziffernposition/-wert, Hunderter und konkrete Stellenwertveränderungen prüfen. Bereits entschiedene Analogie1849 und Bündelungszeile187050 nicht erneut zählen; Darstellung187052 gesondert halten. Noch387 Entscheidungen:233 fehlende Einzelzeilenaudits,154 Alt-Abschlussstatus,0 konkrete offene Anschlussentscheidungen; Registerfragen0. Deutsch bleibt abgeschlossen.
+
+
+## MA-256 · Stellenwertzuordnung
+
+MA256 schließt1854 mitMA024 und neuerMA165 ab: Ziffer/Stelle/Stellenanteil einschließlich100, GS1/2/FSP3/4 beideBeherrschen.165 Karten,362 Quellenanker. Ausstehende Entscheidungen387→386:233 fehlende Audits,153 Alt-Abschlussprüfungen,0 Registerfragen.103/489 entschieden. App1.514; Deutsch abgeschlossen.
+
+GS1/2-187051 Hunderterfeldstrukturen aufMA026 gegen beide FSP-Bänder abschließen; anschließend187052 Darstellungswechsel.1854 nicht erneut zählen.386 Entscheidungen:233 fehlende Audits,153 Alt-Abschlussprüfungen,0 Registerfragen. Deutsch bleibt abgeschlossen.

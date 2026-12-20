@@ -1177,3 +1177,10 @@ GS1/2-187050 Bündelungsprinzip fachlich abschließen:MA025 und beide FSP-Bände
 MA255 schließt187050 Bündelungsprinzip aufMA025 mit dokumentierter Teildeckung ab. Dekadische Gleichwertigkeit von praktischen Austauschfolgen, Ergebnisnotation und Verfahrensentbündelung getrennt; positive Belege beider FSP-Bänder berücksichtigt.164 Karten,362 Quellenanker undApp1.513 unverändert. Ausstehende Entscheidungen388→387:233 fehlende Audits,154 Alt-Abschlussstatus,0 Registerfragen.102 von489 Zeilen abschließend entschieden; eine Statusklärung, keine neue Erstprüfung. Deutsch bleibt abgeschlossen.
 
 GS1/2-1854 Stellenwertprinzip fachlich abschließen:MA024 und beide FSP-Bänder auf Ziffernposition/-wert, Hunderter und konkrete Stellenwertveränderungen prüfen. Bereits entschiedene Analogie1849 und Bündelungszeile187050 nicht erneut zählen; Darstellung187052 gesondert halten. Noch387 Entscheidungen:233 fehlende Einzelzeilenaudits,154 Alt-Abschlussstatus,0 konkrete offene Anschlussentscheidungen; Registerfragen0. Deutsch bleibt abgeschlossen.
+
+
+## MA-256 · Stellenwertzuordnung
+
+MA256 schließt1854 mitMA024 und neuerMA165 ab: Ziffer/Stelle/Stellenanteil einschließlich100, GS1/2/FSP3/4 beideBeherrschen.165 Karten,362 Quellenanker. Ausstehende Entscheidungen387→386:233 fehlende Audits,153 Alt-Abschlussprüfungen,0 Registerfragen.103/489 entschieden. App1.514; Deutsch abgeschlossen.
+
+GS1/2-187051 Hunderterfeldstrukturen aufMA026 gegen beide FSP-Bänder abschließen; anschließend187052 Darstellungswechsel.1854 nicht erneut zählen.386 Entscheidungen:233 fehlende Audits,153 Alt-Abschlussprüfungen,0 Registerfragen. Deutsch bleibt abgeschlossen.

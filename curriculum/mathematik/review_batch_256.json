@@ -1,0 +1,77 @@
+{
+  "id": "MA-256",
+  "date": "2026-12-20",
+  "base_commit": "563c62bc441bc4edcccc83f6abdb5066b8c12bab",
+  "decisions": {
+    "page912_1854": "MA-256:1854 abgeschlossen. Stufengleiche Zehner-Einer-Zuordnung aufMA024 unterEinblick gewinnen37851/37871, bis20 didaktisch aus37739, bestätigt. MA165 ergänzt Ziffer/Stelle/Stellenanteil einschließlich100 stufenübergreifend mitFSP3/4-Beherrschen35461/35468. GSBeherrschen1852 und beide Grenzen100 ausdrücklich. Hunderter nicht als unbelegt verworfen; im gewählten Gesamtbereich ist100 der dreistellige Grenzfall. Positionssystem/Stellentafel stehen inFSP-Bemerkung35468, Stellenanteil-/Nullfunktion sind didaktisch. Ziffer, Bündelanzahl, Bündelwert und Gesamtzahl unterscheiden. Alle relevanten Ausgangs-, Teil-, Zwischen-/Endwerte müssen innerhalb des jeweiligen Rahmens bleiben. Veränderungsaspekt gesondert geprüft:37863/35485 tragen additive/subtraktive Rechenwege und Zahlbildungsbeispiele, also positive Wertveränderungen, nicht pauschal fehlende Veränderungsbelege. Vorhandene RechenwegkartenMA032/MA120 haben eigene GS-Ziele und Ebenen; sie werden nicht zu einem allgemeinen Stellenverschiebungsauftrag unterBeherrschen1852 umetikettiert. Das Hinzufügen/Wegnehmen einzelner Stellenanteile ist didaktisch anschlussfähig, aber kein zusätzliches vollständiges amtliches Veränderungsziel. Freies Verschieben, sämtliche Veränderungsfälle und deren allgemeine Beschreibung bleiben außerhalb der gewählten Teildeckung, keine neue unbestimmte Frage. Die mathematische Teildeckung ist abgeschlossen; weitere konkrete Erweiterungen wären gesonderte Didaktisierung, nicht Voraussetzung dieses Abschlusses. Teildeckung durchMA024 undMA165; keine allgemeine Veränderungsbeschreibung sämtlicher Stellenverschiebungen. Beide Zahlenräume und Ebenen getrennt;1854 abgeschlossen,187052 gesondert."
+  },
+  "source_review": "Amtliche HTML GS1852/1854 und FSP37851/37871/35461/35468/35485 in Vorbereitung erneut gelesen; siehe drafts/review_batch_256_preparation.json. Keine neue PDF-Prüfung.",
+  "new_cards": [
+    "MA-165"
+  ],
+  "modified_cards": [],
+  "individual_review_counts_before": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 102,
+    "closure_review_required": 154,
+    "open_connection_decision": 0,
+    "pending_row_decisions": 387,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 63,
+        "closure_review_required": 89
+      },
+      "3": {
+        "closure_review_required": 63,
+        "decided_with_limits": 37,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "individual_review_counts_after": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 103,
+    "closure_review_required": 153,
+    "open_connection_decision": 0,
+    "pending_row_decisions": 386,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 64,
+        "closure_review_required": 88
+      },
+      "3": {
+        "closure_review_required": 63,
+        "decided_with_limits": 37,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "next_step": "GS1/2-187051 Hunderterfeldstrukturen aufMA026 gegen beide FSP-Bänder abschließen; anschließend187052 Darstellungswechsel.1854 nicht erneut zählen.386 Entscheidungen:233 fehlende Audits,153 Alt-Abschlussprüfungen,0 Registerfragen. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "local_browser": "165 Karten bereits bestanden; erneute Datenchecks folgen",
+    "update_mathematik": "passed",
+    "check_deutsch": "passed178cards117decisions",
+    "prepare_pages": "passed root/dist synchronized",
+    "check_mathematik": "passed165cards362sources",
+    "test_mathematik_scope": "passed",
+    "browser_live": "pending"
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.514"
+  }
+}

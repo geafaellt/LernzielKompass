@@ -1,5 +1,5 @@
 {
-  "version": "MA-255",
+  "version": "MA-256",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,15 +41,15 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 102,
-    "closure_review_required": 154,
+    "decided_with_limits": 103,
+    "closure_review_required": 153,
     "open_connection_decision": 0,
-    "pending_row_decisions": 387,
+    "pending_row_decisions": 386,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 63,
-        "closure_review_required": 89
+        "decided_with_limits": 64,
+        "closure_review_required": 88
       },
       "3": {
         "closure_review_required": 63,
@@ -1417,12 +1417,12 @@
       "target": "Stellenwertprinzip",
       "remarks": "Wert der Ziffer abhängig von ihrer Position in der Stellenwerttafel Veränderungen beim Hinzugeben, Wegnehmen, Verschieben von Plättchen beschreiben ➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1854",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-256:1854 abgeschlossen. Stufengleiche Zehner-Einer-Zuordnung aufMA024 unterEinblick gewinnen37851/37871, bis20 didaktisch aus37739, bestätigt. MA165 ergänzt Ziffer/Stelle/Stellenanteil einschließlich100 stufenübergreifend mitFSP3/4-Beherrschen35461/35468. GSBeherrschen1852 und beide Grenzen100 ausdrücklich. Hunderter nicht als unbelegt verworfen; im gewählten Gesamtbereich ist100 der dreistellige Grenzfall. Positionssystem/Stellentafel stehen inFSP-Bemerkung35468, Stellenanteil-/Nullfunktion sind didaktisch. Ziffer, Bündelanzahl, Bündelwert und Gesamtzahl unterscheiden. Alle relevanten Ausgangs-, Teil-, Zwischen-/Endwerte müssen innerhalb des jeweiligen Rahmens bleiben. Veränderungsaspekt gesondert geprüft:37863/35485 tragen additive/subtraktive Rechenwege und Zahlbildungsbeispiele, also positive Wertveränderungen, nicht pauschal fehlende Veränderungsbelege. Vorhandene RechenwegkartenMA032/MA120 haben eigene GS-Ziele und Ebenen; sie werden nicht zu einem allgemeinen Stellenverschiebungsauftrag unterBeherrschen1852 umetikettiert. Das Hinzufügen/Wegnehmen einzelner Stellenanteile ist didaktisch anschlussfähig, aber kein zusätzliches vollständiges amtliches Veränderungsziel. Freies Verschieben, sämtliche Veränderungsfälle und deren allgemeine Beschreibung bleiben außerhalb der gewählten Teildeckung, keine neue unbestimmte Frage. Die mathematische Teildeckung ist abgeschlossen; weitere konkrete Erweiterungen wären gesonderte Didaktisierung, nicht Voraussetzung dieses Abschlusses. Teildeckung durchMA024 undMA165; keine allgemeine Veränderungsbeschreibung sämtlicher Stellenverschiebungen. Beide Zahlenräume und Ebenen getrennt;1854 abgeschlossen,187052 gesondert.",
       "audit_present": true,
-      "audit_cards": "MA-024",
-      "audit_evidence": "MA-016: bestehende MA-024 für Zehner-/Einerstellen wiederverwendet; GS Beherrschen / FSP1/2 Einblick gewinnen. FSP-Feinziel und Kriterien didaktisch bis20; Hunderter und weitere Stellenwertveränderungen offen.; MA-018: bestehender Zehner-Einer-Ausschnitt und FSP-Grenze bestätigt; Darstellungs-/Sprachpräzisierung ohne neue Karte",
-      "remaining_scope": "Hunderterstelle, weitere Stellenwertveränderungen und der GS-Bereich jenseits des didaktischen FSP1/2-Rahmens bis20; offene Stellenwertanalogien1849 bleiben gesondert."
+      "audit_cards": "MA-024; MA-165",
+      "audit_evidence": "MA-256:1854 abgeschlossen. Stufengleiche Zehner-Einer-Zuordnung aufMA024 unterEinblick gewinnen37851/37871, bis20 didaktisch aus37739, bestätigt. MA165 ergänzt Ziffer/Stelle/Stellenanteil einschließlich100 stufenübergreifend mitFSP3/4-Beherrschen35461/35468. GSBeherrschen1852 und beide Grenzen100 ausdrücklich. Hunderter nicht als unbelegt verworfen; im gewählten Gesamtbereich ist100 der dreistellige Grenzfall. Positionssystem/Stellentafel stehen inFSP-Bemerkung35468, Stellenanteil-/Nullfunktion sind didaktisch. Ziffer, Bündelanzahl, Bündelwert und Gesamtzahl unterscheiden. Alle relevanten Ausgangs-, Teil-, Zwischen-/Endwerte müssen innerhalb des jeweiligen Rahmens bleiben. Veränderungsaspekt gesondert geprüft:37863/35485 tragen additive/subtraktive Rechenwege und Zahlbildungsbeispiele, also positive Wertveränderungen, nicht pauschal fehlende Veränderungsbelege. Vorhandene RechenwegkartenMA032/MA120 haben eigene GS-Ziele und Ebenen; sie werden nicht zu einem allgemeinen Stellenverschiebungsauftrag unterBeherrschen1852 umetikettiert. Das Hinzufügen/Wegnehmen einzelner Stellenanteile ist didaktisch anschlussfähig, aber kein zusätzliches vollständiges amtliches Veränderungsziel. Freies Verschieben, sämtliche Veränderungsfälle und deren allgemeine Beschreibung bleiben außerhalb der gewählten Teildeckung, keine neue unbestimmte Frage. Die mathematische Teildeckung ist abgeschlossen; weitere konkrete Erweiterungen wären gesonderte Didaktisierung, nicht Voraussetzung dieses Abschlusses. Teildeckung durchMA024 undMA165; keine allgemeine Veränderungsbeschreibung sämtlicher Stellenverschiebungen. Beide Zahlenräume und Ebenen getrennt;1854 abgeschlossen,187052 gesondert.",
+      "remaining_scope": "Teildeckung durchMA024 undMA165; keine allgemeine Veränderungsbeschreibung sämtlicher Stellenverschiebungen. Beide Zahlenräume und Ebenen getrennt;1854 abgeschlossen,187052 gesondert."
     },
     {
       "gs_id": "page912_1855",
