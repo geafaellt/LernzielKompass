@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-254
+# Mathematik-Abgleich · MA-255
 
-**Aktueller Fortsetzungspunkt MA-254:** GS1/2-187050 Bündelungsprinzip fachlich abschließen:MA025 und beide FSP-Bänder auf Bündeln/Entbündeln, Zehn-zu-eins-Gleichwertigkeit und Notationsbezug prüfen. Verfahrensentbündelung35502 nicht ungeprüft als allgemeines Zahlbildungsziel übernehmen. Danach1854 Stellenwertprinzip.1852/1853 sind als Rahmen entschieden, Kinder bleiben gesondert. Noch388 Entscheidungen:233 fehlende Einzelzeilenaudits,155 Alt-Abschlussstatus,0 konkrete offene Anschlussentscheidungen; Registerfragen0. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-255:** GS1/2-1854 Stellenwertprinzip fachlich abschließen:MA024 und beide FSP-Bänder auf Ziffernposition/-wert, Hunderter und konkrete Stellenwertveränderungen prüfen. Bereits entschiedene Analogie1849 und Bündelungszeile187050 nicht erneut zählen; Darstellung187052 gesondert halten. Noch387 Entscheidungen:233 fehlende Einzelzeilenaudits,154 Alt-Abschlussstatus,0 konkrete offene Anschlussentscheidungen; Registerfragen0. Deutsch bleibt abgeschlossen.
 
-MA254 schließt1852/1853 als Hauptziel-/Darstellungskontext fachlich ab: stufengleiche Zehner-Einer-Struktur von stufenübergreifender dekadischer Bündelung und Hunderterdarstellung getrennt. Keine vollständige Blockdeckung und kein Mitschließen der Kinder.164 Karten,362 Quellenanker undApp1.513 unverändert. Ausstehende Entscheidungen390→388:233 fehlende Audits,155 Alt-Abschlussstatus,0 Registerfragen.101 von489 Zeilen abschließend entschieden; zwei Statusklärungen, keine neuen Erstprüfungen. Deutsch bleibt abgeschlossen.
+MA255 schließt187050 Bündelungsprinzip aufMA025 mit dokumentierter Teildeckung ab. Dekadische Gleichwertigkeit von praktischen Austauschfolgen, Ergebnisnotation und Verfahrensentbündelung getrennt; positive Belege beider FSP-Bänder berücksichtigt.164 Karten,362 Quellenanker undApp1.513 unverändert. Ausstehende Entscheidungen388→387:233 fehlende Audits,154 Alt-Abschlussstatus,0 Registerfragen.102 von489 Zeilen abschließend entschieden; eine Statusklärung, keine neue Erstprüfung. Deutsch bleibt abgeschlossen.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -2961,3 +2961,10 @@ GS1/2-1852/1853 Positionssystem und Zahldarstellung als zusammenhängendes Alt-A
 MA254 schließt1852/1853 als Hauptziel-/Darstellungskontext fachlich ab: stufengleiche Zehner-Einer-Struktur von stufenübergreifender dekadischer Bündelung und Hunderterdarstellung getrennt. Keine vollständige Blockdeckung und kein Mitschließen der Kinder.164 Karten,362 Quellenanker undApp1.513 unverändert. Ausstehende Entscheidungen390→388:233 fehlende Audits,155 Alt-Abschlussstatus,0 Registerfragen.101 von489 Zeilen abschließend entschieden; zwei Statusklärungen, keine neuen Erstprüfungen. Deutsch bleibt abgeschlossen.
 
 GS1/2-187050 Bündelungsprinzip fachlich abschließen:MA025 und beide FSP-Bänder auf Bündeln/Entbündeln, Zehn-zu-eins-Gleichwertigkeit und Notationsbezug prüfen. Verfahrensentbündelung35502 nicht ungeprüft als allgemeines Zahlbildungsziel übernehmen. Danach1854 Stellenwertprinzip.1852/1853 sind als Rahmen entschieden, Kinder bleiben gesondert. Noch388 Entscheidungen:233 fehlende Einzelzeilenaudits,155 Alt-Abschlussstatus,0 konkrete offene Anschlussentscheidungen; Registerfragen0. Deutsch bleibt abgeschlossen.
+
+
+## MA-255 · Bündelungsprinzip und Umkehrbezug
+
+MA255 schließt187050 Bündelungsprinzip aufMA025 mit dokumentierter Teildeckung ab. Dekadische Gleichwertigkeit von praktischen Austauschfolgen, Ergebnisnotation und Verfahrensentbündelung getrennt; positive Belege beider FSP-Bänder berücksichtigt.164 Karten,362 Quellenanker undApp1.513 unverändert. Ausstehende Entscheidungen388→387:233 fehlende Audits,154 Alt-Abschlussstatus,0 Registerfragen.102 von489 Zeilen abschließend entschieden; eine Statusklärung, keine neue Erstprüfung. Deutsch bleibt abgeschlossen.
+
+GS1/2-1854 Stellenwertprinzip fachlich abschließen:MA024 und beide FSP-Bänder auf Ziffernposition/-wert, Hunderter und konkrete Stellenwertveränderungen prüfen. Bereits entschiedene Analogie1849 und Bündelungszeile187050 nicht erneut zählen; Darstellung187052 gesondert halten. Noch387 Entscheidungen:233 fehlende Einzelzeilenaudits,154 Alt-Abschlussstatus,0 konkrete offene Anschlussentscheidungen; Registerfragen0. Deutsch bleibt abgeschlossen.
