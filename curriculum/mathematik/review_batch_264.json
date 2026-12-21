@@ -232,8 +232,17 @@
     "browser": "175 Mathematikkarten geprüft. MA-031, MA-035, MA-036, MA-174 und MA-175 zusätzlich für Klasse 1 und 2 bis zur Planung geprüft. Im Bestand nur die Hinweise auf den drei geprüften Karten aktualisiert. Alle bisherigen Quellen unverändert."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-264",
+    "status": "published_and_verified",
+    "commit": "2d721f176f22377f8b1fc2d60151a681d06e26e1",
+    "branch": "main",
+    "pages_run": 50814405786,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.520"
+    "app_version": "1.520",
+    "live_sha256": "8a18f4d9620ce06758fb33c1c64d20b4273b49a41729f62a900351fdcefd3998",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "175 Mathematikkarten lokal geprüft. MA-031, MA-035, MA-036, MA-174 und MA-175 lokal und live in Klassen 1 und 2 einschließlich Lernzielebenen, Geltungsbereich und Planungsoutput geprüft.",
+    "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   }
 }
