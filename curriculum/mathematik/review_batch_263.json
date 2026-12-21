@@ -200,8 +200,17 @@
     "browser": "173 Mathematikkarten geprüft. MA-032 bis MA-034 und MA-171 bis MA-173 zusätzlich für Klasse 1 und 2 bis zur Planung geprüft. Im Bestand nur die Hinweise auf MA-033 und MA-034 aktualisiert. Alle bisherigen Quellen unverändert."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-263",
+    "status": "published_and_verified",
+    "commit": "25393fd74f4c37bc662a5cf4e09b99dccc284ff3",
+    "branch": "main",
+    "pages_run": 50805881022,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.519"
+    "app_version": "1.519",
+    "live_sha256": "0dd7df9bb671464201cb9faeefda6ff1ebe811fcb25797815a05f8db5a376174",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "173 Mathematikkarten lokal geprüft. MA-032 bis MA-034 und MA-171 bis MA-173 lokal und live in Klassen 1 und 2 einschließlich Lernzielebenen, Geltungsbereich und Planungsoutput geprüft.",
+    "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   }
 }
