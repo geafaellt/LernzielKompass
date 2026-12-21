@@ -218,8 +218,17 @@
     "browser": "168 Mathematikkarten geprüft. MA-029, MA-167 und MA-168 zusätzlich für Klasse 1 und 2 bis zur Planung geprüft. Alle 166 Bestandskarten und deren Quellen unverändert."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-261",
+    "status": "published_and_verified",
+    "commit": "2adaaefd57fc2cb38723885d3ff4d57afeaf77d1",
+    "branch": "main",
+    "pages_run": 50771874547,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.517"
+    "app_version": "1.517",
+    "live_sha256": "a1ed47498fb642af7fe75293cb3a75c8ee484ff8c7332dc87e93d034aed8fd77",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "168 Mathematikkarten lokal geprüft. MA-029, MA-167 und MA-168 lokal und live in Klassen 1 und 2 einschließlich Lernzielebenen, Geltungsbereich und Planungsoutput geprüft.",
+    "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   }
 }
