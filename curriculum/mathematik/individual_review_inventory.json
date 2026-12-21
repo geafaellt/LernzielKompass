@@ -1,5 +1,5 @@
 {
-  "version": "MA-262",
+  "version": "MA-263",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,15 +41,15 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 113,
-    "closure_review_required": 143,
+    "decided_with_limits": 116,
+    "closure_review_required": 140,
     "open_connection_decision": 0,
-    "pending_row_decisions": 376,
+    "pending_row_decisions": 373,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 74,
-        "closure_review_required": 78
+        "decided_with_limits": 77,
+        "closure_review_required": 75
       },
       "3": {
         "closure_review_required": 63,
@@ -1657,12 +1657,12 @@
       "target": "schrittweises Rechnen",
       "remarks": "differente Wege unter Nutzung von Material erarbeiten Eignung eines Rechenweges erkennen 7 + 9 = 7 + 3 + 6 Lösungswege am Rechenstrich protokollieren",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187058",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-263 · Mit Teildeckung abgeschlossen. MA-032 bestätigt Addition mit zwei positiven einstelligen Summanden über zehn. Die beiden Teile ergeben den zweiten Summanden. MA-171 ergänzt Subtraktion mit zwei positiven Teilabzügen über die Zwischenzahl zehn. Voraussetzung ist die passende Zerlegung des Subtrahenden. Die feste Schrittfolge ist eine didaktische Verbindung von 37863 (Zehnerüberschreitung, Zerlegen und individuelle Schritte in der Bemerkung) mit 37885. Das Beispiel zu GS 187058 zeigt Addition, 1862 umfasst beide Rechenarten. MA-172 ergänzt stufenübergreifend den Vergleich verschiedener Reihenfolgen gleicher Teilabzüge, ausdrücklich veranschaulicht in der Bemerkung zu 35485. Dabei können Zwischenwerte variieren. Die Summe der Abzüge und die Enddifferenz bleiben gleich. Die GS-Bemerkung zur Eignung eines Weges begründet keine eigenständige Bewertungsebene. GS 1857 gibt Kennen im gelernten Kontext vor. 1862 begrenzt Addition und Subtraktion bis 100. Die drei Strategiezeilen nennen keine eigene Lernzielebene. FSP 1/2 unter 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37885 begrenzt Rechenwege ausdrücklich bis 20. 37869 und 35475 belegen Grundaufgaben, allein keine Strategie. FSP 3/4 unter 35470 verlangt Übertragen auf vergleichbare Kontexte. Die Grenze bis 100 stammt aus 35479 über 35485. Alle Anzahlen, Operanden, Teile, Zwischen- und Endergebnisse bleiben ganzzahlig, nichtnegativ und im jeweiligen Rahmen. Die Wege sind Beispiele. Keine vollständige Strategiewahl, keine verpflichtende Protokollierung und keine allgemeine Gleichsetzung der Bänder.",
       "audit_present": true,
-      "audit_cards": "MA-032",
-      "audit_evidence": "MA-022: teilweise geprüft; stufenbandpassender Additionsweg über die Zehn. GS Kennen bis100, FSP Einblick gewinnen bis20 (37885 ausdrücklich); Zweischrittverknüpfung aus Ergänzen/Zerlegen/individuellen Lösungsschritten didaktisch konkretisiert. Subtraktion, andere Wege, Strategiewahl und größerer GS-Zahlenraum bleiben offen.",
-      "remaining_scope": "Subtraktion, andere Zerlegungen oder Reihenfolgen, mehrere Wege und selbstständige Strategiewahl sowie GS-Zahlenraum oberhalb20. MA-032 konkretisiert FSP1/2 nur den Additionsweg über die Zehn mit zwei positiven einstelligen Summanden; keine vollständige Zieldeckung."
+      "audit_cards": "MA-032;MA-171;MA-172",
+      "audit_evidence": "MA-263 · Mit Teildeckung abgeschlossen. MA-032 bestätigt Addition mit zwei positiven einstelligen Summanden über zehn. Die beiden Teile ergeben den zweiten Summanden. MA-171 ergänzt Subtraktion mit zwei positiven Teilabzügen über die Zwischenzahl zehn. Voraussetzung ist die passende Zerlegung des Subtrahenden. Die feste Schrittfolge ist eine didaktische Verbindung von 37863 (Zehnerüberschreitung, Zerlegen und individuelle Schritte in der Bemerkung) mit 37885. Das Beispiel zu GS 187058 zeigt Addition, 1862 umfasst beide Rechenarten. MA-172 ergänzt stufenübergreifend den Vergleich verschiedener Reihenfolgen gleicher Teilabzüge, ausdrücklich veranschaulicht in der Bemerkung zu 35485. Dabei können Zwischenwerte variieren. Die Summe der Abzüge und die Enddifferenz bleiben gleich. Die GS-Bemerkung zur Eignung eines Weges begründet keine eigenständige Bewertungsebene. GS 1857 gibt Kennen im gelernten Kontext vor. 1862 begrenzt Addition und Subtraktion bis 100. Die drei Strategiezeilen nennen keine eigene Lernzielebene. FSP 1/2 unter 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37885 begrenzt Rechenwege ausdrücklich bis 20. 37869 und 35475 belegen Grundaufgaben, allein keine Strategie. FSP 3/4 unter 35470 verlangt Übertragen auf vergleichbare Kontexte. Die Grenze bis 100 stammt aus 35479 über 35485. Alle Anzahlen, Operanden, Teile, Zwischen- und Endergebnisse bleiben ganzzahlig, nichtnegativ und im jeweiligen Rahmen. Die Wege sind Beispiele. Keine vollständige Strategiewahl, keine verpflichtende Protokollierung und keine allgemeine Gleichsetzung der Bänder.",
+      "remaining_scope": "Die Wege sind Beispiele. Keine vollständige Strategiewahl, keine verpflichtende Protokollierung und keine allgemeine Gleichsetzung der Bänder."
     },
     {
       "gs_id": "page912_187059",
@@ -1673,12 +1673,12 @@
       "target": "Tauschaufgaben",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187059",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-263 · Mit Teildeckung abgeschlossen. MA-033 bestätigt die Bemerkung zu 37885. Bei bekannter Summe wechseln die Summanden ihre Position, ihre Werte und die Summe bleiben gleich. 35485 nennt denselben Additionsbezug, daher stufengleicher Vorrang. Die Reihenfolge von Teilabzügen auf MA-172 ist keine Tauschaufgabe. 37889 und 35487 betreffen Kontrolle. Tauschaufgabe ist hier der didaktische Wortzugang zum Vertauschen, keine weitere FSP-Lernzielebene. GS 1857 gibt Kennen im gelernten Kontext vor. 1862 begrenzt Addition und Subtraktion bis 100. Die drei Strategiezeilen nennen keine eigene Lernzielebene. FSP 1/2 unter 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37885 begrenzt Rechenwege ausdrücklich bis 20. 37869 und 35475 belegen Grundaufgaben, allein keine Strategie. FSP 3/4 unter 35470 verlangt Übertragen auf vergleichbare Kontexte. Die Grenze bis 100 stammt aus 35479 über 35485. Alle Anzahlen, Operanden, Teile, Zwischen- und Endergebnisse bleiben ganzzahlig, nichtnegativ und im jeweiligen Rahmen. Nur Summandentausch bei Addition bis 20. Keine freie Strategiekombination, keine Vertauschbarkeit der Subtraktion und keine Deckung des GS-Bereichs über 20.",
       "audit_present": true,
       "audit_cards": "MA-033",
-      "audit_evidence": "MA-023: teilweise geprüft; stufenbandpassender Rechenvorteil aus FSP-Bemerkung37885. GS Kennen bis100, FSP Einblick gewinnen bis20 (Zielzeile ausdrücklich). Der FSP-Bemerkungsbeleg nennt ausdrücklich das Vertauschen bei einer Addition. Der Anschluss bezieht sich ausschließlich auf die Reihenfolge der Summanden bei unveränderter Summe; die Subtraktion wird nicht als vertauschbar ausgegeben. Rest: GS-Zahlenraum oberhalb20, flexible selbstständige Auswahl und Kombination verschiedener Strategien sowie die vollständige Deckung des übergeordneten GS-Ziels. Keine Übertragung des Vertauschens auf die Subtraktion.",
-      "remaining_scope": "GS-Zahlenraum oberhalb20, flexible selbstständige Auswahl und Kombination verschiedener Strategien sowie die vollständige Deckung des übergeordneten GS-Ziels. Keine Übertragung des Vertauschens auf die Subtraktion."
+      "audit_evidence": "MA-263 · Mit Teildeckung abgeschlossen. MA-033 bestätigt die Bemerkung zu 37885. Bei bekannter Summe wechseln die Summanden ihre Position, ihre Werte und die Summe bleiben gleich. 35485 nennt denselben Additionsbezug, daher stufengleicher Vorrang. Die Reihenfolge von Teilabzügen auf MA-172 ist keine Tauschaufgabe. 37889 und 35487 betreffen Kontrolle. Tauschaufgabe ist hier der didaktische Wortzugang zum Vertauschen, keine weitere FSP-Lernzielebene. GS 1857 gibt Kennen im gelernten Kontext vor. 1862 begrenzt Addition und Subtraktion bis 100. Die drei Strategiezeilen nennen keine eigene Lernzielebene. FSP 1/2 unter 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37885 begrenzt Rechenwege ausdrücklich bis 20. 37869 und 35475 belegen Grundaufgaben, allein keine Strategie. FSP 3/4 unter 35470 verlangt Übertragen auf vergleichbare Kontexte. Die Grenze bis 100 stammt aus 35479 über 35485. Alle Anzahlen, Operanden, Teile, Zwischen- und Endergebnisse bleiben ganzzahlig, nichtnegativ und im jeweiligen Rahmen. Nur Summandentausch bei Addition bis 20. Keine freie Strategiekombination, keine Vertauschbarkeit der Subtraktion und keine Deckung des GS-Bereichs über 20.",
+      "remaining_scope": "Nur Summandentausch bei Addition bis 20. Keine freie Strategiekombination, keine Vertauschbarkeit der Subtraktion und keine Deckung des GS-Bereichs über 20."
     },
     {
       "gs_id": "page912_187060",
@@ -1689,12 +1689,12 @@
       "target": "Umkehraufgaben",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187060",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-263 · Mit Teildeckung abgeschlossen. MA-034 bestätigt aus 37885 den Übergang von einer bekannten Addition zur zugehörigen Subtraktion. MA-173 erfasst die Gegenrichtung. Die Bemerkung zu 37885 zeigt den Zusammenhang über einen fehlenden Summanden. Die bereits bekannte Differenz als Summand neben dem Subtrahenden ist die didaktische Eingrenzung. Ihre Summe muss den Minuenden ergeben. 35485 nennt die Umkehrbeziehung allgemein, daher Vorrang für 1/2. 37889 und 35487 betreffen Kontrolle. Weder 187062, 187063, 187068 noch der Wortbezug 187073 werden neu gezählt. GS 1857 gibt Kennen im gelernten Kontext vor. 1862 begrenzt Addition und Subtraktion bis 100. Die drei Strategiezeilen nennen keine eigene Lernzielebene. FSP 1/2 unter 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37885 begrenzt Rechenwege ausdrücklich bis 20. 37869 und 35475 belegen Grundaufgaben, allein keine Strategie. FSP 3/4 unter 35470 verlangt Übertragen auf vergleichbare Kontexte. Die Grenze bis 100 stammt aus 35479 über 35485. Alle Anzahlen, Operanden, Teile, Zwischen- und Endergebnisse bleiben ganzzahlig, nichtnegativ und im jeweiligen Rahmen. Je eine Umkehrbeziehung bis 20. Aufgabenfamilien, Ergänzungsverfahren und Kontrollzweck bleiben eigene Gegenstände. Keine Deckung des GS-Bereichs über 20.",
       "audit_present": true,
-      "audit_cards": "MA-034",
-      "audit_evidence": "MA-023: teilweise geprüft; stufenbandpassender Rechenvorteil aus FSP-Bemerkung37885. GS Kennen bis100, FSP Einblick gewinnen bis20 (Zielzeile ausdrücklich). Die FSP-Bemerkung nennt Umkehraufgaben ausdrücklich als Ableitung einer Subtraktion aus einer bekannten Addition. Hier wird jeweils eine zugehörige Subtraktion didaktisch konkretisiert; das Aufstellen der vollständigen Aufgabenfamilie und der Kontrollzweck bleiben getrennte Prüfgegenstände. Rest: Die umgekehrte Ableitungsrichtung von Subtraktion zu Addition, vollständige Aufgabenfamilien, selbstständige Strategiewahl und GS-Zahlenraum oberhalb20. Der Kontrollzweck der Umkehroperation in187068 wird hier nicht mitgeprüft.",
-      "remaining_scope": "Die umgekehrte Ableitungsrichtung von Subtraktion zu Addition, vollständige Aufgabenfamilien, selbstständige Strategiewahl und GS-Zahlenraum oberhalb20. Der Kontrollzweck der Umkehroperation in187068 wird hier nicht mitgeprüft."
+      "audit_cards": "MA-034;MA-173",
+      "audit_evidence": "MA-263 · Mit Teildeckung abgeschlossen. MA-034 bestätigt aus 37885 den Übergang von einer bekannten Addition zur zugehörigen Subtraktion. MA-173 erfasst die Gegenrichtung. Die Bemerkung zu 37885 zeigt den Zusammenhang über einen fehlenden Summanden. Die bereits bekannte Differenz als Summand neben dem Subtrahenden ist die didaktische Eingrenzung. Ihre Summe muss den Minuenden ergeben. 35485 nennt die Umkehrbeziehung allgemein, daher Vorrang für 1/2. 37889 und 35487 betreffen Kontrolle. Weder 187062, 187063, 187068 noch der Wortbezug 187073 werden neu gezählt. GS 1857 gibt Kennen im gelernten Kontext vor. 1862 begrenzt Addition und Subtraktion bis 100. Die drei Strategiezeilen nennen keine eigene Lernzielebene. FSP 1/2 unter 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37885 begrenzt Rechenwege ausdrücklich bis 20. 37869 und 35475 belegen Grundaufgaben, allein keine Strategie. FSP 3/4 unter 35470 verlangt Übertragen auf vergleichbare Kontexte. Die Grenze bis 100 stammt aus 35479 über 35485. Alle Anzahlen, Operanden, Teile, Zwischen- und Endergebnisse bleiben ganzzahlig, nichtnegativ und im jeweiligen Rahmen. Je eine Umkehrbeziehung bis 20. Aufgabenfamilien, Ergänzungsverfahren und Kontrollzweck bleiben eigene Gegenstände. Keine Deckung des GS-Bereichs über 20.",
+      "remaining_scope": "Je eine Umkehrbeziehung bis 20. Aufgabenfamilien, Ergänzungsverfahren und Kontrollzweck bleiben eigene Gegenstände. Keine Deckung des GS-Bereichs über 20."
     },
     {
       "gs_id": "page912_187061",

@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-262
+# Mathematik-Abgleich · MA-263
 
-**Aktueller Fortsetzungspunkt MA-262** GS 1/2 ab 187058 schrittweises Rechnen auf MA-032 prüfen. Addition und Subtraktion, Zerlegung, Reihenfolge und Grenzen der Zwischenergebnisse in beiden FSP-Bändern unterscheiden. Danach 187059 und 187060. 187057 bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-263** GS 1/2 ab 187061 auf MA-031 prüfen. Nachbaraufgaben in beiden Richtungen, Subtraktion und weitere Hilfsaufgaben getrennt mit beiden FSP-Bändern abgleichen. 187057 bleibt abgeschlossen. Danach 187062 und 187063.
 
-MA-262 schließt 1862 als Rahmen und 1863 mit Teildeckung ab. 113 von 489 GS-Zeilen sind entschieden. Es verbleiben 376 statt 378 Entscheidungen (233 Erstprüfungen, 143 Abschlussprüfungen, 0 Registerfragen). MA-030 bleibt stufengleich bis 20. MA-169 und MA-170 ergänzen zwei stufenübergreifende Subtraktionsfälle mit FSP 3/4 bis 100. App 1.518 enthält 170 Mathematikkarten und 364 Quellenanker.
+MA-263 schließt 187058, 187059 und 187060 mit Teildeckung ab. 116 von 489 GS-Zeilen sind entschieden. Es verbleiben 373 statt 376 Entscheidungen (233 Erstprüfungen, 140 Abschlussprüfungen, 0 Registerfragen). MA-171 und MA-173 ergänzen Subtraktion über die Zehn und Umkehrung bis 20. MA-172 vergleicht Teilabzüge mit FSP 3/4 bis 100. App 1.519 enthält 173 Mathematikkarten und 364 Quellenanker.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -3014,3 +3014,9 @@ GS 1/2 ab 1862 und 1863 prüfen. Strategieüberblick und Rückführung auf bekan
 MA-262 schließt 1862 als Rahmen und 1863 mit Teildeckung ab. 113 von 489 GS-Zeilen sind entschieden. Es verbleiben 376 statt 378 Entscheidungen (233 Erstprüfungen, 143 Abschlussprüfungen, 0 Registerfragen). MA-030 bleibt stufengleich bis 20. MA-169 und MA-170 ergänzen zwei stufenübergreifende Subtraktionsfälle mit FSP 3/4 bis 100. App 1.518 enthält 170 Mathematikkarten und 364 Quellenanker.
 
 GS 1/2 ab 187058 schrittweises Rechnen auf MA-032 prüfen. Addition und Subtraktion, Zerlegung, Reihenfolge und Grenzen der Zwischenergebnisse in beiden FSP-Bändern unterscheiden. Danach 187059 und 187060. 187057 bleibt abgeschlossen.
+
+## MA-263 · Teilschritte, Tausch- und Umkehraufgaben
+
+MA-263 schließt 187058, 187059 und 187060 mit Teildeckung ab. 116 von 489 GS-Zeilen sind entschieden. Es verbleiben 373 statt 376 Entscheidungen (233 Erstprüfungen, 140 Abschlussprüfungen, 0 Registerfragen). MA-171 und MA-173 ergänzen Subtraktion über die Zehn und Umkehrung bis 20. MA-172 vergleicht Teilabzüge mit FSP 3/4 bis 100. App 1.519 enthält 173 Mathematikkarten und 364 Quellenanker.
+
+GS 1/2 ab 187061 auf MA-031 prüfen. Nachbaraufgaben in beiden Richtungen, Subtraktion und weitere Hilfsaufgaben getrennt mit beiden FSP-Bändern abgleichen. 187057 bleibt abgeschlossen. Danach 187062 und 187063.
