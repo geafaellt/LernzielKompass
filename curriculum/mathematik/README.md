@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-264
+# Mathematik-Abgleich · MA-265
 
-**Aktueller Fortsetzungspunkt MA-264** GS 1/2 ab 1864 und 187068 prüfen. Probieren, Begründen und Bewerten unterschiedlicher Lösungswege auf MA-037 vom Kontrollzweck auf MA-038 trennen. Beide FSP-Bänder berücksichtigen. Danach 187069.
+**Aktueller Fortsetzungspunkt MA-265** GS 1/2 ab 187069 und 187070 prüfen. Arithmetische Muster und Zahlenfolgen getrennt nach Erkennen, Beschreiben und Fortsetzen mit beiden FSP-Bändern abgleichen. Danach 187071 und 187072.
 
-MA-264 schließt 187061 bis 187064 ab. 120 von 489 GS-Zeilen sind entschieden. Es verbleiben 369 statt 373 Entscheidungen (233 Erstprüfungen, 136 Abschlussprüfungen, 0 Registerfragen). MA-174 ergänzt die Nachbaraddition bis 20 und MA-175 stufenübergreifend die Nachbarsubtraktion bis 100. Für den Operanden-Ausgleich fehlt ein direkter Beleg. App 1.520 enthält 175 Mathematikkarten und 364 Quellenanker.
+MA-265 schließt 1864 und 187068 mit Teildeckung ab. 122 von 489 GS-Zeilen sind entschieden. Es verbleiben 367 statt 369 Entscheidungen (233 Erstprüfungen, 134 Abschlussprüfungen, 0 Registerfragen). MA-176 bis MA-180 trennen Erproben, Begründen, Bewerten im Wahlbereich, Umkehrkontrolle und Erfahrungsvergleich. App 1.521 enthält 180 Mathematikkarten und 364 Quellenanker.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -3026,3 +3026,9 @@ GS 1/2 ab 187061 auf MA-031 prüfen. Nachbaraufgaben in beiden Richtungen, Subtr
 MA-264 schließt 187061 bis 187064 ab. 120 von 489 GS-Zeilen sind entschieden. Es verbleiben 369 statt 373 Entscheidungen (233 Erstprüfungen, 136 Abschlussprüfungen, 0 Registerfragen). MA-174 ergänzt die Nachbaraddition bis 20 und MA-175 stufenübergreifend die Nachbarsubtraktion bis 100. Für den Operanden-Ausgleich fehlt ein direkter Beleg. App 1.520 enthält 175 Mathematikkarten und 364 Quellenanker.
 
 GS 1/2 ab 1864 und 187068 prüfen. Probieren, Begründen und Bewerten unterschiedlicher Lösungswege auf MA-037 vom Kontrollzweck auf MA-038 trennen. Beide FSP-Bänder berücksichtigen. Danach 187069.
+
+## MA-265 · Lösungswege und Kontrolle
+
+MA-265 schließt 1864 und 187068 mit Teildeckung ab. 122 von 489 GS-Zeilen sind entschieden. Es verbleiben 367 statt 369 Entscheidungen (233 Erstprüfungen, 134 Abschlussprüfungen, 0 Registerfragen). MA-176 bis MA-180 trennen Erproben, Begründen, Bewerten im Wahlbereich, Umkehrkontrolle und Erfahrungsvergleich. App 1.521 enthält 180 Mathematikkarten und 364 Quellenanker.
+
+GS 1/2 ab 187069 und 187070 prüfen. Arithmetische Muster und Zahlenfolgen getrennt nach Erkennen, Beschreiben und Fortsetzen mit beiden FSP-Bändern abgleichen. Danach 187071 und 187072.
