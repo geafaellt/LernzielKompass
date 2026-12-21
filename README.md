@@ -6,7 +6,7 @@ Lernzielebenen wie „Kennen“ oder „Anwenden“ beschreiben die Anforderunge
 
 **[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **[Aktueller Mathematik-Prüfstand](curriculum/mathematik/README.md)** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
 
-**Stand vom 21.12.2026 · App 1.515 · MA-258 · 478 Anschlusskarten für die Grundschule.** Die Angaben in der Übersicht sind eine Momentaufnahme. Den jeweils letzten Prüfschritt, die nächste Aufgabe und die Nachweise zur veröffentlichten Version enthält das [laufende Prüfprotokoll](curriculum/mathematik/review_progress.json). Frühere Versionsangaben dokumentieren die Entwicklung.
+**Stand vom 21.12.2026 · App 1.515 · MA-259 · 478 Anschlusskarten für die Grundschule.** Die Angaben in der Übersicht sind eine Momentaufnahme. Den jeweils letzten Prüfschritt, die nächste Aufgabe und die Nachweise zur veröffentlichten Version enthält das [laufende Prüfprotokoll](curriculum/mathematik/review_progress.json). Frühere Versionsangaben dokumentieren die Entwicklung.
 
 [Zum Fächervergleich](#umfang-der-vorhandenen-lehrplanvergleiche) · [Zur Rückwärtsprüfung FSP → GS](curriculum/fsp-rueckwaerts/README.md)
 
@@ -48,18 +48,18 @@ App 1.322 enthält einen aufklappbaren, nach Fach filterbaren Informationsbereic
 | --- | --- | --- |
 | Sachunterricht, Grundschule 1–4 | 135 Anschlusskarten; GS Sachunterricht ↔ FSP Deutsch-Heimatkunde/Sachunterricht, ausschließlich Stufenbänder 1/2 und 3/4; Datenbasis v2.46 | Der dokumentierte ZA-Prüfumfang wurde bearbeitet; die Projektverantwortliche hat die 21 ZA-Punkte am 23.10.2026 inhaltlich freigegeben. Das ist keine amtliche Freigabe und keine Aussage vollständiger Zieldeckung. Der Bestand bleibt bei den Deutsch-Erweiterungen unverändert. |
 | Deutsch, Grundschule 1–4 | 178 Anschlusskarten; GS 1/2, 3 und 4 ↔ FSP Deutsch-Heimatkunde/Sachunterricht 1/2 und 3/4 | Quellenbasierter Abgleichsentwurf; dokumentierte Einzelprüfung einschließlich Anschlussfragen abgeschlossen. Grenzen und Restumfang siehe unten. |
-| Mathematik, Grundschule 1–4 | 165 Anschlusskarten, davon 127 im passenden Stufenband und 38 stufenübergreifend | [MA-258](curriculum/mathematik/review_batch_258.json) · Die Einzelprüfung läuft. [Prüfstand und Fortsetzung](curriculum/mathematik/review_progress.json) |
+| Mathematik, Grundschule 1–4 | 165 Anschlusskarten, davon 127 im passenden Stufenband und 38 stufenübergreifend | [MA-259](curriculum/mathematik/review_batch_259.json) · Die Einzelprüfung läuft. [Prüfstand und Fortsetzung](curriculum/mathematik/review_progress.json) |
 | Oberschule und weitere Fächer | Weitere Entwicklungsbereiche | Die Oberschule bleibt in der Auswahl deaktiviert. |
 
 Die FSP-Stufenbänder werden nicht als Einzelklassen interpretiert. Stufenübergreifende Zuordnungen und notwendige Wahlbereiche sind zu beachten. Sekundarstufenanschlüsse gehören nicht zum aktuellen Deutsch-Abgleich.
 
 Grundlagen sind die sächsischen Lehrpläne GS Deutsch (Fassung 2026), GS Sachunterricht (Überarbeitung 2019) und FSP Lernen Deutsch-Heimatkunde/Sachunterricht (2019). Der Sächsische Rechtschreibrahmen 2025 wird im Deutsch-Abgleich ergänzend zur fachlichen Abgrenzung herangezogen; er erzeugt keine zusätzlichen FSP-Ziele. Quellenanker und gesicherte Fassungen sind im Repository dokumentiert.
 
-### Mathematik im Überblick (MA-258)
+### Mathematik im Überblick (MA-259)
 
-Von 489 GS-Zeilen sind 105 mit dokumentierten Grenzen entschieden. Für 151 bereits bearbeitete Zeilen steht die Abschlussprüfung aus. 233 weitere Zeilen benötigen eine erste Einzelprüfung. Die 384 ausstehenden Entscheidungen sind keine Aussage zur Anzahl fehlender Karten. Im gesonderten Fragenregister ist derzeit keine Frage offen.
+Von 489 GS-Zeilen sind 107 mit dokumentierten Grenzen entschieden. Für 149 bereits bearbeitete Zeilen steht die Abschlussprüfung aus. 233 weitere Zeilen benötigen eine erste Einzelprüfung. Die 382 ausstehenden Entscheidungen sind keine Aussage zur Anzahl fehlender Karten. Im gesonderten Fragenregister ist derzeit keine Frage offen.
 
-Als Nächstes folgt das Operationsverständnis in Klasse 1/2 (1857 und 1858). Dabei sind Vereinigen, Hinzufügen, Wegnehmen, Ergänzen und Differenzbildung getrennt anhand der Karten MA-027 und MA-028 und beider FSP-Stufenbänder zu prüfen. Für spätere Durchläufe gilt jeweils `next_step` im Prüfprotokoll.
+GS 1/2 ab 187054 und 187055 einzeln abschließen. Für MA-027 Vereinigen und dynamisches Hinzufügen, für MA-028 Wegnehmen, Rest, Ergänzen und Vergleichsdifferenz anhand beider FSP-Bänder getrennt prüfen. 382 ausstehende Entscheidungen, davon 233 Erstprüfungen und 149 Abschlussprüfungen. Keine offene Registerfrage. Deutsch bleibt abgeschlossen.
 
 Die [Rückwärtsprüfung](curriculum/fsp-rueckwaerts/pruefliste.csv) betrachtet zusätzlich jedes FSP-Ziel aus Sicht der Förderschule. Die 616 FSP-Zeilen werden getrennt von den 489 GS-Mathematikzeilen gezählt.
 
@@ -1447,3 +1447,10 @@ GS1/2-187052 Darstellungswechsel im Positionssystem abschließen:MA024/165 und b
 MA258 schließt187052 Darstellungswechsel aufMA024 mit dokumentierter Teildeckung ab. Beide FSP-Bänder sowie Sprach-/Notations- und Situationsgrenzen geprüft.165 Karten,362 Quellenanker undApp1.515 unverändert. Entscheidungen385→384:233 fehlende Audits,151 Alt-Abschlussprüfungen,0 Registerfragen.105 von489 Zeilen abschließend entschieden; keine neue Erstprüfung. Deutsch bleibt abgeschlossen.
 
 GS1/2-1857/1858 Operationsverständnis als Hauptziel-/Kontextpaket prüfen: vorhandeneMA027/028 und beide FSP-Bänder, Vereinigen/Hinzufügen sowie Wegnehmen/Ergänzen/Differenz unterscheiden. Kinder nicht ungeprüft mitschließen.384 ausstehende Entscheidungen:233 fehlende Audits,151 Alt-Abschlussprüfungen,0 Registerfragen. Deutsch bleibt abgeschlossen.
+
+
+## MA-259 · Grundvorstellungen zu Addition und Subtraktion
+
+MA-259 schließt die Rahmenzeilen 1857 und 1858 mit Teildeckung ab. 107 von 489 GS-Zeilen sind entschieden. Der Rest sinkt von 384 auf 382. Keine neue Erstprüfung. 165 Mathematikkarten, 362 Quellenanker und App 1.515 bleiben unverändert.
+
+GS 1/2 ab 187054 und 187055 einzeln abschließen. Für MA-027 Vereinigen und dynamisches Hinzufügen, für MA-028 Wegnehmen, Rest, Ergänzen und Vergleichsdifferenz anhand beider FSP-Bänder getrennt prüfen. 382 ausstehende Entscheidungen, davon 233 Erstprüfungen und 149 Abschlussprüfungen. Keine offene Registerfrage. Deutsch bleibt abgeschlossen.

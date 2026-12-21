@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-258",
+  "last_batch": "MA-259",
   "complete": false,
   "counts": {
     "cards": 165,
@@ -4621,8 +4621,8 @@
       "version": "2026"
     }
   },
-  "next_id": "page912_1857",
-  "next_step": "GS1/2-1857/1858 Operationsverständnis als Hauptziel-/Kontextpaket prüfen: vorhandeneMA027/028 und beide FSP-Bänder, Vereinigen/Hinzufügen sowie Wegnehmen/Ergänzen/Differenz unterscheiden. Kinder nicht ungeprüft mitschließen.384 ausstehende Entscheidungen:233 fehlende Audits,151 Alt-Abschlussprüfungen,0 Registerfragen. Deutsch bleibt abgeschlossen.",
+  "next_id": "page912_187054",
+  "next_step": "GS 1/2 ab 187054 und 187055 einzeln abschließen. Für MA-027 Vereinigen und dynamisches Hinzufügen, für MA-028 Wegnehmen, Rest, Ergänzen und Vergleichsdifferenz anhand beider FSP-Bänder getrennt prüfen. 382 ausstehende Entscheidungen, davon 233 Erstprüfungen und 149 Abschlussprüfungen. Keine offene Registerfrage. Deutsch bleibt abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -5017,7 +5017,7 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_258.json",
+  "last_review_file": "review_batch_259.json",
   "open_questions": [],
   "remaining_scopes": [
     {
@@ -8684,6 +8684,18 @@
       ],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Mit dokumentierter Teildeckung aufMA024 abgeschlossen. Keine vollständige Wechselvielfalt, Hunderterdarstellung, eigenständige Sachsituationsmodellierung oder schriftliche Zahlwortkompetenz beansprucht. Positive weiterführende Bezüge aufMA164/165 bleiben gesondert erhalten;187047/1854/187051 nicht erneut gezählt."
+    },
+    "page912_1857": {
+      "review": "MA-259",
+      "cards": [],
+      "status": "reviewed_context_with_documented_limits",
+      "remaining_scope": "Die beiden Rahmenentscheidungen schließen keine Unterzeilen mit ein. 187054 und 187055 bleiben gesondert zu prüfen. Keine vollständige GS-Deckung und keine zusätzliche Sammelkarte."
+    },
+    "page912_1858": {
+      "review": "MA-259",
+      "cards": [],
+      "status": "reviewed_context_with_documented_limits",
+      "remaining_scope": "Die beiden Rahmenentscheidungen schließen keine Unterzeilen mit ein. 187054 und 187055 bleiben gesondert zu prüfen. Keine vollständige GS-Deckung und keine zusätzliche Sammelkarte."
     }
   },
   "user_requested_priority": {
@@ -8713,15 +8725,15 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 105,
-      "closure_review_required": 151,
+      "decided_with_limits": 107,
+      "closure_review_required": 149,
       "open_connection_decision": 0,
-      "pending_row_decisions": 384,
+      "pending_row_decisions": 382,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 66,
-          "closure_review_required": 86
+          "decided_with_limits": 68,
+          "closure_review_required": 84
         },
         "3": {
           "closure_review_required": 63,

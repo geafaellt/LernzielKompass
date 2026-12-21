@@ -1198,3 +1198,10 @@ GS1/2-187052 Darstellungswechsel im Positionssystem abschließen:MA024/165 und b
 MA258 schließt187052 Darstellungswechsel aufMA024 mit dokumentierter Teildeckung ab. Beide FSP-Bänder sowie Sprach-/Notations- und Situationsgrenzen geprüft.165 Karten,362 Quellenanker undApp1.515 unverändert. Entscheidungen385→384:233 fehlende Audits,151 Alt-Abschlussprüfungen,0 Registerfragen.105 von489 Zeilen abschließend entschieden; keine neue Erstprüfung. Deutsch bleibt abgeschlossen.
 
 GS1/2-1857/1858 Operationsverständnis als Hauptziel-/Kontextpaket prüfen: vorhandeneMA027/028 und beide FSP-Bänder, Vereinigen/Hinzufügen sowie Wegnehmen/Ergänzen/Differenz unterscheiden. Kinder nicht ungeprüft mitschließen.384 ausstehende Entscheidungen:233 fehlende Audits,151 Alt-Abschlussprüfungen,0 Registerfragen. Deutsch bleibt abgeschlossen.
+
+
+## MA-259 · Grundvorstellungen zu Addition und Subtraktion
+
+MA-259 schließt die Rahmenzeilen 1857 und 1858 mit Teildeckung ab. 107 von 489 GS-Zeilen sind entschieden. Der Rest sinkt von 384 auf 382. Keine neue Erstprüfung. 165 Mathematikkarten, 362 Quellenanker und App 1.515 bleiben unverändert.
+
+GS 1/2 ab 187054 und 187055 einzeln abschließen. Für MA-027 Vereinigen und dynamisches Hinzufügen, für MA-028 Wegnehmen, Rest, Ergänzen und Vergleichsdifferenz anhand beider FSP-Bänder getrennt prüfen. 382 ausstehende Entscheidungen, davon 233 Erstprüfungen und 149 Abschlussprüfungen. Keine offene Registerfrage. Deutsch bleibt abgeschlossen.
