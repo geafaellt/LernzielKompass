@@ -1,0 +1,94 @@
+{
+  "id": "MA-257",
+  "date": "2026-12-20",
+  "base_commit": "b6246c22650a4f1aa030b98785b32f8274c17127",
+  "decisions": {
+    "page912_187051": "MA-257:187051 mit Teildeckung aufMA026 abgeschlossen. FSP1/2-37816 trägt Mengenstrukturierung/Bündeln unterKennen37804;37871 zweistellige Zehner-Einer-Struktur unterEinblick gewinnen37851. Positive Vorbezüge, kein Ausschluss allein wegen Zahlenraum20. FSP3/4-35468 nennt Hunderterfeld und Bündelung ausdrücklich in der Bemerkung unterBeherrschen35461 bis100 und ist für diesen spezifischen Darstellungsausschnitt der engere Beleg. GSBeherrschen aus1852, Erkennen ist Zielhandlung. Geordnete volle Zehnergruppen und übrige Einer sind die didaktische Auswahl, keine amtliche vollständige Liste aller Feldmuster. Hunderterfeld mit Anzahlrepräsentation nicht mit beschrifteter Hundertertafel, linearem Zahlenstrahl oder Stellenwerttafel gleichsetzen. Anzahl der belegten Elemente, volle Zehnergruppen und verbleibende Einer müssen eindeutig sein; jedes Element zählt als eine Einheit. Umordnung verändert Anzahl nicht, aber beliebig verstreute Anordnungen sind nicht automatisch dieselbe geordnete Zehnerdarstellung. Fünfer-, Symmetrie- oder Nachbarmuster sind nicht pauschal unmöglich; es fehlt eine amtlich festgelegte vollständige Musterliste, deren Abarbeitung gefordert werden könnte. Der ausgewählte konkrete Teilanschluss ist damit abgeschlossen. Beide Hauptziele bis100 ausdrücklich; auch Teilanzahlen, Gesamtzahl und sämtliche Zwischen-/Endergebnisse innerhalb100. Voll belegtes Feld100 zulässig; keine99-Grenze erfinden. MA025 Bündelung undMA165 Ziffernstellen sind eigene Gegenstände und werden nicht erneut gezählt. Weitere Feldmuster und sämtliche Darstellungswechsel sind nicht als abgedeckt beansprucht; dokumentierte Grenze, keine fortbestehende offene Frage zu187051.187052 wird gesondert geprüft."
+  },
+  "source_review": {
+    "method": "Amtliche HTML GS2026/FSP2019 frisch gelesen, beide Bänder; keine neue PDF-Bildprüfung.",
+    "anchors": [
+      "page912_1852",
+      "page912_1856",
+      "page912_187051",
+      "page139_37804",
+      "page139_37816",
+      "page139_37871",
+      "page139_35461",
+      "page139_35468"
+    ],
+    "plans": [
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
+      "https://www.schulportal.sachsen.de/lplandb/lehrplan/139"
+    ]
+  },
+  "modified_cards": [
+    "MA-026"
+  ],
+  "new_cards": [],
+  "individual_review_counts_before": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 103,
+    "closure_review_required": 153,
+    "open_connection_decision": 0,
+    "pending_row_decisions": 386,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 64,
+        "closure_review_required": 88
+      },
+      "3": {
+        "closure_review_required": 63,
+        "decided_with_limits": 37,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "individual_review_counts_after": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 104,
+    "closure_review_required": 152,
+    "open_connection_decision": 0,
+    "pending_row_decisions": 385,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 65,
+        "closure_review_required": 87
+      },
+      "3": {
+        "closure_review_required": 63,
+        "decided_with_limits": 37,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "next_step": "GS1/2-187052 Darstellungswechsel im Positionssystem abschließen:MA024/165 und beide FSP-Bänder auf Stellenwertdarstellung, Hin-/Rückrichtung und Sachsituationsbezug prüfen.1854/187051 nicht erneut zählen.385 ausstehende Entscheidungen:233 fehlende Audits,152 Alt-Abschlussprüfungen,0 Registerfragen. Deutsch bleibt abgeschlossen.",
+  "tests": {
+    "status": "local_passed",
+    "update_mathematik": "passed",
+    "check_deutsch": "passed178cards117decisions",
+    "prepare_pages": "passed root/dist synchronized; runtime date2026-12-21",
+    "check_mathematik": "passed165cards362sources",
+    "scope": "passed",
+    "browser_local": "passed all165, scopes/goals/output, teacher drafts and mobile",
+    "browser_live": "pending"
+  },
+  "publication": {
+    "status": "pending",
+    "app_version": "1.515"
+  }
+}

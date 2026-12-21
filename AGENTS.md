@@ -1184,3 +1184,10 @@ GS1/2-1854 Stellenwertprinzip fachlich abschließen:MA024 und beide FSP-Bänder 
 MA256 schließt1854 mitMA024 und neuerMA165 ab: Ziffer/Stelle/Stellenanteil einschließlich100, GS1/2/FSP3/4 beideBeherrschen.165 Karten,362 Quellenanker. Ausstehende Entscheidungen387→386:233 fehlende Audits,153 Alt-Abschlussprüfungen,0 Registerfragen.103/489 entschieden. App1.514; Deutsch abgeschlossen.
 
 GS1/2-187051 Hunderterfeldstrukturen aufMA026 gegen beide FSP-Bänder abschließen; anschließend187052 Darstellungswechsel.1854 nicht erneut zählen.386 Entscheidungen:233 fehlende Audits,153 Alt-Abschlussprüfungen,0 Registerfragen. Deutsch bleibt abgeschlossen.
+
+
+## MA-257 · Hunderterfeldstrukturen
+
+MA257 schließt187051 Hunderterfeldstrukturen aufMA026 ab. Zehnerstruktur als begrenzter Anschluss bestätigt; veralteten Offen-Hinweis auf der Karte berichtigt.165 Karten,362 Quellenanker. Entscheidungen386→385:233 fehlende Audits,152 Alt-Abschlussprüfungen,0 Registerfragen.104/489 entschieden. App1.515; Deutsch abgeschlossen.
+
+GS1/2-187052 Darstellungswechsel im Positionssystem abschließen:MA024/165 und beide FSP-Bänder auf Stellenwertdarstellung, Hin-/Rückrichtung und Sachsituationsbezug prüfen.1854/187051 nicht erneut zählen.385 ausstehende Entscheidungen:233 fehlende Audits,152 Alt-Abschlussprüfungen,0 Registerfragen. Deutsch bleibt abgeschlossen.
