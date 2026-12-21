@@ -1,5 +1,5 @@
 {
-  "version": "MA-263",
+  "version": "MA-264",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,15 +41,15 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 116,
-    "closure_review_required": 140,
+    "decided_with_limits": 120,
+    "closure_review_required": 136,
     "open_connection_decision": 0,
-    "pending_row_decisions": 373,
+    "pending_row_decisions": 369,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 77,
-        "closure_review_required": 75
+        "decided_with_limits": 81,
+        "closure_review_required": 71
       },
       "3": {
         "closure_review_required": 63,
@@ -1705,12 +1705,12 @@
       "target": "Nachbaraufgaben und andere Hilfsaufgaben",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187061",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-264 · Mit Teildeckung abgeschlossen. MA-031 bestätigt das Erhöhen des zweiten Summanden um eins. Die Ausgangssumme darf dann höchstens 19 betragen. MA-174 konkretisiert die Umkehrung des Nachbarbeispiels in 37885. Die Vertauschungsbeziehung erlaubt die Wahl des positiven Summanden, der um eins sinkt. Beide Wege setzen ein bekanntes Ergebnis voraus. MA-175 nutzt stufenübergreifend Nachbaraufgaben in der Bemerkung zu 35485 unter Addition und Subtraktion. Das Beispiel zu 37885 zeigt nur Addition. Bei festem Subtrahenden folgt die Differenz der Änderung des Minuenden um eins, bei festem Minuenden wirkt die Änderung des Subtrahenden umgekehrt. Beide Differenzen müssen zulässig bleiben. Die genaue Auswahl ist didaktisch. Das Zurückführen auf Grundaufgaben ist unter 1863 entschieden. Allgemeines Probieren belegt keine beliebige Hilfsstrategie. GS 1857 nennt Kennen im gelernten Kontext. 1862 begrenzt Addition und Subtraktion bis 100. Die vier Unterzeilen haben keine eigene Lernzielebene. FSP 1/2 unter 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37885 begrenzt Rechenwege ausdrücklich bis 20. FSP 3/4 unter 35470 verlangt Übertragen auf vergleichbare Kontexte. Die Grenze bis 100 stammt aus 35479, die Lösungswege aus 35485. Alle Ausgangswerte, geänderten Werte, Zwischen- und Endergebnisse der jeweiligen Karten bleiben nichtnegative ganze Zahlen innerhalb des jeweiligen Rahmens. Keine beliebigen Hilfsaufgaben oder Änderungen um größere Beträge. Die stufengleichen Additionswege decken den Bereich oberhalb 20 nicht ab.",
       "audit_present": true,
-      "audit_cards": "MA-031",
-      "audit_evidence": "MA-021: stufenbandpassender Teilanschluss. GS Kennen bis100, FSP Einblick gewinnen; bis20 ausdrücklich in Unterziel37885. Konkreter Rechenweg aus Bemerkung; beide FSP-Bänder geprüft. Andere Änderungen der Summanden, Nachbaraufgaben in umgekehrter Richtung, Subtraktionsnachbarn und andere Hilfsaufgaben sowie GS-Zahlenraum über20. MA-031 umfasst nur Erhöhen des zweiten Summanden einer bekannten Addition um eins.",
-      "remaining_scope": "Andere Änderungen der Summanden, Nachbaraufgaben in umgekehrter Richtung, Subtraktionsnachbarn und andere Hilfsaufgaben sowie GS-Zahlenraum über20. MA-031 umfasst nur Erhöhen des zweiten Summanden einer bekannten Addition um eins."
+      "audit_cards": "MA-031;MA-174;MA-175",
+      "audit_evidence": "MA-264 · Mit Teildeckung abgeschlossen. MA-031 bestätigt das Erhöhen des zweiten Summanden um eins. Die Ausgangssumme darf dann höchstens 19 betragen. MA-174 konkretisiert die Umkehrung des Nachbarbeispiels in 37885. Die Vertauschungsbeziehung erlaubt die Wahl des positiven Summanden, der um eins sinkt. Beide Wege setzen ein bekanntes Ergebnis voraus. MA-175 nutzt stufenübergreifend Nachbaraufgaben in der Bemerkung zu 35485 unter Addition und Subtraktion. Das Beispiel zu 37885 zeigt nur Addition. Bei festem Subtrahenden folgt die Differenz der Änderung des Minuenden um eins, bei festem Minuenden wirkt die Änderung des Subtrahenden umgekehrt. Beide Differenzen müssen zulässig bleiben. Die genaue Auswahl ist didaktisch. Das Zurückführen auf Grundaufgaben ist unter 1863 entschieden. Allgemeines Probieren belegt keine beliebige Hilfsstrategie. GS 1857 nennt Kennen im gelernten Kontext. 1862 begrenzt Addition und Subtraktion bis 100. Die vier Unterzeilen haben keine eigene Lernzielebene. FSP 1/2 unter 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37885 begrenzt Rechenwege ausdrücklich bis 20. FSP 3/4 unter 35470 verlangt Übertragen auf vergleichbare Kontexte. Die Grenze bis 100 stammt aus 35479, die Lösungswege aus 35485. Alle Ausgangswerte, geänderten Werte, Zwischen- und Endergebnisse der jeweiligen Karten bleiben nichtnegative ganze Zahlen innerhalb des jeweiligen Rahmens. Keine beliebigen Hilfsaufgaben oder Änderungen um größere Beträge. Die stufengleichen Additionswege decken den Bereich oberhalb 20 nicht ab.",
+      "remaining_scope": "Keine beliebigen Hilfsaufgaben oder Änderungen um größere Beträge. Die stufengleichen Additionswege decken den Bereich oberhalb 20 nicht ab."
     },
     {
       "gs_id": "page912_187062",
@@ -1721,12 +1721,12 @@
       "target": "Aufgabenfamilien",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187062",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-264 · Mit Teildeckung abgeschlossen. MA-035 bestätigt den Zusammenhang der zwei vertauschten Additionen mit beiden Umkehrungen aus der Bemerkung zu 37885. Zwei verschiedene positive Summanden und ihre Summe bis 20 sichern drei verschiedene Zahlen. Die Zusammenfassung zur Familie ist didaktisch. Mit Null fallen Summe und ein Summand zusammen. 35485 nennt Vertauschen und Umkehren, aber keine besondere Forderung zu diesen Sonderfällen. Daher stufengleicher Vorrang. Der Ausschluss ist eine Kartengrenze, keine amtliche Untersagung. GS 1857 nennt Kennen im gelernten Kontext. 1862 begrenzt Addition und Subtraktion bis 100. Die vier Unterzeilen haben keine eigene Lernzielebene. FSP 1/2 unter 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37885 begrenzt Rechenwege ausdrücklich bis 20. FSP 3/4 unter 35470 verlangt Übertragen auf vergleichbare Kontexte. Die Grenze bis 100 stammt aus 35479, die Lösungswege aus 35485. Alle Ausgangswerte, geänderten Werte, Zwischen- und Endergebnisse der jeweiligen Karten bleiben nichtnegative ganze Zahlen innerhalb des jeweiligen Rahmens. Keine vier verschiedenen Beziehungen bei gleichen Summanden. Null und gleiche Summanden sind didaktisch ausgeschlossen. Weder allgemeine Strategiewahl noch GS-Bereich über 20 gedeckt.",
       "audit_present": true,
       "audit_cards": "MA-035",
-      "audit_evidence": "MA-024: teilweise geprüft; stufenbandpassender Ausschnitt aus FSP-Bemerkung 37885. GS Kennen bis 100, FSP Einblick gewinnen bis 20 (Zielzeile ausdrücklich). Die FSP-Bemerkung 37885 enthält zwei vertauschte Additionen und beide zugehörigen Subtraktionen derselben drei Zahlen. Ihre Zusammenfassung als additive Aufgabenfamilie ist eine beleggestützte didaktische Konkretisierung, kein wörtlich benanntes FSP-Unterziel. Der neue Ausschnitt verknüpft die in MA-033 und MA-034 einzeln betrachteten Beziehungen; diese Karten werden nicht erneut gezählt. Rest: GS-Zahlenraum oberhalb 20, Sonderfälle mit gleichen Summanden oder Null, selbstständige Strategiewahl und vollständige Deckung des übergeordneten GS-Ziels. Multiplikative Aufgabenfamilien sind kein Inhalt dieses additiven Anschlusses.",
-      "remaining_scope": "GS-Zahlenraum oberhalb 20, Sonderfälle mit gleichen Summanden oder Null, selbstständige Strategiewahl und vollständige Deckung des übergeordneten GS-Ziels. Multiplikative Aufgabenfamilien sind kein Inhalt dieses additiven Anschlusses."
+      "audit_evidence": "MA-264 · Mit Teildeckung abgeschlossen. MA-035 bestätigt den Zusammenhang der zwei vertauschten Additionen mit beiden Umkehrungen aus der Bemerkung zu 37885. Zwei verschiedene positive Summanden und ihre Summe bis 20 sichern drei verschiedene Zahlen. Die Zusammenfassung zur Familie ist didaktisch. Mit Null fallen Summe und ein Summand zusammen. 35485 nennt Vertauschen und Umkehren, aber keine besondere Forderung zu diesen Sonderfällen. Daher stufengleicher Vorrang. Der Ausschluss ist eine Kartengrenze, keine amtliche Untersagung. GS 1857 nennt Kennen im gelernten Kontext. 1862 begrenzt Addition und Subtraktion bis 100. Die vier Unterzeilen haben keine eigene Lernzielebene. FSP 1/2 unter 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37885 begrenzt Rechenwege ausdrücklich bis 20. FSP 3/4 unter 35470 verlangt Übertragen auf vergleichbare Kontexte. Die Grenze bis 100 stammt aus 35479, die Lösungswege aus 35485. Alle Ausgangswerte, geänderten Werte, Zwischen- und Endergebnisse der jeweiligen Karten bleiben nichtnegative ganze Zahlen innerhalb des jeweiligen Rahmens. Keine vier verschiedenen Beziehungen bei gleichen Summanden. Null und gleiche Summanden sind didaktisch ausgeschlossen. Weder allgemeine Strategiewahl noch GS-Bereich über 20 gedeckt.",
+      "remaining_scope": "Keine vier verschiedenen Beziehungen bei gleichen Summanden. Null und gleiche Summanden sind didaktisch ausgeschlossen. Weder allgemeine Strategiewahl noch GS-Bereich über 20 gedeckt."
     },
     {
       "gs_id": "page912_187063",
@@ -1737,12 +1737,12 @@
       "target": "Ergänzungen",
       "remarks": "11 – 7 = ___ ⇒ 7 + ___ = 11",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187063",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-264 · Mit Teildeckung abgeschlossen. MA-036 bestätigt die übereinstimmenden Bemerkungen zu 187063 und 37885. Der Subtrahend wird zum bekannten Summanden, der Minuend zur Summe und die gesuchte Differenz zum fehlenden Summanden. Der Subtrahend darf den Minuenden nicht übersteigen. Ergänzen bis 10 in der Bemerkung zu 37863 begrenzt nicht 37885. Die allgemeine Umkehrbeziehung in 35485 trägt keinen zusätzlichen Algorithmus. 35501 unter Kennen 35498 betrifft schriftliche Subtraktion, 37889 und 35487 die Kontrolle. MA-173 geht dagegen von einer bekannten Differenz aus. GS 1857 nennt Kennen im gelernten Kontext. 1862 begrenzt Addition und Subtraktion bis 100. Die vier Unterzeilen haben keine eigene Lernzielebene. FSP 1/2 unter 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37885 begrenzt Rechenwege ausdrücklich bis 20. FSP 3/4 unter 35470 verlangt Übertragen auf vergleichbare Kontexte. Die Grenze bis 100 stammt aus 35479, die Lösungswege aus 35485. Alle Ausgangswerte, geänderten Werte, Zwischen- und Endergebnisse der jeweiligen Karten bleiben nichtnegative ganze Zahlen innerhalb des jeweiligen Rahmens. Keine Festlegung eines Ergänzungsalgorithmus, keine freie Verfahrenskombination, keine GS-Deckung oberhalb 20.",
       "audit_present": true,
       "audit_cards": "MA-036",
-      "audit_evidence": "MA-024: teilweise geprüft; stufenbandpassender Ausschnitt aus FSP-Bemerkung 37885. GS Kennen bis 100, FSP Einblick gewinnen bis 20 (Zielzeile ausdrücklich). GS-Bemerkung 187063 und FSP-Bemerkung 37885 zeigen übereinstimmend eine Subtraktion als Addition mit fehlendem Summanden. Ergänzen bis 10 in 37863 ist ein engerer zusätzlicher Beleg, aber keine Obergrenze für die ausdrücklich bis 20 gefasste Zielzeile 37885. Anders als MA-034 steht hier eine gesuchte Differenz am Anfang; MA-032 betrifft das schrittweise Addieren über den Zehner. Rest: Selbstständige Wahl und Kombination von Ergänzungsverfahren, alle weiteren Strategien und GS-Zahlenraum oberhalb 20. Die Ergebniskontrolle durch Umkehroperation in 187068 bleibt gesondert zu prüfen.",
-      "remaining_scope": "Selbstständige Wahl und Kombination von Ergänzungsverfahren, alle weiteren Strategien und GS-Zahlenraum oberhalb 20. Die Ergebniskontrolle durch Umkehroperation in 187068 bleibt gesondert zu prüfen."
+      "audit_evidence": "MA-264 · Mit Teildeckung abgeschlossen. MA-036 bestätigt die übereinstimmenden Bemerkungen zu 187063 und 37885. Der Subtrahend wird zum bekannten Summanden, der Minuend zur Summe und die gesuchte Differenz zum fehlenden Summanden. Der Subtrahend darf den Minuenden nicht übersteigen. Ergänzen bis 10 in der Bemerkung zu 37863 begrenzt nicht 37885. Die allgemeine Umkehrbeziehung in 35485 trägt keinen zusätzlichen Algorithmus. 35501 unter Kennen 35498 betrifft schriftliche Subtraktion, 37889 und 35487 die Kontrolle. MA-173 geht dagegen von einer bekannten Differenz aus. GS 1857 nennt Kennen im gelernten Kontext. 1862 begrenzt Addition und Subtraktion bis 100. Die vier Unterzeilen haben keine eigene Lernzielebene. FSP 1/2 unter 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37885 begrenzt Rechenwege ausdrücklich bis 20. FSP 3/4 unter 35470 verlangt Übertragen auf vergleichbare Kontexte. Die Grenze bis 100 stammt aus 35479, die Lösungswege aus 35485. Alle Ausgangswerte, geänderten Werte, Zwischen- und Endergebnisse der jeweiligen Karten bleiben nichtnegative ganze Zahlen innerhalb des jeweiligen Rahmens. Keine Festlegung eines Ergänzungsalgorithmus, keine freie Verfahrenskombination, keine GS-Deckung oberhalb 20.",
+      "remaining_scope": "Keine Festlegung eines Ergänzungsalgorithmus, keine freie Verfahrenskombination, keine GS-Deckung oberhalb 20."
     },
     {
       "gs_id": "page912_187064",
@@ -1753,12 +1753,12 @@
       "target": "gegensinniges und gleichsinniges Verändern",
       "remarks": "76 – 28 = 78 – 30 = 48",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187064",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-264 · Begründeter Nichtanschluss. MA-025 nachgeprüft. Voraussetzung wäre die gegensinnige Änderung zweier Summanden um denselben Betrag oder die gleichsinnige Änderung von Minuend und Subtrahend bei unverändertem Ergebnis. Die GS-Bemerkung zeigt den zweiten Fall. 37816 bezieht sich auf Mengeninvarianz bei Umordnung. 38001 im Wahlbereich Im Märchenland und 35505 betreffen Mengenänderungen bzw. Sachvarianten. Nachbaraufgaben aus 37885 und 35485 verändern in der geprüften Deutung nur einen Operanden. Bei Teilschritten in 35485 bleibt die Summe der Abzüge gleich. Keiner dieser Belege sichert den gezielten Ausgleich beider Operanden, auch nicht im FSP-Bereich bis 100. GS 1857 nennt Kennen im gelernten Kontext. 1862 begrenzt Addition und Subtraktion bis 100. Die vier Unterzeilen haben keine eigene Lernzielebene. FSP 1/2 unter 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37885 begrenzt Rechenwege ausdrücklich bis 20. FSP 3/4 unter 35470 verlangt Übertragen auf vergleichbare Kontexte. Die Grenze bis 100 stammt aus 35479, die Lösungswege aus 35485. Alle Ausgangswerte, geänderten Werte, Zwischen- und Endergebnisse der jeweiligen Karten bleiben nichtnegative ganze Zahlen innerhalb des jeweiligen Rahmens. Kein hinreichend belegter direkter Anschluss für den Operanden-Ausgleich in beiden FSP-Bändern. Diese Entscheidung betrifft nur die spezifische Strategie.",
       "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "MA-025: einzeln geprüft; kein hinreichend belegter direkter Anschluss. Kein hinreichend belegter direkter Anschluss für 187064 eingetragen. Beide FSP-Bänder einschließlich einschlägiger Wahlbereiche und übergreifender Ziele wurden nach dem konkreten mathematischen Gehalt geprüft. Allgemeine Strategieoffenheit und Mengeninvarianz sichern nicht automatisch den speziellen Operanden-Ausgleich. Das ist keine Behauptung fehlender didaktischer Anschlussfähigkeit und keine Entscheidung allein aufgrund fehlender Wörter, fehlender Karten oder kleinerer Zahlenräume. Rest: Der gesamte spezifische Strategieausschnitt 187064 bleibt ohne ausdrückliche Kartenabdeckung. Bei zusätzlichem amtlichem Beleg neu bewerten; bestehende Strategieanschlüsse bleiben gültig. Übergreifende GS-Ziele 1857/1862 werden nicht als abgeschlossen gezählt.",
-      "remaining_scope": "Der gesamte spezifische Strategieausschnitt 187064 bleibt ohne ausdrückliche Kartenabdeckung. Bei zusätzlichem amtlichem Beleg neu bewerten; bestehende Strategieanschlüsse bleiben gültig. Übergreifende GS-Ziele 1857/1862 werden nicht als abgeschlossen gezählt."
+      "audit_evidence": "MA-264 · Begründeter Nichtanschluss. MA-025 nachgeprüft. Voraussetzung wäre die gegensinnige Änderung zweier Summanden um denselben Betrag oder die gleichsinnige Änderung von Minuend und Subtrahend bei unverändertem Ergebnis. Die GS-Bemerkung zeigt den zweiten Fall. 37816 bezieht sich auf Mengeninvarianz bei Umordnung. 38001 im Wahlbereich Im Märchenland und 35505 betreffen Mengenänderungen bzw. Sachvarianten. Nachbaraufgaben aus 37885 und 35485 verändern in der geprüften Deutung nur einen Operanden. Bei Teilschritten in 35485 bleibt die Summe der Abzüge gleich. Keiner dieser Belege sichert den gezielten Ausgleich beider Operanden, auch nicht im FSP-Bereich bis 100. GS 1857 nennt Kennen im gelernten Kontext. 1862 begrenzt Addition und Subtraktion bis 100. Die vier Unterzeilen haben keine eigene Lernzielebene. FSP 1/2 unter 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37885 begrenzt Rechenwege ausdrücklich bis 20. FSP 3/4 unter 35470 verlangt Übertragen auf vergleichbare Kontexte. Die Grenze bis 100 stammt aus 35479, die Lösungswege aus 35485. Alle Ausgangswerte, geänderten Werte, Zwischen- und Endergebnisse der jeweiligen Karten bleiben nichtnegative ganze Zahlen innerhalb des jeweiligen Rahmens. Kein hinreichend belegter direkter Anschluss für den Operanden-Ausgleich in beiden FSP-Bändern. Diese Entscheidung betrifft nur die spezifische Strategie.",
+      "remaining_scope": "Kein hinreichend belegter direkter Anschluss für den Operanden-Ausgleich in beiden FSP-Bändern. Diese Entscheidung betrifft nur die spezifische Strategie."
     },
     {
       "gs_id": "page912_1864",
