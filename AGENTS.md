@@ -1217,3 +1217,9 @@ GS 1/2 ab 187056 und 1861 auf MA-029 prüfen. Darstellungsvernetzung und Lösung
 MA-261 schließt 187056 und 1861 mit Teildeckung ab. 111 von 489 GS-Zeilen sind entschieden. Es verbleiben 378 statt 380 Entscheidungen (233 Erstprüfungen, 145 Abschlussprüfungen, 0 Registerfragen). MA-167 verbindet Tabellenangaben mit einem Additionsterm, MA-168 die Beschreibung eines fehlenden Teils mit einer Platzhaltergleichung. App 1.517 enthält 168 Mathematikkarten und 364 Quellenanker.
 
 GS 1/2 ab 1862 und 1863 prüfen. Strategieüberblick und Rückführung auf bekannte Aufgaben getrennt mit beiden FSP-Bändern abgleichen. Bereits entschiedene Unterzeilen wie 187057 nicht erneut zählen.
+
+## MA-262 · Rechenstrategien und bekannte Grundaufgaben
+
+MA-262 schließt 1862 als Rahmen und 1863 mit Teildeckung ab. 113 von 489 GS-Zeilen sind entschieden. Es verbleiben 376 statt 378 Entscheidungen (233 Erstprüfungen, 143 Abschlussprüfungen, 0 Registerfragen). MA-030 bleibt stufengleich bis 20. MA-169 und MA-170 ergänzen zwei stufenübergreifende Subtraktionsfälle mit FSP 3/4 bis 100. App 1.518 enthält 170 Mathematikkarten und 364 Quellenanker.
+
+GS 1/2 ab 187058 schrittweises Rechnen auf MA-032 prüfen. Addition und Subtraktion, Zerlegung, Reihenfolge und Grenzen der Zwischenergebnisse in beiden FSP-Bändern unterscheiden. Danach 187059 und 187060. 187057 bleibt abgeschlossen.
