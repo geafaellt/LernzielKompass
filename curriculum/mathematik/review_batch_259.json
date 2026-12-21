@@ -136,8 +136,17 @@
     "note": "Der Zähltest berücksichtigt jetzt den ausdrücklich gespeicherten Nullwert für offene Anschlussentscheidungen bei leerem Register. Keine UI-Änderung, kein neuer Browserlauf."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-259",
+    "status": "published_and_verified",
+    "commit": "27e26746f3f8e7f06469de47064ec1d35295b827",
+    "branch": "main",
+    "pages_run": 50750796759,
+    "pages_status": "success",
     "app_changed": false,
-    "app_version": "1.515"
+    "app_version": "1.515",
+    "live_sha256": "c54d7e2782a83ed32d2d1938dfa205fb96b39c91c0a58f43b6b4f08691b2e3bb",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Keine UI-Änderung, kein neuer Browserlauf.",
+    "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   }
 }
