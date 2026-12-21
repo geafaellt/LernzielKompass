@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-260
+# Mathematik-Abgleich · MA-261
 
-**Aktueller Fortsetzungspunkt MA-260** GS 1/2 ab 187056 und 1861 auf MA-029 prüfen. Darstellungsvernetzung und Lösungsansätze getrennt nach Richtung, Darstellungsform und Zahlenraum mit beiden FSP-Bändern abgleichen.
+**Aktueller Fortsetzungspunkt MA-261** GS 1/2 ab 1862 und 1863 prüfen. Strategieüberblick und Rückführung auf bekannte Aufgaben getrennt mit beiden FSP-Bändern abgleichen. Bereits entschiedene Unterzeilen wie 187057 nicht erneut zählen.
 
-MA-260 schließt 187054 und 187055 ab. 109 von 489 GS-Zeilen sind entschieden. Die ausstehenden Entscheidungen sinken von 382 auf 380 (233 Erstprüfungen, 147 Abschlussprüfungen, 0 Registerfragen). MA-166 ergänzt Hinzufügen nur im FSP-Wahlbereich 1 „Im Märchenland“. App 1.516 enthält 166 Mathematikkarten und 364 Quellenanker.
+MA-261 schließt 187056 und 1861 mit Teildeckung ab. 111 von 489 GS-Zeilen sind entschieden. Es verbleiben 378 statt 380 Entscheidungen (233 Erstprüfungen, 145 Abschlussprüfungen, 0 Registerfragen). MA-167 verbindet Tabellenangaben mit einem Additionsterm, MA-168 die Beschreibung eines fehlenden Teils mit einer Platzhaltergleichung. App 1.517 enthält 168 Mathematikkarten und 364 Quellenanker.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -3002,3 +3002,9 @@ GS 1/2 ab 187054 und 187055 einzeln abschließen. Für MA-027 Vereinigen und dyn
 MA-260 schließt 187054 und 187055 ab. 109 von 489 GS-Zeilen sind entschieden. Die ausstehenden Entscheidungen sinken von 382 auf 380 (233 Erstprüfungen, 147 Abschlussprüfungen, 0 Registerfragen). MA-166 ergänzt Hinzufügen nur im FSP-Wahlbereich 1 „Im Märchenland“. App 1.516 enthält 166 Mathematikkarten und 364 Quellenanker.
 
 GS 1/2 ab 187056 und 1861 auf MA-029 prüfen. Darstellungsvernetzung und Lösungsansätze getrennt nach Richtung, Darstellungsform und Zahlenraum mit beiden FSP-Bändern abgleichen.
+
+## MA-261 · Darstellungen und Lösungsansätze
+
+MA-261 schließt 187056 und 1861 mit Teildeckung ab. 111 von 489 GS-Zeilen sind entschieden. Es verbleiben 378 statt 380 Entscheidungen (233 Erstprüfungen, 145 Abschlussprüfungen, 0 Registerfragen). MA-167 verbindet Tabellenangaben mit einem Additionsterm, MA-168 die Beschreibung eines fehlenden Teils mit einer Platzhaltergleichung. App 1.517 enthält 168 Mathematikkarten und 364 Quellenanker.
+
+GS 1/2 ab 1862 und 1863 prüfen. Strategieüberblick und Rückführung auf bekannte Aufgaben getrennt mit beiden FSP-Bändern abgleichen. Bereits entschiedene Unterzeilen wie 187057 nicht erneut zählen.

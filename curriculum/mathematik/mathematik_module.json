@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-21.1",
+  "version": "MA-2026-12-21.2",
   "checked_on": "2026-12-21",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -16072,6 +16072,192 @@
         "area_id": "MA-page139_37747",
         "label": "Wahlbereich 1: Im Märchenland",
         "notice": "Nur bei gewähltem FSP-Wahlbereich 1: Im Märchenland."
+      }
+    },
+    {
+      "id": "MA-167",
+      "subject": "Mathematik",
+      "theme": "Von Tabellenangaben zum Additionsterm",
+      "app_area": "MA-page912_1751",
+      "status": "Begrenzter Anschluss · Bildsituation → Gleichung · Belege aus FSP-Bemerkungen",
+      "gs_anchor": "GS Mathematik 1/2 · Zahl und Operation · Tabellarische Teilanzahlen und Additionsterm als Lösungsansatz bis 100",
+      "fsp_anchor": "FSP Lernen Mathematik 1/2 · Die Welt um mich herum · Wesentliche Angaben und Rechenoperation im Sachzusammenhang. Tabelle und Term sind Beispiele in der Bemerkung zu 37908. Didaktischer Rahmen bis 20.",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Einblick gewinnen",
+      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Stufenbandziel zu Mengen und Operationsvorstellungen abgeleitet. Die ausgewählten FSP-Sachaufgabenziele nennen keine eigene Obergrenze. Der Anschluss belegt keine vollständige GS-Zieldeckung. Die Verknüpfung von Tabelle und Term ist eine didaktische Konkretisierung. Vorausgesetzt sind zwei eindeutig bezeichnete, überschneidungsfreie Teile, die zusammen das Ganze bilden. Die gesuchte Gesamtanzahl ist nicht eingetragen. Das Ablesen eines vorhandenen Ergebnisses, das Ausfüllen der Tabelle und das Aufstellen einer Gleichung sind andere Anforderungen. Kein Nachweis mehrerer Lösungswege.",
+      "gs_target_ids": [
+        "page912_1857",
+        "page912_1858",
+        "page912_187056",
+        "page912_1861"
+      ],
+      "fsp_target_ids": [
+        "page139_37896",
+        "page139_37898",
+        "page139_37908"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1857",
+        "Q-MA-page912_1858",
+        "Q-MA-page912_187056",
+        "Q-MA-page912_1861",
+        "Q-MA-page139_37896",
+        "Q-MA-page139_37898",
+        "Q-MA-page139_37908",
+        "Q-MA-page139_37739"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "1/2"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Stufenbandziel zu Mengen und Operationsvorstellungen abgeleitet. Die ausgewählten FSP-Sachaufgabenziele nennen keine eigene Obergrenze. Der Anschluss belegt keine vollständige GS-Zieldeckung. Die Verknüpfung von Tabelle und Term ist eine didaktische Konkretisierung. Vorausgesetzt sind zwei eindeutig bezeichnete, überschneidungsfreie Teile, die zusammen das Ganze bilden. Die gesuchte Gesamtanzahl ist nicht eingetragen. Das Ablesen eines vorhandenen Ergebnisses, das Ausfüllen der Tabelle und das Aufstellen einer Gleichung sind andere Anforderungen. Kein Nachweis mehrerer Lösungswege.",
+      "shared_object_suggestion": "Zwei getrennte Teile eines Ganzen erscheinen in der Tabelle als Teilanzahlen und im Additionsterm als Summanden.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind ordnet den beiden tabellarisch angegebenen Teilanzahlen den passenden Additionsterm für die gesuchte Gesamtanzahl zu im Zahlenraum bis 100.",
+          "criterion": "Beide Teilanzahlen kommen je einmal als Summanden vor. Ihre Reihenfolge ist frei. Der Term beschreibt die gesuchte Gesamtanzahl auch ohne Gleichheitszeichen oder ausgerechneten Wert. Alle Anzahlen, einschließlich des Termwerts, sowie relevante Zwischen- und Endergebnisse sind nichtnegative ganze Zahlen bis 100.",
+          "status": "Didaktische Konkretisierung; begrenzter Ausschnitt."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind ordnet den beiden tabellarisch angegebenen Teilanzahlen den passenden Additionsterm für die gesuchte Gesamtanzahl zu im Zahlenraum bis 20.",
+          "criterion": "Beide Teilanzahlen kommen je einmal als Summanden vor. Ihre Reihenfolge ist frei. Der Term beschreibt die gesuchte Gesamtanzahl auch ohne Gleichheitszeichen oder ausgerechneten Wert. Alle Anzahlen, einschließlich des Termwerts, sowie relevante Zwischen- und Endergebnisse sind nichtnegative ganze Zahlen bis 20.",
+          "status": "Didaktische Konkretisierung; begrenzter Ausschnitt.",
+          "scope_status": "derived",
+          "range_max": 20
+        }
+      ],
+      "context_source_ids": [
+        "Q-MA-page139_37739"
+      ],
+      "number_range_alignment": {
+        "relation": "reduced-fsp",
+        "gs_max": 100,
+        "fsp_max": 20,
+        "gs_source_id": "page912_1857",
+        "fsp_source_id": "page139_37739",
+        "fsp_basis": "stage_goal_context",
+        "notice": "Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Stufenbandziel zu Mengen und Operationsvorstellungen abgeleitet. Die ausgewählten FSP-Sachaufgabenziele nennen keine eigene Obergrenze. Der Anschluss belegt keine vollständige GS-Zieldeckung.",
+        "full_gs_goal_covered": false
+      },
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 20 · didaktisch aus dem übergreifenden Operationsziel abgeleitet",
+        "detail": "Die FSP-Sachaufgabenziele 37896, 37898 und 37908 nennen keine eigene Obergrenze. Das übergreifende Stufenbandziel 1/2 benennt Mengen und Operationsvorstellungen sowie Addition/Subtraktion bis 20. Der ausgewählte additive Gleichungsansatz wird didaktisch auf diesen Rahmen begrenzt.",
+        "max_value": 20,
+        "source_ids": [
+          "Q-MA-page139_37739"
+        ],
+        "planning_rule": "Beide Teilanzahlen und der Wert ihrer Summe bleiben auch bei einem nicht ausgerechneten Term bis 20. Alle Anzahlen sowie relevanten Zwischen- und Endergebnisse sind nichtnegative ganze Zahlen bis 20. Keine Einheitenumrechnung."
+      },
+      "evidence_classification": {
+        "gs": "187056 und 1861 unter Kennen aus 1857. 1858 ist nur Kontext von 187056. Tabellarische Teilanzahlen und Additionsterm als Lösungsansatz.",
+        "fsp": "37898 und 37908 unter Einblick gewinnen aus 37896. Tabelle und Term stehen in der Bemerkung zu 37908.",
+        "fsp_remark_anchors": [
+          "page139_37908"
+        ],
+        "context_only_gs_ids": [
+          "page912_1857",
+          "page912_1858"
+        ]
+      }
+    },
+    {
+      "id": "MA-168",
+      "subject": "Mathematik",
+      "theme": "Ein unbekannter Teil als Platzhalter in der Addition",
+      "app_area": "MA-page912_1751",
+      "status": "Begrenzter Anschluss · Bildsituation → Gleichung · Belege aus FSP-Bemerkungen",
+      "gs_anchor": "GS Mathematik 1/2 · Zahl und Operation · Sprachliche Teil-Ganzes-Beziehung als Additionsgleichung mit Platzhalter bis 100",
+      "fsp_anchor": "FSP Lernen Mathematik 1/2 · Die Welt um mich herum · Zeichen + und = in Gleichungen unter Einblick gewinnen aus 37851. Die Bemerkung zu 37866 nennt Platzhalter. Didaktischer Rahmen bis 20.",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Einblick gewinnen",
+      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Stufenbandziel zu Mengen und Operationsvorstellungen abgeleitet. Die FSP-Zeilen 37851 und 37866 nennen keine eigene Obergrenze. Der Anschluss belegt keine vollständige GS-Zieldeckung. Platzhalter stehen in den Bemerkungen zu GS 1861 und FSP 37866. Die Position als zweiter Summand ist didaktisch gewählt. Die sprachlich beschriebene Teil-Ganzes-Beziehung ist bereits geklärt. Bewertet wird der Gleichungsansatz. Weder ein bestimmtes Lösungsverfahren noch das Bestimmen des fehlenden Wertes oder alle Platzhalterpositionen sind gefordert.",
+      "gs_target_ids": [
+        "page912_1857",
+        "page912_1858",
+        "page912_187056",
+        "page912_1861"
+      ],
+      "fsp_target_ids": [
+        "page139_37851",
+        "page139_37866"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1857",
+        "Q-MA-page912_1858",
+        "Q-MA-page912_187056",
+        "Q-MA-page912_1861",
+        "Q-MA-page139_37851",
+        "Q-MA-page139_37866",
+        "Q-MA-page139_37739"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "1/2"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Stufenbandziel zu Mengen und Operationsvorstellungen abgeleitet. Die FSP-Zeilen 37851 und 37866 nennen keine eigene Obergrenze. Der Anschluss belegt keine vollständige GS-Zieldeckung. Platzhalter stehen in den Bemerkungen zu GS 1861 und FSP 37866. Die Position als zweiter Summand ist didaktisch gewählt. Die sprachlich beschriebene Teil-Ganzes-Beziehung ist bereits geklärt. Bewertet wird der Gleichungsansatz. Weder ein bestimmtes Lösungsverfahren noch das Bestimmen des fehlenden Wertes oder alle Platzhalterpositionen sind gefordert.",
+      "shared_object_suggestion": "Die Gesamtanzahl und ein Teil sind bekannt. Der zweite Summand steht für den fehlenden Teil.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind drückt die sprachlich beschriebene Beziehung zwischen einem bekannten Teil, einem unbekannten Teil und dem bekannten Ganzen als Additionsgleichung mit Platzhalter aus im Zahlenraum bis 100.",
+          "criterion": "Der erste Summand bezeichnet den bekannten Teil, der Platzhalter als zweiter Summand den fehlenden Teil. Rechts vom Gleichheitszeichen steht das Ganze. Der bekannte Teil ist höchstens so groß wie das Ganze. Alle Anzahlen, einschließlich des Platzhalterwerts, sowie relevante Zwischen- und Endergebnisse sind nichtnegative ganze Zahlen bis 100.",
+          "status": "Didaktische Konkretisierung; begrenzter Ausschnitt."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind drückt die sprachlich beschriebene Beziehung zwischen einem bekannten Teil, einem unbekannten Teil und dem bekannten Ganzen als Additionsgleichung mit Platzhalter aus im Zahlenraum bis 20.",
+          "criterion": "Der erste Summand bezeichnet den bekannten Teil, der Platzhalter als zweiter Summand den fehlenden Teil. Rechts vom Gleichheitszeichen steht das Ganze. Der bekannte Teil ist höchstens so groß wie das Ganze. Alle Anzahlen, einschließlich des Platzhalterwerts, sowie relevante Zwischen- und Endergebnisse sind nichtnegative ganze Zahlen bis 20.",
+          "status": "Didaktische Konkretisierung; begrenzter Ausschnitt.",
+          "scope_status": "derived",
+          "range_max": 20
+        }
+      ],
+      "context_source_ids": [
+        "Q-MA-page139_37739"
+      ],
+      "number_range_alignment": {
+        "relation": "reduced-fsp",
+        "gs_max": 100,
+        "fsp_max": 20,
+        "gs_source_id": "page912_1857",
+        "fsp_source_id": "page139_37739",
+        "fsp_basis": "stage_goal_context",
+        "notice": "Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Stufenbandziel zu Mengen und Operationsvorstellungen abgeleitet. Die FSP-Zeilen 37851 und 37866 nennen keine eigene Obergrenze. Der Anschluss belegt keine vollständige GS-Zieldeckung.",
+        "full_gs_goal_covered": false
+      },
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 20 · didaktisch aus dem übergreifenden Operationsziel abgeleitet",
+        "detail": "37851 und 37866 nennen keine eigene Obergrenze. Die Grenze bis 20 ist didaktisch aus dem übergreifenden Ziel 37739 zu Mengen und Operationsvorstellungen abgeleitet.",
+        "max_value": 20,
+        "source_ids": [
+          "Q-MA-page139_37739"
+        ],
+        "planning_rule": "Bekannter Teil, eindeutig bestimmter Platzhalterwert und Gesamtanzahl bleiben bis 20. Der bekannte Teil darf das Ganze nicht übersteigen. Alle Anzahlen sowie relevanten Zwischen- und Endergebnisse sind nichtnegative ganze Zahlen bis 20. Keine Einheitenumrechnung."
+      },
+      "evidence_classification": {
+        "gs": "187056 und 1861 unter Kennen aus 1857. 1858 ist nur Kontext von 187056. Sprachliche Teil-Ganzes-Beziehung als Additionsgleichung mit Platzhalter.",
+        "fsp": "Verwenden der Zeichen in Gleichungen unter Einblick gewinnen. Der Platzhalter ist Bemerkungsbeleg zu 37866.",
+        "fsp_remark_anchors": [
+          "page139_37866"
+        ],
+        "context_only_gs_ids": [
+          "page912_1857",
+          "page912_1858"
+        ]
       }
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "version": "MA-260",
+  "version": "MA-261",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,15 +41,15 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 109,
-    "closure_review_required": 147,
+    "decided_with_limits": 111,
+    "closure_review_required": 145,
     "open_connection_decision": 0,
-    "pending_row_decisions": 380,
+    "pending_row_decisions": 378,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 70,
-        "closure_review_required": 82
+        "decided_with_limits": 72,
+        "closure_review_required": 80
       },
       "3": {
         "closure_review_required": 63,
@@ -1577,12 +1577,12 @@
       "target": "Vernetzen von Darstellungen",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187056",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-261 · Mit Teildeckung abgeschlossen. MA-029 bestätigt Bild → additive Gleichung. MA-167 verbindet zwei tabellarisch gegebene disjunkte Teile mit dem Additionsterm für das gesuchte Ganze. MA-168 verbindet eine bereits verstandene sprachliche Teil-Ganzes-Beziehung mit der Gleichung für einen fehlenden Teil (37866 unter 37851). 37859 betrifft Mengenbildung. Stufenübergreifend trägt 35479 unter Übertragen 35470 den Übergang bildlich → symbolisch bis 100 im vergleichbaren Kontext, ohne zusätzliche Wechselrichtung. Deshalb Vorrang für den stufengleichen Anschluss. Die Umkehrung in 35463 unter Beherrschen 35461 betrifft Zahl und Menge, keine Rechenoperation. Eigene Sachaufgaben nach 35505 (MA-054) belegen keine Bildkonstruktion. GS 1857 nennt Kennen im gelernten Kontext bis 100. Vernetzen und Aufstellen sind Zielhandlungen ohne eigene Lernzielebene. FSP 1/2 unter 37896 bzw. 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37898 belegt Angaben und Rechenoperation, 37908 das Probieren verschiedener Wege. Situationsbilder und Texte stehen in der Bemerkung zu 37896, Skizze, Tabelle, Term oder Gleichung in der zu 37908. Die gerichteten Verbindungen sind didaktische Ausschnitte. Aus 37739 gelten didaktisch nichtnegative ganze Anzahlen bis 20 einschließlich Termwert, Platzhalterwert und aller Zwischen- und Endergebnisse. Die ausgewählten Unterziele nennen keine eigene Obergrenze. Keine vollständige GS-Deckung. Keine allgemeine Umkehrung Gleichung → Bild, keine beliebige Vernetzung aller Darstellungsebenen. Der Bereich über 20 bleibt auf diesen Karten außerhalb der FSP-Planung.",
       "audit_present": true,
-      "audit_cards": "MA-029",
-      "audit_evidence": "MA-020: stufenbandpassender Teilanschluss Bildsituation → additive Gleichung. GS Kennen bis100, FSP Einblick gewinnen, Feinzielgrenze bis20 didaktisch aus Bandziel. Darstellungsformen sind FSP-Bemerkungsbelege. Beide FSP-Bänder geprüft; eine gemeinsame Karte, zwei unterschiedliche GS-Zeilen ohne Doppelzählung. Weitere Darstellungen, Richtungen und vollständiger GS-Zahlenraum offen.",
-      "remaining_scope": "Weitere Darstellungsarten und Wechselrichtungen, insbesondere Gleichung → Bildsituation; Vernetzen sämtlicher Handlung-, Bild-, Sprach- und Symbolbezüge; GS-Zahlenraum jenseits des didaktischen FSP-Rahmens bis20."
+      "audit_cards": "MA-029;MA-167;MA-168",
+      "audit_evidence": "MA-261 · Mit Teildeckung abgeschlossen. MA-029 bestätigt Bild → additive Gleichung. MA-167 verbindet zwei tabellarisch gegebene disjunkte Teile mit dem Additionsterm für das gesuchte Ganze. MA-168 verbindet eine bereits verstandene sprachliche Teil-Ganzes-Beziehung mit der Gleichung für einen fehlenden Teil (37866 unter 37851). 37859 betrifft Mengenbildung. Stufenübergreifend trägt 35479 unter Übertragen 35470 den Übergang bildlich → symbolisch bis 100 im vergleichbaren Kontext, ohne zusätzliche Wechselrichtung. Deshalb Vorrang für den stufengleichen Anschluss. Die Umkehrung in 35463 unter Beherrschen 35461 betrifft Zahl und Menge, keine Rechenoperation. Eigene Sachaufgaben nach 35505 (MA-054) belegen keine Bildkonstruktion. GS 1857 nennt Kennen im gelernten Kontext bis 100. Vernetzen und Aufstellen sind Zielhandlungen ohne eigene Lernzielebene. FSP 1/2 unter 37896 bzw. 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37898 belegt Angaben und Rechenoperation, 37908 das Probieren verschiedener Wege. Situationsbilder und Texte stehen in der Bemerkung zu 37896, Skizze, Tabelle, Term oder Gleichung in der zu 37908. Die gerichteten Verbindungen sind didaktische Ausschnitte. Aus 37739 gelten didaktisch nichtnegative ganze Anzahlen bis 20 einschließlich Termwert, Platzhalterwert und aller Zwischen- und Endergebnisse. Die ausgewählten Unterziele nennen keine eigene Obergrenze. Keine vollständige GS-Deckung. Keine allgemeine Umkehrung Gleichung → Bild, keine beliebige Vernetzung aller Darstellungsebenen. Der Bereich über 20 bleibt auf diesen Karten außerhalb der FSP-Planung.",
+      "remaining_scope": "Keine allgemeine Umkehrung Gleichung → Bild, keine beliebige Vernetzung aller Darstellungsebenen. Der Bereich über 20 bleibt auf diesen Karten außerhalb der FSP-Planung."
     },
     {
       "gs_id": "page912_1861",
@@ -1593,12 +1593,12 @@
       "target": "Aufstellen von Lösungsansätzen unter Nutzung von Tabellen, Schaubildern, Termen, Gleichungen, Ungleichungen",
       "remarks": "Variable als Platzhalter ➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1861",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-261 · Mit Teildeckung abgeschlossen. MA-029 bestätigt den Gleichungsansatz. MA-167 nutzt Tabelle und Term zum Ansetzen der Summe, anders als bloßes Eintragen oder Ablesen (MA-080/081). MA-168 betrifft die Gleichung mit unbekanntem zweitem Summanden. Die Platzhalter in 1861 und 37866 sind Bemerkungen. Die Position ist didaktisch gewählt, keine Umkehrstrategie wie MA-036. 37863 und 35475 betreffen Rechendarstellungen. Stufenübergreifend bestätigen 35504/35508/35509 unter Einblick gewinnen die Auswahl und Darstellung von Lösungswegen, darunter Tabelle und Platzhaltergleichung als Bemerkungen. Die Wahlbereichsbelege 35582/35586/35590 zum Tierkontext erweitern den Ansatz nicht. Skizzieren allein (vgl. MA-053) belegt kein bestimmtes Schaubild. Weder ein Vergleich noch das Gleichheitszeichen belegt einen Ungleichungsansatz. GS 1857 nennt Kennen im gelernten Kontext bis 100. Vernetzen und Aufstellen sind Zielhandlungen ohne eigene Lernzielebene. FSP 1/2 unter 37896 bzw. 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37898 belegt Angaben und Rechenoperation, 37908 das Probieren verschiedener Wege. Situationsbilder und Texte stehen in der Bemerkung zu 37896, Skizze, Tabelle, Term oder Gleichung in der zu 37908. Die gerichteten Verbindungen sind didaktische Ausschnitte. Aus 37739 gelten didaktisch nichtnegative ganze Anzahlen bis 20 einschließlich Termwert, Platzhalterwert und aller Zwischen- und Endergebnisse. Die ausgewählten Unterziele nennen keine eigene Obergrenze. Keine vollständige GS-Deckung. Keine generelle Deckung von Schaubildern, Ungleichungen, sämtlichen Platzhalterpositionen oder mehrschrittigen Ansätzen. Der GS-Bereich über 20 ist durch die ausgewählten stufengleichen Feinziele nicht gedeckt.",
       "audit_present": true,
-      "audit_cards": "MA-029",
-      "audit_evidence": "MA-020: stufenbandpassender Teilanschluss Bildsituation → additive Gleichung. GS Kennen bis100, FSP Einblick gewinnen, Feinzielgrenze bis20 didaktisch aus Bandziel. Darstellungsformen sind FSP-Bemerkungsbelege. Beide FSP-Bänder geprüft; eine gemeinsame Karte, zwei unterschiedliche GS-Zeilen ohne Doppelzählung. Weitere Darstellungen, Richtungen und vollständiger GS-Zahlenraum offen.",
-      "remaining_scope": "Weitere Lösungsansätze mittels Tabellen, Schaubildern, isolierten Termen, Ungleichungen, Platzhaltern an verschiedenen Positionen sowie weitere Sachsituationen und Zahlenraum oberhalb20. Ein Gleichungsansatz ist keine vollständige Deckung dieser Liste."
+      "audit_cards": "MA-029;MA-167;MA-168",
+      "audit_evidence": "MA-261 · Mit Teildeckung abgeschlossen. MA-029 bestätigt den Gleichungsansatz. MA-167 nutzt Tabelle und Term zum Ansetzen der Summe, anders als bloßes Eintragen oder Ablesen (MA-080/081). MA-168 betrifft die Gleichung mit unbekanntem zweitem Summanden. Die Platzhalter in 1861 und 37866 sind Bemerkungen. Die Position ist didaktisch gewählt, keine Umkehrstrategie wie MA-036. 37863 und 35475 betreffen Rechendarstellungen. Stufenübergreifend bestätigen 35504/35508/35509 unter Einblick gewinnen die Auswahl und Darstellung von Lösungswegen, darunter Tabelle und Platzhaltergleichung als Bemerkungen. Die Wahlbereichsbelege 35582/35586/35590 zum Tierkontext erweitern den Ansatz nicht. Skizzieren allein (vgl. MA-053) belegt kein bestimmtes Schaubild. Weder ein Vergleich noch das Gleichheitszeichen belegt einen Ungleichungsansatz. GS 1857 nennt Kennen im gelernten Kontext bis 100. Vernetzen und Aufstellen sind Zielhandlungen ohne eigene Lernzielebene. FSP 1/2 unter 37896 bzw. 37851 verlangt Einblick gewinnen als grundlegende Orientierung. 37898 belegt Angaben und Rechenoperation, 37908 das Probieren verschiedener Wege. Situationsbilder und Texte stehen in der Bemerkung zu 37896, Skizze, Tabelle, Term oder Gleichung in der zu 37908. Die gerichteten Verbindungen sind didaktische Ausschnitte. Aus 37739 gelten didaktisch nichtnegative ganze Anzahlen bis 20 einschließlich Termwert, Platzhalterwert und aller Zwischen- und Endergebnisse. Die ausgewählten Unterziele nennen keine eigene Obergrenze. Keine vollständige GS-Deckung. Keine generelle Deckung von Schaubildern, Ungleichungen, sämtlichen Platzhalterpositionen oder mehrschrittigen Ansätzen. Der GS-Bereich über 20 ist durch die ausgewählten stufengleichen Feinziele nicht gedeckt.",
+      "remaining_scope": "Keine generelle Deckung von Schaubildern, Ungleichungen, sämtlichen Platzhalterpositionen oder mehrschrittigen Ansätzen. Der GS-Bereich über 20 ist durch die ausgewählten stufengleichen Feinziele nicht gedeckt."
     },
     {
       "gs_id": "page912_1862",
