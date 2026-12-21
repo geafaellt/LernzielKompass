@@ -4,9 +4,11 @@ Der LernzielKompass unterstützt Lehrkräfte bei der Planung lernzieldifferenzie
 
 Lernzielebenen wie „Kennen“ oder „Anwenden“ beschreiben die Anforderungen eines Lehrplanziels. Aufgabenoperatoren wie „nenne“ oder „erkläre“ geben die konkrete Tätigkeit in einer Aufgabe vor. Die bestehenden technischen Feldnamen `gs_operator`, `fsp_operator` und `operator_relation` bleiben aus Kompatibilitätsgründen erhalten. Die Felder können auch Zielhandlungen und Hinweise aus der konkreten Zielzeile enthalten. Gespeicherte Bewertungsentwürfe behalten ihre bisherigen Schlüssel.
 
-**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **App 1.467** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
+**[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **[Aktueller Mathematik-Prüfstand](curriculum/mathematik/README.md)** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
 
-Diese Übersicht wurde am 08.11.2026 mit den Projektnachweisen abgeglichen. Maßgeblich sind die unten verlinkten Prüfdateien; ältere Prüfpakete dokumentieren historische Stände.
+**Stand vom 21.12.2026 · App 1.515 · MA-258 · 478 Anschlusskarten für die Grundschule.** Die Angaben in der Übersicht sind eine Momentaufnahme. Den jeweils letzten Prüfschritt, die nächste Aufgabe und die Nachweise zur veröffentlichten Version enthält das [laufende Prüfprotokoll](curriculum/mathematik/review_progress.json). Frühere Versionsangaben dokumentieren die Entwicklung.
+
+[Zum Fächervergleich](#umfang-der-vorhandenen-lehrplanvergleiche) · [Zur Rückwärtsprüfung FSP → GS](curriculum/fsp-rueckwaerts/README.md)
 
 **Die dokumentierte Deutsch-Einzelprüfung ist einschließlich der Anschlussfragen abgeschlossen.** Die App bleibt ein Instrument zur fachlichen Erprobung. Der Abschluss des festgelegten Prüfumfangs bedeutet weder vollständige Lehrplanabdeckung noch amtliche Freigabe. Die Rückwärts-Einzelprüfung FSP → GS und der PDF-Download gehören nicht zu diesem Abschluss.
 
@@ -46,12 +48,20 @@ App 1.322 enthält einen aufklappbaren, nach Fach filterbaren Informationsbereic
 | --- | --- | --- |
 | Sachunterricht, Grundschule 1–4 | 135 Anschlusskarten; GS Sachunterricht ↔ FSP Deutsch-Heimatkunde/Sachunterricht, ausschließlich Stufenbänder 1/2 und 3/4; Datenbasis v2.46 | Der dokumentierte ZA-Prüfumfang wurde bearbeitet; die Projektverantwortliche hat die 21 ZA-Punkte am 23.10.2026 inhaltlich freigegeben. Das ist keine amtliche Freigabe und keine Aussage vollständiger Zieldeckung. Der Bestand bleibt bei den Deutsch-Erweiterungen unverändert. |
 | Deutsch, Grundschule 1–4 | 178 Anschlusskarten; GS 1/2, 3 und 4 ↔ FSP Deutsch-Heimatkunde/Sachunterricht 1/2 und 3/4 | Quellenbasierter Abgleichsentwurf; dokumentierte Einzelprüfung einschließlich Anschlussfragen abgeschlossen. Grenzen und Restumfang siehe unten. |
-| Mathematik, Grundschule 1–4 | 127 begrenzte Anschlüsse;98 stufenbandpassend,29 stufenübergreifend | MA-135, App1.437:26 offene Anschlussfragen, Einzelprüfung unvollständig. Fortsetzung mehrschrittige Ketten187201. [Fortschritt](curriculum/mathematik/review_progress.json) · [Prüfpaket](curriculum/mathematik/review_batch_135.json). |
+| Mathematik, Grundschule 1–4 | 165 Anschlusskarten, davon 127 im passenden Stufenband und 38 stufenübergreifend | [MA-258](curriculum/mathematik/review_batch_258.json) · Die Einzelprüfung läuft. [Prüfstand und Fortsetzung](curriculum/mathematik/review_progress.json) |
 | Oberschule und weitere Fächer | Weitere Entwicklungsbereiche | Die Oberschule bleibt in der Auswahl deaktiviert. |
 
 Die FSP-Stufenbänder werden nicht als Einzelklassen interpretiert. Stufenübergreifende Zuordnungen und notwendige Wahlbereiche sind zu beachten. Sekundarstufenanschlüsse gehören nicht zum aktuellen Deutsch-Abgleich.
 
 Grundlagen sind die sächsischen Lehrpläne GS Deutsch (Fassung 2026), GS Sachunterricht (Überarbeitung 2019) und FSP Lernen Deutsch-Heimatkunde/Sachunterricht (2019). Der Sächsische Rechtschreibrahmen 2025 wird im Deutsch-Abgleich ergänzend zur fachlichen Abgrenzung herangezogen; er erzeugt keine zusätzlichen FSP-Ziele. Quellenanker und gesicherte Fassungen sind im Repository dokumentiert.
+
+### Mathematik im Überblick (MA-258)
+
+Von 489 GS-Zeilen sind 105 mit dokumentierten Grenzen entschieden. Für 151 bereits bearbeitete Zeilen steht die Abschlussprüfung aus. 233 weitere Zeilen benötigen eine erste Einzelprüfung. Die 384 ausstehenden Entscheidungen sind keine Aussage zur Anzahl fehlender Karten. Im gesonderten Fragenregister ist derzeit keine Frage offen.
+
+Als Nächstes folgt das Operationsverständnis in Klasse 1/2 (1857 und 1858). Dabei sind Vereinigen, Hinzufügen, Wegnehmen, Ergänzen und Differenzbildung getrennt anhand der Karten MA-027 und MA-028 und beider FSP-Stufenbänder zu prüfen. Für spätere Durchläufe gilt jeweils `next_step` im Prüfprotokoll.
+
+Die [Rückwärtsprüfung](curriculum/fsp-rueckwaerts/pruefliste.csv) betrachtet zusätzlich jedes FSP-Ziel aus Sicht der Förderschule. Die 616 FSP-Zeilen werden getrennt von den 489 GS-Mathematikzeilen gezählt.
 
 ## Deutsch: abgeschlossener Prüfumfang und dokumentierter Restumfang
 

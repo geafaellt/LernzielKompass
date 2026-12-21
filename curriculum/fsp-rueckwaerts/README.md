@@ -13,3 +13,29 @@ Reproduktion und Prüfung:
 3. `node scripts/check-mathematik-browser.cjs` und `node scripts/check-fsp-info-browser.cjs`; `LZK_APP_URL` setzt bei Bedarf die öffentlich ausgelieferte App.
 
 Veröffentlichungsnachweise stehen in `release_001.json`.
+
+## Einzelprüfung FSP → Grundschule
+
+Die [Prüfliste](pruefliste.csv) übernimmt jede eindeutige ID aus dem [Quellenbestand](fsp_source_inventory.json) einmal. Zum Start am 21.12.2026 sind alle 616 Einzelentscheidungen offen. Die zehn [Fallanalysen](review_001.json) liefern Vorbefunde zu 18 Zeilen. Eine Fallanalyse kann mehrere Zeilen betreffen.
+
+| FSP-Lehrplan | 1/2 | 3/4 | Gesamt |
+| --- | ---: | ---: | ---: |
+| Deutsch-Heimatkunde/Sachunterricht | 214 | 237 | 451 |
+| Mathematik | 85 | 80 | 165 |
+| Gesamt | 299 | 317 | 616 |
+
+### Erstes Prüfpaket
+
+Mit [Sprachwahrnehmungsleistungen](https://www.schulportal.sachsen.de/lplandb/lehrplan/146#page146_39179) beginnen. Zuerst das Hauptziel 39179 einordnen. Danach 39185, 39187, 39190 und 39194 einzeln prüfen. Für jeden Aspekt festhalten, welche Wahrnehmungsleistung der GS-Lehrplan tatsächlich verlangt. Ein allgemeiner Bezug zum Lesen oder Schreiben genügt dafür nicht. Weitere Unterziele bleiben bis zur eigenen Prüfung offen.
+
+### Vorgehen je Zeile
+
+1. FSP-Quelle öffnen und Zieltext, Stufenband, übergeordnetes Ziel, Pflicht- oder Wahlbereich und Bemerkung unterscheiden. „Ebene“ gibt die Gliederungstiefe an. Die Lernzielebene separat am Beleg prüfen.
+2. Zunächst im entsprechenden GS-Jahrgangsbereich suchen, dann die übrigen Jahrgänge 1/2, 3 und 4 einbeziehen. Deutsch, Sachunterricht und Mathematik bei fachübergreifenden Bezügen gemeinsam prüfen. Alle geprüften GS-Zeilen mit ID und Quelle dokumentieren.
+3. Bestehende Karten und Vorbefunde abgleichen. Lernzielebenen beider Seiten, gemeinsamen Gegenstand, Bedingungen und verbleibende Unterschiede eintragen. Aufgabenoperatoren und didaktische Konkretisierungen gesondert kennzeichnen.
+4. Als Entscheidung „belegter Anschluss“, „Teilanschluss“, „kein direkter Beleg im Prüfumfang“ oder „Klärung nötig“ eintragen. Bei fehlendem Beleg die geprüften Alternativen begründen. Eine fehlende Karte allein erlaubt keine Aussage über den Lehrplan.
+5. Status erst mit Begründung, Nachweis und Datum auf „entschieden“ setzen. Bei Klärungsbedarf die konkrete Frage eintragen und die Zeile offen lassen. Hauptziele und Unterziele einzeln zählen. Änderungen an Karten separat fachlich und technisch prüfen.
+
+### Praxistest vor der Erweiterung auf die Oberschule
+
+Je einen Fall aus Deutsch, Sachunterricht und Mathematik mit einer Lehrkraft durchspielen. Auswahl, Quellen, gemeinsame Sache, beide Feinziele und Erfolgskriterien mit der Planvorschau und dem kopierten AIS-Chat-Text vergleichen. Prüfen, ob Grenzen und Stufenbänder erhalten bleiben. PDF öffnen und Lesbarkeit kontrollieren. Je Test Datum, App-Version, Karten-ID, erwartetes und tatsächliches Ergebnis sowie offene Korrekturen festhalten. Keine Schülerdaten verwenden.
