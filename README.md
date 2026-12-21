@@ -1430,3 +1430,10 @@ GS1/2-187051 Hunderterfeldstrukturen aufMA026 gegen beide FSP-Bänder abschließ
 MA257 schließt187051 Hunderterfeldstrukturen aufMA026 ab. Zehnerstruktur als begrenzter Anschluss bestätigt; veralteten Offen-Hinweis auf der Karte berichtigt.165 Karten,362 Quellenanker. Entscheidungen386→385:233 fehlende Audits,152 Alt-Abschlussprüfungen,0 Registerfragen.104/489 entschieden. App1.515; Deutsch abgeschlossen.
 
 GS1/2-187052 Darstellungswechsel im Positionssystem abschließen:MA024/165 und beide FSP-Bänder auf Stellenwertdarstellung, Hin-/Rückrichtung und Sachsituationsbezug prüfen.1854/187051 nicht erneut zählen.385 ausstehende Entscheidungen:233 fehlende Audits,152 Alt-Abschlussprüfungen,0 Registerfragen. Deutsch bleibt abgeschlossen.
+
+
+## MA-258 · Darstellungswechsel im Positionssystem
+
+MA258 schließt187052 Darstellungswechsel aufMA024 mit dokumentierter Teildeckung ab. Beide FSP-Bänder sowie Sprach-/Notations- und Situationsgrenzen geprüft.165 Karten,362 Quellenanker undApp1.515 unverändert. Entscheidungen385→384:233 fehlende Audits,151 Alt-Abschlussprüfungen,0 Registerfragen.105 von489 Zeilen abschließend entschieden; keine neue Erstprüfung. Deutsch bleibt abgeschlossen.
+
+GS1/2-1857/1858 Operationsverständnis als Hauptziel-/Kontextpaket prüfen: vorhandeneMA027/028 und beide FSP-Bänder, Vereinigen/Hinzufügen sowie Wegnehmen/Ergänzen/Differenz unterscheiden. Kinder nicht ungeprüft mitschließen.384 ausstehende Entscheidungen:233 fehlende Audits,151 Alt-Abschlussprüfungen,0 Registerfragen. Deutsch bleibt abgeschlossen.
