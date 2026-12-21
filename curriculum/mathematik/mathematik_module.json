@@ -1,7 +1,7 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-20.2",
-  "checked_on": "2026-12-19",
+  "version": "MA-2026-12-21.1",
+  "checked_on": "2026-12-21",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
   "areas": [
@@ -2282,6 +2282,18 @@
       "title": "GS Mathematik3 · Schätzen im Flächeninhalt-/Umfangskontext",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187168",
       "version": "2026"
+    },
+    {
+      "id": "Q-MA-page139_37997",
+      "title": "FSP Mathematik 1/2 · Wahlbereich 1: Im Märchenland · Einblick gewinnen in mathematische Bezüge im Märchen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37997",
+      "version": "2019"
+    },
+    {
+      "id": "Q-MA-page139_38001",
+      "title": "FSP Mathematik 1/2 · Wahlbereich 1: Im Märchenland · Verändern von Mengen, Variieren von Rechenaufgaben",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38001",
+      "version": "2019"
     }
   ],
   "connections": [
@@ -15967,6 +15979,99 @@
           "Q-MA-page139_35468"
         ],
         "planning_rule": "Gewöhnliche gebündelte dezimale Schreibweise natürlicher Zahlen bis100 einschließlich100. Ziffer, Bündelanzahl, Bündelwert und Gesamtzahl unterscheiden. Keine Kennnummern, Dezimalbrüche, Einheiten oder ungebündelten Zwischenformen. Eigene Lehrkraftentwürfe erhalten; Freitext nicht automatisch validiert. Aufgaben, Lernhandlungen und Hilfsmittel nicht vorgeben. Alle relevanten Zahlen, Stellenanteile, Teilsummen und Zwischen-/Endergebnisse bleiben bis 100."
+      }
+    },
+    {
+      "id": "MA-166",
+      "subject": "Mathematik",
+      "theme": "Addition als Hinzufügen im Märchen",
+      "app_area": "MA-page912_1751",
+      "status": "Begrenzter Anschluss · FSP-Wahlbereich 1 · unterschiedlicher Zahlenraum",
+      "gs_anchor": "GS Mathematik 1/2 · Zahl und Operation · Addition als Hinzufügen bis 100",
+      "fsp_anchor": "FSP Lernen Mathematik 1/2 · Nur bei gewähltem FSP-Wahlbereich 1: Im Märchenland. Verändern von Mengen im Märchen. Didaktischer Rahmen bis 20.",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Einblick gewinnen",
+      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Nur bei gewähltem FSP-Wahlbereich 1: Im Märchenland. Das FSP-Unterziel nennt Mengenveränderungen. Vergrößern und Addieren stehen in der Bemerkung. Die Deutung als Zuwachs im Märchen ist eine didaktische Konkretisierung. Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Stufenbandziel zu Mengen und Operationsvorstellungen abgeleitet. Die ausgewählten FSP-Unterzielzeilen nennen keine eigene Obergrenze. Der Teilanschluss belegt keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_1857",
+        "page912_1858",
+        "page912_187054"
+      ],
+      "fsp_target_ids": [
+        "page139_37997",
+        "page139_38001"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1857",
+        "Q-MA-page912_1858",
+        "Q-MA-page912_187054",
+        "Q-MA-page139_37997",
+        "Q-MA-page139_38001",
+        "Q-MA-page139_37739"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "1/2"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Nur bei gewähltem FSP-Wahlbereich 1: Im Märchenland. Das FSP-Unterziel nennt Mengenveränderungen. Vergrößern und Addieren stehen in der Bemerkung. Die Deutung als Zuwachs im Märchen ist eine didaktische Konkretisierung. Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Stufenbandziel zu Mengen und Operationsvorstellungen abgeleitet. Die ausgewählten FSP-Unterzielzeilen nennen keine eigene Obergrenze. Der Teilanschluss belegt keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Im Märchen wächst ein Anfangsbestand um eine hinzukommende Anzahl. Beide Anzahlen bestimmen zusammen den neuen Bestand.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind kennt das Hinzufügen als Addition im Zahlenraum bis 100 und unterscheidet Anfangsbestand, Zuwachs und Endbestand.",
+          "criterion": "Der Endbestand entspricht der Summe aus Anfangsbestand und positivem Zuwachs. Nur neu hinzugekommene Elemente zählen zum Zuwachs. Alle Anzahlen sowie Zwischen- und Endergebnisse sind ganze Zahlen von 0 bis 100.",
+          "status": "Didaktische Konkretisierung; begrenzter Ausschnitt."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Nur bei gewähltem FSP-Wahlbereich 1: Im Märchenland. Das Kind erkennt im Märchen das Hinzufügen als Addition im Zahlenraum bis 20 und unterscheidet Anfangsbestand, Zuwachs und Endbestand.",
+          "criterion": "Nur bei gewähltem FSP-Wahlbereich 1: Im Märchenland. Der Endbestand entspricht der Summe aus Anfangsbestand und positivem Zuwachs. Nur neu hinzugekommene Elemente zählen zum Zuwachs. Alle Anzahlen sowie Zwischen- und Endergebnisse sind ganze Zahlen von 0 bis 20.",
+          "status": "Didaktische Konkretisierung; begrenzter Ausschnitt.",
+          "scope_status": "derived",
+          "range_max": 20
+        }
+      ],
+      "context_source_ids": [
+        "Q-MA-page139_37739"
+      ],
+      "number_range_alignment": {
+        "relation": "reduced-fsp",
+        "gs_max": 100,
+        "fsp_max": 20,
+        "gs_source_id": "page912_1857",
+        "fsp_source_id": "page139_37739",
+        "fsp_basis": "stage_goal_context",
+        "notice": "Hinweis zum Zahlenraum: GS 1/2 bis 100; FSP-Feinziel bis 20, didaktisch aus dem übergreifenden Stufenbandziel zu Mengen und Operationsvorstellungen abgeleitet. Die ausgewählten FSP-Unterzielzeilen nennen keine eigene Obergrenze. Der Teilanschluss belegt keine vollständige GS-Zieldeckung.",
+        "full_gs_goal_covered": false
+      },
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Nur bei gewähltem FSP-Wahlbereich 1: Im Märchenland. Bis 20 · didaktisch aus dem übergreifenden Operationsziel abgeleitet",
+        "detail": "37997 und 38001 nennen keine Obergrenze. Das übergreifende Ziel 37739 zu Mengen und Operationsvorstellungen bis 20 begründet die didaktische Grenze.",
+        "max_value": 20,
+        "source_ids": [
+          "Q-MA-page139_37739"
+        ],
+        "planning_rule": "Nur bei gewähltem FSP-Wahlbereich 1: Im Märchenland. Nur nichtnegative ganzzahlige Anzahlen bis 20. Der Zuwachs ist positiv. Anfangsbestand, Zuwachs, alle Zwischenwerte und der Endbestand einschließlich der Summe bleiben bis 20."
+      },
+      "evidence_classification": {
+        "gs": "Hinzufügen unter Kennen aus 1857.",
+        "fsp": "Mengenveränderung unter Einblick gewinnen aus 37997. Vergrößern und Addieren sind Bemerkungen zu 38001.",
+        "context_only_gs_ids": [
+          "page912_1857",
+          "page912_1858"
+        ]
+      },
+      "fsp_elective_requirement": {
+        "required": true,
+        "area_id": "MA-page139_37747",
+        "label": "Wahlbereich 1: Im Märchenland",
+        "notice": "Nur bei gewähltem FSP-Wahlbereich 1: Im Märchenland."
       }
     }
   ]

@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-259
+# Mathematik-Abgleich · MA-260
 
-**Aktueller Fortsetzungspunkt MA-259:** GS 1/2 ab 187054 und 187055 einzeln abschließen. Für MA-027 Vereinigen und dynamisches Hinzufügen, für MA-028 Wegnehmen, Rest, Ergänzen und Vergleichsdifferenz anhand beider FSP-Bänder getrennt prüfen. 382 ausstehende Entscheidungen, davon 233 Erstprüfungen und 149 Abschlussprüfungen. Keine offene Registerfrage. Deutsch bleibt abgeschlossen.
+**Aktueller Fortsetzungspunkt MA-260** GS 1/2 ab 187056 und 1861 auf MA-029 prüfen. Darstellungsvernetzung und Lösungsansätze getrennt nach Richtung, Darstellungsform und Zahlenraum mit beiden FSP-Bändern abgleichen.
 
-MA-259 schließt die Rahmenzeilen 1857 und 1858 mit Teildeckung ab. 107 von 489 GS-Zeilen sind entschieden. Der Rest sinkt von 384 auf 382. Keine neue Erstprüfung. 165 Mathematikkarten, 362 Quellenanker und App 1.515 bleiben unverändert.
+MA-260 schließt 187054 und 187055 ab. 109 von 489 GS-Zeilen sind entschieden. Die ausstehenden Entscheidungen sinken von 382 auf 380 (233 Erstprüfungen, 147 Abschlussprüfungen, 0 Registerfragen). MA-166 ergänzt Hinzufügen nur im FSP-Wahlbereich 1 „Im Märchenland“. App 1.516 enthält 166 Mathematikkarten und 364 Quellenanker.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -2996,3 +2996,9 @@ GS1/2-1857/1858 Operationsverständnis als Hauptziel-/Kontextpaket prüfen: vorh
 MA-259 schließt die Rahmenzeilen 1857 und 1858 mit Teildeckung ab. 107 von 489 GS-Zeilen sind entschieden. Der Rest sinkt von 384 auf 382. Keine neue Erstprüfung. 165 Mathematikkarten, 362 Quellenanker und App 1.515 bleiben unverändert.
 
 GS 1/2 ab 187054 und 187055 einzeln abschließen. Für MA-027 Vereinigen und dynamisches Hinzufügen, für MA-028 Wegnehmen, Rest, Ergänzen und Vergleichsdifferenz anhand beider FSP-Bänder getrennt prüfen. 382 ausstehende Entscheidungen, davon 233 Erstprüfungen und 149 Abschlussprüfungen. Keine offene Registerfrage. Deutsch bleibt abgeschlossen.
+
+## MA-260 · Hinzufügen, Wegnehmen und Rest
+
+MA-260 schließt 187054 und 187055 ab. 109 von 489 GS-Zeilen sind entschieden. Die ausstehenden Entscheidungen sinken von 382 auf 380 (233 Erstprüfungen, 147 Abschlussprüfungen, 0 Registerfragen). MA-166 ergänzt Hinzufügen nur im FSP-Wahlbereich 1 „Im Märchenland“. App 1.516 enthält 166 Mathematikkarten und 364 Quellenanker.
+
+GS 1/2 ab 187056 und 1861 auf MA-029 prüfen. Darstellungsvernetzung und Lösungsansätze getrennt nach Richtung, Darstellungsform und Zahlenraum mit beiden FSP-Bändern abgleichen.
