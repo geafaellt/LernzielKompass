@@ -1,5 +1,5 @@
 {
-  "version": "MA-266",
+  "version": "MA-267",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,15 +41,15 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 124,
-    "closure_review_required": 132,
+    "decided_with_limits": 126,
+    "closure_review_required": 130,
     "open_connection_decision": 0,
-    "pending_row_decisions": 365,
+    "pending_row_decisions": 363,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 85,
-        "closure_review_required": 67
+        "decided_with_limits": 87,
+        "closure_review_required": 65
       },
       "3": {
         "closure_review_required": 63,
@@ -1833,12 +1833,12 @@
       "target": "strukturierte Aufgabenformate",
       "remarks": "Zahlenmauern, Zauberquadrate, Zahlenketten, Rechentreppen, Rechendreiecke Gesetzmäßigkeiten erkennen ➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187071",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-267 · Abgeschlossen. MA-040 stufengleich nur bei Wahl von Zahlenzauberei (Wahlbereich 4). Zahlenmauer und Rechenmauer stehen in den Bemerkungen zu 187071 und 38019. Anwenden aus 38017 verlangt Transfer in unbekannten Kontext. Die bekannte lokale additive Regel in neuer Anordnung und die Grenze bis 20 einschließlich höherer Summen sind didaktisch konkretisiert, die Grenze aus 37739. GS Kennen aus 1857 bis 100 im gelernten Kontext. Erkennen, Beschreiben und Fortsetzen aus 187069 sind Handlungen, keine eigenen Lernzielebenen. Keine Gleichsetzung von Rechen- und Zauberquadraten. Für Umkehrprobleme, ganze Mauerveränderungen, nichtadditive Regeln oder höhere Summen fehlt hier ein Beleg. 35485 belegt Nachbarbeziehungen, 35571/35578 allgemeine Knobelstrategien. Keines fordert die Struktur von Ketten, Treppen oder Dreiecken. MA-132 konkretisiert Beziehungen für GS 3 und wird nicht auf GS 1/2 übertragen.",
       "audit_present": true,
       "audit_cards": "MA-040",
-      "audit_evidence": "MA-028: teilweise geprüft; Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei. GS Kennen stammt aus 1857, FSP Anwenden aus 38017. GS nennt Zahlenmauern, FSP Rechenmauern jeweils in der Bemerkung. Der gemeinsame Ausschnitt ist eine ausdrücklich vereinbarte additive Mauerregel. Die konkrete Regel und die Auswahl einer lokalen Beziehung zwischen zwei benachbarten unteren Werten und dem oberen Summenwert sind didaktische Konkretisierungen, kein amtlich wörtlich vorgeschriebener Algorithmus. Rechenquadrate werden nicht ungeprüft mit Zauberquadraten gleichgesetzt. Die Karte belegt nicht sämtliche strukturierten Formate oder deren Gesetzmäßigkeiten. FSP bis 20 didaktisch aus Bandziel 37739, einschließlich aller oberen Summen. Rest: Andere strukturierte Formate, Umkehrprobleme, Veränderungen ganzer Mauern, nichtadditive Regeln, der gesamte GS-Musterauftrag und GS-Zahlenraum oberhalb 20. Der FSP-Wahlbereich muss tatsächlich gewählt sein; ohne diese Voraussetzung keine durch diese Karte belegte FSP-Zielzuordnung.",
-      "remaining_scope": "Andere strukturierte Formate, Umkehrprobleme, Veränderungen ganzer Mauern, nichtadditive Regeln, der gesamte GS-Musterauftrag und GS-Zahlenraum oberhalb 20. Der FSP-Wahlbereich muss tatsächlich gewählt sein; ohne diese Voraussetzung keine durch diese Karte belegte FSP-Zielzuordnung."
+      "audit_evidence": "MA-267 · Abgeschlossen. MA-040 stufengleich nur bei Wahl von Zahlenzauberei (Wahlbereich 4). Zahlenmauer und Rechenmauer stehen in den Bemerkungen zu 187071 und 38019. Anwenden aus 38017 verlangt Transfer in unbekannten Kontext. Die bekannte lokale additive Regel in neuer Anordnung und die Grenze bis 20 einschließlich höherer Summen sind didaktisch konkretisiert, die Grenze aus 37739. GS Kennen aus 1857 bis 100 im gelernten Kontext. Erkennen, Beschreiben und Fortsetzen aus 187069 sind Handlungen, keine eigenen Lernzielebenen. Keine Gleichsetzung von Rechen- und Zauberquadraten. Für Umkehrprobleme, ganze Mauerveränderungen, nichtadditive Regeln oder höhere Summen fehlt hier ein Beleg. 35485 belegt Nachbarbeziehungen, 35571/35578 allgemeine Knobelstrategien. Keines fordert die Struktur von Ketten, Treppen oder Dreiecken. MA-132 konkretisiert Beziehungen für GS 3 und wird nicht auf GS 1/2 übertragen.",
+      "remaining_scope": "Keine Gleichsetzung von Rechen- und Zauberquadraten. Für Umkehrprobleme, ganze Mauerveränderungen, nichtadditive Regeln oder höhere Summen fehlt hier ein Beleg. 35485 belegt Nachbarbeziehungen, 35571/35578 allgemeine Knobelstrategien. Keines fordert die Struktur von Ketten, Treppen oder Dreiecken. MA-132 konkretisiert Beziehungen für GS 3 und wird nicht auf GS 1/2 übertragen."
     },
     {
       "gs_id": "page912_187072",
@@ -1849,12 +1849,12 @@
       "target": "Muster und Strukturen in operativen Aufgabenserien",
       "remarks": "Entdeckerpäckchen, Mittel zum Forschen und Fach­begriffe verwenden ➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187072",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-267 · Abgeschlossen. Stufengleich unter Einblick gewinnen (37851, erste Orientierung), Addition in 37863 und Rechenvorteile ausdrücklich bis 20 in 37885. Die Bemerkung trägt den lokalen Zuwachs um eins (MA-031), Rückrichtung und Summandenauswahl sind didaktisch abgeleitet (MA-174). Stufenübergreifend trägt 35485 unter 35479 bis 100 auch Nachbarsubtraktion (MA-175). Übertragen aus 35470 meint den vergleichbaren Kontext. Die Änderung genau einer Zahl um eins ist didaktisch gewählt. Die Differenz folgt der Änderung des Minuenden und verläuft gegenläufig zur Änderung des Subtrahenden. GS Kennen aus 1857 bis 100 im gelernten Kontext. Erkennen, Beschreiben und Fortsetzen aus 187069 sind Handlungen, keine eigenen Lernzielebenen. Nur der einzelne Übergang bei unveränderter zweiter Größe ist belegt. Keine vollständige Serienanalyse oder Fortsetzung, keine wechselnden Regeln oder Fachwortpflicht aus den FSP-Belegen. Die additive Bemerkung 37885 trägt keine gleichartige Subtraktionsserie. Alle Ausgangs-, Zwischen- und Endwerte bleiben im jeweiligen Bereich.",
       "audit_present": true,
-      "audit_cards": "MA-031",
-      "audit_evidence": "MA-028: teilweise geprüft; bestehende Karte wiederverwendet. MA-028-Prüfung: GS 187072 wird zusätzlich nur für den lokalen Übergang zwischen zwei benachbarten Additionen zugeordnet: erster Summand unverändert, zweiter Summand und Summe jeweils um eins größer. Der FSP-Bemerkungsbeleg 37885 zeigt genau diese Beziehung. Sie ist ein Baustein einer operativen Serie; vollständiges Fortsetzen oder Analysieren einer beliebigen Serie wird nicht behauptet. GS-Hauptoperator Kennen (1857) bleibt für beide Bezüge identisch. Bestehende Karte MA-031 wiederverwendet, keine zusätzliche Karte und keine erneute Zählung von 187061. FSP bis 20 ausdrücklich in 37885, unveränderte Grenze. Rest: Erkennen/Beschreiben/Fortsetzen vollständiger operativer Serien, andere Änderungsrichtungen, wechselnde Regeln, Subtraktionsserien, Fachwortverwendung und GS-Zahlenraum oberhalb 20. Der lokale Nachbarübergang ist keine vollständige Abdeckung der Musterzeile.",
-      "remaining_scope": "Erkennen/Beschreiben/Fortsetzen vollständiger operativer Serien, andere Änderungsrichtungen, wechselnde Regeln, Subtraktionsserien, Fachwortverwendung und GS-Zahlenraum oberhalb 20. Der lokale Nachbarübergang ist keine vollständige Abdeckung der Musterzeile."
+      "audit_cards": "MA-031;MA-174;MA-175",
+      "audit_evidence": "MA-267 · Abgeschlossen. Stufengleich unter Einblick gewinnen (37851, erste Orientierung), Addition in 37863 und Rechenvorteile ausdrücklich bis 20 in 37885. Die Bemerkung trägt den lokalen Zuwachs um eins (MA-031), Rückrichtung und Summandenauswahl sind didaktisch abgeleitet (MA-174). Stufenübergreifend trägt 35485 unter 35479 bis 100 auch Nachbarsubtraktion (MA-175). Übertragen aus 35470 meint den vergleichbaren Kontext. Die Änderung genau einer Zahl um eins ist didaktisch gewählt. Die Differenz folgt der Änderung des Minuenden und verläuft gegenläufig zur Änderung des Subtrahenden. GS Kennen aus 1857 bis 100 im gelernten Kontext. Erkennen, Beschreiben und Fortsetzen aus 187069 sind Handlungen, keine eigenen Lernzielebenen. Nur der einzelne Übergang bei unveränderter zweiter Größe ist belegt. Keine vollständige Serienanalyse oder Fortsetzung, keine wechselnden Regeln oder Fachwortpflicht aus den FSP-Belegen. Die additive Bemerkung 37885 trägt keine gleichartige Subtraktionsserie. Alle Ausgangs-, Zwischen- und Endwerte bleiben im jeweiligen Bereich.",
+      "remaining_scope": "Nur der einzelne Übergang bei unveränderter zweiter Größe ist belegt. Keine vollständige Serienanalyse oder Fortsetzung, keine wechselnden Regeln oder Fachwortpflicht aus den FSP-Belegen. Die additive Bemerkung 37885 trägt keine gleichartige Subtraktionsserie. Alle Ausgangs-, Zwischen- und Endwerte bleiben im jeweiligen Bereich."
     },
     {
       "gs_id": "page912_187073",

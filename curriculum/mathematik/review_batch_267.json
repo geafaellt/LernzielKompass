@@ -1,0 +1,185 @@
+{
+  "id": "MA-267",
+  "date": "2026-12-22",
+  "base_commit": "ec9491e3bf76c0ac379b87ee82a2d1c7e318dee4",
+  "decisions": {
+    "page912_187071": "MA-267 · Abgeschlossen. MA-040 stufengleich nur bei Wahl von Zahlenzauberei (Wahlbereich 4). Zahlenmauer und Rechenmauer stehen in den Bemerkungen zu 187071 und 38019. Anwenden aus 38017 verlangt Transfer in unbekannten Kontext. Die bekannte lokale additive Regel in neuer Anordnung und die Grenze bis 20 einschließlich höherer Summen sind didaktisch konkretisiert, die Grenze aus 37739. GS Kennen aus 1857 bis 100 im gelernten Kontext. Erkennen, Beschreiben und Fortsetzen aus 187069 sind Handlungen, keine eigenen Lernzielebenen. Keine Gleichsetzung von Rechen- und Zauberquadraten. Für Umkehrprobleme, ganze Mauerveränderungen, nichtadditive Regeln oder höhere Summen fehlt hier ein Beleg. 35485 belegt Nachbarbeziehungen, 35571/35578 allgemeine Knobelstrategien. Keines fordert die Struktur von Ketten, Treppen oder Dreiecken. MA-132 konkretisiert Beziehungen für GS 3 und wird nicht auf GS 1/2 übertragen.",
+    "page912_187072": "MA-267 · Abgeschlossen. Stufengleich unter Einblick gewinnen (37851, erste Orientierung), Addition in 37863 und Rechenvorteile ausdrücklich bis 20 in 37885. Die Bemerkung trägt den lokalen Zuwachs um eins (MA-031), Rückrichtung und Summandenauswahl sind didaktisch abgeleitet (MA-174). Stufenübergreifend trägt 35485 unter 35479 bis 100 auch Nachbarsubtraktion (MA-175). Übertragen aus 35470 meint den vergleichbaren Kontext. Die Änderung genau einer Zahl um eins ist didaktisch gewählt. Die Differenz folgt der Änderung des Minuenden und verläuft gegenläufig zur Änderung des Subtrahenden. GS Kennen aus 1857 bis 100 im gelernten Kontext. Erkennen, Beschreiben und Fortsetzen aus 187069 sind Handlungen, keine eigenen Lernzielebenen. Nur der einzelne Übergang bei unveränderter zweiter Größe ist belegt. Keine vollständige Serienanalyse oder Fortsetzung, keine wechselnden Regeln oder Fachwortpflicht aus den FSP-Belegen. Die additive Bemerkung 37885 trägt keine gleichartige Subtraktionsserie. Alle Ausgangs-, Zwischen- und Endwerte bleiben im jeweiligen Bereich."
+  },
+  "limitations": [
+    "Keine Gleichsetzung von Rechen- und Zauberquadraten. Für Umkehrprobleme, ganze Mauerveränderungen, nichtadditive Regeln oder höhere Summen fehlt hier ein Beleg. 35485 belegt Nachbarbeziehungen, 35571/35578 allgemeine Knobelstrategien. Keines fordert die Struktur von Ketten, Treppen oder Dreiecken. MA-132 konkretisiert Beziehungen für GS 3 und wird nicht auf GS 1/2 übertragen.",
+    "Nur der einzelne Übergang bei unveränderter zweiter Größe ist belegt. Keine vollständige Serienanalyse oder Fortsetzung, keine wechselnden Regeln oder Fachwortpflicht aus den FSP-Belegen. Die additive Bemerkung 37885 trägt keine gleichartige Subtraktionsserie. Alle Ausgangs-, Zwischen- und Endwerte bleiben im jeweiligen Bereich."
+  ],
+  "source_review": {
+    "checked_online": true,
+    "method": "Amtliche HTML-Tabellen einschließlich Bemerkungen und Begriffsdefinitionen geprüft. Keine neue PDF-Sichtprüfung."
+  },
+  "source_excerpts": {
+    "page912_1857": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1857",
+      "target": "Kennen der Addition und Subtraktion im Zahlenraum bis 100",
+      "remarks": "Operationsverständnis"
+    },
+    "page912_187069": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187069",
+      "target": "Erkennen, Beschreiben und Fortsetzen von arithmetischen Mustern",
+      "remarks": ""
+    },
+    "page912_187071": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187071",
+      "target": "strukturierte Aufgabenformate",
+      "remarks": "Zahlenmauern, Zauberquadrate, Zahlenketten, Rechentreppen, Rechendreiecke Gesetzmäßigkeiten erkennen ➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
+    },
+    "page912_187072": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187072",
+      "target": "Muster und Strukturen in operativen Aufgabenserien",
+      "remarks": "Entdeckerpäckchen, Mittel zum Forschen und Fach­begriffe verwenden ➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
+    },
+    "page139_37851": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37851",
+      "target": "Einblick gewinnen in das Erschließen der Welt durch Rechenhandlungen",
+      "remarks": "Heftführung und -gestaltung ⇒ Sprachförderung ⇒ Förderung kognitiver Fähigkeiten"
+    },
+    "page139_37863": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37863",
+      "target": "Addition und Subtraktion ohne/mit Überschreiten des Zehners",
+      "remarks": "Ergänzen bis 10, Zerlegen individuelle Lösungsschritte Differenzierung: individueller Einsatz von Anschauungsmitteln; Pfeilschreibweise, Tabellen und Rechengitter"
+    },
+    "page139_37885": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37885",
+      "target": "Probieren verschiedener Rechenwege, und Nutzen von Rechenvorteilen im Zahlenraum bis 20",
+      "remarks": "Möglichkeiten des Zerlegens von Mengen in Teilmengen Nachbaraufgabe: 7 + 3 = 10, so 7 + 4 = 11 Vertauschen: 3 + 8 = 11, weil 8 + 3 = 11 Umkehraufgaben: 7 + 8 = 15, so 15 – 8 = 7 8 + 7 = 15, so 15 – 7 = 8 Übertragen: 4 + 2 = 6, so 14 + 2 = 16 Beziehung zwischen Addition und Subtraktion: 11 – 9 =  ⇒ 9 +  = 11"
+    },
+    "page139_38017": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38017",
+      "target": "Anwenden des Rechnens in vielfältigen Aufgabenformen",
+      "remarks": "⇒ informatische Bildung"
+    },
+    "page139_38019": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_38019",
+      "target": "Entdecken und Lösen von Aufgaben in grafischen Darstellungen",
+      "remarks": "Rechenblumen, -dominos, -mauern, -quadrate Nutzen verschiedener Kontrollverfahren, Lösungsbild, -wort, Taschenrechner"
+    },
+    "page139_35470": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35470",
+      "target": "Übertragen des Wissens über Rechenhandlungen auf das Erschließen der Lebenswelt",
+      "remarks": "⇒ Bildung für nachhaltige Entwicklung"
+    },
+    "page139_35479": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35479",
+      "target": "Addieren und Subtrahieren im Zahlenraum bis 100",
+      "remarks": "von der bildlichen zur symbolischen Ebene kommen individuelle Rechenstrategien entwickeln mit Umkehroperation und Taschenrechner kontrollieren Differenzierung: unterschiedlicher Abstraktionsgrad bei Darstellung und Lösung von Aufgaben"
+    },
+    "page139_35485": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35485",
+      "target": "Entdecken und Nutzen verschiedener Lösungswege",
+      "remarks": "verschiedene Wege unter Nutzung von Material erarbeiten, individuelle Strategien auswählen, über Lösungswege kommunizieren Zahlbildungsprinzip 30 + 8 = 38 57 – 7 = 50 Nacheinanderausführen von Teilschritten 17 + 9 = 17 + 3 + 6 57 – 29 = 57 – 20 – 7 – 2 57 – 29 = 57 – 7 – 20 – 2 Zurückführen auf bekannte Aufgaben, insbesondere Grundaufgaben Nutzen des Vertauschens bei der Addition Nutzen der Beziehung zwischen Aufgabe und Umkehraufgabe Nachbaraufgaben Differenzierung: mündliche oder halbschriftliche Verfahren"
+    },
+    "page139_35571": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35571",
+      "target": "Kennen von ausgewählten Lösungsstrategien bei Knobel- und Denkaufgaben",
+      "remarks": "Informationen aus verschiedenen traditionellen und digitalen Medien entnehmen ⇒ Förderung kognitiver Fähigkeiten ⇒ Förderung der Lern- und Leistungsvoraussetzungen"
+    },
+    "page139_35578": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35578",
+      "target": "Zurückführen auf bekannte Aufgaben",
+      "remarks": ""
+    },
+    "page139_37739": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37739",
+      "kind": "stage_goals",
+      "excerpts": [
+        "erlangen über Handlungen und bildhafte Darstellungen Vorstellungen über Mengen und die Operationen der Addition und Subtraktion im Zahlenraum bis 20,",
+        "erwerben Verständnis für den Aufbau der Zahlen bis 20 und können in diesem Zahlenraum Aufgaben der Addition und Subtraktion lösen,"
+      ]
+    }
+  },
+  "cards_rechecked": [
+    "MA-040",
+    "MA-031",
+    "MA-174",
+    "MA-175"
+  ],
+  "new_cards": [],
+  "modified_cards": [
+    "MA-040",
+    "MA-174",
+    "MA-175"
+  ],
+  "counts": {
+    "cards": 181,
+    "sources": 364,
+    "new_first_reviews": 0,
+    "newly_closed_row_decisions": 2,
+    "open_questions": 0
+  },
+  "individual_review_counts_before": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 124,
+    "closure_review_required": 132,
+    "open_connection_decision": 0,
+    "pending_row_decisions": 365,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 85,
+        "closure_review_required": 67
+      },
+      "3": {
+        "closure_review_required": 63,
+        "decided_with_limits": 37,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "individual_review_counts_after": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 126,
+    "closure_review_required": 130,
+    "open_connection_decision": 0,
+    "pending_row_decisions": 363,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 87,
+        "closure_review_required": 65
+      },
+      "3": {
+        "closure_review_required": 63,
+        "decided_with_limits": 37,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "next_step": "GS 1/2 ab 1867, 55442 und 55444 zu additiven Grundaufgaben und Vernetzung gegen beide Bänder prüfen. 187073 ist bereits entschieden.",
+  "tests": {
+    "local_pass": [
+      "update-mathematik.py",
+      "check-deutsch.py",
+      "prepare-pages.py",
+      "check-mathematik.py",
+      "check-mathematik-inventory.py",
+      "test-mathematik-scope.py",
+      "MA-031, MA-040, MA-174, MA-175 für Klasse 1 und 2 bis zur Planung einschließlich Ebenen und Geltungsbereich",
+      "HTML-Dateien bytegleich"
+    ],
+    "browser": "check-mathematik-browser.cjs zunächst Timeout beim Fokus auf Weiter. Wiederholung durch zweimaligen Fristablauf bei der automatischen Freigabe blockiert. Kein vollständiger Browsernachweis für alle 181 Karten."
+  },
+  "publication": {
+    "status": "pending",
+    "app_changed": true,
+    "app_version": "1.523"
+  }
+}

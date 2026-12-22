@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-266
+# Mathematik-Abgleich · MA-267
 
-**Aktueller Fortsetzungspunkt MA-266** GS 1/2 ab 187071 (strukturierte Aufgabenformate, MA-040, Wahlbereich 4) und 187072 (operative Aufgabenserien, MA-031) gegen beide Bänder prüfen.
+**Aktueller Fortsetzungspunkt MA-267** GS 1/2 ab 1867, 55442 und 55444 zu additiven Grundaufgaben und Vernetzung gegen beide Bänder prüfen. 187073 ist bereits entschieden.
 
-MA-266 schließt 187069 als Kontext und 187070 mit Teildeckung ab. MA-039 bleibt stufengleich bis 20 (didaktisch abgeleitet), MA-181 ergänzt den Zehnerübergang im Alltag bis 100 in FSP 3/4. 181 Karten, davon 136 stufengleich und 45 stufenübergreifend. 124 von 489 Zeilen entschieden. Ausstehend 367 → 365, davon 233 Erstprüfungen und 132 Abschlussprüfungen. Keine offenen Registerfragen.
+MA-267 schließt 187071 und 187072 mit Teildeckung ab. MA-040 erfordert den gewählten Wahlbereich und Transfer. MA-031, MA-174 und MA-175 tragen lokale Nachbarbeziehungen. Unverändert 181 Karten. 126 von 489 Zeilen entschieden. Ausstehend 365 → 363, davon 233 Erstprüfungen und 130 Abschlussprüfungen. Keine offenen Registerfragen.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -3038,3 +3038,9 @@ GS 1/2 ab 187069 und 187070 prüfen. Arithmetische Muster und Zahlenfolgen getre
 MA-266 schließt 187069 als Kontext und 187070 mit Teildeckung ab. MA-039 bleibt stufengleich bis 20 (didaktisch abgeleitet), MA-181 ergänzt den Zehnerübergang im Alltag bis 100 in FSP 3/4. 181 Karten, davon 136 stufengleich und 45 stufenübergreifend. 124 von 489 Zeilen entschieden. Ausstehend 367 → 365, davon 233 Erstprüfungen und 132 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 1/2 ab 187071 (strukturierte Aufgabenformate, MA-040, Wahlbereich 4) und 187072 (operative Aufgabenserien, MA-031) gegen beide Bänder prüfen.
+
+## MA-267 · Strukturierte Formate und operative Serien
+
+MA-267 schließt 187071 und 187072 mit Teildeckung ab. MA-040 erfordert den gewählten Wahlbereich und Transfer. MA-031, MA-174 und MA-175 tragen lokale Nachbarbeziehungen. Unverändert 181 Karten. 126 von 489 Zeilen entschieden. Ausstehend 365 → 363, davon 233 Erstprüfungen und 130 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 1/2 ab 1867, 55442 und 55444 zu additiven Grundaufgaben und Vernetzung gegen beide Bänder prüfen. 187073 ist bereits entschieden.
