@@ -1,5 +1,5 @@
 {
-  "version": "MA-265",
+  "version": "MA-266",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,15 +41,15 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 122,
-    "closure_review_required": 134,
+    "decided_with_limits": 124,
+    "closure_review_required": 132,
     "open_connection_decision": 0,
-    "pending_row_decisions": 367,
+    "pending_row_decisions": 365,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 83,
-        "closure_review_required": 69
+        "decided_with_limits": 85,
+        "closure_review_required": 67
       },
       "3": {
         "closure_review_required": 63,
@@ -1801,12 +1801,12 @@
       "target": "Erkennen, Beschreiben und Fortsetzen von arithmetischen Mustern",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187069",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-266 · Abgeschlossen. Kontextentscheidung zu arithmetischen Mustern. Beide Bänder tragen den gleichschrittigen Ausschnitt in 187070, keine zusätzliche Karte auf Elternebene. GS Kennen (1857) im vertrauten Kontext bis 100. Erkennen, Beschreiben und Fortsetzen sind Zielhandlungen. FSP Beherrschen (37931 bzw. 35461) bezieht sich auf routiniertes Können. Die Unterziele 187071 und 187072 sind gesondert zu entscheiden. 37984 und 35535 betreffen geometrische Muster. Mächtigkeitsfolgen 37818 belegen keine allgemeine Regelerkennung. 38017/38019 betreffen besondere Aufgabenformen im Wahlbereich.",
       "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "MA-027: Kontextprüfung für den begrenzten Zahlenfolgenausschnitt 187070/MA-039. Keine zusätzliche Karten-/Zieldeckung dieses übergeordneten Musterziels; übrige Ausschnitte und vollständiges Erkennen/Beschreiben/Fortsetzen offen.",
-      "remaining_scope": ""
+      "audit_evidence": "MA-266 · Abgeschlossen. Kontextentscheidung zu arithmetischen Mustern. Beide Bänder tragen den gleichschrittigen Ausschnitt in 187070, keine zusätzliche Karte auf Elternebene. GS Kennen (1857) im vertrauten Kontext bis 100. Erkennen, Beschreiben und Fortsetzen sind Zielhandlungen. FSP Beherrschen (37931 bzw. 35461) bezieht sich auf routiniertes Können. Die Unterziele 187071 und 187072 sind gesondert zu entscheiden. 37984 und 35535 betreffen geometrische Muster. Mächtigkeitsfolgen 37818 belegen keine allgemeine Regelerkennung. 38017/38019 betreffen besondere Aufgabenformen im Wahlbereich.",
+      "remaining_scope": "Die Unterziele 187071 und 187072 sind gesondert zu entscheiden. 37984 und 35535 betreffen geometrische Muster. Mächtigkeitsfolgen 37818 belegen keine allgemeine Regelerkennung. 38017/38019 betreffen besondere Aufgabenformen im Wahlbereich."
     },
     {
       "gs_id": "page912_187070",
@@ -1817,12 +1817,12 @@
       "target": "Zahlenfolgen",
       "remarks": "bildlich, sprachlich und symbolisch Bildungsregeln ➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187070",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-266 · Abgeschlossen. MA-039 stufengleich im Naturkontext unter 37931/37937. 37950 und 37952 tragen Schrittzählen und Richtung. 2er und 5er sind eine Auswahl aus Bemerkungen, bis 20 nur didaktisch aus 37739. MA-181 stufenübergreifend für den Zehnerübergang im Alltag bis 100 unter 35461, Zählen und Abzählen 35466 mit Richtungs- und Schrittbezug in der Bemerkung. Die sprachliche Beschreibung bekannter Schritte ist aus 35415 didaktisch konkretisiert. Beide setzen die Richtung und Schrittweite voraus. GS Kennen (1857) im vertrauten Kontext bis 100. Erkennen, Beschreiben und Fortsetzen sind Zielhandlungen. FSP Beherrschen (37931 bzw. 35461) bezieht sich auf routiniertes Können. Keine vollständige GS-Deckung. Eigenständiges Erschließen und Beschreiben unbekannter oder wechselnder Regeln sowie sämtliche Darstellungswechsel sind nicht belegt. Folgen in Bemerkung 35442 sind Kernaufgaben der Multiplikation. MA-020 und MA-124 betreffen andere GS-Zeilen.",
       "audit_present": true,
-      "audit_cards": "MA-039",
-      "audit_evidence": "MA-027: teilweise geprüft. GS Kennen stammt aus 1857, FSP Beherrschen aus 37931. GS 187069/187070 betrifft Erkennen, Beschreiben und Fortsetzen von Mustern/Zahlenfolgen; FSP 37950/37952 belegt Schrittzählen und Vorwärts-/Rückwärtszählen. Der gemeinsame Ausschnitt ist das Fortsetzen gleichschrittiger Folgen. Das selbstständige Entdecken und Beschreiben einer Bildungsregel wird nicht als gleichwertiges FSP-Ziel behauptet. Die Auswahl von 2er-/5er-Schritten stammt aus der FSP-Bemerkung und ist eine didaktische Eingrenzung, keine zusätzliche Pflicht. Naturkontext bleibt erhalten. MA-020 behandelt das Zählen unter GS Beherrschen (1842); hier steht der Musterbezug unter GS Kennen (1857) mit eigenem GS-Feinziel im Mittelpunkt. Keine erneute Prüfung oder Zählung der GS-Zeile 1844. FSP-Grenze bis 20 didaktisch aus Stufenziel 37739 abgeleitet. Rest: Andere oder wechselnde Bildungsregeln, vollständiges selbstständiges Erkennen/Beschreiben von Regeln auf FSP-Seite, alle bildlichen/sprachlichen/symbolischen Darstellungsbezüge und der GS-Zahlenraum oberhalb 20. Strukturierte Aufgabenformate (187071) und operative Aufgabenserien (187072) bleiben getrennte Prüfpunkte.",
-      "remaining_scope": "Andere oder wechselnde Bildungsregeln, vollständiges selbstständiges Erkennen/Beschreiben von Regeln auf FSP-Seite, alle bildlichen/sprachlichen/symbolischen Darstellungsbezüge und der GS-Zahlenraum oberhalb 20. Strukturierte Aufgabenformate (187071) und operative Aufgabenserien (187072) bleiben getrennte Prüfpunkte."
+      "audit_cards": "MA-039;MA-181",
+      "audit_evidence": "MA-266 · Abgeschlossen. MA-039 stufengleich im Naturkontext unter 37931/37937. 37950 und 37952 tragen Schrittzählen und Richtung. 2er und 5er sind eine Auswahl aus Bemerkungen, bis 20 nur didaktisch aus 37739. MA-181 stufenübergreifend für den Zehnerübergang im Alltag bis 100 unter 35461, Zählen und Abzählen 35466 mit Richtungs- und Schrittbezug in der Bemerkung. Die sprachliche Beschreibung bekannter Schritte ist aus 35415 didaktisch konkretisiert. Beide setzen die Richtung und Schrittweite voraus. GS Kennen (1857) im vertrauten Kontext bis 100. Erkennen, Beschreiben und Fortsetzen sind Zielhandlungen. FSP Beherrschen (37931 bzw. 35461) bezieht sich auf routiniertes Können. Keine vollständige GS-Deckung. Eigenständiges Erschließen und Beschreiben unbekannter oder wechselnder Regeln sowie sämtliche Darstellungswechsel sind nicht belegt. Folgen in Bemerkung 35442 sind Kernaufgaben der Multiplikation. MA-020 und MA-124 betreffen andere GS-Zeilen.",
+      "remaining_scope": "Keine vollständige GS-Deckung. Eigenständiges Erschließen und Beschreiben unbekannter oder wechselnder Regeln sowie sämtliche Darstellungswechsel sind nicht belegt. Folgen in Bemerkung 35442 sind Kernaufgaben der Multiplikation. MA-020 und MA-124 betreffen andere GS-Zeilen."
     },
     {
       "gs_id": "page912_187071",

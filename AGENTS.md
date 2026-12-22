@@ -1241,3 +1241,9 @@ GS 1/2 ab 1864 und 187068 prüfen. Probieren, Begründen und Bewerten unterschie
 MA-265 schließt 1864 und 187068 mit Teildeckung ab. 122 von 489 GS-Zeilen sind entschieden. Es verbleiben 367 statt 369 Entscheidungen (233 Erstprüfungen, 134 Abschlussprüfungen, 0 Registerfragen). MA-176 bis MA-180 trennen Erproben, Begründen, Bewerten im Wahlbereich, Umkehrkontrolle und Erfahrungsvergleich. App 1.521 enthält 180 Mathematikkarten und 364 Quellenanker.
 
 GS 1/2 ab 187069 und 187070 prüfen. Arithmetische Muster und Zahlenfolgen getrennt nach Erkennen, Beschreiben und Fortsetzen mit beiden FSP-Bändern abgleichen. Danach 187071 und 187072.
+
+## MA-266 · Arithmetische Muster und Zahlenfolgen
+
+MA-266 schließt 187069 als Kontext und 187070 mit Teildeckung ab. MA-039 bleibt stufengleich bis 20 (didaktisch abgeleitet), MA-181 ergänzt den Zehnerübergang im Alltag bis 100 in FSP 3/4. 181 Karten, davon 136 stufengleich und 45 stufenübergreifend. 124 von 489 Zeilen entschieden. Ausstehend 367 → 365, davon 233 Erstprüfungen und 132 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 1/2 ab 187071 (strukturierte Aufgabenformate, MA-040, Wahlbereich 4) und 187072 (operative Aufgabenserien, MA-031) gegen beide Bänder prüfen.
