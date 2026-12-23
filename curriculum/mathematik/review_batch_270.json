@@ -237,8 +237,17 @@
     "browser": "check-mathematik-browser.cjs zweimal Timeout bei Tastaturbedienung (Zurück bzw. Weiter). Alle 192 Karten in lokaler Testkopie mit direktem DOM-Klick auf sichtbare aktive Schaltflächen bestanden. Vollständiger Tastaturdurchlauf nicht bestätigt."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-270",
+    "status": "published_and_verified",
+    "commit": "6d9f8f16b12bf4d7bd1418216962573ae9f4a9d3",
+    "branch": "main",
+    "pages_run": 51404762044,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.526"
+    "app_version": "1.526",
+    "live_sha256": "ed3cb2fb616e62bc064231fda925d35566b1f639cf785c673f15e2f0e2302c7c",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Live MA-047 bis MA-049 und MA-190 bis MA-192 für Klasse 1 und 2 bis zur Planung per Tastatur bestanden. Einschränkung beim lokalen Gesamttest siehe tests.",
+    "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   }
 }
