@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-268
+# Mathematik-Abgleich · MA-269
 
-**Aktueller Fortsetzungspunkt MA-268** GS 1/2 ab 1881 und 1882 zu Multiplikation und Division, anschließend 187076 und 187077 gegen beide Bänder prüfen. 187075 ist bereits entschieden.
+**Aktueller Fortsetzungspunkt MA-269** GS 1/2 ab 1884 zu Strategien bei Multiplikation und Division bis 100, insbesondere Kernaufgaben 1885 und Quadratzahlen 1887 gegen beide Bänder prüfen.
 
-MA-268 schließt 1867 als Kontext sowie 55442 und 55444 mit Teildeckung ab. MA-042 und MA-043 erneut geprüft, MA-182 bis MA-185 ergänzen Einspluseins und Vernetzung. 185 Karten, davon 138 stufengleich und 47 stufenübergreifend. 129 von 489 Zeilen entschieden. Ausstehend 363 → 360, davon 233 Erstprüfungen und 127 Abschlussprüfungen. Keine offenen Registerfragen.
+MA-269 schließt 1881 und 1882 als Kontext sowie 187076 und 187077 mit Teildeckung ab. MA-046 erneut geprüft, MA-186 bis MA-189 ergänzen die Darstellungsbezüge. 189 Karten, davon 138 stufengleich und 51 stufenübergreifend. 133 von 489 Zeilen entschieden. Ausstehend 360 → 356, davon 233 Erstprüfungen und 123 Abschlussprüfungen. Keine offenen Registerfragen.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -3050,3 +3050,9 @@ GS 1/2 ab 1867, 55442 und 55444 zu additiven Grundaufgaben und Vernetzung gegen 
 MA-268 schließt 1867 als Kontext sowie 55442 und 55444 mit Teildeckung ab. MA-042 und MA-043 erneut geprüft, MA-182 bis MA-185 ergänzen Einspluseins und Vernetzung. 185 Karten, davon 138 stufengleich und 47 stufenübergreifend. 129 von 489 Zeilen entschieden. Ausstehend 363 → 360, davon 233 Erstprüfungen und 127 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 1/2 ab 1881 und 1882 zu Multiplikation und Division, anschließend 187076 und 187077 gegen beide Bänder prüfen. 187075 ist bereits entschieden.
+
+## MA-269 · Darstellungen von Multiplikation und Division
+
+MA-269 schließt 1881 und 1882 als Kontext sowie 187076 und 187077 mit Teildeckung ab. MA-046 erneut geprüft, MA-186 bis MA-189 ergänzen die Darstellungsbezüge. 189 Karten, davon 138 stufengleich und 51 stufenübergreifend. 133 von 489 Zeilen entschieden. Ausstehend 360 → 356, davon 233 Erstprüfungen und 123 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 1/2 ab 1884 zu Strategien bei Multiplikation und Division bis 100, insbesondere Kernaufgaben 1885 und Quadratzahlen 1887 gegen beide Bänder prüfen.
