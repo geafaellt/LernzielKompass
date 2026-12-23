@@ -1,5 +1,5 @@
 {
-  "version": "MA-267",
+  "version": "MA-268",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,15 +41,15 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 126,
-    "closure_review_required": 130,
+    "decided_with_limits": 129,
+    "closure_review_required": 127,
     "open_connection_decision": 0,
-    "pending_row_decisions": 363,
+    "pending_row_decisions": 360,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 87,
-        "closure_review_required": 65
+        "decided_with_limits": 90,
+        "closure_review_required": 62
       },
       "3": {
         "closure_review_required": 63,
@@ -1881,12 +1881,12 @@
       "target": "Beherrschen der Grundaufgaben der Addition und Subtraktion",
       "remarks": "Arithmetische Basisfakten",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1867",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-268 · Abgeschlossen. Hauptziel als Kontext beider Unterziele entschieden. Arithmetische Basisfakten stehen in der Bemerkung. 37869 und 35475 tragen verschiedene Ausschnitte des Lösens, 37885 und 35485 die Vernetzung. Keine zusätzliche Inhaltskarte. GS Beherrschen aus 1867 meint routinierten Gebrauch. Beide Unterziele erben diese Ebene und nennen wie das Hauptziel keine eigene numerische Obergrenze. GS bis 10 oder bis 20 ist didaktische Auswahl. FSP 1/2 unter Einblick gewinnen (37851, erste Orientierung), FSP 3/4 unter Übertragen (35470, vergleichbare Kontexte). Keine vollständige Deckung der Breite und Sicherheit aller Basisfakten. Das Stufenziel 35415 bis 20 ist keine eigene Lernzielebene für die beiden Unterzeilen.",
       "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "MA-030: Hauptzielkontext/Operator geprüft; keine eigenständige vollständige Abdeckung und keine neue Inhaltszeile gezählt. Begrenzter Anschluss für 55442 auf MA-042; 55444 weiterhin offen. GS-Zielzeile ohne eigene numerische Obergrenze. MA-031: 55444 nun ebenfalls nur im ausgewählten Umkehrvernetzungs-Ausschnitt auf MA-043 zugeordnet. Hauptziel weiter offen; keine neue Kontextzählung.",
-      "remaining_scope": ""
+      "audit_evidence": "MA-268 · Abgeschlossen. Hauptziel als Kontext beider Unterziele entschieden. Arithmetische Basisfakten stehen in der Bemerkung. 37869 und 35475 tragen verschiedene Ausschnitte des Lösens, 37885 und 35485 die Vernetzung. Keine zusätzliche Inhaltskarte. GS Beherrschen aus 1867 meint routinierten Gebrauch. Beide Unterziele erben diese Ebene und nennen wie das Hauptziel keine eigene numerische Obergrenze. GS bis 10 oder bis 20 ist didaktische Auswahl. FSP 1/2 unter Einblick gewinnen (37851, erste Orientierung), FSP 3/4 unter Übertragen (35470, vergleichbare Kontexte). Keine vollständige Deckung der Breite und Sicherheit aller Basisfakten. Das Stufenziel 35415 bis 20 ist keine eigene Lernzielebene für die beiden Unterzeilen.",
+      "remaining_scope": "Keine vollständige Deckung der Breite und Sicherheit aller Basisfakten. Das Stufenziel 35415 bis 20 ist keine eigene Lernzielebene für die beiden Unterzeilen."
     },
     {
       "gs_id": "page912_55442",
@@ -1897,12 +1897,12 @@
       "target": "Lösen von Additions- und Subtraktionsaufgaben",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_55442",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-268 · Abgeschlossen. MA-042 stufengleich für vertraute Addition und Subtraktion bis 10, Gedächtnisbezug ausdrücklich in 37869 unter 37863. MA-182 stufenübergreifend für das Einspluseins bis 20 (35475). Gedächtnisabruf beim Zehnerübergang steht nur in der Bemerkung. GS Beherrschen aus 1867 meint routinierten Gebrauch. Beide Unterziele erben diese Ebene und nennen wie das Hauptziel keine eigene numerische Obergrenze. GS bis 10 oder bis 20 ist didaktische Auswahl. FSP 1/2 unter Einblick gewinnen (37851, erste Orientierung), FSP 3/4 unter Übertragen (35470, vergleichbare Kontexte). Kein pauschaler Gedächtnisabruf der Subtraktion über 10 aus dem Einspluseins. 35415 nennt übergreifend Beherrschen bis 20, 35479 Rechnen bis 100. Beides ersetzt keine spezifische Abrufanforderung. 35443 betrifft das Einmaleins.",
       "audit_present": true,
-      "audit_cards": "MA-042",
-      "audit_evidence": "MA-030: teilweise geprüft. GS-Hauptoperator Beherrschen stammt aus 1867; 55442 konkretisiert das Lösen von Additions- und Subtraktionsaufgaben. FSP-Hauptoperator Einblick gewinnen bleibt an 37851 gebunden. Das Unterziel 37869 fordert gleichwohl ausdrücklich gedächtnismäßiges Verfügen über Grundaufgaben bis 10 innerhalb des Additions-/Subtraktionszusammenhangs 37863. Diese konkrete Gedächtnisanforderung wird weder abgeschwächt noch zum FSP-Hauptoperator Beherrschen umetikettiert. Die Karte wählt den gemeinsamen Ausschnitt nichtnegativer additiver und subtraktiver Grundaufgaben bis 10. FSP-Zahlenraum bis 10 ausdrücklich in 37869. Die ausgewählten GS-Zeilen 1867/55442 nennen keine eigene numerische Obergrenze. Für das GS-Feinziel wird bis 10 als didaktischer Ausschnitt gewählt; weder bis 20 noch bis 100 wird als wörtliche Grenze dieser GS-Zeilen ausgegeben. Keine vollständige GS-Zieldeckung. Rest: Grundaufgaben oberhalb des ausgewählten Bereichs bis 10, die vollständige Breite und Sicherheit des GS-Beherrschens sowie Strategien zur Vernetzung (55444). Kein Abschluss des gesamten Grundaufgabenblocks.",
-      "remaining_scope": "Grundaufgaben oberhalb des ausgewählten Bereichs bis 10, die vollständige Breite und Sicherheit des GS-Beherrschens sowie Strategien zur Vernetzung (55444). Kein Abschluss des gesamten Grundaufgabenblocks."
+      "audit_cards": "MA-042;MA-182",
+      "audit_evidence": "MA-268 · Abgeschlossen. MA-042 stufengleich für vertraute Addition und Subtraktion bis 10, Gedächtnisbezug ausdrücklich in 37869 unter 37863. MA-182 stufenübergreifend für das Einspluseins bis 20 (35475). Gedächtnisabruf beim Zehnerübergang steht nur in der Bemerkung. GS Beherrschen aus 1867 meint routinierten Gebrauch. Beide Unterziele erben diese Ebene und nennen wie das Hauptziel keine eigene numerische Obergrenze. GS bis 10 oder bis 20 ist didaktische Auswahl. FSP 1/2 unter Einblick gewinnen (37851, erste Orientierung), FSP 3/4 unter Übertragen (35470, vergleichbare Kontexte). Kein pauschaler Gedächtnisabruf der Subtraktion über 10 aus dem Einspluseins. 35415 nennt übergreifend Beherrschen bis 20, 35479 Rechnen bis 100. Beides ersetzt keine spezifische Abrufanforderung. 35443 betrifft das Einmaleins.",
+      "remaining_scope": "Kein pauschaler Gedächtnisabruf der Subtraktion über 10 aus dem Einspluseins. 35415 nennt übergreifend Beherrschen bis 20, 35479 Rechnen bis 100. Beides ersetzt keine spezifische Abrufanforderung. 35443 betrifft das Einmaleins."
     },
     {
       "gs_id": "page912_55444",
@@ -1913,12 +1913,12 @@
       "target": "Nutzen von Strategien zur Vernetzung",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_55444",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-268 · Abgeschlossen. Stufengleich unter 37863 und 37885 bis 20. MA-043 von bekannter Addition zur Subtraktion, MA-183 aus bekannter Differenz zur Addition und Tauschaufgabe, MA-184 additive Nachbarbeziehungen. Die Strategien stehen in der Bemerkung, ihre Kombination und die Rückrichtung sind didaktisch gewählt. Die Subtraktion als Nachbarbeziehung ergänzt MA-185 stufenübergreifend aus der Bemerkung 35485 unter 35479 bis 100. Fester Minuend und Auswahl bis 20 sind didaktisch. GS Beherrschen aus 1867 meint routinierten Gebrauch. Beide Unterziele erben diese Ebene und nennen wie das Hauptziel keine eigene numerische Obergrenze. GS bis 10 oder bis 20 ist didaktische Auswahl. FSP 1/2 unter Einblick gewinnen (37851, erste Orientierung), FSP 3/4 unter Übertragen (35470, vergleichbare Kontexte). Vertraute Beziehungen werden vorausgesetzt. 37885 zeigt die Nachbarschaft nur additiv. Keine vollständigen Aufgabenfamilien oder freie Strategiekombination gefordert. Andere GS-Zeilen unter Kennen werden nicht erneut gezählt.",
       "audit_present": true,
-      "audit_cards": "MA-043",
-      "audit_evidence": "MA-031: teilweise geprüft. GS 55444 verlangt Strategien zur Vernetzung unter Beherrschen (1867), ohne einzelne Strategien oder eine numerische Obergrenze zu nennen. Die bekannte Umkehrbeziehung wird als didaktisch ausgewählter Vernetzungsbaustein konkretisiert: Eine vertraute Addition zweier positiver einstelliger Summanden trägt die Ableitung einer zugehörigen Subtraktion. FSP 37885 nennt Rechenvorteile bis 20; die Umkehraufgabenbeziehung steht ausdrücklich in seiner Bemerkung. FSP-Hauptoperator bleibt Einblick gewinnen (37851). GS nutzt die ausgewählte Verknüpfung sicher und selbstständig; auf FSP-Seite wird keine selbstständige Auswahl zwischen mehreren Strategien vorausgesetzt. FSP bis 20 ausdrücklich in 37885. GS 1867/55444 ohne eigene numerische Obergrenze; die Auswahl positiver einstelliger Summanden und zugehöriger Umkehraufgabe bis 20 ist dort didaktisch. Daraus folgt keine amtliche GS-Grenze bis 20 oder bis 100. Keine vollständige GS-Zieldeckung. MA-034 bleibt unter Kennen unverändert; neue Operatorenzuordnung, kein neuer mathematischer Gegenstand. Rest: Andere Vernetzungsstrategien, die umgekehrte Ableitungsrichtung, vollständige Aufgabenfamilien, freie Auswahl und Kombination von Strategien sowie alle weiteren Grundaufgaben außerhalb des ausgewählten Ausschnitts. Der gesamte GS-Beherrschensauftrag bleibt unvollständig abgedeckt.",
-      "remaining_scope": "Andere Vernetzungsstrategien, die umgekehrte Ableitungsrichtung, vollständige Aufgabenfamilien, freie Auswahl und Kombination von Strategien sowie alle weiteren Grundaufgaben außerhalb des ausgewählten Ausschnitts. Der gesamte GS-Beherrschensauftrag bleibt unvollständig abgedeckt."
+      "audit_cards": "MA-043;MA-183;MA-184;MA-185",
+      "audit_evidence": "MA-268 · Abgeschlossen. Stufengleich unter 37863 und 37885 bis 20. MA-043 von bekannter Addition zur Subtraktion, MA-183 aus bekannter Differenz zur Addition und Tauschaufgabe, MA-184 additive Nachbarbeziehungen. Die Strategien stehen in der Bemerkung, ihre Kombination und die Rückrichtung sind didaktisch gewählt. Die Subtraktion als Nachbarbeziehung ergänzt MA-185 stufenübergreifend aus der Bemerkung 35485 unter 35479 bis 100. Fester Minuend und Auswahl bis 20 sind didaktisch. GS Beherrschen aus 1867 meint routinierten Gebrauch. Beide Unterziele erben diese Ebene und nennen wie das Hauptziel keine eigene numerische Obergrenze. GS bis 10 oder bis 20 ist didaktische Auswahl. FSP 1/2 unter Einblick gewinnen (37851, erste Orientierung), FSP 3/4 unter Übertragen (35470, vergleichbare Kontexte). Vertraute Beziehungen werden vorausgesetzt. 37885 zeigt die Nachbarschaft nur additiv. Keine vollständigen Aufgabenfamilien oder freie Strategiekombination gefordert. Andere GS-Zeilen unter Kennen werden nicht erneut gezählt.",
+      "remaining_scope": "Vertraute Beziehungen werden vorausgesetzt. 37885 zeigt die Nachbarschaft nur additiv. Keine vollständigen Aufgabenfamilien oder freie Strategiekombination gefordert. Andere GS-Zeilen unter Kennen werden nicht erneut gezählt."
     },
     {
       "gs_id": "page912_1881",
