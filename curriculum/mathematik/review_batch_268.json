@@ -180,8 +180,17 @@
     ]
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-268",
+    "status": "published_and_verified",
+    "commit": "eb787757846d18c1580d582ebeda2c190605bf0a",
+    "branch": "main",
+    "pages_run": 51248555738,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.524"
+    "app_version": "1.524",
+    "live_sha256": "f73180d45670db42dc5496cc1a86cefc60b345409a9269b019fdaf0e96ff1cb8",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Live MA-042, MA-043 und MA-182 bis MA-185 für Klasse 1 und 2 bis zur Planung bestanden.",
+    "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   }
 }
