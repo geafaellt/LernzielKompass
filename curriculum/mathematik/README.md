@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-269
+# Mathematik-Abgleich · MA-270
 
-**Aktueller Fortsetzungspunkt MA-269** GS 1/2 ab 1884 zu Strategien bei Multiplikation und Division bis 100, insbesondere Kernaufgaben 1885 und Quadratzahlen 1887 gegen beide Bänder prüfen.
+**Aktueller Fortsetzungspunkt MA-270** GS 1/2 ab 187084 zu Probieren, Begründen und Bewerten unterschiedlicher Lösungswege mit MA-050 gegen beide Bänder prüfen. 187086 ist bereits entschieden.
 
-MA-269 schließt 1881 und 1882 als Kontext sowie 187076 und 187077 mit Teildeckung ab. MA-046 erneut geprüft, MA-186 bis MA-189 ergänzen die Darstellungsbezüge. 189 Karten, davon 138 stufengleich und 51 stufenübergreifend. 133 von 489 Zeilen entschieden. Ausstehend 360 → 356, davon 233 Erstprüfungen und 123 Abschlussprüfungen. Keine offenen Registerfragen.
+MA-270 schließt acht Zeilen unter 1881 ab. MA-047 bis MA-049 erneut geprüft, MA-190 bis MA-192 ergänzen Nachbarprodukte und Umkehrbeziehungen. 187083 ohne hinreichenden Anschluss. 192 Karten, davon 138 stufengleich und 54 stufenübergreifend. 141 von 489 Zeilen entschieden. Ausstehend 356 → 348, davon 233 Erstprüfungen und 115 Abschlussprüfungen. Keine offenen Registerfragen.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -3056,3 +3056,9 @@ GS 1/2 ab 1881 und 1882 zu Multiplikation und Division, anschließend 187076 und
 MA-269 schließt 1881 und 1882 als Kontext sowie 187076 und 187077 mit Teildeckung ab. MA-046 erneut geprüft, MA-186 bis MA-189 ergänzen die Darstellungsbezüge. 189 Karten, davon 138 stufengleich und 51 stufenübergreifend. 133 von 489 Zeilen entschieden. Ausstehend 360 → 356, davon 233 Erstprüfungen und 123 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 1/2 ab 1884 zu Strategien bei Multiplikation und Division bis 100, insbesondere Kernaufgaben 1885 und Quadratzahlen 1887 gegen beide Bänder prüfen.
+
+## MA-270 · Strategien für Multiplikation und Division
+
+MA-270 schließt acht Zeilen unter 1881 ab. MA-047 bis MA-049 erneut geprüft, MA-190 bis MA-192 ergänzen Nachbarprodukte und Umkehrbeziehungen. 187083 ohne hinreichenden Anschluss. 192 Karten, davon 138 stufengleich und 54 stufenübergreifend. 141 von 489 Zeilen entschieden. Ausstehend 356 → 348, davon 233 Erstprüfungen und 115 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 1/2 ab 187084 zu Probieren, Begründen und Bewerten unterschiedlicher Lösungswege mit MA-050 gegen beide Bänder prüfen. 187086 ist bereits entschieden.
