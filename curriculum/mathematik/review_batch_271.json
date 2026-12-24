@@ -256,8 +256,17 @@
     ]
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-271",
+    "status": "published_and_verified",
+    "commit": "9c5a8458d560bbb4ef499a822a2799b2ed88028d",
+    "branch": "main",
+    "pages_run": 51537492239,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.527"
+    "app_version": "1.527",
+    "live_sha256": "08cf8a3def3f112bc948144fd7e86fa5543898b3dcc75922700bd685c1ec33ea",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Live MA-050, MA-051 und MA-193 bis MA-196 für Klasse 1 und 2 bis zur Planung per Tastatur bestanden.",
+    "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   }
 }
