@@ -1,9 +1,9 @@
 {
-  "last_batch": "MA-270",
+  "last_batch": "MA-271",
   "complete": false,
   "counts": {
-    "cards": 192,
-    "cross_band": 54
+    "cards": 196,
+    "cross_band": 58
   },
   "source_plans": {
     "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
@@ -4647,8 +4647,8 @@
       "version": "2019"
     }
   },
-  "next_id": "page912_187084",
-  "next_step": "GS 1/2 ab 187084 zu Probieren, Begründen und Bewerten unterschiedlicher Lösungswege mit MA-050 gegen beide Bänder prüfen. 187086 ist bereits entschieden.",
+  "next_id": "page912_1911",
+  "next_step": "GS 1/2 ab 1911 zu Texten und Spielen mit 187090 und 187091 gegen beide Bänder prüfen. 187086 bleibt entschieden.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -5043,7 +5043,7 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_270.json",
+  "last_review_file": "review_batch_271.json",
   "open_questions": [],
   "remaining_scopes": [
     {
@@ -5311,8 +5311,9 @@
     },
     {
       "gs_id": "page912_187084",
-      "scope": "Division, freie Auswahl aus einem größeren Strategiebestand, vollständiges Begründen und kritisches Bewerten eigener und fremder Wege sowie die vollständige GS-Zieldeckung. Zwei ausgewählte Wege zur Multiplikation sind ein didaktischer Ausschnitt; keine automatische Deckung der speziellen Strategien oder der Fachwortliste187086.",
-      "status": "offen"
+      "scope": "Keine Pflicht zur umfassenden Kritik fremder Wege. 35510 betrifft Sachlösungen, 35580 Knobelstrategien und 35485 additive Wege. Zwei Wege sind eine didaktische Auswahl.",
+      "status": "documented_limits_not_open",
+      "review_file": "review_batch_271.json"
     },
     {
       "gs_id": "page912_187086",
@@ -5322,14 +5323,15 @@
     },
     {
       "gs_id": "page912_187088",
-      "scope": "Nullfälle, weitere Faktorbereiche, andere Divisoren als2,5,10, vollständige Sicherheit und Breite des GS-Beherrschens sowie Vernetzungsstrategien187089. Keine automatische Deckung von Sachvorstellungen, Restdivision oder Fachwortverwendung187086. Der übergeordnete Kernaufgabenblock ist nicht vollständig abgeschlossen.",
-      "status": "offen",
-      "follow_up": "MA-042:187089 für eine Umkehrverknüpfung auf bestehender MA-051 teilweise geprüft. Kein Abschluss weiterer Restumfänge und keine erneute Zählung von187088."
+      "scope": "Nur positive ganze Faktoren, keine Nullfälle oder Restdivision. Die vollständige Sicherheit des GS-Ziels ist nicht belegt.",
+      "status": "documented_limits_not_open",
+      "review_file": "review_batch_271.json"
     },
     {
       "gs_id": "page912_187089",
-      "scope": "Andere Vernetzungsstrategien, die Ableitung einer Multiplikation aus einer bekannten Division, vollständige Aufgabenfamilien, freie Auswahl und Kombination von Strategien sowie weitere Faktor-/Divisorbereiche. Die Umkehrverknüpfung im gewählten Kernaufgabenausschnitt ist keine vollständige Deckung von187089 oder des GS-Beherrschens.",
-      "status": "offen"
+      "scope": "Keine beliebigen Aufgabenfamilien oder freie Kombination aller Strategien. Die Halbierung betrifft nur gerade Zehnerprodukte.",
+      "status": "documented_limits_not_open",
+      "review_file": "review_batch_271.json"
     },
     {
       "gs_id": "page912_187090",
@@ -9042,6 +9044,42 @@
       "cards": [],
       "status": "no_sufficient_direct_connection",
       "remaining_scope": "Begründeter Nichtanschluss in beiden Bändern. 187082 betrifft einen einzelnen veränderten Faktor und bleibt getrennt."
+    },
+    "page912_187084": {
+      "review": "MA-271",
+      "cards": [
+        "MA-050",
+        "MA-193",
+        "MA-194"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine Pflicht zur umfassenden Kritik fremder Wege. 35510 betrifft Sachlösungen, 35580 Knobelstrategien und 35485 additive Wege. Zwei Wege sind eine didaktische Auswahl."
+    },
+    "page912_187087": {
+      "review": "MA-271",
+      "cards": [],
+      "status": "reviewed_context_with_documented_limits",
+      "remaining_scope": "Kein pauschaler automatisierter FSP-Abruf. Keine weitere Karte für die übergeordnete Zeile."
+    },
+    "page912_187088": {
+      "review": "MA-271",
+      "cards": [
+        "MA-051",
+        "MA-195",
+        "MA-196"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Nur positive ganze Faktoren, keine Nullfälle oder Restdivision. Die vollständige Sicherheit des GS-Ziels ist nicht belegt."
+    },
+    "page912_187089": {
+      "review": "MA-271",
+      "cards": [
+        "MA-051",
+        "MA-195",
+        "MA-196"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine beliebigen Aufgabenfamilien oder freie Kombination aller Strategien. Die Halbierung betrifft nur gerade Zehnerprodukte."
     }
   },
   "user_requested_priority": {
@@ -9071,15 +9109,15 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 141,
-      "closure_review_required": 115,
+      "decided_with_limits": 145,
+      "closure_review_required": 111,
       "open_connection_decision": 0,
-      "pending_row_decisions": 348,
+      "pending_row_decisions": 344,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 102,
-          "closure_review_required": 50
+          "decided_with_limits": 106,
+          "closure_review_required": 46
         },
         "3": {
           "closure_review_required": 63,

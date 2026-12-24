@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-270
+# Mathematik-Abgleich · MA-271
 
-**Aktueller Fortsetzungspunkt MA-270** GS 1/2 ab 187084 zu Probieren, Begründen und Bewerten unterschiedlicher Lösungswege mit MA-050 gegen beide Bänder prüfen. 187086 ist bereits entschieden.
+**Aktueller Fortsetzungspunkt MA-271** GS 1/2 ab 1911 zu Texten und Spielen mit 187090 und 187091 gegen beide Bänder prüfen. 187086 bleibt entschieden.
 
-MA-270 schließt acht Zeilen unter 1881 ab. MA-047 bis MA-049 erneut geprüft, MA-190 bis MA-192 ergänzen Nachbarprodukte und Umkehrbeziehungen. 187083 ohne hinreichenden Anschluss. 192 Karten, davon 138 stufengleich und 54 stufenübergreifend. 141 von 489 Zeilen entschieden. Ausstehend 356 → 348, davon 233 Erstprüfungen und 115 Abschlussprüfungen. Keine offenen Registerfragen.
+MA-271 schließt 187084 und 187087 bis 187089 ab. MA-050 und MA-051 erneut geprüft, MA-193 bis MA-196 ergänzt. 196 Karten, davon 138 stufengleich und 58 stufenübergreifend. 145 von 489 Zeilen entschieden. Ausstehend 348 → 344, davon 233 Erstprüfungen und 111 Abschlussprüfungen. Keine offenen Registerfragen.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -3062,3 +3062,9 @@ GS 1/2 ab 1884 zu Strategien bei Multiplikation und Division bis 100, insbesonde
 MA-270 schließt acht Zeilen unter 1881 ab. MA-047 bis MA-049 erneut geprüft, MA-190 bis MA-192 ergänzen Nachbarprodukte und Umkehrbeziehungen. 187083 ohne hinreichenden Anschluss. 192 Karten, davon 138 stufengleich und 54 stufenübergreifend. 141 von 489 Zeilen entschieden. Ausstehend 356 → 348, davon 233 Erstprüfungen und 115 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 1/2 ab 187084 zu Probieren, Begründen und Bewerten unterschiedlicher Lösungswege mit MA-050 gegen beide Bänder prüfen. 187086 ist bereits entschieden.
+
+## MA-271 · Lösungswege und Kernaufgaben
+
+MA-271 schließt 187084 und 187087 bis 187089 ab. MA-050 und MA-051 erneut geprüft, MA-193 bis MA-196 ergänzt. 196 Karten, davon 138 stufengleich und 58 stufenübergreifend. 145 von 489 Zeilen entschieden. Ausstehend 348 → 344, davon 233 Erstprüfungen und 111 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 1/2 ab 1911 zu Texten und Spielen mit 187090 und 187091 gegen beide Bänder prüfen. 187086 bleibt entschieden.
