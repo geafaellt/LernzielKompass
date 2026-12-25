@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-271
+# Mathematik-Abgleich · MA-272
 
-**Aktueller Fortsetzungspunkt MA-271** GS 1/2 ab 1911 zu Texten und Spielen mit 187090 und 187091 gegen beide Bänder prüfen. 187086 bleibt entschieden.
+**Aktueller Fortsetzungspunkt MA-272** GS 1/2 ab 187092 und 187093 zu eigenen Sachaufgaben und Spielstrategien mit MA-054 und MA-055 gegen beide Bänder prüfen.
 
-MA-271 schließt 187084 und 187087 bis 187089 ab. MA-050 und MA-051 erneut geprüft, MA-193 bis MA-196 ergänzt. 196 Karten, davon 138 stufengleich und 58 stufenübergreifend. 145 von 489 Zeilen entschieden. Ausstehend 348 → 344, davon 233 Erstprüfungen und 111 Abschlussprüfungen. Keine offenen Registerfragen.
+MA-272 schließt 1911 als Kontext und 187090 sowie 187091 mit Teildeckung ab. MA-052 und MA-053 erneut geprüft, MA-197 bis MA-202 ergänzt. 202 Karten, davon 141 stufengleich und 61 stufenübergreifend. 148 von 489 Zeilen entschieden. Ausstehend 344 → 341, davon 233 Erstprüfungen und 108 Abschlussprüfungen. Keine offenen Registerfragen.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -3068,3 +3068,9 @@ GS 1/2 ab 187084 zu Probieren, Begründen und Bewerten unterschiedlicher Lösung
 MA-271 schließt 187084 und 187087 bis 187089 ab. MA-050 und MA-051 erneut geprüft, MA-193 bis MA-196 ergänzt. 196 Karten, davon 138 stufengleich und 58 stufenübergreifend. 145 von 489 Zeilen entschieden. Ausstehend 348 → 344, davon 233 Erstprüfungen und 111 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 1/2 ab 1911 zu Texten und Spielen mit 187090 und 187091 gegen beide Bänder prüfen. 187086 bleibt entschieden.
+
+## MA-272 · Fragen und mathematische Modelle
+
+MA-272 schließt 1911 als Kontext und 187090 sowie 187091 mit Teildeckung ab. MA-052 und MA-053 erneut geprüft, MA-197 bis MA-202 ergänzt. 202 Karten, davon 141 stufengleich und 61 stufenübergreifend. 148 von 489 Zeilen entschieden. Ausstehend 344 → 341, davon 233 Erstprüfungen und 108 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 1/2 ab 187092 und 187093 zu eigenen Sachaufgaben und Spielstrategien mit MA-054 und MA-055 gegen beide Bänder prüfen.
