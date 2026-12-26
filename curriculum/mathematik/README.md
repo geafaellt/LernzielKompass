@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-272
+# Mathematik-Abgleich · MA-273
 
-**Aktueller Fortsetzungspunkt MA-272** GS 1/2 ab 187092 und 187093 zu eigenen Sachaufgaben und Spielstrategien mit MA-054 und MA-055 gegen beide Bänder prüfen.
+**Aktueller Fortsetzungspunkt MA-273** GS 1/2 ab 1912 zu Geld mit 1913 und 1915 gegen beide FSP-Bänder prüfen.
 
-MA-272 schließt 1911 als Kontext und 187090 sowie 187091 mit Teildeckung ab. MA-052 und MA-053 erneut geprüft, MA-197 bis MA-202 ergänzt. 202 Karten, davon 141 stufengleich und 61 stufenübergreifend. 148 von 489 Zeilen entschieden. Ausstehend 344 → 341, davon 233 Erstprüfungen und 108 Abschlussprüfungen. Keine offenen Registerfragen.
+MA-273 schließt 187092 und 187093 mit Teildeckung ab. MA-054 und MA-055 erneut geprüft, MA-203 bis MA-207 ergänzt. 207 Karten, davon 141 stufengleich und 66 stufenübergreifend. 150 von 489 Zeilen entschieden. Ausstehend 341 → 339, davon 233 Erstprüfungen und 106 Abschlussprüfungen. Keine offenen Registerfragen.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -3074,3 +3074,9 @@ GS 1/2 ab 1911 zu Texten und Spielen mit 187090 und 187091 gegen beide Bänder p
 MA-272 schließt 1911 als Kontext und 187090 sowie 187091 mit Teildeckung ab. MA-052 und MA-053 erneut geprüft, MA-197 bis MA-202 ergänzt. 202 Karten, davon 141 stufengleich und 61 stufenübergreifend. 148 von 489 Zeilen entschieden. Ausstehend 344 → 341, davon 233 Erstprüfungen und 108 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 1/2 ab 187092 und 187093 zu eigenen Sachaufgaben und Spielstrategien mit MA-054 und MA-055 gegen beide Bänder prüfen.
+
+## MA-273 · Eigene Sachaufgaben und Spielstrategien
+
+MA-273 schließt 187092 und 187093 mit Teildeckung ab. MA-054 und MA-055 erneut geprüft, MA-203 bis MA-207 ergänzt. 207 Karten, davon 141 stufengleich und 66 stufenübergreifend. 150 von 489 Zeilen entschieden. Ausstehend 341 → 339, davon 233 Erstprüfungen und 106 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 1/2 ab 1912 zu Geld mit 1913 und 1915 gegen beide FSP-Bänder prüfen.

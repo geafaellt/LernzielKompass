@@ -1,5 +1,5 @@
 {
-  "version": "MA-272",
+  "version": "MA-273",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,15 +41,15 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 148,
-    "closure_review_required": 108,
+    "decided_with_limits": 150,
+    "closure_review_required": 106,
     "open_connection_decision": 0,
-    "pending_row_decisions": 341,
+    "pending_row_decisions": 339,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 109,
-        "closure_review_required": 43
+        "decided_with_limits": 111,
+        "closure_review_required": 41
       },
       "3": {
         "closure_review_required": 63,
@@ -2281,12 +2281,12 @@
       "target": "Erfinden von Sachaufgaben zu vorgegebenen Rechenaufgaben",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187092",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-273 · Abgeschlossen. GS Einblick gewinnen aus 1911 (grundlegende Orientierung). FSP 1/2 behandelt bei 37896, 37898, 37908 und 37911 bestehende Probleme. 37997 und 38000 führen vom Märchen zur Symbolik, die umgekehrte Erfindung ist nicht belegt. FSP 3/4 stufenübergreifend unter Einblick gewinnen 35504. Die Bemerkung zu Variieren 35505 trägt das selbstständige Bilden. MA-054 Addition, MA-203 Subtraktion einschließlich Ergebnis null, MA-204 Multiplikation, MA-205 restfreie Division in beiden Deutungen, MA-206 Addition mit anschließender Subtraktion. Bis 100 für GS didaktisch gewählt und für FSP aus 35415 didaktisch abgeleitet einschließlich Zwischen- und Endergebnissen. Keine eigene Zeilengrenze. Keine vollständige GS-Deckung. Der Wechsel des Sachbezugs bei gleichen Zahlen und die Auswahl der Rechenfolgen begrenzen die Übertragung. Vier Rechenarten und bis zu zwei Schritte stehen in der Bemerkung zu 35504. Keine freie Modellwahl, Restdivision oder beliebige Schrittfolge.",
       "audit_present": true,
-      "audit_cards": "MA-054",
-      "audit_evidence": "MA-045: stufenübergreifender Teilanschluss GS1/2 → FSP3/4; eine Addition zu einer selbst gebildeten Sachaufgabe im Naturkontext. FSP-Selbstbilden ist Bemerkungsbeleg35505 unter Einblick gewinnen35504. GS bis100 didaktisch gewählt; FSP bis100 aus Bandziel35415 einschließlich aller verwendeten Anzahlen und Zwischen-/Endwerte. Rest: Andere Rechenoperationen, mehrschrittige Sachaufgaben, Sachkontexte außerhalb des gewählten Naturbezugs, Nullfälle, wechselnde Fragestellungen und die vollständige GS-Zieldeckung. Das gesamte Variieren von Sachverhalten35505 wird mit einer gebildeten Sachaufgabe nicht abgedeckt. Die Rückrichtung Sachverhalt → Rechenaufgabe bleibt ein anderer Gegenstand. MA-272 · Abschlussprüfung offen, nächster Fortsetzungspunkt.",
-      "remaining_scope": "Andere Rechenoperationen, mehrschrittige Sachaufgaben, Sachkontexte außerhalb des gewählten Naturbezugs, Nullfälle, wechselnde Fragestellungen und die vollständige GS-Zieldeckung. Das gesamte Variieren von Sachverhalten35505 wird mit einer gebildeten Sachaufgabe nicht abgedeckt. Die Rückrichtung Sachverhalt → Rechenaufgabe bleibt ein anderer Gegenstand."
+      "audit_cards": "MA-054;MA-203;MA-204;MA-205;MA-206",
+      "audit_evidence": "MA-273 · Abgeschlossen. GS Einblick gewinnen aus 1911 (grundlegende Orientierung). FSP 1/2 behandelt bei 37896, 37898, 37908 und 37911 bestehende Probleme. 37997 und 38000 führen vom Märchen zur Symbolik, die umgekehrte Erfindung ist nicht belegt. FSP 3/4 stufenübergreifend unter Einblick gewinnen 35504. Die Bemerkung zu Variieren 35505 trägt das selbstständige Bilden. MA-054 Addition, MA-203 Subtraktion einschließlich Ergebnis null, MA-204 Multiplikation, MA-205 restfreie Division in beiden Deutungen, MA-206 Addition mit anschließender Subtraktion. Bis 100 für GS didaktisch gewählt und für FSP aus 35415 didaktisch abgeleitet einschließlich Zwischen- und Endergebnissen. Keine eigene Zeilengrenze. Keine vollständige GS-Deckung. Der Wechsel des Sachbezugs bei gleichen Zahlen und die Auswahl der Rechenfolgen begrenzen die Übertragung. Vier Rechenarten und bis zu zwei Schritte stehen in der Bemerkung zu 35504. Keine freie Modellwahl, Restdivision oder beliebige Schrittfolge.",
+      "remaining_scope": "Keine vollständige GS-Deckung. Der Wechsel des Sachbezugs bei gleichen Zahlen und die Auswahl der Rechenfolgen begrenzen die Übertragung. Vier Rechenarten und bis zu zwei Schritte stehen in der Bemerkung zu 35504. Keine freie Modellwahl, Restdivision oder beliebige Schrittfolge."
     },
     {
       "gs_id": "page912_187093",
@@ -2297,12 +2297,12 @@
       "target": "Beschreiben von Mustern und Strategien in Spielen",
       "remarks": "Nim-Spiel, Würfelspiele ➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang ⇒ Sozialkompetenz ➔ LB Daten und Zufall",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187093",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-273 · Abgeschlossen. GS Einblick gewinnen aus 1911. Nur bei gewählter Zahlenzauberei stufengleich MA-055 unter Einblick gewinnen 38021 (Wahlbereich 4). Geometrisches Probieren 38022 mit unterstützter sprachlicher Begleitung aus 37739. MA-207 stufenübergreifend im Wahlbereich 2 unter Kennen 35571 im vertrauten Kontext. 35577 und 35580 tragen das Probieren und Beschreiben des eigenen Weges, sofern das Spiel selbst eine mathematische Knobelaufgabe ist. Nichtnumerische Ausschnitte ohne Zahlenraumgrenze. Keine vollständige GS-Deckung. 37980 und 38005, 38008, 38009 belegen keine Beschreibung allgemeiner Spielmuster oder Gewinnstrategien. 37984 gehört zum Gestalten von Fantasieformen 37981. Nim und Würfelspiele sind GS-Beispiele ohne spezifischen Strategienachweis im FSP.",
       "audit_present": true,
-      "audit_cards": "MA-055",
-      "audit_evidence": "MA-046: bedingter stufenbandpassender Teilanschluss für einen geometrischen Probierweg. Nur bei gewähltem FSP-Wahlbereich 4: Zahlenzauberei. Probieren38022, geometrischer Bemerkungsbeleg und übergreifendes Sprachziel37739 getrennt; keine erfundene numerische Höchstgrenze. Rest: Muster in Spielen, arithmetische und zufallsabhängige Spielstrategien, Gewinnstrategien und ihre Verallgemeinerung, optimale Spielzüge sowie selbstständiges Beschreiben und Begründen umfassender Strategien. Der gewählte geometrische Probierweg deckt187093 und das gesamte FSP-Knobelziel nicht vollständig ab. Ein erfolgreiches Spielen oder bloßes Wiedergeben einer Spielregel genügt nicht als Nachweis des gewählten Beschreibungsziels.",
-      "remaining_scope": "Muster in Spielen, arithmetische und zufallsabhängige Spielstrategien, Gewinnstrategien und ihre Verallgemeinerung, optimale Spielzüge sowie selbstständiges Beschreiben und Begründen umfassender Strategien. Der gewählte geometrische Probierweg deckt187093 und das gesamte FSP-Knobelziel nicht vollständig ab. Ein erfolgreiches Spielen oder bloßes Wiedergeben einer Spielregel genügt nicht als Nachweis des gewählten Beschreibungsziels."
+      "audit_cards": "MA-055;MA-207",
+      "audit_evidence": "MA-273 · Abgeschlossen. GS Einblick gewinnen aus 1911. Nur bei gewählter Zahlenzauberei stufengleich MA-055 unter Einblick gewinnen 38021 (Wahlbereich 4). Geometrisches Probieren 38022 mit unterstützter sprachlicher Begleitung aus 37739. MA-207 stufenübergreifend im Wahlbereich 2 unter Kennen 35571 im vertrauten Kontext. 35577 und 35580 tragen das Probieren und Beschreiben des eigenen Weges, sofern das Spiel selbst eine mathematische Knobelaufgabe ist. Nichtnumerische Ausschnitte ohne Zahlenraumgrenze. Keine vollständige GS-Deckung. 37980 und 38005, 38008, 38009 belegen keine Beschreibung allgemeiner Spielmuster oder Gewinnstrategien. 37984 gehört zum Gestalten von Fantasieformen 37981. Nim und Würfelspiele sind GS-Beispiele ohne spezifischen Strategienachweis im FSP.",
+      "remaining_scope": "Keine vollständige GS-Deckung. 37980 und 38005, 38008, 38009 belegen keine Beschreibung allgemeiner Spielmuster oder Gewinnstrategien. 37984 gehört zum Gestalten von Fantasieformen 37981. Nim und Würfelspiele sind GS-Beispiele ohne spezifischen Strategienachweis im FSP."
     },
     {
       "gs_id": "page912_1912",
@@ -2317,7 +2317,7 @@
       "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
       "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "MA-047: Hauptzielkontext Kennen; keine Vollabdeckung.1913/1915 nur teilweise in bestehender MA-003 erneut geprüft; restlicher Geldblock offen. MA-048:1916/1918 begrenzter Schreibweisenanschluss;1917 Anschlussfrage. Hauptziel weiterhin nicht vollständig abgedeckt. MA-049:1921 nur Preisvorstellung/Preisabschätzen; Hauptzielkontext ohne Vollabdeckung. MA-050:187110 nur wertgleiches Wechseln innerhalb einer Einheit; Hauptzielkontext ohne Vollabdeckung. MA-051:187111 nur Einheitenbeziehung1Euro↔100Cent; Hauptzielkontext ohne Vollabdeckung. MA-052:187112 nur additive Geldsachsituation; Hauptzielkontext ohne Vollabdeckung. MA-053:187113 nur Einheitenbenennung und begrenzter sprachlicher Preisvergleich; Hauptzielkontext ohne Vollabdeckung.",
+      "audit_evidence": "MA-047: Hauptzielkontext Kennen; keine Vollabdeckung.1913/1915 nur teilweise in bestehender MA-003 erneut geprüft; restlicher Geldblock offen. MA-048:1916/1918 begrenzter Schreibweisenanschluss;1917 Anschlussfrage. Hauptziel weiterhin nicht vollständig abgedeckt. MA-049:1921 nur Preisvorstellung/Preisabschätzen; Hauptzielkontext ohne Vollabdeckung. MA-050:187110 nur wertgleiches Wechseln innerhalb einer Einheit; Hauptzielkontext ohne Vollabdeckung. MA-051:187111 nur Einheitenbeziehung1Euro↔100Cent; Hauptzielkontext ohne Vollabdeckung. MA-052:187112 nur additive Geldsachsituation; Hauptzielkontext ohne Vollabdeckung. MA-053:187113 nur Einheitenbenennung und begrenzter sprachlicher Preisvergleich; Hauptzielkontext ohne Vollabdeckung. MA-273 · Abschlussprüfung offen, nächster Fortsetzungspunkt.",
       "remaining_scope": ""
     },
     {

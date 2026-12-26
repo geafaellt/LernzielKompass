@@ -1,9 +1,9 @@
 {
-  "last_batch": "MA-272",
+  "last_batch": "MA-273",
   "complete": false,
   "counts": {
-    "cards": 202,
-    "cross_band": 61
+    "cards": 207,
+    "cross_band": 66
   },
   "source_plans": {
     "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
@@ -4660,8 +4660,8 @@
       "version": "2019"
     }
   },
-  "next_id": "page912_187092",
-  "next_step": "GS 1/2 ab 187092 und 187093 zu eigenen Sachaufgaben und Spielstrategien mit MA-054 und MA-055 gegen beide Bänder prüfen.",
+  "next_id": "page912_1912",
+  "next_step": "GS 1/2 ab 1912 zu Geld mit 1913 und 1915 gegen beide FSP-Bänder prüfen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -5056,7 +5056,7 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_272.json",
+  "last_review_file": "review_batch_273.json",
   "open_questions": [],
   "remaining_scopes": [
     {
@@ -5360,15 +5360,15 @@
     },
     {
       "gs_id": "page912_187092",
-      "scope": "Andere Rechenoperationen, mehrschrittige Sachaufgaben, Sachkontexte außerhalb des gewählten Naturbezugs, Nullfälle, wechselnde Fragestellungen und die vollständige GS-Zieldeckung. Das gesamte Variieren von Sachverhalten35505 wird mit einer gebildeten Sachaufgabe nicht abgedeckt. Die Rückrichtung Sachverhalt → Rechenaufgabe bleibt ein anderer Gegenstand.",
-      "status": "offen",
-      "review_file": "review_batch_045.json"
+      "scope": "Keine vollständige GS-Deckung. Der Wechsel des Sachbezugs bei gleichen Zahlen und die Auswahl der Rechenfolgen begrenzen die Übertragung. Vier Rechenarten und bis zu zwei Schritte stehen in der Bemerkung zu 35504. Keine freie Modellwahl, Restdivision oder beliebige Schrittfolge.",
+      "status": "documented_limits_not_open",
+      "review_file": "review_batch_273.json"
     },
     {
       "gs_id": "page912_187093",
-      "scope": "Muster in Spielen, arithmetische und zufallsabhängige Spielstrategien, Gewinnstrategien und ihre Verallgemeinerung, optimale Spielzüge sowie selbstständiges Beschreiben und Begründen umfassender Strategien. Der gewählte geometrische Probierweg deckt187093 und das gesamte FSP-Knobelziel nicht vollständig ab. Ein erfolgreiches Spielen oder bloßes Wiedergeben einer Spielregel genügt nicht als Nachweis des gewählten Beschreibungsziels.",
-      "status": "offen",
-      "review_file": "review_batch_046.json"
+      "scope": "Keine vollständige GS-Deckung. 37980 und 38005, 38008, 38009 belegen keine Beschreibung allgemeiner Spielmuster oder Gewinnstrategien. 37984 gehört zum Gestalten von Fantasieformen 37981. Nim und Würfelspiele sind GS-Beispiele ohne spezifischen Strategienachweis im FSP.",
+      "status": "documented_limits_not_open",
+      "review_file": "review_batch_273.json"
     },
     {
       "gs_id": "page912_1913",
@@ -9121,6 +9121,27 @@
       ],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Keine generelle Modellwahl, Preis- oder Einheitenumrechnung. Gleichungsmodell und Lösen durch Probieren sind verschiedene Anforderungen. Die Bemerkungen 37908 und 35509 belegen kein vorgeschriebenes Gleichungslöseverfahren. Keine allgemeine Funktionslehre."
+    },
+    "page912_187092": {
+      "review": "MA-273",
+      "cards": [
+        "MA-054",
+        "MA-203",
+        "MA-204",
+        "MA-205",
+        "MA-206"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine vollständige GS-Deckung. Der Wechsel des Sachbezugs bei gleichen Zahlen und die Auswahl der Rechenfolgen begrenzen die Übertragung. Vier Rechenarten und bis zu zwei Schritte stehen in der Bemerkung zu 35504. Keine freie Modellwahl, Restdivision oder beliebige Schrittfolge."
+    },
+    "page912_187093": {
+      "review": "MA-273",
+      "cards": [
+        "MA-055",
+        "MA-207"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine vollständige GS-Deckung. 37980 und 38005, 38008, 38009 belegen keine Beschreibung allgemeiner Spielmuster oder Gewinnstrategien. 37984 gehört zum Gestalten von Fantasieformen 37981. Nim und Würfelspiele sind GS-Beispiele ohne spezifischen Strategienachweis im FSP."
     }
   },
   "user_requested_priority": {
@@ -9150,15 +9171,15 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 148,
-      "closure_review_required": 108,
+      "decided_with_limits": 150,
+      "closure_review_required": 106,
       "open_connection_decision": 0,
-      "pending_row_decisions": 341,
+      "pending_row_decisions": 339,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 109,
-          "closure_review_required": 43
+          "decided_with_limits": 111,
+          "closure_review_required": 41
         },
         "3": {
           "closure_review_required": 63,
