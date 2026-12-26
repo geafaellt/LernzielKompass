@@ -1,7 +1,7 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-25.1",
-  "checked_on": "2026-12-25",
+  "version": "MA-2026-12-26.1",
+  "checked_on": "2026-12-26",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
   "areas": [
@@ -19362,6 +19362,183 @@
         "area_id": "MA-page139_35421",
         "label": "Wahlbereich 2: Zahlenzauberei",
         "notice": "Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei."
+      }
+    },
+    {
+      "id": "MA-208",
+      "subject": "Mathematik",
+      "theme": "Geldwerte aus Stückelungen erfassen und darstellen",
+      "app_area": "MA-page912_1753",
+      "status": "Begrenzter Anschluss · Zahlenraum didaktisch abgeleitet",
+      "gs_anchor": "GS 1/2 · Kennen (1912) · Geldbeträge (1913) · Euro und Cent (1915)",
+      "fsp_anchor": "FSP Lernen 1/2 · Einblick gewinnen (37913) · Einheiten (37921), Legen und Zählen (37926)",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Einblick gewinnen",
+      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Stufengleicher Teilanschluss. Legen und Zählen aus 37926 tragen das Darstellen und Erfassen. Die Kenntnis der verwendeten Nennwerte ist Voraussetzung. Die Anzahl der Geldstücke allein bestimmt den Wert nicht. GS und FSP nennen hier keine eigene Obergrenze. Die Bemerkung zu 37926 fordert die Beachtung des Zahlenraums. Bis 20 je Einheit ist für FSP aus dem übergreifenden Zahlaufbauziel 37739 didaktisch abgeleitet und für GS didaktisch gewählt. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_1912",
+        "page912_1913",
+        "page912_1915"
+      ],
+      "fsp_target_ids": [
+        "page139_37913",
+        "page139_37921",
+        "page139_37926"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1912",
+        "Q-MA-page912_1913",
+        "Q-MA-page912_1915",
+        "Q-MA-page139_37913",
+        "Q-MA-page139_37921",
+        "Q-MA-page139_37926",
+        "Q-MA-page139_37739"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "1/2"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher Teilanschluss. Legen und Zählen aus 37926 tragen das Darstellen und Erfassen. Die Kenntnis der verwendeten Nennwerte ist Voraussetzung. Die Anzahl der Geldstücke allein bestimmt den Wert nicht. GS und FSP nennen hier keine eigene Obergrenze. Die Bemerkung zu 37926 fordert die Beachtung des Zahlenraums. Bis 20 je Einheit ist für FSP aus dem übergreifenden Zahlaufbauziel 37739 didaktisch abgeleitet und für GS didaktisch gewählt. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Zusammenhang zwischen den einzelnen Nennwerten und dem Gesamtwert in einer Einheit.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind erfasst den Gesamtwert einer Stückelung und stellt einen Geldbetrag bis 20 Euro oder bis 20 Cent innerhalb derselben Einheit wertgleich dar.",
+          "criterion": "Die Nennwerte ergeben zusammen den bezeichneten Betrag. Die Einheit stimmt in beiden Richtungen. Nur ganze, nichtnegative Beträge bis 20 Euro oder bis 20 Cent innerhalb derselben Einheit. Jeder Nennwert, alle Zwischenwerte und der Gesamtwert bleiben bis 20 in dieser Einheit. Keine gemischten Einheiten, Umrechnung oder Kommaschreibweise.",
+          "status": "Didaktische Konkretisierung. GS und FSP nennen hier keine eigene Obergrenze. Die Bemerkung zu 37926 fordert die Beachtung des Zahlenraums. Bis 20 je Einheit ist für FSP aus dem übergreifenden Zahlaufbauziel 37739 didaktisch abgeleitet und für GS didaktisch gewählt."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind erfasst den Gesamtwert einer Stückelung und stellt einen Geldbetrag bis 20 Euro oder bis 20 Cent innerhalb derselben Einheit wertgleich dar.",
+          "criterion": "Die Nennwerte ergeben zusammen den bezeichneten Betrag. Die Einheit stimmt in beiden Richtungen. Nur ganze, nichtnegative Beträge bis 20 Euro oder bis 20 Cent innerhalb derselben Einheit. Jeder Nennwert, alle Zwischenwerte und der Gesamtwert bleiben bis 20 in dieser Einheit. Keine gemischten Einheiten, Umrechnung oder Kommaschreibweise.",
+          "scope_status": "derived",
+          "status": "Didaktische Konkretisierung. GS und FSP nennen hier keine eigene Obergrenze. Die Bemerkung zu 37926 fordert die Beachtung des Zahlenraums. Bis 20 je Einheit ist für FSP aus dem übergreifenden Zahlaufbauziel 37739 didaktisch abgeleitet und für GS didaktisch gewählt.",
+          "range_max": 20
+        }
+      ],
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 20 Euro oder bis 20 Cent · didaktisch abgeleitet",
+        "detail": "GS und FSP nennen hier keine eigene Obergrenze. Die Bemerkung zu 37926 fordert die Beachtung des Zahlenraums. Bis 20 je Einheit ist für FSP aus dem übergreifenden Zahlaufbauziel 37739 didaktisch abgeleitet und für GS didaktisch gewählt.",
+        "max_value": 20,
+        "source_ids": [
+          "Q-MA-page139_37926",
+          "Q-MA-page139_37739"
+        ],
+        "planning_rule": "Nur ganze, nichtnegative Beträge bis 20 Euro oder bis 20 Cent innerhalb derselben Einheit. Jeder Nennwert, alle Zwischenwerte und der Gesamtwert bleiben bis 20 in dieser Einheit. Keine gemischten Einheiten, Umrechnung oder Kommaschreibweise. Eigene Entwürfe sind fachlich zu prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "context_source_ids": [
+        "Q-MA-page139_37739"
+      ],
+      "scope_review": {
+        "batch": "MA-274",
+        "decision": "derived",
+        "target_limit_explicit": false
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (1912) · Geldbeträge (1913) · Euro und Cent (1915)",
+        "fsp": "Stufengleicher Teilanschluss. Legen und Zählen aus 37926 tragen das Darstellen und Erfassen. Die Kenntnis der verwendeten Nennwerte ist Voraussetzung. Die Anzahl der Geldstücke allein bestimmt den Wert nicht.",
+        "fsp_remark_anchors": [
+          "page139_37926"
+        ],
+        "context_only_gs_ids": [
+          "page912_1912"
+        ]
+      }
+    },
+    {
+      "id": "MA-209",
+      "subject": "Mathematik",
+      "theme": "Geldwerte in Euro-Cent-Angabe und Kommaschreibweise ordnen",
+      "app_area": "MA-page912_1753",
+      "status": "Begrenzter Anschluss · stufenübergreifend · Betragsrahmen noch festzulegen",
+      "gs_anchor": "GS 1/2 · Kennen (1912) · Geldbeträge (1913) · Euro und Cent (1915), zwei Einheiten (1916), Kommaschreibweise (1918)",
+      "fsp_anchor": "FSP Lernen 3/4 · Übertragen (35491) · Ordnen und Notieren (35492), Einheitenbeziehung (35493), Kommaschreibweise (35494)",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Übertragen",
+      "operator_relation": "GS: Kennen · FSP: Übertragen. Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. Ordnen ist in 35492 belegt. Preisvergleiche stehen in der Bemerkung. Die Verbindung mit der Kommaschreibweise aus 35494 ist didaktisch konkretisiert. FSP 1/2 nennt in 37926 keine Kommaschreibweise. Beide Pläne nennen hier keine eigene Betragsobergrenze. Der Zahlenraum bis 100 in der Bemerkung zu 35492 für Münzen und Scheine ist keine feste Grenze von 100 Euro oder 100 Cent. 1 Euro = 100 Cent ist eine Einheitenbeziehung. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_1912",
+        "page912_1913",
+        "page912_1915",
+        "page912_1916",
+        "page912_1918"
+      ],
+      "fsp_target_ids": [
+        "page139_35491",
+        "page139_35492",
+        "page139_35493",
+        "page139_35494"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1912",
+        "Q-MA-page912_1913",
+        "Q-MA-page912_1915",
+        "Q-MA-page912_1916",
+        "Q-MA-page912_1918",
+        "Q-MA-page139_35491",
+        "Q-MA-page139_35492",
+        "Q-MA-page139_35493",
+        "Q-MA-page139_35494"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. Ordnen ist in 35492 belegt. Preisvergleiche stehen in der Bemerkung. Die Verbindung mit der Kommaschreibweise aus 35494 ist didaktisch konkretisiert. FSP 1/2 nennt in 37926 keine Kommaschreibweise. Beide Pläne nennen hier keine eigene Betragsobergrenze. Der Zahlenraum bis 100 in der Bemerkung zu 35492 für Münzen und Scheine ist keine feste Grenze von 100 Euro oder 100 Cent. 1 Euro = 100 Cent ist eine Einheitenbeziehung. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Größenbeziehung zwischen Geldwerten in zwei Schreibweisen.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind ordnet Geldbeträge in Euro-Cent-Angabe und Euro-Kommaschreibweise im vorab festgelegten Zahlenraum nach ihrem Wert.",
+          "criterion": "Die Reihenfolge richtet sich zuerst nach dem Euroanteil und bei gleichen Euroanteilen nach dem Centanteil. Wertgleiche Angaben sind auch bei verschiedenen Schreibweisen als gleich erkannt. Nötige Nullen bleiben erhalten. Betragsrahmen vorab festlegen. Alle Beträge einschließlich möglicher Zwischen- und Endwerte bleiben im festgelegten Zahlenraum. Nur nichtnegative Beträge, ganze Euroanteile und normalisierte Centanteile von 0 bis 99 Cent, in Kommaschreibweise zwei Nachkommastellen. Keine Umrechnung in Gesamtcent und kein Rechnen.",
+          "status": "Didaktische Konkretisierung. Beide Pläne nennen hier keine eigene Betragsobergrenze. Der Zahlenraum bis 100 in der Bemerkung zu 35492 für Münzen und Scheine ist keine feste Grenze von 100 Euro oder 100 Cent. 1 Euro = 100 Cent ist eine Einheitenbeziehung."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind ordnet Geldbeträge in Euro-Cent-Angabe und Euro-Kommaschreibweise im vorab festgelegten Zahlenraum nach ihrem Wert.",
+          "criterion": "Die Reihenfolge richtet sich zuerst nach dem Euroanteil und bei gleichen Euroanteilen nach dem Centanteil. Wertgleiche Angaben sind auch bei verschiedenen Schreibweisen als gleich erkannt. Nötige Nullen bleiben erhalten. Betragsrahmen vorab festlegen. Alle Beträge einschließlich möglicher Zwischen- und Endwerte bleiben im festgelegten Zahlenraum. Nur nichtnegative Beträge, ganze Euroanteile und normalisierte Centanteile von 0 bis 99 Cent, in Kommaschreibweise zwei Nachkommastellen. Keine Umrechnung in Gesamtcent und kein Rechnen.",
+          "status": "Didaktische Konkretisierung. Beide Pläne nennen hier keine eigene Betragsobergrenze. Der Zahlenraum bis 100 in der Bemerkung zu 35492 für Münzen und Scheine ist keine feste Grenze von 100 Euro oder 100 Cent. 1 Euro = 100 Cent ist eine Einheitenbeziehung.",
+          "scope_status": "unspecified"
+        }
+      ],
+      "fsp_scope": {
+        "status": "unspecified",
+        "summary": "Euro-Cent-Schreibweisen · Betragsrahmen noch festzulegen",
+        "detail": "Beide Pläne nennen hier keine eigene Betragsobergrenze. Der Zahlenraum bis 100 in der Bemerkung zu 35492 für Münzen und Scheine ist keine feste Grenze von 100 Euro oder 100 Cent. 1 Euro = 100 Cent ist eine Einheitenbeziehung.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_35492",
+          "Q-MA-page139_35493",
+          "Q-MA-page139_35494"
+        ],
+        "planning_rule": "Betragsrahmen vorab festlegen. Alle Beträge einschließlich möglicher Zwischen- und Endwerte bleiben darin. Nur nichtnegative Beträge, ganze Euroanteile und normalisierte Centanteile von 0 bis 99 Cent, in Kommaschreibweise zwei Nachkommastellen. Keine Umrechnung in Gesamtcent und kein Rechnen. Eigene Entwürfe sind fachlich zu prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (1912) · Geldbeträge (1913) · Euro und Cent (1915), zwei Einheiten (1916), Kommaschreibweise (1918)",
+        "fsp": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. Ordnen ist in 35492 belegt. Preisvergleiche stehen in der Bemerkung. Die Verbindung mit der Kommaschreibweise aus 35494 ist didaktisch konkretisiert. FSP 1/2 nennt in 37926 keine Kommaschreibweise.",
+        "fsp_remark_anchors": [
+          "page139_35492",
+          "page139_35494"
+        ],
+        "context_only_gs_ids": [
+          "page912_1912"
+        ]
+      },
+      "scope_review": {
+        "batch": "MA-274",
+        "decision": "unspecified",
+        "target_limit_explicit": false
       }
     }
   ]
