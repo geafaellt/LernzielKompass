@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-26.1",
+  "version": "MA-2026-12-26.2",
   "checked_on": "2026-12-26",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2299,6 +2299,12 @@
       "id": "Q-MA-page139_35508",
       "title": "FSP Lernen Mathematik 3/4 · Lernbereich 3: Natur entdecken und erleben · Unterscheiden von wesentlichen und unwesentlichen Informationen",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35508",
+      "version": "2019"
+    },
+    {
+      "id": "Q-MA-page139_35495",
+      "title": "FSP Mathematik 3/4 · Lernbereich 2: Die Welt um mich herum",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35495",
       "version": "2019"
     }
   ],
@@ -19540,6 +19546,325 @@
         "decision": "unspecified",
         "target_limit_explicit": false
       }
+    },
+    {
+      "id": "MA-210",
+      "subject": "Mathematik",
+      "theme": "Einen Euro wertgleich in Cent wechseln",
+      "app_area": "MA-page912_1753",
+      "status": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4",
+      "gs_anchor": "GS 1/2 · Kennen (1912) · Wechseln von Geld als grundlegendes Prinzip (187110)",
+      "fsp_anchor": "FSP Lernen 3/4 · Übertragen (35491) · Darstellen, Ordnen, Wechseln, Herausgeben und Notieren von Geldbeträgen (35492) · Beziehung: 1 Euro = 100 Cent (35493)",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Übertragen",
+      "operator_relation": "GS: Kennen · FSP: Übertragen. Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35492 nennt Wechseln und 35493 die Einheitenbeziehung. Der Wechsel zwischen einer Euromünze und einer wertgleichen Centstückelung verbindet beide Ziele didaktisch. 1 Euro = 100 Cent ist in 35493 ausdrücklich belegt. Beide Zielzeilen haben keine eigene Betragsobergrenze. Der ausgewählte Geldwert ist keine allgemeine Rechengrenze. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_1912",
+        "page912_187110"
+      ],
+      "fsp_target_ids": [
+        "page139_35491",
+        "page139_35492",
+        "page139_35493"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1912",
+        "Q-MA-page912_187110",
+        "Q-MA-page139_35491",
+        "Q-MA-page139_35492",
+        "Q-MA-page139_35493"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35492 nennt Wechseln und 35493 die Einheitenbeziehung. Der Wechsel zwischen einer Euromünze und einer wertgleichen Centstückelung verbindet beide Ziele didaktisch. 1 Euro = 100 Cent ist in 35493 ausdrücklich belegt. Beide Zielzeilen haben keine eigene Betragsobergrenze. Der ausgewählte Geldwert ist keine allgemeine Rechengrenze. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Gleicher Geldwert bei unterschiedlicher Stückelung in Euro und Cent.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind wechselt eine Ein-Euro-Münze wertgleich in Centmünzen und zurück.",
+          "criterion": "Die Centstückelung besteht aus gültigen Nennwerten und ergibt zusammen genau 100 Cent. Die Rückrichtung ergibt genau 1 Euro. Nur 1 Euro und 100 Cent. Alle Centteilbeträge und Zwischensummen liegen zwischen 0 und 100 Cent. Kein Kaufpreis, kein Rückgeld und keine gemischten Stückelungen.",
+          "status": "Didaktische Konkretisierung. 1 Euro = 100 Cent ist in 35493 ausdrücklich belegt. Beide Zielzeilen haben keine eigene Betragsobergrenze. Der ausgewählte Geldwert ist keine allgemeine Rechengrenze."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind wechselt eine Ein-Euro-Münze wertgleich in Centmünzen und zurück.",
+          "criterion": "Die Centstückelung besteht aus gültigen Nennwerten und ergibt zusammen genau 100 Cent. Die Rückrichtung ergibt genau 1 Euro. Nur 1 Euro und 100 Cent. Alle Centteilbeträge und Zwischensummen liegen zwischen 0 und 100 Cent. Kein Kaufpreis, kein Rückgeld und keine gemischten Stückelungen.",
+          "status": "Didaktische Konkretisierung. 1 Euro = 100 Cent ist in 35493 ausdrücklich belegt. Beide Zielzeilen haben keine eigene Betragsobergrenze. Der ausgewählte Geldwert ist keine allgemeine Rechengrenze.",
+          "scope_status": "domain_specific"
+        }
+      ],
+      "fsp_scope": {
+        "status": "domain_specific",
+        "summary": "Wertgleicher Wechsel · 1 Euro = 100 Cent",
+        "detail": "1 Euro = 100 Cent ist in 35493 ausdrücklich belegt. Beide Zielzeilen haben keine eigene Betragsobergrenze. Der ausgewählte Geldwert ist keine allgemeine Rechengrenze.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_35493",
+          "Q-MA-page139_35492"
+        ],
+        "planning_rule": "Nur 1 Euro und 100 Cent. Alle Centteilbeträge und Zwischensummen liegen zwischen 0 und 100 Cent. Kein Kaufpreis, kein Rückgeld und keine gemischten Stückelungen. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (1912) · Wechseln von Geld als grundlegendes Prinzip (187110)",
+        "fsp": "35492 nennt Wechseln und 35493 die Einheitenbeziehung. Der Wechsel zwischen einer Euromünze und einer wertgleichen Centstückelung verbindet beide Ziele didaktisch.",
+        "fsp_remark_anchors": [],
+        "context_only_gs_ids": [
+          "page912_1912"
+        ]
+      }
+    },
+    {
+      "id": "MA-211",
+      "subject": "Mathematik",
+      "theme": "Verbleibender Geldbetrag nach einer Ausgabe",
+      "app_area": "MA-page912_1753",
+      "status": "Stufengleicher Teilanschluss",
+      "gs_anchor": "GS 1/2 · Kennen (1912) · Lösen von Sachaufgaben mit einfacher Struktur und Rechnen mit Geldwerten in Sachsituationen (187112)",
+      "fsp_anchor": "FSP Lernen 1/2 · Einblick gewinnen (37913) · Verwenden der Einheiten: Cent, Euro (€) (37921) · Rechnen mit Geldbeträgen in Sachsituationen (37927)",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Einblick gewinnen",
+      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Stufengleicher Teilanschluss. 37927 belegt Rechnen in Geldsituationen. Der bereits geklärte subtraktive Zusammenhang ist didaktisch gewählt. Die Differenzierung zum Begriff Summe begründet keine Subtraktion. Keine eigene Obergrenze der Geldzielzeilen. Bis 20 je Einheit ist für GS didaktisch gewählt und für FSP aus dem übergreifenden Rechenziel 37739 didaktisch abgeleitet. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_1912",
+        "page912_187112"
+      ],
+      "fsp_target_ids": [
+        "page139_37913",
+        "page139_37921",
+        "page139_37927"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1912",
+        "Q-MA-page912_187112",
+        "Q-MA-page139_37913",
+        "Q-MA-page139_37921",
+        "Q-MA-page139_37927",
+        "Q-MA-page139_37739"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "1/2"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher Teilanschluss. 37927 belegt Rechnen in Geldsituationen. Der bereits geklärte subtraktive Zusammenhang ist didaktisch gewählt. Die Differenzierung zum Begriff Summe begründet keine Subtraktion. Keine eigene Obergrenze der Geldzielzeilen. Bis 20 je Einheit ist für GS didaktisch gewählt und für FSP aus dem übergreifenden Rechenziel 37739 didaktisch abgeleitet. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Anfangsbetrag, Ausgabe und verbleibender Geldwert.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind bestimmt bei geklärtem Zusammenhang den Restbetrag nach einer Ausgabe bis 20 Euro oder bis 20 Cent.",
+          "criterion": "Die Ausgabe übersteigt den Anfangsbetrag nicht. Der Rest entspricht der Differenz, auch wenn nichts verbleibt. Kein Rückgeld oder Einheitenwechsel. Nur nichtnegative ganze Beträge bis 20 Euro oder bis 20 Cent. Alle Ausgangswerte, Zwischen- und Endergebnisse bleiben bis 20 in derselben Einheit. Keine Umrechnung oder Kommaschreibweise.",
+          "status": "Didaktische Konkretisierung. Keine eigene Obergrenze der Geldzielzeilen. Bis 20 je Einheit ist für GS didaktisch gewählt und für FSP aus dem übergreifenden Rechenziel 37739 didaktisch abgeleitet."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind bestimmt bei geklärtem Zusammenhang den Restbetrag nach einer Ausgabe bis 20 Euro oder bis 20 Cent.",
+          "criterion": "Die Ausgabe übersteigt den Anfangsbetrag nicht. Der Rest entspricht der Differenz, auch wenn nichts verbleibt. Kein Rückgeld oder Einheitenwechsel. Nur nichtnegative ganze Beträge bis 20 Euro oder bis 20 Cent. Alle Ausgangswerte, Zwischen- und Endergebnisse bleiben bis 20 in derselben Einheit. Keine Umrechnung oder Kommaschreibweise.",
+          "status": "Didaktische Konkretisierung. Keine eigene Obergrenze der Geldzielzeilen. Bis 20 je Einheit ist für GS didaktisch gewählt und für FSP aus dem übergreifenden Rechenziel 37739 didaktisch abgeleitet.",
+          "scope_status": "derived",
+          "range_max": 20
+        }
+      ],
+      "context_source_ids": [
+        "Q-MA-page139_37739"
+      ],
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 20 Euro oder bis 20 Cent · didaktisch abgeleitet",
+        "detail": "Keine eigene Obergrenze der Geldzielzeilen. Bis 20 je Einheit ist für GS didaktisch gewählt und für FSP aus dem übergreifenden Rechenziel 37739 didaktisch abgeleitet.",
+        "max_value": 20,
+        "source_ids": [
+          "Q-MA-page139_37739",
+          "Q-MA-page139_37927"
+        ],
+        "planning_rule": "Nur nichtnegative ganze Beträge bis 20 Euro oder bis 20 Cent. Alle Ausgangswerte, Zwischen- und Endergebnisse bleiben bis 20 in derselben Einheit. Keine Umrechnung oder Kommaschreibweise. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (1912) · Lösen von Sachaufgaben mit einfacher Struktur und Rechnen mit Geldwerten in Sachsituationen (187112)",
+        "fsp": "37927 belegt Rechnen in Geldsituationen. Der bereits geklärte subtraktive Zusammenhang ist didaktisch gewählt. Die Differenzierung zum Begriff Summe begründet keine Subtraktion.",
+        "fsp_remark_anchors": [
+          "page139_37927"
+        ],
+        "context_only_gs_ids": [
+          "page912_1912"
+        ]
+      }
+    },
+    {
+      "id": "MA-212",
+      "subject": "Mathematik",
+      "theme": "Rückgeld bei einer einfachen Zahlung",
+      "app_area": "MA-page912_1753",
+      "status": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4",
+      "gs_anchor": "GS 1/2 · Kennen (1912) · Lösen von Sachaufgaben mit einfacher Struktur und Rechnen mit Geldwerten in Sachsituationen (187112)",
+      "fsp_anchor": "FSP Lernen 3/4 · Übertragen (35491) · Darstellen, Ordnen, Wechseln, Herausgeben und Notieren von Geldbeträgen (35492) · Rechnen mit Geldbeträgen in Sachzusammenhängen (35495)",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Übertragen",
+      "operator_relation": "GS: Kennen · FSP: Übertragen. Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35492 nennt Herausgeben und 35495 Rechnen in Geldsituationen. Die Wahl der Rechenoperation steht in der Bemerkung zu 35495. Die Differenzbildung ist didaktisch konkretisiert. Keine eigene Obergrenze der Geldzielzeilen. Bis 100 je Einheit ist für GS didaktisch gewählt und für FSP aus dem übergreifenden Rechenziel 35415 didaktisch abgeleitet. Die Bemerkung zu 35492 setzt keine pauschale Euro- oder Centgrenze. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_1912",
+        "page912_187112"
+      ],
+      "fsp_target_ids": [
+        "page139_35491",
+        "page139_35492",
+        "page139_35495"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1912",
+        "Q-MA-page912_187112",
+        "Q-MA-page139_35491",
+        "Q-MA-page139_35492",
+        "Q-MA-page139_35495",
+        "Q-MA-page139_35415"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35492 nennt Herausgeben und 35495 Rechnen in Geldsituationen. Die Wahl der Rechenoperation steht in der Bemerkung zu 35495. Die Differenzbildung ist didaktisch konkretisiert. Keine eigene Obergrenze der Geldzielzeilen. Bis 100 je Einheit ist für GS didaktisch gewählt und für FSP aus dem übergreifenden Rechenziel 35415 didaktisch abgeleitet. Die Bemerkung zu 35492 setzt keine pauschale Euro- oder Centgrenze. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Zusammenhang zwischen Kaufpreis, Zahlung und Rückgeld.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind bestimmt das Rückgeld aus Zahlung und Kaufpreis bis 100 Euro oder bis 100 Cent.",
+          "criterion": "Die Zahlung deckt den Kaufpreis. Die Differenz zwischen Zahlung und Kaufpreis stimmt mit dem Rückgeld überein. Bei passender Zahlung ist das Rückgeld null. Nur nichtnegative ganze Beträge bis 100 Euro oder bis 100 Cent. Alle Ausgangswerte, Zwischen- und Endergebnisse bleiben bis 100 in derselben Einheit. Keine Umrechnung oder Kommaschreibweise.",
+          "status": "Didaktische Konkretisierung. Keine eigene Obergrenze der Geldzielzeilen. Bis 100 je Einheit ist für GS didaktisch gewählt und für FSP aus dem übergreifenden Rechenziel 35415 didaktisch abgeleitet. Die Bemerkung zu 35492 setzt keine pauschale Euro- oder Centgrenze."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind bestimmt das Rückgeld aus Zahlung und Kaufpreis bis 100 Euro oder bis 100 Cent.",
+          "criterion": "Die Zahlung deckt den Kaufpreis. Die Differenz zwischen Zahlung und Kaufpreis stimmt mit dem Rückgeld überein. Bei passender Zahlung ist das Rückgeld null. Nur nichtnegative ganze Beträge bis 100 Euro oder bis 100 Cent. Alle Ausgangswerte, Zwischen- und Endergebnisse bleiben bis 100 in derselben Einheit. Keine Umrechnung oder Kommaschreibweise.",
+          "status": "Didaktische Konkretisierung. Keine eigene Obergrenze der Geldzielzeilen. Bis 100 je Einheit ist für GS didaktisch gewählt und für FSP aus dem übergreifenden Rechenziel 35415 didaktisch abgeleitet. Die Bemerkung zu 35492 setzt keine pauschale Euro- oder Centgrenze.",
+          "scope_status": "derived",
+          "range_max": 100
+        }
+      ],
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 100 Euro oder bis 100 Cent · didaktisch abgeleitet",
+        "detail": "Keine eigene Obergrenze der Geldzielzeilen. Bis 100 je Einheit ist für GS didaktisch gewählt und für FSP aus dem übergreifenden Rechenziel 35415 didaktisch abgeleitet. Die Bemerkung zu 35492 setzt keine pauschale Euro- oder Centgrenze.",
+        "max_value": 100,
+        "source_ids": [
+          "Q-MA-page139_35415",
+          "Q-MA-page139_35495"
+        ],
+        "planning_rule": "Nur nichtnegative ganze Beträge bis 100 Euro oder bis 100 Cent. Alle Ausgangswerte, Zwischen- und Endergebnisse bleiben bis 100 in derselben Einheit. Keine Umrechnung oder Kommaschreibweise. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (1912) · Lösen von Sachaufgaben mit einfacher Struktur und Rechnen mit Geldwerten in Sachsituationen (187112)",
+        "fsp": "35492 nennt Herausgeben und 35495 Rechnen in Geldsituationen. Die Wahl der Rechenoperation steht in der Bemerkung zu 35495. Die Differenzbildung ist didaktisch konkretisiert.",
+        "fsp_remark_anchors": [
+          "page139_35495"
+        ],
+        "context_only_gs_ids": [
+          "page912_1912"
+        ]
+      },
+      "context_source_ids": [
+        "Q-MA-page139_35415"
+      ]
+    },
+    {
+      "id": "MA-213",
+      "subject": "Mathematik",
+      "theme": "Gesamtpreis gleich teurer Waren",
+      "app_area": "MA-page912_1753",
+      "status": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4",
+      "gs_anchor": "GS 1/2 · Kennen (1912) · Lösen von Sachaufgaben mit einfacher Struktur und Rechnen mit Geldwerten in Sachsituationen (187112)",
+      "fsp_anchor": "FSP Lernen 3/4 · Übertragen (35491) · Rechnen mit Geldbeträgen in Sachzusammenhängen (35495)",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Übertragen",
+      "operator_relation": "GS: Kennen · FSP: Übertragen. Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. Die Menge-Preis-Beziehung steht in der GS-Bemerkung zu 187112. 35495 belegt Geldrechnen, die Operationswahl steht in der Bemerkung. Gleiche Summanden nach 35440 unter Kennen (35439) sind eine Voraussetzung. Die Verbindung ist didaktisch gewählt. Keine eigene Obergrenze der Geldzielzeilen. Bis 100 je Einheit ist für GS didaktisch gewählt und für FSP aus dem übergreifenden Rechenziel 35415 didaktisch abgeleitet. Die Bemerkung zu 35492 setzt keine pauschale Euro- oder Centgrenze. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_1912",
+        "page912_187112"
+      ],
+      "fsp_target_ids": [
+        "page139_35491",
+        "page139_35495"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1912",
+        "Q-MA-page912_187112",
+        "Q-MA-page139_35491",
+        "Q-MA-page139_35495",
+        "Q-MA-page139_35415",
+        "Q-MA-page139_35439",
+        "Q-MA-page139_35440",
+        "Q-MA-page139_35492"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. Die Menge-Preis-Beziehung steht in der GS-Bemerkung zu 187112. 35495 belegt Geldrechnen, die Operationswahl steht in der Bemerkung. Gleiche Summanden nach 35440 unter Kennen (35439) sind eine Voraussetzung. Die Verbindung ist didaktisch gewählt. Keine eigene Obergrenze der Geldzielzeilen. Bis 100 je Einheit ist für GS didaktisch gewählt und für FSP aus dem übergreifenden Rechenziel 35415 didaktisch abgeleitet. Die Bemerkung zu 35492 setzt keine pauschale Euro- oder Centgrenze. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Anzahl gleich teurer Waren, Einzelpreis und Gesamtpreis.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind ermittelt aus der Anzahl gleich teurer Waren und dem Einzelpreis den Gesamtpreis bis 100 Euro oder bis 100 Cent.",
+          "criterion": "Der Gesamtpreis entspricht dem Produkt aus positiver ganzer Anzahl bis 100 und Einzelpreis. Die Anzahl bestimmt, wie oft derselbe positive Einzelpreis eingeht. Auch jede Teilsumme und das Produkt bleiben bis 100 in derselben Einheit. Keine Rabatte oder unterschiedlichen Einzelpreise. Nur nichtnegative ganze Beträge bis 100 Euro oder bis 100 Cent. Alle Ausgangswerte, Zwischen- und Endergebnisse bleiben bis 100 in derselben Einheit. Keine Umrechnung oder Kommaschreibweise.",
+          "status": "Didaktische Konkretisierung. Keine eigene Obergrenze der Geldzielzeilen. Bis 100 je Einheit ist für GS didaktisch gewählt und für FSP aus dem übergreifenden Rechenziel 35415 didaktisch abgeleitet. Die Bemerkung zu 35492 setzt keine pauschale Euro- oder Centgrenze."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind ermittelt aus der Anzahl gleich teurer Waren und dem Einzelpreis den Gesamtpreis bis 100 Euro oder bis 100 Cent.",
+          "criterion": "Der Gesamtpreis entspricht dem Produkt aus positiver ganzer Anzahl bis 100 und Einzelpreis. Die Anzahl bestimmt, wie oft derselbe positive Einzelpreis eingeht. Auch jede Teilsumme und das Produkt bleiben bis 100 in derselben Einheit. Keine Rabatte oder unterschiedlichen Einzelpreise. Nur nichtnegative ganze Beträge bis 100 Euro oder bis 100 Cent. Alle Ausgangswerte, Zwischen- und Endergebnisse bleiben bis 100 in derselben Einheit. Keine Umrechnung oder Kommaschreibweise.",
+          "status": "Didaktische Konkretisierung. Keine eigene Obergrenze der Geldzielzeilen. Bis 100 je Einheit ist für GS didaktisch gewählt und für FSP aus dem übergreifenden Rechenziel 35415 didaktisch abgeleitet. Die Bemerkung zu 35492 setzt keine pauschale Euro- oder Centgrenze.",
+          "scope_status": "derived",
+          "range_max": 100
+        }
+      ],
+      "fsp_scope": {
+        "status": "derived",
+        "summary": "Bis 100 Euro oder bis 100 Cent · didaktisch abgeleitet",
+        "detail": "Keine eigene Obergrenze der Geldzielzeilen. Bis 100 je Einheit ist für GS didaktisch gewählt und für FSP aus dem übergreifenden Rechenziel 35415 didaktisch abgeleitet. Die Bemerkung zu 35492 setzt keine pauschale Euro- oder Centgrenze.",
+        "max_value": 100,
+        "source_ids": [
+          "Q-MA-page139_35415",
+          "Q-MA-page139_35495"
+        ],
+        "planning_rule": "Nur nichtnegative ganze Beträge bis 100 Euro oder bis 100 Cent. Alle Ausgangswerte, Zwischen- und Endergebnisse bleiben bis 100 in derselben Einheit. Keine Umrechnung oder Kommaschreibweise. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (1912) · Lösen von Sachaufgaben mit einfacher Struktur und Rechnen mit Geldwerten in Sachsituationen (187112)",
+        "fsp": "Die Menge-Preis-Beziehung steht in der GS-Bemerkung zu 187112. 35495 belegt Geldrechnen, die Operationswahl steht in der Bemerkung. Gleiche Summanden nach 35440 unter Kennen (35439) sind eine Voraussetzung. Die Verbindung ist didaktisch gewählt.",
+        "fsp_remark_anchors": [
+          "page139_35495"
+        ],
+        "context_only_gs_ids": [
+          "page912_1912"
+        ]
+      },
+      "context_source_ids": [
+        "Q-MA-page139_35415"
+      ],
+      "prerequisite_source_ids": [
+        "Q-MA-page139_35439",
+        "Q-MA-page139_35440",
+        "Q-MA-page139_35492"
+      ]
     }
   ]
 }
