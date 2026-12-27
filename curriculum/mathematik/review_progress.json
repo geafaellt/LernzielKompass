@@ -1,9 +1,9 @@
 {
-  "last_batch": "MA-275",
+  "last_batch": "MA-276",
   "complete": false,
   "counts": {
-    "cards": 213,
-    "cross_band": 70
+    "cards": 217,
+    "cross_band": 73
   },
   "source_plans": {
     "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
@@ -4673,8 +4673,8 @@
       "version": "2019"
     }
   },
-  "next_id": "page912_1922",
-  "next_step": "GS 1/2 ab 1922 und 1923 zu Längen mit 187114 und 187115 gegen beide FSP-Bänder prüfen.",
+  "next_id": "page912_1924",
+  "next_step": "GS 1/2 ab 1924 Messen, 187118 Stützpunkte und 187119 Schätzen gegen beide FSP-Bänder prüfen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -5069,7 +5069,7 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_275.json",
+  "last_review_file": "review_batch_276.json",
   "open_questions": [],
   "remaining_scopes": [
     {
@@ -5480,8 +5480,8 @@
     },
     {
       "gs_id": "page912_1923",
-      "scope": "Erfassen und Darstellen von Längen in weiteren Formen, direkte/indirekte Vergleichsverfahren sowie weitere Zahlen- und Darstellungsbereiche. MA-004 bleibt beim Vergleich/Ordnen von Meterangaben. MA-062 ist unter187117 nur der Meter-Kommanotation zugeordnet. Messen wird gesondert unter1924 durch MA-063/064 teilweise geprüft; keine zusätzliche Zuordnung oder Erstzählung von1923. Bisherige positive Kandidaten bleiben erhalten; eine generelle Freigabe beliebiger Messwerte oder Darstellungen folgt daraus nicht.",
-      "status": "offen",
+      "scope": "Keine generelle Verfahrensbeherrschung. Bei MA-214 keine Maßzahlen. MA-216 erfordert vereinbarte positive Streckenlänge. 187116 ist bereits in MA-234 entschieden.",
+      "status": "documented_limits_not_open",
       "review": "MA-056",
       "review_history": [
         {
@@ -5492,31 +5492,35 @@
           "batch": "MA-055",
           "scope": "Erfassen und Darstellen von Längen in weiteren Formen,eigenständiges Messen/Schätzen,direkte/indirekte Vergleichsverfahren sowie weitere Zahlen- und Darstellungsbereiche. MA-004 bleibt beim Vergleich/Ordnen von Meterangaben. MA-062 prüft unter187117 nur Lesen/Notieren von Meter-Kommaangaben mit zwei Dezimalstellen; keine zusätzliche Kartenreferenz oder Erstzählung von1923. Bisherige positive Kandidaten bleiben erhalten."
         }
-      ]
+      ],
+      "review_file": "review_batch_276.json"
     },
     {
       "gs_id": "page912_187114",
-      "scope": "Millimeter, Zentimeter und Dezimeter sowie Halbierungs-/Bruchaspekt aus der GS-Bemerkung bleiben außerhalb von MA-004. FSP3/4-Zentimeter35515 und Zeichnen/Messen in ganzen cm35516 sind konkrete positive Kandidaten, unter eigenem Übertragen35511 gesondert zu prüfen. Einheitenbeziehung1m=100cm und Meter-Kommaschreibweise35518 sind keine numerische Höchstgrenze und keine automatische FSP1/2-Erweiterung. Die Karte belegt nur Meter, keine vollständige Vierer-Einheitenliste.",
-      "status": "offen",
-      "review": "MA-054"
+      "scope": "Kein direkter Beleg für Millimeter oder Dezimeter in beiden Bändern. Die Hälfte ist GS-Bemerkung ohne entsprechenden Längenbeleg. Kilometer 35519 ersetzt keine dieser Einheiten. Die Metergrenze aus der Bemerkung zu Körpern 35454 gilt nicht allgemein.",
+      "status": "documented_limits_not_open",
+      "review": "MA-054",
+      "review_file": "review_batch_276.json"
     },
     {
       "gs_id": "page912_187115",
-      "scope": "Angaben mit anderen Einheiten,weitere Darstellungen und eigenständige Auswahl einer Einheit. MA-004 bleibt beim Vergleich/Ordnen von Meterangaben im festgelegten Rahmen. MA-062 prüft unter187117 gesondert die Kommaschreibweise mit zwei Dezimalstellen; keine zusätzliche Zuordnung von187115. Gemischte Angaben187116 bleiben Anschlussfrage.",
-      "status": "offen",
+      "scope": "Keine Mischangaben oder freie Einheitenwahl. 1 m = 100 cm ist eine Einheitenbeziehung. 187120 ist separat in MA-235 entschieden.",
+      "status": "documented_limits_not_open",
       "review": "MA-055",
       "review_history": [
         {
           "batch": "MA-054",
           "scope": "Angaben mit anderen Einheiten, weitere Darstellungen und eigenständige Auswahl einer Einheit. MA-004 deckt nur Vergleichen/Ordnen von Meterangaben in einem zuvor festgelegten Zahlen- und Darstellungsbereich. Ganze Meter sind keine wörtliche Zielgrenze; Bruch-/Kommaangaben werden dadurch nicht pauschal freigegeben. Angaben mit zwei Einheiten187116 und Kommaschreibweise187117 folgen gesondert."
         }
-      ]
+      ],
+      "review_file": "review_batch_276.json"
     },
     {
       "gs_id": "page912_187117",
-      "scope": "Kommaschreibweise weiterer Längeneinheiten und anderer Stellenzahlen,sicheres Vergleichen/Ordnen in dieser Notation,selbstständiges Ermitteln der zugrundeliegenden Messwerte sowie flexible Wahl einer Darstellungsform. MA-062 deckt nur Lesen/Notieren bereits geklärter Meterangaben mit zwei Dezimalstellen innerhalb eines zuvor festgelegten Zahlenbereichs. Gemischte Angaben187116 bleiben Anschlussfrage; Umrechnen187120 und Längenrechnen187121 sind gesonderte Zielzeilen. Keine vollständige GS-Zieldeckung.",
-      "status": "offen",
-      "review": "MA-055"
+      "scope": "Keine anderen Stellenzahlen oder Einheiten. Keine Umwandlung in Gesamtzentimeter, kein selbstständiges Messen oder Rechnen. Die Beispielwerte sind keine Höchstlängen.",
+      "status": "documented_limits_not_open",
+      "review": "MA-055",
+      "review_file": "review_batch_276.json"
     },
     {
       "gs_id": "page912_1924",
@@ -9255,6 +9259,56 @@
       ],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "€ steht in 37921. Keine vollständige Schreibanforderung für € und ct oder selbstständige Umformulierung aller vier Beziehungen samt Bezugswechsel belegt. Vergleichbare Angebote erforderlich. Bis 20 je verwendeter Einheit ist für GS gewählt und für FSP 1/2 aus 37739 didaktisch abgeleitet einschließlich aller Zwischen- und Endwerte."
+    },
+    "page912_1922": {
+      "review": "MA-276",
+      "cards": [],
+      "status": "reviewed_context_with_documented_limits",
+      "remaining_scope": "Separate Entscheidungen zu Messen, Stützpunkten, Schätzen, Rechnen und Fachbegriffen bleiben eigenständig."
+    },
+    "page912_1923": {
+      "review": "MA-276",
+      "cards": [
+        "MA-004",
+        "MA-064",
+        "MA-214",
+        "MA-215",
+        "MA-216",
+        "MA-217"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine generelle Verfahrensbeherrschung. Bei MA-214 keine Maßzahlen. MA-216 erfordert vereinbarte positive Streckenlänge. 187116 ist bereits in MA-234 entschieden."
+    },
+    "page912_187114": {
+      "review": "MA-276",
+      "cards": [
+        "MA-004",
+        "MA-215",
+        "MA-216",
+        "MA-217"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Kein direkter Beleg für Millimeter oder Dezimeter in beiden Bändern. Die Hälfte ist GS-Bemerkung ohne entsprechenden Längenbeleg. Kilometer 35519 ersetzt keine dieser Einheiten. Die Metergrenze aus der Bemerkung zu Körpern 35454 gilt nicht allgemein."
+    },
+    "page912_187115": {
+      "review": "MA-276",
+      "cards": [
+        "MA-004",
+        "MA-215",
+        "MA-216",
+        "MA-217"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine Mischangaben oder freie Einheitenwahl. 1 m = 100 cm ist eine Einheitenbeziehung. 187120 ist separat in MA-235 entschieden."
+    },
+    "page912_187117": {
+      "review": "MA-276",
+      "cards": [
+        "MA-062",
+        "MA-217"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine anderen Stellenzahlen oder Einheiten. Keine Umwandlung in Gesamtzentimeter, kein selbstständiges Messen oder Rechnen. Die Beispielwerte sind keine Höchstlängen."
     }
   },
   "user_requested_priority": {
@@ -9284,15 +9338,15 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 160,
-      "closure_review_required": 96,
+      "decided_with_limits": 165,
+      "closure_review_required": 91,
       "open_connection_decision": 0,
-      "pending_row_decisions": 329,
+      "pending_row_decisions": 324,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 121,
-          "closure_review_required": 31
+          "decided_with_limits": 126,
+          "closure_review_required": 26
         },
         "3": {
           "closure_review_required": 63,

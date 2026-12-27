@@ -1301,3 +1301,9 @@ GS 1/2 ab 1921 Preisvorstellungen, anschließend 187110 bis 187113 gegen beide F
 MA-275 schließt 1921 und 187110 bis 187113 mit Teildeckung ab. MA-003 und MA-057 bis MA-061 bestätigt, MA-210 bis MA-213 ergänzt. 213 Karten, davon 143 stufengleich und 70 stufenübergreifend. 160 von 489 Zeilen entschieden. Ausstehend 334 → 329, davon 233 Erstprüfungen und 96 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 1/2 ab 1922 und 1923 zu Längen mit 187114 und 187115 gegen beide FSP-Bänder prüfen.
+
+## MA-276 · Längen vergleichen und darstellen
+
+MA-276 schließt 1922 als Kontext sowie 1923, 187114, 187115 und 187117 mit Teildeckung ab. MA-004, MA-062 und MA-064 bestätigt, MA-214 bis MA-217 ergänzt. 217 Karten, davon 144 stufengleich und 73 stufenübergreifend. 165 von 489 Zeilen entschieden. Ausstehend 329 → 324, davon 233 Erstprüfungen und 91 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 1/2 ab 1924 Messen, 187118 Stützpunkte und 187119 Schätzen gegen beide FSP-Bänder prüfen.

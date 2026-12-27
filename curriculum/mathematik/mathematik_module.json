@@ -1,7 +1,7 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-26.2",
-  "checked_on": "2026-12-26",
+  "version": "MA-2026-12-27.1",
+  "checked_on": "2026-12-27",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
   "areas": [
@@ -19865,6 +19865,336 @@
         "Q-MA-page139_35440",
         "Q-MA-page139_35492"
       ]
+    },
+    {
+      "id": "MA-214",
+      "subject": "Mathematik",
+      "theme": "Längen ohne Maßzahlen vergleichen",
+      "app_area": "MA-page912_1753",
+      "status": "Stufengleicher Teilanschluss",
+      "gs_anchor": "GS 1/2 · Kennen (1922) · Längen (1923) · Vergleich ohne Maßzahl",
+      "fsp_anchor": "FSP Lernen 1/2 · Kennen (37961) · Messen, Vergleichen und Ordnen von Längen (37967)",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Kennen",
+      "operator_relation": "GS: Kennen · FSP: Kennen. Stufengleicher Teilanschluss. Direktes und indirektes Vergleichen stehen in der GS-Bemerkung zu 1923. 37967 belegt den Vergleich, die Bemerkung nennt Vergleichswörter und willkürliche Einheiten. Die Vergleichsarten sind für FSP didaktische Konkretisierungen. Ohne Maßzahlen ist ein Zahlenraum für diese Längenbeziehung nicht maßgeblich. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_1922",
+        "page912_1923"
+      ],
+      "fsp_target_ids": [
+        "page139_37961",
+        "page139_37967"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1922",
+        "Q-MA-page912_1923",
+        "Q-MA-page139_37961",
+        "Q-MA-page139_37967"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "1/2"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher Teilanschluss. Direktes und indirektes Vergleichen stehen in der GS-Bemerkung zu 1923. 37967 belegt den Vergleich, die Bemerkung nennt Vergleichswörter und willkürliche Einheiten. Die Vergleichsarten sind für FSP didaktische Konkretisierungen. Ohne Maßzahlen ist ein Zahlenraum für diese Längenbeziehung nicht maßgeblich. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Länger, kürzer oder gleich lang bei gemeinsamem Anfangspunkt oder gleicher Bezugslänge.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind unterscheidet im Naturkontext längere, kürzere und gleich lange Ausdehnungen unmittelbar oder anhand einer gemeinsamen Bezugslänge.",
+          "criterion": "Beim direkten Vergleich stimmen die Ausgangspunkte und Richtungen überein. Beim indirekten Vergleich ist dieselbe Bezugslänge maßgeblich. Eine Rangfolge ist nur bei eindeutiger Beziehung begründet, etwa wenn eine Länge kürzer und die andere länger als die Bezugslänge ist. Nur qualitative Beziehungen ohne Messwerte, Zählung oder Rechnung.",
+          "status": "Didaktische Konkretisierung. Ohne Maßzahlen ist ein Zahlenraum für diese Längenbeziehung nicht maßgeblich."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind unterscheidet im Naturkontext längere, kürzere und gleich lange Ausdehnungen unmittelbar oder anhand einer gemeinsamen Bezugslänge.",
+          "criterion": "Beim direkten Vergleich stimmen die Ausgangspunkte und Richtungen überein. Beim indirekten Vergleich ist dieselbe Bezugslänge maßgeblich. Eine Rangfolge ist nur bei eindeutiger Beziehung begründet, etwa wenn eine Länge kürzer und die andere länger als die Bezugslänge ist. Nur qualitative Beziehungen ohne Messwerte, Zählung oder Rechnung.",
+          "scope_status": "not_applicable",
+          "status": "Didaktische Konkretisierung. Ohne Maßzahlen ist ein Zahlenraum für diese Längenbeziehung nicht maßgeblich."
+        }
+      ],
+      "fsp_scope": {
+        "status": "not_applicable",
+        "summary": "Qualitativer Vergleich · Zahlenraum nicht maßgeblich",
+        "detail": "Ohne Maßzahlen ist ein Zahlenraum für diese Längenbeziehung nicht maßgeblich.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_37967"
+        ],
+        "planning_rule": "Nur qualitative Beziehungen ohne Messwerte, Zählung oder Rechnung. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "scope_review": {
+        "batch": "MA-276",
+        "decision": "not_applicable",
+        "target_limit_explicit": false
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (1922) · Längen (1923) · Vergleich ohne Maßzahl",
+        "fsp": "Direktes und indirektes Vergleichen stehen in der GS-Bemerkung zu 1923. 37967 belegt den Vergleich, die Bemerkung nennt Vergleichswörter und willkürliche Einheiten. Die Vergleichsarten sind für FSP didaktische Konkretisierungen.",
+        "fsp_remark_anchors": [
+          "page139_37967"
+        ],
+        "context_only_gs_ids": [
+          "page912_1922"
+        ]
+      }
+    },
+    {
+      "id": "MA-215",
+      "subject": "Mathematik",
+      "theme": "Längen in ganzen Zentimetern vergleichen und ordnen",
+      "app_area": "MA-page912_1753",
+      "status": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4",
+      "gs_anchor": "GS 1/2 · Kennen (1922) · Längen (1923) · Zentimeter (187114, 187115)",
+      "fsp_anchor": "FSP Lernen 3/4 · Übertragen (35511) · Schätzen, Messen, Vergleichen und Ordnen von Längen (35514) · Einheit Zentimeter (cm), Beziehung: 1 m = 100 cm (35515)",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Übertragen",
+      "operator_relation": "GS: Kennen · FSP: Übertragen. Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35514 nennt Vergleichen und Ordnen, 35515 die Einheit Zentimeter. Ganze Zentimeter sind hier eine didaktische Auswahl. Die Beziehung zwischen Meter und Zentimeter ist keine Höchstlänge. Weder die GS- noch die FSP-Zielzeilen nennen eine numerische Obergrenze. Zahlen- und Längenbereich vorab festlegen. Die Einheiten und Stellenzahlen bestimmen keine Höchstlänge. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_1922",
+        "page912_1923",
+        "page912_187114",
+        "page912_187115"
+      ],
+      "fsp_target_ids": [
+        "page139_35511",
+        "page139_35514",
+        "page139_35515"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1922",
+        "Q-MA-page912_1923",
+        "Q-MA-page912_187114",
+        "Q-MA-page912_187115",
+        "Q-MA-page139_35511",
+        "Q-MA-page139_35514",
+        "Q-MA-page139_35515"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35514 nennt Vergleichen und Ordnen, 35515 die Einheit Zentimeter. Ganze Zentimeter sind hier eine didaktische Auswahl. Die Beziehung zwischen Meter und Zentimeter ist keine Höchstlänge. Weder die GS- noch die FSP-Zielzeilen nennen eine numerische Obergrenze. Zahlen- und Längenbereich vorab festlegen. Die Einheiten und Stellenzahlen bestimmen keine Höchstlänge. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Größenbeziehungen zwischen Längen mit derselben Einheit Zentimeter.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind vergleicht und ordnet im Umweltbezug Längen in ganzen Zentimetern im vorab festgelegten Zahlenraum.",
+          "criterion": "Die Reihenfolge stimmt mit den Längen überein. Gleiche Längen sind als gleich erkannt. Jede Angabe behält die Einheit Zentimeter. Nur ganze Zentimeter. Alle nichtnegativen Längenangaben sowie relevante Zwischen- und Endwerte bleiben im festgelegten Zahlenraum. Keine Umwandlung oder Längenrechnung.",
+          "status": "Didaktische Konkretisierung. Weder die GS- noch die FSP-Zielzeilen nennen eine numerische Obergrenze. Zahlen- und Längenbereich vorab festlegen. Die Einheiten und Stellenzahlen bestimmen keine Höchstlänge."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind vergleicht und ordnet im Umweltbezug Längen in ganzen Zentimetern im vorab festgelegten Zahlenraum.",
+          "criterion": "Die Reihenfolge stimmt mit den Längen überein. Gleiche Längen sind als gleich erkannt. Jede Angabe behält die Einheit Zentimeter. Nur ganze Zentimeter. Alle nichtnegativen Längenangaben sowie relevante Zwischen- und Endwerte bleiben im festgelegten Zahlenraum. Keine Umwandlung oder Längenrechnung.",
+          "status": "Didaktische Konkretisierung. Weder die GS- noch die FSP-Zielzeilen nennen eine numerische Obergrenze. Zahlen- und Längenbereich vorab festlegen. Die Einheiten und Stellenzahlen bestimmen keine Höchstlänge.",
+          "scope_status": "unspecified"
+        }
+      ],
+      "fsp_scope": {
+        "status": "unspecified",
+        "summary": "Ganze Zentimeter · Zahlenbereich vorab festlegen",
+        "detail": "Weder die GS- noch die FSP-Zielzeilen nennen eine numerische Obergrenze. Zahlen- und Längenbereich vorab festlegen. Die Einheiten und Stellenzahlen bestimmen keine Höchstlänge.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_35514",
+          "Q-MA-page139_35515"
+        ],
+        "planning_rule": "Nur ganze Zentimeter. Alle nichtnegativen Längenangaben sowie relevante Zwischen- und Endwerte bleiben im festgelegten Zahlenraum. Keine Umwandlung oder Längenrechnung. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (1922) · Längen (1923) · Zentimeter (187114, 187115)",
+        "fsp": "35514 nennt Vergleichen und Ordnen, 35515 die Einheit Zentimeter. Ganze Zentimeter sind hier eine didaktische Auswahl. Die Beziehung zwischen Meter und Zentimeter ist keine Höchstlänge.",
+        "fsp_remark_anchors": [],
+        "context_only_gs_ids": [
+          "page912_1922"
+        ]
+      },
+      "scope_review": {
+        "batch": "MA-276",
+        "decision": "unspecified",
+        "target_limit_explicit": false
+      }
+    },
+    {
+      "id": "MA-216",
+      "subject": "Mathematik",
+      "theme": "Eine Länge als Strecke in ganzen Zentimetern darstellen",
+      "app_area": "MA-page912_1753",
+      "status": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4",
+      "gs_anchor": "GS 1/2 · Kennen (1922) · Längen (1923) · Zentimeter (187114, 187115)",
+      "fsp_anchor": "FSP Lernen 3/4 · Übertragen (35511) · Schätzen, Messen, Vergleichen und Ordnen von Längen (35514) · Einheit Zentimeter (cm), Beziehung: 1 m = 100 cm (35515) · Zeichnen und Messen von Strecken in ganzen cm, Begrenzung durch Punkte (35516)",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Übertragen",
+      "operator_relation": "GS: Kennen · FSP: Übertragen. Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35516 belegt das Zeichnen von Strecken in ganzen Zentimetern mit Punktbegrenzung. Die Verbindung mit dem Darstellen einer Länge aus 1923 ist didaktisch eingegrenzt. Der Anschluss betrifft keine allgemeine geometrische Zeichenfertigkeit. Weder die GS- noch die FSP-Zielzeilen nennen eine numerische Obergrenze. Zahlen- und Längenbereich vorab festlegen. Die Einheiten und Stellenzahlen bestimmen keine Höchstlänge. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_1922",
+        "page912_1923",
+        "page912_187114",
+        "page912_187115"
+      ],
+      "fsp_target_ids": [
+        "page139_35511",
+        "page139_35514",
+        "page139_35515",
+        "page139_35516"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1922",
+        "Q-MA-page912_1923",
+        "Q-MA-page912_187114",
+        "Q-MA-page912_187115",
+        "Q-MA-page139_35511",
+        "Q-MA-page139_35514",
+        "Q-MA-page139_35515",
+        "Q-MA-page139_35516"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35516 belegt das Zeichnen von Strecken in ganzen Zentimetern mit Punktbegrenzung. Die Verbindung mit dem Darstellen einer Länge aus 1923 ist didaktisch eingegrenzt. Der Anschluss betrifft keine allgemeine geometrische Zeichenfertigkeit. Weder die GS- noch die FSP-Zielzeilen nennen eine numerische Obergrenze. Zahlen- und Längenbereich vorab festlegen. Die Einheiten und Stellenzahlen bestimmen keine Höchstlänge. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Übereinstimmung von Längenangabe und Abstand der beiden Endpunkte einer Strecke.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind stellt im Umweltbezug eine positive Länge in ganzen Zentimetern als punktbegrenzte Strecke dar im vorab festgelegten Zahlenraum.",
+          "criterion": "Der Abstand der beiden Endpunkte stimmt mit der angegebenen Länge in ganzen Zentimetern überein. Lage und Richtung ändern den Längenwert nicht. Nur ganze Zentimeter. Alle nichtnegativen Längenangaben sowie relevante Zwischen- und Endwerte bleiben im festgelegten Zahlenraum. Keine Umwandlung oder Längenrechnung.",
+          "status": "Didaktische Konkretisierung. Weder die GS- noch die FSP-Zielzeilen nennen eine numerische Obergrenze. Zahlen- und Längenbereich vorab festlegen. Die Einheiten und Stellenzahlen bestimmen keine Höchstlänge."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind stellt im Umweltbezug eine positive Länge in ganzen Zentimetern als punktbegrenzte Strecke dar im vorab festgelegten Zahlenraum.",
+          "criterion": "Der Abstand der beiden Endpunkte stimmt mit der angegebenen Länge in ganzen Zentimetern überein. Lage und Richtung ändern den Längenwert nicht. Nur ganze Zentimeter. Alle nichtnegativen Längenangaben sowie relevante Zwischen- und Endwerte bleiben im festgelegten Zahlenraum. Keine Umwandlung oder Längenrechnung.",
+          "status": "Didaktische Konkretisierung. Weder die GS- noch die FSP-Zielzeilen nennen eine numerische Obergrenze. Zahlen- und Längenbereich vorab festlegen. Die Einheiten und Stellenzahlen bestimmen keine Höchstlänge.",
+          "scope_status": "unspecified"
+        }
+      ],
+      "fsp_scope": {
+        "status": "unspecified",
+        "summary": "Ganze Zentimeter · Zahlenbereich vorab festlegen",
+        "detail": "Weder die GS- noch die FSP-Zielzeilen nennen eine numerische Obergrenze. Zahlen- und Längenbereich vorab festlegen. Die Einheiten und Stellenzahlen bestimmen keine Höchstlänge.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_35514",
+          "Q-MA-page139_35515",
+          "Q-MA-page139_35516"
+        ],
+        "planning_rule": "Nur ganze Zentimeter. Alle nichtnegativen Längenangaben sowie relevante Zwischen- und Endwerte bleiben im festgelegten Zahlenraum. Keine Umwandlung oder Längenrechnung. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (1922) · Längen (1923) · Zentimeter (187114, 187115)",
+        "fsp": "35516 belegt das Zeichnen von Strecken in ganzen Zentimetern mit Punktbegrenzung. Die Verbindung mit dem Darstellen einer Länge aus 1923 ist didaktisch eingegrenzt. Der Anschluss betrifft keine allgemeine geometrische Zeichenfertigkeit.",
+        "fsp_remark_anchors": [],
+        "context_only_gs_ids": [
+          "page912_1922"
+        ]
+      },
+      "scope_review": {
+        "batch": "MA-276",
+        "decision": "unspecified",
+        "target_limit_explicit": false
+      }
+    },
+    {
+      "id": "MA-217",
+      "subject": "Mathematik",
+      "theme": "Meterangaben mit zwei Dezimalstellen ordnen",
+      "app_area": "MA-page912_1753",
+      "status": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4",
+      "gs_anchor": "GS 1/2 · Kennen (1922) · Längen (1923) · Meter (187114, 187115) in Kommaschreibweise (187117)",
+      "fsp_anchor": "FSP Lernen 3/4 · Übertragen (35511) · Schätzen, Messen, Vergleichen und Ordnen von Längen (35514) · Kommaschreibweise der Einheit Meter mit zwei Dezimalstellen (35518)",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Übertragen",
+      "operator_relation": "GS: Kennen · FSP: Übertragen. Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35514 belegt Vergleichen und Ordnen, 35518 Meter mit zwei Dezimalstellen. Ihre Verbindung ist didaktisch gewählt. Die Bemerkung zu 35518 schließt Umwandlung aus. Weder die GS- noch die FSP-Zielzeilen nennen eine numerische Obergrenze. Zahlen- und Längenbereich vorab festlegen. Die Einheiten und Stellenzahlen bestimmen keine Höchstlänge. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_1922",
+        "page912_1923",
+        "page912_187114",
+        "page912_187115",
+        "page912_187117"
+      ],
+      "fsp_target_ids": [
+        "page139_35511",
+        "page139_35514",
+        "page139_35518"
+      ],
+      "source_ids": [
+        "Q-MA-page912_1922",
+        "Q-MA-page912_1923",
+        "Q-MA-page912_187114",
+        "Q-MA-page912_187115",
+        "Q-MA-page912_187117",
+        "Q-MA-page139_35511",
+        "Q-MA-page139_35514",
+        "Q-MA-page139_35518"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35514 belegt Vergleichen und Ordnen, 35518 Meter mit zwei Dezimalstellen. Ihre Verbindung ist didaktisch gewählt. Die Bemerkung zu 35518 schließt Umwandlung aus. Weder die GS- noch die FSP-Zielzeilen nennen eine numerische Obergrenze. Zahlen- und Längenbereich vorab festlegen. Die Einheiten und Stellenzahlen bestimmen keine Höchstlänge. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Größenbeziehungen zwischen gleichartig geschriebenen Meterangaben.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind vergleicht und ordnet im Umweltbezug Meterangaben mit genau zwei Dezimalstellen im vorab festgelegten Zahlenraum.",
+          "criterion": "Die Reihenfolge entspricht den Längen. Bei gleichen ganzen Metern sind zuerst die Zehntel und dann die Hundertstel entscheidend. Auch gleiche Werte und Nullen an beiden Nachkommastellen werden richtig berücksichtigt. Nur Meter mit genau zwei Dezimalstellen. Alle nichtnegativen Längenangaben sowie relevante Zwischen- und Endwerte bleiben im festgelegten Zahlenraum. Keine Umwandlung oder Längenrechnung.",
+          "status": "Didaktische Konkretisierung. Weder die GS- noch die FSP-Zielzeilen nennen eine numerische Obergrenze. Zahlen- und Längenbereich vorab festlegen. Die Einheiten und Stellenzahlen bestimmen keine Höchstlänge."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind vergleicht und ordnet im Umweltbezug Meterangaben mit genau zwei Dezimalstellen im vorab festgelegten Zahlenraum.",
+          "criterion": "Die Reihenfolge entspricht den Längen. Bei gleichen ganzen Metern sind zuerst die Zehntel und dann die Hundertstel entscheidend. Auch gleiche Werte und Nullen an beiden Nachkommastellen werden richtig berücksichtigt. Nur Meter mit genau zwei Dezimalstellen. Alle nichtnegativen Längenangaben sowie relevante Zwischen- und Endwerte bleiben im festgelegten Zahlenraum. Keine Umwandlung oder Längenrechnung.",
+          "status": "Didaktische Konkretisierung. Weder die GS- noch die FSP-Zielzeilen nennen eine numerische Obergrenze. Zahlen- und Längenbereich vorab festlegen. Die Einheiten und Stellenzahlen bestimmen keine Höchstlänge.",
+          "scope_status": "unspecified"
+        }
+      ],
+      "fsp_scope": {
+        "status": "unspecified",
+        "summary": "Meter mit zwei Dezimalstellen · Zahlenbereich vorab festlegen",
+        "detail": "Weder die GS- noch die FSP-Zielzeilen nennen eine numerische Obergrenze. Zahlen- und Längenbereich vorab festlegen. Die Einheiten und Stellenzahlen bestimmen keine Höchstlänge.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_35514",
+          "Q-MA-page139_35518"
+        ],
+        "planning_rule": "Nur Meter mit genau zwei Dezimalstellen. Alle nichtnegativen Längenangaben sowie relevante Zwischen- und Endwerte bleiben im festgelegten Zahlenraum. Keine Umwandlung oder Längenrechnung. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (1922) · Längen (1923) · Meter (187114, 187115) in Kommaschreibweise (187117)",
+        "fsp": "35514 belegt Vergleichen und Ordnen, 35518 Meter mit zwei Dezimalstellen. Ihre Verbindung ist didaktisch gewählt. Die Bemerkung zu 35518 schließt Umwandlung aus.",
+        "fsp_remark_anchors": [
+          "page139_35518"
+        ],
+        "context_only_gs_ids": [
+          "page912_1922"
+        ]
+      },
+      "scope_review": {
+        "batch": "MA-276",
+        "decision": "unspecified",
+        "target_limit_explicit": false
+      }
     }
   ]
 }
