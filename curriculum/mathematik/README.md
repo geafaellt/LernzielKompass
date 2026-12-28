@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-278
+# Mathematik-Abgleich · MA-279
 
-**Aktueller Fortsetzungspunkt MA-278** GS 1/2 ab 187123 Zeit, Uhren und Kalender (187124) gegen beide FSP-Bänder prüfen.
+**Aktueller Fortsetzungspunkt MA-279** GS 1/2 ab 187128 Zeitpunkte mit 187130 Uhrzeiten und 187131 Kalenderdatum gegen beide FSP-Bänder prüfen.
 
-MA-278 schließt 187121 und 187122 mit Teildeckung ab. MA-004 und MA-067 geprüft, MA-221 bis MA-228 ergänzt. 228 Karten, davon 149 stufengleich und 79 stufenübergreifend. 170 von 489 Zeilen entschieden. Ausstehend 321 → 319, davon 233 Erstprüfungen und 86 Abschlussprüfungen. Keine offenen Registerfragen.
+MA-279 schließt 187123 als Kontext und 187124 bis 187126 mit Teildeckung ab. MA-068 bis MA-070 geprüft, MA-229 bis MA-233 ergänzt. 233 Karten, davon 151 stufengleich und 82 stufenübergreifend. 174 von 489 Zeilen entschieden. Ausstehend 319 → 315, davon 233 Erstprüfungen und 82 Abschlussprüfungen. Keine offenen Registerfragen.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -3110,3 +3110,9 @@ GS 1/2 ab 187121 Längensachaufgaben und 187122 Fachbegriffe gegen beide FSP-Bä
 MA-278 schließt 187121 und 187122 mit Teildeckung ab. MA-004 und MA-067 geprüft, MA-221 bis MA-228 ergänzt. 228 Karten, davon 149 stufengleich und 79 stufenübergreifend. 170 von 489 Zeilen entschieden. Ausstehend 321 → 319, davon 233 Erstprüfungen und 86 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 1/2 ab 187123 Zeit, Uhren und Kalender (187124) gegen beide FSP-Bänder prüfen.
+
+## MA-279 · Uhren, Kalender und Zeitspannen
+
+MA-279 schließt 187123 als Kontext und 187124 bis 187126 mit Teildeckung ab. MA-068 bis MA-070 geprüft, MA-229 bis MA-233 ergänzt. 233 Karten, davon 151 stufengleich und 82 stufenübergreifend. 174 von 489 Zeilen entschieden. Ausstehend 319 → 315, davon 233 Erstprüfungen und 82 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 1/2 ab 187128 Zeitpunkte mit 187130 Uhrzeiten und 187131 Kalenderdatum gegen beide FSP-Bänder prüfen.

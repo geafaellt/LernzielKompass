@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-28.1",
+  "version": "MA-2026-12-28.2",
   "checked_on": "2026-12-28",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -21080,6 +21080,398 @@
         ]
       },
       "prerequisite_source_ids": []
+    },
+    {
+      "id": "MA-229",
+      "subject": "Mathematik",
+      "theme": "Volle Stunden auf verschiedenen Uhren erkennen",
+      "app_area": "MA-page912_1753",
+      "status": "Stufengleicher Teilanschluss",
+      "gs_anchor": "GS 1/2 · Kennen (187123) · Erkunden von Uhren und Kalendern als Zeitmesser (187124)",
+      "fsp_anchor": "FSP Lernen 1/2 · Einblick gewinnen in den Umgang mit der Zeit in Alltagssituationen (37986) · Ablesen und Einstellen von vollen Stunden an der Uhr (37995)",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Einblick gewinnen",
+      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Stufengleicher Teilanschluss. 37995 nennt volle Stunden, verschiedene Uhren stehen in der Bemerkung. Der Bezug auf zwei Anzeigen konkretisiert das Erkunden aus 187124. Zeitangaben und Darstellungsgenauigkeit sind fachspezifisch. Der arithmetische Zahlenraum ist keine Uhrzeitgrenze. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_187123",
+        "page912_187124"
+      ],
+      "fsp_target_ids": [
+        "page139_37986",
+        "page139_37995"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187123",
+        "Q-MA-page912_187124",
+        "Q-MA-page139_37986",
+        "Q-MA-page139_37995"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "1/2"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher Teilanschluss. 37995 nennt volle Stunden, verschiedene Uhren stehen in der Bemerkung. Der Bezug auf zwei Anzeigen konkretisiert das Erkunden aus 187124. Zeitangaben und Darstellungsgenauigkeit sind fachspezifisch. Der arithmetische Zahlenraum ist keine Uhrzeitgrenze. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Eine volle Stunde in unterschiedlichen vertrauten Anzeigen.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind erkennt dieselbe volle Stunde in zwei vertrauten Uhranzeigen.",
+          "criterion": "Die Anzeigen sind derselben Stunde im geklärten Tagesabschnitt zugeordnet. Die volle Stunde ist von einer angebrochenen Stunde unterschieden. Nur volle Stunden in vertrauten Anzeigen. Tagesabschnitt vorher klären. Keine zusätzliche 24-Stunden-Umrechnung oder Dauerberechnung.",
+          "status": "Didaktische Konkretisierung. Zeitangaben und Darstellungsgenauigkeit sind fachspezifisch. Der arithmetische Zahlenraum ist keine Uhrzeitgrenze."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind erkennt mit bedarfsgerechter Unterstützung dieselbe volle Stunde in zwei vertrauten Uhranzeigen.",
+          "criterion": "Die Anzeigen sind derselben Stunde im geklärten Tagesabschnitt zugeordnet. Die volle Stunde ist von einer angebrochenen Stunde unterschieden. Nur volle Stunden in vertrauten Anzeigen. Tagesabschnitt vorher klären. Keine zusätzliche 24-Stunden-Umrechnung oder Dauerberechnung.",
+          "scope_status": "domain_specific",
+          "status": "Didaktische Konkretisierung. Zeitangaben und Darstellungsgenauigkeit sind fachspezifisch. Der arithmetische Zahlenraum ist keine Uhrzeitgrenze."
+        }
+      ],
+      "fsp_scope": {
+        "status": "domain_specific",
+        "summary": "Volle Stunden · Tagesabschnitt geklärt",
+        "detail": "Zeitangaben und Darstellungsgenauigkeit sind fachspezifisch. Der arithmetische Zahlenraum ist keine Uhrzeitgrenze. 37995 nennt volle Stunden, verschiedene Uhren stehen in der Bemerkung. Der Bezug auf zwei Anzeigen konkretisiert das Erkunden aus 187124.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_37995"
+        ],
+        "planning_rule": "Nur volle Stunden in vertrauten Anzeigen. Tagesabschnitt vorher klären. Keine zusätzliche 24-Stunden-Umrechnung oder Dauerberechnung. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (187123) · Erkunden von Uhren und Kalendern als Zeitmesser (187124)",
+        "fsp": "37995 nennt volle Stunden, verschiedene Uhren stehen in der Bemerkung. Der Bezug auf zwei Anzeigen konkretisiert das Erkunden aus 187124.",
+        "fsp_remark_anchors": [
+          "page139_37995"
+        ],
+        "context_only_gs_ids": [
+          "page912_187123"
+        ]
+      },
+      "scope_review": {
+        "batch": "MA-279",
+        "decision": "domain_specific",
+        "target_limit_explicit": false
+      }
+    },
+    {
+      "id": "MA-230",
+      "subject": "Mathematik",
+      "theme": "Analoge und digitale Uhranzeigen einander zuordnen",
+      "app_area": "MA-page912_1753",
+      "status": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4",
+      "gs_anchor": "GS 1/2 · Kennen (187123) · Erkunden von Uhren und Kalendern als Zeitmesser (187124)",
+      "fsp_anchor": "FSP Lernen 3/4 · Anwenden von Zeitvorstellungen auf das Planen der eigenen Zeit (35539) · minutengenaues Ablesen der Uhr (35549)",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Anwenden",
+      "operator_relation": "GS: Kennen · FSP: Anwenden. Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35549 verlangt minutengenaues Ablesen. Analog- und Digitalanzeigen stehen wie bei GS 187124 in der Bemerkung. Die einander entsprechenden Anzeigen sind eine didaktische Verbindung beider Darstellungen. Zeitangaben und Darstellungsgenauigkeit sind fachspezifisch. Der arithmetische Zahlenraum ist keine Uhrzeitgrenze. Keine vollständige GS-Zieldeckung. Das GS-Raster ist aus der gesonderten Zeile 187130 didaktisch gewählt. 187124 legt keine Genauigkeit fest. FSP 35549 verlangt minutengenaues Ablesen.",
+      "gs_target_ids": [
+        "page912_187123",
+        "page912_187124"
+      ],
+      "fsp_target_ids": [
+        "page139_35539",
+        "page139_35549"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187123",
+        "Q-MA-page912_187124",
+        "Q-MA-page139_35539",
+        "Q-MA-page139_35549"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35549 verlangt minutengenaues Ablesen. Analog- und Digitalanzeigen stehen wie bei GS 187124 in der Bemerkung. Die einander entsprechenden Anzeigen sind eine didaktische Verbindung beider Darstellungen. Zeitangaben und Darstellungsgenauigkeit sind fachspezifisch. Der arithmetische Zahlenraum ist keine Uhrzeitgrenze. Keine vollständige GS-Zieldeckung. Das GS-Raster ist aus der gesonderten Zeile 187130 didaktisch gewählt. 187124 legt keine Genauigkeit fest. FSP 35549 verlangt minutengenaues Ablesen.",
+      "shared_object_suggestion": "Derselbe Zeitpunkt in analoger und digitaler Darstellung.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind erkennt bei einer vertrauten Alltagssituation denselben Zeitpunkt in einer analogen und einer digitalen Anzeige auf dem Fünf-Minuten-Raster.",
+          "criterion": "Stunde und Minute stimmen überein. Die Zuordnung berücksichtigt den Tagesabschnitt, sodass gleiche Zeigerstellungen am Vor- und Nachmittag unterschieden bleiben. Nur vertraute Uhrzeiten auf dem Fünf-Minuten-Raster bei geklärtem Tagesabschnitt.",
+          "status": "Didaktische Konkretisierung. Zeitangaben und Darstellungsgenauigkeit sind fachspezifisch. Der arithmetische Zahlenraum ist keine Uhrzeitgrenze."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind erkennt bei einer neuen Situation der eigenen Zeitplanung denselben Zeitpunkt in einer analogen und einer digitalen Anzeige auf die Minute genau.",
+          "criterion": "Stunde und Minute stimmen überein. Die Zuordnung berücksichtigt den Tagesabschnitt, sodass gleiche Zeigerstellungen am Vor- und Nachmittag unterschieden bleiben. Minutengenaue Zeitpunkte bei geklärtem Tagesabschnitt. Keine Sekunden oder Dauerrechnung. Die Genauigkeit des FSP-Ziels geht über das gesonderte GS-Fünf-Minuten-Raster hinaus.",
+          "scope_status": "domain_specific",
+          "status": "Didaktische Konkretisierung. Zeitangaben und Darstellungsgenauigkeit sind fachspezifisch. Der arithmetische Zahlenraum ist keine Uhrzeitgrenze."
+        }
+      ],
+      "fsp_scope": {
+        "status": "domain_specific",
+        "summary": "Minutengenaue Anzeigen · Tagesabschnitt geklärt",
+        "detail": "Zeitangaben und Darstellungsgenauigkeit sind fachspezifisch. Der arithmetische Zahlenraum ist keine Uhrzeitgrenze. 35549 verlangt minutengenaues Ablesen. Analog- und Digitalanzeigen stehen wie bei GS 187124 in der Bemerkung. Die einander entsprechenden Anzeigen sind eine didaktische Verbindung beider Darstellungen.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_35549"
+        ],
+        "planning_rule": "Minutengenaue Zeitpunkte bei geklärtem Tagesabschnitt. Keine Sekunden oder Dauerrechnung. Die Genauigkeit des FSP-Ziels geht über das gesonderte GS-Fünf-Minuten-Raster hinaus. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (187123) · Erkunden von Uhren und Kalendern als Zeitmesser (187124)",
+        "fsp": "35549 verlangt minutengenaues Ablesen. Analog- und Digitalanzeigen stehen wie bei GS 187124 in der Bemerkung. Die einander entsprechenden Anzeigen sind eine didaktische Verbindung beider Darstellungen.",
+        "fsp_remark_anchors": [
+          "page139_35549"
+        ],
+        "context_only_gs_ids": [
+          "page912_187123"
+        ]
+      },
+      "scope_review": {
+        "batch": "MA-279",
+        "decision": "domain_specific",
+        "target_limit_explicit": false
+      }
+    },
+    {
+      "id": "MA-231",
+      "subject": "Mathematik",
+      "theme": "Dauern bei gemeinsamem Beginn vergleichen",
+      "app_area": "MA-page912_1753",
+      "status": "Stufengleicher Teilanschluss",
+      "gs_anchor": "GS 1/2 · Kennen (187123) · Erfassen, Vergleichen, Ordnen und Darstellen von Zeitspannen (187125)",
+      "fsp_anchor": "FSP Lernen 1/2 · Einblick gewinnen in den Umgang mit der Zeit in Alltagssituationen (37986) · Einteilen der Zeit im Tages- und Wochenablauf (37989) · Dauer von Ereignissen, deren Anfang und Ende (37994)",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Einblick gewinnen",
+      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Stufengleicher Teilanschluss. 37994 nennt Dauer, Anfang und Ende. Zeitgefühl steht bei 37989 in der Bemerkung. Der qualitative Vergleich bei gemeinsamem Beginn ist ein vorbereitender didaktischer Teilanschluss. Für den qualitativen Vergleich ist kein Zahlenraum maßgeblich. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_187123",
+        "page912_187125"
+      ],
+      "fsp_target_ids": [
+        "page139_37986",
+        "page139_37989",
+        "page139_37994"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187123",
+        "Q-MA-page912_187125",
+        "Q-MA-page139_37986",
+        "Q-MA-page139_37989",
+        "Q-MA-page139_37994"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "1/2"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher Teilanschluss. 37994 nennt Dauer, Anfang und Ende. Zeitgefühl steht bei 37989 in der Bemerkung. Der qualitative Vergleich bei gemeinsamem Beginn ist ein vorbereitender didaktischer Teilanschluss. Für den qualitativen Vergleich ist kein Zahlenraum maßgeblich. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Zusammenhang zwischen gemeinsamem Beginn, Endreihenfolge und Dauer.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind unterscheidet bei zwei gleichzeitig begonnenen Ereignissen, welches länger dauert oder ob beide gleich lange dauern.",
+          "criterion": "Bei gleichem Beginn entspricht das spätere Ende der längeren Dauer. Bei gleichzeitigem Ende sind beide Dauern gleich. Nur gemeinsam beginnende Ereignisse mit eindeutigem Ende. Keine Maßzahlen, Zeitrechnung oder Übertragung auf verschiedene Anfangszeiten.",
+          "status": "Didaktische Konkretisierung. Für den qualitativen Vergleich ist kein Zahlenraum maßgeblich."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind unterscheidet mit bedarfsgerechter Unterstützung bei zwei gleichzeitig begonnenen Ereignissen, welches länger dauert oder ob beide gleich lange dauern.",
+          "criterion": "Bei gleichem Beginn entspricht das spätere Ende der längeren Dauer. Bei gleichzeitigem Ende sind beide Dauern gleich. Nur gemeinsam beginnende Ereignisse mit eindeutigem Ende. Keine Maßzahlen, Zeitrechnung oder Übertragung auf verschiedene Anfangszeiten.",
+          "scope_status": "not_applicable",
+          "status": "Didaktische Konkretisierung. Für den qualitativen Vergleich ist kein Zahlenraum maßgeblich."
+        }
+      ],
+      "fsp_scope": {
+        "status": "not_applicable",
+        "summary": "Gleichzeitiger Beginn · ohne Maßzahlen",
+        "detail": "Für den qualitativen Vergleich ist kein Zahlenraum maßgeblich. 37994 nennt Dauer, Anfang und Ende. Zeitgefühl steht bei 37989 in der Bemerkung. Der qualitative Vergleich bei gemeinsamem Beginn ist ein vorbereitender didaktischer Teilanschluss.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_37989",
+          "Q-MA-page139_37994"
+        ],
+        "planning_rule": "Nur gemeinsam beginnende Ereignisse mit eindeutigem Ende. Keine Maßzahlen, Zeitrechnung oder Übertragung auf verschiedene Anfangszeiten. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (187123) · Erfassen, Vergleichen, Ordnen und Darstellen von Zeitspannen (187125)",
+        "fsp": "37994 nennt Dauer, Anfang und Ende. Zeitgefühl steht bei 37989 in der Bemerkung. Der qualitative Vergleich bei gemeinsamem Beginn ist ein vorbereitender didaktischer Teilanschluss.",
+        "fsp_remark_anchors": [
+          "page139_37989"
+        ],
+        "context_only_gs_ids": [
+          "page912_187123"
+        ]
+      },
+      "scope_review": {
+        "batch": "MA-279",
+        "decision": "not_applicable",
+        "target_limit_explicit": false
+      }
+    },
+    {
+      "id": "MA-232",
+      "subject": "Mathematik",
+      "theme": "Zeitspannen in vollen Stunden ordnen",
+      "app_area": "MA-page912_1753",
+      "status": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4",
+      "gs_anchor": "GS 1/2 · Kennen (187123) · Erfassen, Vergleichen, Ordnen und Darstellen von Zeitspannen (187125) · Minuten und Stunden (187126)",
+      "fsp_anchor": "FSP Lernen 3/4 · Anwenden von Zeitvorstellungen auf das Planen der eigenen Zeit (35539) · Zeitspannen schätzen, vergleichen und berechnen, Zeitpunkt bestimmen (35552)",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Anwenden",
+      "operator_relation": "GS: Kennen · FSP: Anwenden. Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35552 belegt Vergleichen. Volle Stunden stehen in der Bemerkung. Das Ordnen mehrerer Dauern ist daraus didaktisch abgeleitet. Keine numerische Höchstdauer in den Zielzeilen. Zahlenbereich vorab festlegen. Die Beziehung 1 h = 60 min ist keine Dauergrenze. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_187123",
+        "page912_187125",
+        "page912_187126"
+      ],
+      "fsp_target_ids": [
+        "page139_35539",
+        "page139_35552"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187123",
+        "Q-MA-page912_187125",
+        "Q-MA-page912_187126",
+        "Q-MA-page139_35539",
+        "Q-MA-page139_35552"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35552 belegt Vergleichen. Volle Stunden stehen in der Bemerkung. Das Ordnen mehrerer Dauern ist daraus didaktisch abgeleitet. Keine numerische Höchstdauer in den Zielzeilen. Zahlenbereich vorab festlegen. Die Beziehung 1 h = 60 min ist keine Dauergrenze. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Reihenfolge mehrerer bekannter Dauern in ganzen Stunden.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind ordnet bei einer vertrauten Alltagssituation mehrere bekannte Zeitspannen in vollen Stunden im vorab festgelegten Zahlenraum nach ihrer Dauer.",
+          "criterion": "Die Reihenfolge stimmt auch über benachbarte Angaben hinaus. Gleiche Dauern sind als gleich erkannt. Die Angaben bezeichnen Zeitspannen und keine Uhrzeiten. Nur nichtnegative ganze Stundendauern. Alle Angaben sowie relevante Zwischen- und Endwerte bleiben im festgelegten Zahlenraum. Keine Berechnung, Umrechnung oder Bruchstunden.",
+          "status": "Didaktische Konkretisierung. Keine numerische Höchstdauer in den Zielzeilen. Zahlenbereich vorab festlegen. Die Beziehung 1 h = 60 min ist keine Dauergrenze."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind ordnet bei einer neuen Situation der eigenen Zeitplanung mehrere bekannte Zeitspannen in vollen Stunden im vorab festgelegten Zahlenraum nach ihrer Dauer.",
+          "criterion": "Die Reihenfolge stimmt auch über benachbarte Angaben hinaus. Gleiche Dauern sind als gleich erkannt. Die Angaben bezeichnen Zeitspannen und keine Uhrzeiten. Nur nichtnegative ganze Stundendauern. Alle Angaben sowie relevante Zwischen- und Endwerte bleiben im festgelegten Zahlenraum. Keine Berechnung, Umrechnung oder Bruchstunden.",
+          "scope_status": "unspecified",
+          "status": "Didaktische Konkretisierung. Keine numerische Höchstdauer in den Zielzeilen. Zahlenbereich vorab festlegen. Die Beziehung 1 h = 60 min ist keine Dauergrenze."
+        }
+      ],
+      "fsp_scope": {
+        "status": "unspecified",
+        "summary": "Volle Stunden · Zahlenbereich vorab festlegen",
+        "detail": "Keine numerische Höchstdauer in den Zielzeilen. Zahlenbereich vorab festlegen. Die Beziehung 1 h = 60 min ist keine Dauergrenze. 35552 belegt Vergleichen. Volle Stunden stehen in der Bemerkung. Das Ordnen mehrerer Dauern ist daraus didaktisch abgeleitet.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_35552"
+        ],
+        "planning_rule": "Nur nichtnegative ganze Stundendauern. Alle Angaben sowie relevante Zwischen- und Endwerte bleiben im festgelegten Zahlenraum. Keine Berechnung, Umrechnung oder Bruchstunden. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (187123) · Erfassen, Vergleichen, Ordnen und Darstellen von Zeitspannen (187125) · Minuten und Stunden (187126)",
+        "fsp": "35552 belegt Vergleichen. Volle Stunden stehen in der Bemerkung. Das Ordnen mehrerer Dauern ist daraus didaktisch abgeleitet.",
+        "fsp_remark_anchors": [
+          "page139_35552"
+        ],
+        "context_only_gs_ids": [
+          "page912_187123"
+        ]
+      },
+      "scope_review": {
+        "batch": "MA-279",
+        "decision": "unspecified",
+        "target_limit_explicit": false
+      }
+    },
+    {
+      "id": "MA-233",
+      "subject": "Mathematik",
+      "theme": "Eine bekannte Dauer in Minuten angeben",
+      "app_area": "MA-page912_1753",
+      "status": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4",
+      "gs_anchor": "GS 1/2 · Kennen (187123) · Erfassen, Vergleichen, Ordnen und Darstellen von Zeitspannen (187125) · Minuten und Stunden (187126)",
+      "fsp_anchor": "FSP Lernen 3/4 · Anwenden von Zeitvorstellungen auf das Planen der eigenen Zeit (35539) · Beziehung: 1 Stunde (h) = 60 Minuten (min) (35547)",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Anwenden",
+      "operator_relation": "GS: Kennen · FSP: Anwenden. Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35547 nennt die Beziehung zwischen Stunde und Minute. Das Messen nach Stunden und Minuten steht in der Bemerkung. Die Darstellung eines bekannten Minutenwerts ist eine didaktische Eingrenzung dieses Bezugs. Keine numerische Höchstdauer in den Zielzeilen. Zahlenbereich vorab festlegen. Die Beziehung 1 h = 60 min ist keine Dauergrenze. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_187123",
+        "page912_187125",
+        "page912_187126"
+      ],
+      "fsp_target_ids": [
+        "page139_35539",
+        "page139_35547"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187123",
+        "Q-MA-page912_187125",
+        "Q-MA-page912_187126",
+        "Q-MA-page139_35539",
+        "Q-MA-page139_35547"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35547 nennt die Beziehung zwischen Stunde und Minute. Das Messen nach Stunden und Minuten steht in der Bemerkung. Die Darstellung eines bekannten Minutenwerts ist eine didaktische Eingrenzung dieses Bezugs. Keine numerische Höchstdauer in den Zielzeilen. Zahlenbereich vorab festlegen. Die Beziehung 1 h = 60 min ist keine Dauergrenze. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Maßzahl und Einheit einer bereits geklärten Minutendauer.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind gibt für eine neue Situation der eigenen Zeitplanung eine bereits geklärte Dauer im vorab festgelegten Zahlenraum in ganzen Minuten an.",
+          "criterion": "Die Maßzahl bleibt erhalten und ist der Einheit Minuten zugeordnet. Die Angabe bezeichnet die Dauer des Ereignisses und keinen Zeitpunkt. Nur bekannte nichtnegative ganzzahlige Minutendauern. Alle Angaben sowie relevante Zwischen- und Endwerte bleiben im festgelegten Zahlenraum. Keine zusätzliche Messung, Umrechnung oder Minutenrechnung.",
+          "status": "Didaktische Konkretisierung. Keine numerische Höchstdauer in den Zielzeilen. Zahlenbereich vorab festlegen. Die Beziehung 1 h = 60 min ist keine Dauergrenze."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind gibt für eine neue Situation der eigenen Zeitplanung eine bereits geklärte Dauer im vorab festgelegten Zahlenraum in ganzen Minuten an.",
+          "criterion": "Die Maßzahl bleibt erhalten und ist der Einheit Minuten zugeordnet. Die Angabe bezeichnet die Dauer des Ereignisses und keinen Zeitpunkt. Nur bekannte nichtnegative ganzzahlige Minutendauern. Alle Angaben sowie relevante Zwischen- und Endwerte bleiben im festgelegten Zahlenraum. Keine zusätzliche Messung, Umrechnung oder Minutenrechnung.",
+          "scope_status": "unspecified",
+          "status": "Didaktische Konkretisierung. Keine numerische Höchstdauer in den Zielzeilen. Zahlenbereich vorab festlegen. Die Beziehung 1 h = 60 min ist keine Dauergrenze."
+        }
+      ],
+      "fsp_scope": {
+        "status": "unspecified",
+        "summary": "Ganze Minuten · Zahlenbereich vorab festlegen",
+        "detail": "Keine numerische Höchstdauer in den Zielzeilen. Zahlenbereich vorab festlegen. Die Beziehung 1 h = 60 min ist keine Dauergrenze. 35547 nennt die Beziehung zwischen Stunde und Minute. Das Messen nach Stunden und Minuten steht in der Bemerkung. Die Darstellung eines bekannten Minutenwerts ist eine didaktische Eingrenzung dieses Bezugs.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_35547"
+        ],
+        "planning_rule": "Nur bekannte nichtnegative ganzzahlige Minutendauern. Alle Angaben sowie relevante Zwischen- und Endwerte bleiben im festgelegten Zahlenraum. Keine zusätzliche Messung, Umrechnung oder Minutenrechnung. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (187123) · Erfassen, Vergleichen, Ordnen und Darstellen von Zeitspannen (187125) · Minuten und Stunden (187126)",
+        "fsp": "35547 nennt die Beziehung zwischen Stunde und Minute. Das Messen nach Stunden und Minuten steht in der Bemerkung. Die Darstellung eines bekannten Minutenwerts ist eine didaktische Eingrenzung dieses Bezugs.",
+        "fsp_remark_anchors": [
+          "page139_35547"
+        ],
+        "context_only_gs_ids": [
+          "page912_187123"
+        ]
+      },
+      "scope_review": {
+        "batch": "MA-279",
+        "decision": "unspecified",
+        "target_limit_explicit": false
+      }
     }
   ]
 }

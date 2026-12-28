@@ -1,9 +1,9 @@
 {
-  "last_batch": "MA-278",
+  "last_batch": "MA-279",
   "complete": false,
   "counts": {
-    "cards": 228,
-    "cross_band": 79
+    "cards": 233,
+    "cross_band": 82
   },
   "source_plans": {
     "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
@@ -4699,8 +4699,8 @@
       "remarks": "Experimentieren mit Schrittlänge, Daumenbreite, Handspanne, Armlänge länger, kürzer, gleich lang"
     }
   },
-  "next_id": "page912_187123",
-  "next_step": "GS 1/2 ab 187123 Zeit, Uhren und Kalender (187124) gegen beide FSP-Bänder prüfen.",
+  "next_id": "page912_187128",
+  "next_step": "GS 1/2 ab 187128 Zeitpunkte mit 187130 Uhrzeiten und 187131 Kalenderdatum gegen beide FSP-Bänder prüfen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -5095,7 +5095,7 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_278.json",
+  "last_review_file": "review_batch_279.json",
   "open_questions": [],
   "remaining_scopes": [
     {
@@ -5585,21 +5585,24 @@
     },
     {
       "gs_id": "page912_187124",
-      "scope": "Weiteres Erkunden von Aufbau und Funktionsweise von Uhren und Kalendern,Unterschiede analoger/digitaler Anzeigen,Kalenderstrukturen und Jahreskreis sowie Zeitdauerbegriff durch Beobachten/Vergleichen von Vorgängen. MA-068 deckt nur die Bedeutung einer bereits vertrauten Zeitangabe. Ablesen/Einstellen voller Stunden37995 unter Einblick37986 und3/4-minutengenaues Ablesen35549 unter Anwenden35539 sind positive weiterführende Bezüge,keine pauschalen Nichtanschlüsse. Die späteren GS-Zeilen zu Zeitpunkten187128/187130,Datum187131 und Zeitspannen werden dadurch nicht vorweggenommen.",
-      "status": "offen",
-      "review": "MA-062"
+      "scope": "Keine Funktionslehre der Zeitmesser. Tages- und Wochenablauf 37989 und Kalenderbeispiel 35461 belegen weder Kalenderaufbau noch Jahreskreis. Die Dauerbeobachtung gehört zur Bemerkung und ist bei 187125 konkretisiert. 187130 und 187131 separat prüfen.",
+      "status": "documented_limits_not_open",
+      "review": "MA-062",
+      "review_file": "review_batch_279.json"
     },
     {
       "gs_id": "page912_187125",
-      "scope": "Weitere Vergleichs-,Ordnungs- und Darstellungsformen von Zeitspannen,Minuten und andere Einheiten,Bruchanteile sowie selbstständiges Ermitteln der Dauern. MA-069 nur qualitative Dauer zwischen Anfang/Ende;MA-070 nur Vergleich zweier bekannter Ganzstundendauern im eigenen Zeitplanungskontext. Keine vollständige GS-Zieldeckung. FSP1/2-Zeitgefühl37989 und Dauer37994 bleiben positive weitere Bezüge;kein pauschaler Nichtanschluss für andere Dauervergleiche.",
-      "status": "offen",
-      "review": "MA-063"
+      "scope": "Keine beliebigen Anfangszeiten beim qualitativen Vergleich. Keine allgemeine Darstellung von Zeitspannen, Bruchanteilen oder selbstständige Dauerermittlung. Umgangssprachliche Viertelstunden bei 37995 betreffen Uhrzeiten. 187127 bereits MA-236 entschieden.",
+      "status": "documented_limits_not_open",
+      "review": "MA-063",
+      "review_file": "review_batch_279.json"
     },
     {
       "gs_id": "page912_187126",
-      "scope": "Minutenangaben und Vergleichen/Ordnen/Darstellen von Minutendauern sowie weitere Stunden-Darstellungen. MA-070 deckt nur bekannte Zeitspannen in vollen Stunden. FSP35547 nennt1h=60min und Messen nach Stunden/Minuten als positiven Gegenbezug;das belegt nicht automatisch sämtliche Dauernvergleiche. Minutengenaues Uhrlesen35549 bleibt Zeitpunktkompetenz und ersetzt keine Minutendauerprüfung.",
-      "status": "offen",
-      "review": "MA-063"
+      "scope": "Kein allgemeiner Minutenvergleich aus dem minutengenauen Uhrlesen 35549. Keine Bruchstunden, Mischangaben, eigenständige Messung, Umrechnung oder Rechnung. Die Einheitenbeziehung ist keine Höchstdauer.",
+      "status": "documented_limits_not_open",
+      "review": "MA-063",
+      "review_file": "review_batch_279.json"
     },
     {
       "gs_id": "page912_187128",
@@ -9392,6 +9395,44 @@
       ],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Kein direkter Beleg für Millimeter, Dezimeter und ihre Zeichen in beiden Bändern. 35514 und 35518 tragen keine vollständige flexible Vergleichssprache oder selbstständige Schreibanforderung für alle Kürzel. Zahlenbereich vorab festlegen, keine numerische Grenze aus der Einheitengleichheit ableiten."
+    },
+    "page912_187123": {
+      "review": "MA-279",
+      "cards": [],
+      "status": "reviewed_context_with_documented_limits",
+      "remaining_scope": "Keine vollständige Alltagsdeckung. Zeitpunkte, Kalendertag, Messung und Berechnung sind eigene Zeilen. Keine zusätzliche Inhaltskarte."
+    },
+    "page912_187124": {
+      "review": "MA-279",
+      "cards": [
+        "MA-068",
+        "MA-229",
+        "MA-230"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine Funktionslehre der Zeitmesser. Tages- und Wochenablauf 37989 und Kalenderbeispiel 35461 belegen weder Kalenderaufbau noch Jahreskreis. Die Dauerbeobachtung gehört zur Bemerkung und ist bei 187125 konkretisiert. 187130 und 187131 separat prüfen."
+    },
+    "page912_187125": {
+      "review": "MA-279",
+      "cards": [
+        "MA-069",
+        "MA-070",
+        "MA-231",
+        "MA-232",
+        "MA-233"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine beliebigen Anfangszeiten beim qualitativen Vergleich. Keine allgemeine Darstellung von Zeitspannen, Bruchanteilen oder selbstständige Dauerermittlung. Umgangssprachliche Viertelstunden bei 37995 betreffen Uhrzeiten. 187127 bereits MA-236 entschieden."
+    },
+    "page912_187126": {
+      "review": "MA-279",
+      "cards": [
+        "MA-070",
+        "MA-232",
+        "MA-233"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Kein allgemeiner Minutenvergleich aus dem minutengenauen Uhrlesen 35549. Keine Bruchstunden, Mischangaben, eigenständige Messung, Umrechnung oder Rechnung. Die Einheitenbeziehung ist keine Höchstdauer."
     }
   },
   "user_requested_priority": {
@@ -9421,15 +9462,15 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 170,
-      "closure_review_required": 86,
+      "decided_with_limits": 174,
+      "closure_review_required": 82,
       "open_connection_decision": 0,
-      "pending_row_decisions": 319,
+      "pending_row_decisions": 315,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 131,
-          "closure_review_required": 21
+          "decided_with_limits": 135,
+          "closure_review_required": 17
         },
         "3": {
           "closure_review_required": 63,
