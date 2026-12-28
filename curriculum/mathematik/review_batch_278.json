@@ -219,8 +219,17 @@
     ]
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-278",
+    "status": "published_and_verified",
+    "commit": "90d20c9daa932fd15365ddfc1e9f35e0ed29a4a2",
+    "branch": "main",
+    "pages_run": 52248663589,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.534"
+    "app_version": "1.534",
+    "live_sha256": "6b9199fc8c737dd06d3c29d324f0c0c79c0c50ae3003a26b88a548f2ff9d2966",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Live MA-004, MA-067 und MA-221 bis MA-228 für Klasse 1 und 2 bis zur Planung per Tastatur bestanden.",
+    "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   }
 }
