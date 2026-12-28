@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-277
+# Mathematik-Abgleich · MA-278
 
-**Aktueller Fortsetzungspunkt MA-277** GS 1/2 ab 187121 Längensachaufgaben und 187122 Fachbegriffe gegen beide FSP-Bänder prüfen. 187120 ist in MA-235 entschieden.
+**Aktueller Fortsetzungspunkt MA-278** GS 1/2 ab 187123 Zeit, Uhren und Kalender (187124) gegen beide FSP-Bänder prüfen.
 
-MA-277 schließt 1924, 187118 und 187119 mit Teildeckung ab. MA-063 bis MA-066 geprüft, MA-218 bis MA-220 ergänzt. 220 Karten, davon 145 stufengleich und 75 stufenübergreifend. 168 von 489 Zeilen entschieden. Ausstehend 324 → 321, davon 233 Erstprüfungen und 88 Abschlussprüfungen. Keine offenen Registerfragen.
+MA-278 schließt 187121 und 187122 mit Teildeckung ab. MA-004 und MA-067 geprüft, MA-221 bis MA-228 ergänzt. 228 Karten, davon 149 stufengleich und 79 stufenübergreifend. 170 von 489 Zeilen entschieden. Ausstehend 321 → 319, davon 233 Erstprüfungen und 86 Abschlussprüfungen. Keine offenen Registerfragen.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -3104,3 +3104,9 @@ GS 1/2 ab 1924 Messen, 187118 Stützpunkte und 187119 Schätzen gegen beide FSP-
 MA-277 schließt 1924, 187118 und 187119 mit Teildeckung ab. MA-063 bis MA-066 geprüft, MA-218 bis MA-220 ergänzt. 220 Karten, davon 145 stufengleich und 75 stufenübergreifend. 168 von 489 Zeilen entschieden. Ausstehend 324 → 321, davon 233 Erstprüfungen und 88 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 1/2 ab 187121 Längensachaufgaben und 187122 Fachbegriffe gegen beide FSP-Bänder prüfen. 187120 ist in MA-235 entschieden.
+
+## MA-278 · Längensachaufgaben und Fachbegriffe
+
+MA-278 schließt 187121 und 187122 mit Teildeckung ab. MA-004 und MA-067 geprüft, MA-221 bis MA-228 ergänzt. 228 Karten, davon 149 stufengleich und 79 stufenübergreifend. 170 von 489 Zeilen entschieden. Ausstehend 321 → 319, davon 233 Erstprüfungen und 86 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 1/2 ab 187123 Zeit, Uhren und Kalender (187124) gegen beide FSP-Bänder prüfen.

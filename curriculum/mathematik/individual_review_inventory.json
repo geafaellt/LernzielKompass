@@ -1,5 +1,5 @@
 {
-  "version": "MA-277",
+  "version": "MA-278",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,15 +41,15 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 168,
-    "closure_review_required": 88,
+    "decided_with_limits": 170,
+    "closure_review_required": 86,
     "open_connection_decision": 0,
-    "pending_row_decisions": 321,
+    "pending_row_decisions": 319,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 129,
-        "closure_review_required": 23
+        "decided_with_limits": 131,
+        "closure_review_required": 21
       },
       "3": {
         "closure_review_required": 63,
@@ -2649,12 +2649,12 @@
       "target": "Lösen von Sachaufgaben mit einfacher Struktur und Rechnen mit Längen in Sachsituationen",
       "remarks": "➔ LB Zahl und Operation",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187121",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-278 · Mit Teildeckung abgeschlossen. GS Kennen aus 1922, FSP 1/2 Kennen aus 37961 im gelernten Kontext. FSP 3/4 Übertragen aus 35511 in vergleichbaren Situationen. Stufengleich 37976 mit Meter 37974. MA-067 Gesamtlänge, MA-221 Rest, MA-222 Unterschied, MA-223 Ergänzung. GS-Rechenbezug 1857 bis 100. FSP 1/2 bis 20 aus 37739, auch für Zwischenergebnisse. Stufenübergreifend 35520 mit Zentimeter 35515. MA-224 Summe oder Differenz, MA-225 gleich lange Teile zusammenfassen und MA-226 restfrei verteilen. GS-Rechenbezug 1857 und 1884 bis 100. FSP 3/4 bis 100 aus dem Stufenziel 35415 zu Vorstellungen der vier Grundrechenoperationen, ohne Beherrschensanspruch. Gleiche Summanden und Umkehrbeziehung 35440 und 35441 unter 35439 sind Voraussetzungen. Die Einzeloperationen sind didaktisch gewählt. Keine Höchstlänge der Zielzeilen. Planungsgrenzen für ganze Maßzahlen einschließlich Zwischen- und Endergebnissen didaktisch abgeleitet. Durchgängig gleiche Einheit. Keine beliebige Modellbildung, mehrschrittigen Verfahren, gemischten Angaben oder Umrechnungen. 35518 und 35519 schließen Umwandlungen für ihre Ausschnitte aus, kein generelles Rechenverbot. 187116 und 187120 bereits MA-234 und MA-235 entschieden.",
       "audit_present": true,
-      "audit_cards": "MA-067",
-      "audit_evidence": "MA-060: stufenbandpassender Teilanschluss GS1/2→FSP1/2. Rechnen37976 ist verbindliches Unterziel unter Kennen37961; GS Kennen1922. Zwei additive Teilstrecken in ganzen Metern37974 didaktisch gewählt. Rechenrahmen bis20 aus übergreifendem Ziel37739 abgeleitet, einschließlich aller Zwischen-/Endwerte; keine amtliche Höchstlänge. Rest: Weitere einfache Sachstrukturen (unter anderem Rest-/Differenz- und Ergänzungsbezüge), weitere Rechenoperationen, selbstständige umfassende Sacherschließung und Strategiewahl sowie andere Einheiten und Darstellungsformen. MA-067 erfasst nur zwei additive Teilstrecken in ganzen Metern und eine Gesamtlänge bis zum didaktisch abgeleiteten Rechenrahmen 20. Keine vollständige GS-Zieldeckung; der allgemeine GS-Arithmetikrahmen bis 100 wird nicht durch diese Auswahl ersetzt. FSP3/4-Rechnen35520 unter Übertragen35511 und die weiteren Einheiten-/Strategiebezüge sind positive weiterführende Kandidaten. Umrechnen187120 und gemischte Angaben187116 bleiben eigene Anschlussfragen; aus den Notationsbemerkungen35518/35519 wird kein globales Rechenverbot abgeleitet. MA-277 · Abschlussprüfung offen, nächster Fortsetzungspunkt.",
-      "remaining_scope": "Weitere einfache Sachstrukturen (unter anderem Rest-/Differenz- und Ergänzungsbezüge), weitere Rechenoperationen, selbstständige umfassende Sacherschließung und Strategiewahl sowie andere Einheiten und Darstellungsformen. MA-067 erfasst nur zwei additive Teilstrecken in ganzen Metern und eine Gesamtlänge bis zum didaktisch abgeleiteten Rechenrahmen 20. Keine vollständige GS-Zieldeckung; der allgemeine GS-Arithmetikrahmen bis 100 wird nicht durch diese Auswahl ersetzt. FSP3/4-Rechnen35520 unter Übertragen35511 und die weiteren Einheiten-/Strategiebezüge sind positive weiterführende Kandidaten. Umrechnen187120 und gemischte Angaben187116 bleiben eigene Anschlussfragen; aus den Notationsbemerkungen35518/35519 wird kein globales Rechenverbot abgeleitet."
+      "audit_cards": "MA-067;MA-221;MA-222;MA-223;MA-224;MA-225;MA-226",
+      "audit_evidence": "MA-278 · Mit Teildeckung abgeschlossen. GS Kennen aus 1922, FSP 1/2 Kennen aus 37961 im gelernten Kontext. FSP 3/4 Übertragen aus 35511 in vergleichbaren Situationen. Stufengleich 37976 mit Meter 37974. MA-067 Gesamtlänge, MA-221 Rest, MA-222 Unterschied, MA-223 Ergänzung. GS-Rechenbezug 1857 bis 100. FSP 1/2 bis 20 aus 37739, auch für Zwischenergebnisse. Stufenübergreifend 35520 mit Zentimeter 35515. MA-224 Summe oder Differenz, MA-225 gleich lange Teile zusammenfassen und MA-226 restfrei verteilen. GS-Rechenbezug 1857 und 1884 bis 100. FSP 3/4 bis 100 aus dem Stufenziel 35415 zu Vorstellungen der vier Grundrechenoperationen, ohne Beherrschensanspruch. Gleiche Summanden und Umkehrbeziehung 35440 und 35441 unter 35439 sind Voraussetzungen. Die Einzeloperationen sind didaktisch gewählt. Keine Höchstlänge der Zielzeilen. Planungsgrenzen für ganze Maßzahlen einschließlich Zwischen- und Endergebnissen didaktisch abgeleitet. Durchgängig gleiche Einheit. Keine beliebige Modellbildung, mehrschrittigen Verfahren, gemischten Angaben oder Umrechnungen. 35518 und 35519 schließen Umwandlungen für ihre Ausschnitte aus, kein generelles Rechenverbot. 187116 und 187120 bereits MA-234 und MA-235 entschieden.",
+      "remaining_scope": "Keine Höchstlänge der Zielzeilen. Planungsgrenzen für ganze Maßzahlen einschließlich Zwischen- und Endergebnissen didaktisch abgeleitet. Durchgängig gleiche Einheit. Keine beliebige Modellbildung, mehrschrittigen Verfahren, gemischten Angaben oder Umrechnungen. 35518 und 35519 schließen Umwandlungen für ihre Ausschnitte aus, kein generelles Rechenverbot. 187116 und 187120 bereits MA-234 und MA-235 entschieden."
     },
     {
       "gs_id": "page912_187122",
@@ -2665,12 +2665,12 @@
       "target": "Verwenden der Fachbegriffe: Länge, Millimeter (mm), Zentimeter (cm), Dezimeter (dm), Meter (m), „… ist länger als …“, „… ist kürzer als …“",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187122",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-278 · Mit Teildeckung abgeschlossen. GS Kennen aus 1922, FSP 1/2 Kennen aus 37961 im gelernten Kontext. FSP 3/4 Übertragen aus 35511 in vergleichbaren Situationen. MA-004 stufengleich für Länge, Meter und Vergleichsrichtung aus 37967 und 37974. Länger und kürzer stehen in der Bemerkung. Die vollständigen Vergleichssätze sind didaktische Konkretisierung. Einheitenname und Zeichen stehen ausdrücklich bei 37974 (MA-227, Meter) und 35515 (MA-228, Zentimeter, stufenübergreifend). Die Zuordnung in beiden Richtungen ist didaktisch gewählt. Kein direkter Beleg für Millimeter, Dezimeter und ihre Zeichen in beiden Bändern. 35514 und 35518 tragen keine vollständige flexible Vergleichssprache oder selbstständige Schreibanforderung für alle Kürzel. Zahlenbereich vorab festlegen, keine numerische Grenze aus der Einheitengleichheit ableiten.",
       "audit_present": true,
-      "audit_cards": "MA-004",
-      "audit_evidence": "MA-061: begrenzte Zuordnung zur bestehenden MA-004,keine neue Karte. Benennung Länge/Meter und sachgerechte Vergleichssprache; länger/kürzer/gleich lang steht in FSP-Bemerkung37967,Meter(m) in Ziel37974. Relationale Satzform didaktisch konkretisiert,kein wörtliches FSP-Satzzitat. Kennen1922/37961 bleibt. Keine numerische Obergrenze,Zahlenbereich und Darstellungsform vorab festlegen;alle relevanten Zwischen-/Endwerte einhalten. Rest: Selbstständiger flexibler Gebrauch der gesamten GS-Längenbegriffsliste einschließlich Millimeter(mm),Zentimeter(cm),Dezimeter(dm),aller Kürzel und wechselnder Vergleichsrichtungen außerhalb des Metervergleichs. MA-004 erfasst nur Benennung von Länge/Meter und sachgerechte Vergleichssprache im vorhandenen Metervergleich. Kein zusätzlicher Schreibnachweis aller Kürzel. FSP3/4 nennt Zentimeter(cm)35515 sowie Meter-/Zentimeterangaben35514 und verschiedene Schreib-/Sprechweisen35518 als positive weitere Bezüge; keine Nichtanschlüsse allein wegen fehlender Karte. Bestehende MA-064 zum Messen in ganzen Zentimetern ersetzt keine vollständige Sprachprüfung.",
-      "remaining_scope": "Selbstständiger flexibler Gebrauch der gesamten GS-Längenbegriffsliste einschließlich Millimeter(mm),Zentimeter(cm),Dezimeter(dm),aller Kürzel und wechselnder Vergleichsrichtungen außerhalb des Metervergleichs. MA-004 erfasst nur Benennung von Länge/Meter und sachgerechte Vergleichssprache im vorhandenen Metervergleich. Kein zusätzlicher Schreibnachweis aller Kürzel. FSP3/4 nennt Zentimeter(cm)35515 sowie Meter-/Zentimeterangaben35514 und verschiedene Schreib-/Sprechweisen35518 als positive weitere Bezüge; keine Nichtanschlüsse allein wegen fehlender Karte. Bestehende MA-064 zum Messen in ganzen Zentimetern ersetzt keine vollständige Sprachprüfung."
+      "audit_cards": "MA-004;MA-227;MA-228",
+      "audit_evidence": "MA-278 · Mit Teildeckung abgeschlossen. GS Kennen aus 1922, FSP 1/2 Kennen aus 37961 im gelernten Kontext. FSP 3/4 Übertragen aus 35511 in vergleichbaren Situationen. MA-004 stufengleich für Länge, Meter und Vergleichsrichtung aus 37967 und 37974. Länger und kürzer stehen in der Bemerkung. Die vollständigen Vergleichssätze sind didaktische Konkretisierung. Einheitenname und Zeichen stehen ausdrücklich bei 37974 (MA-227, Meter) und 35515 (MA-228, Zentimeter, stufenübergreifend). Die Zuordnung in beiden Richtungen ist didaktisch gewählt. Kein direkter Beleg für Millimeter, Dezimeter und ihre Zeichen in beiden Bändern. 35514 und 35518 tragen keine vollständige flexible Vergleichssprache oder selbstständige Schreibanforderung für alle Kürzel. Zahlenbereich vorab festlegen, keine numerische Grenze aus der Einheitengleichheit ableiten.",
+      "remaining_scope": "Kein direkter Beleg für Millimeter, Dezimeter und ihre Zeichen in beiden Bändern. 35514 und 35518 tragen keine vollständige flexible Vergleichssprache oder selbstständige Schreibanforderung für alle Kürzel. Zahlenbereich vorab festlegen, keine numerische Grenze aus der Einheitengleichheit ableiten."
     },
     {
       "gs_id": "page912_187123",
@@ -2685,7 +2685,7 @@
       "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
       "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "MA-062: Hauptzielkontext Kennen.187124 nur im Ausschnitt vertraute Zeitinformation deuten geprüft;keine vollständige Zieldeckung. Alle weiteren Unterziele offen. MA-063:187125/187126 nur qualitative Dauer und Ganzstundenvergleich;keine Vollabdeckung. MA-064:187127 bleibt Anschlussfrage mit positiven Tages-/Wochen-/Kalenderbezügen;keine neue Deckung. MA-065:187128/187130 teilweise,keine Vollabdeckung. MA-066:Kalendertag187131 teilweise mit MA-073;diese übergeordnete Zeile nur Kontext,keine zusätzliche Zeilenprüfung. MA-067:187133 vorbereitender qualitativer Teilanschluss;Hauptziel bleibt Kontext. MA-068:187132 teilweise als Minutenmessung;Hauptziel nur Kontext. MA-069:187134 teilweise als Ganzstundenschätzung; Hauptziel nur Kontext. MA-070:187135 nur im Grundfall1h=60min teilweise geprüft; Hauptziel bleibt Kontext. MA-071:187136/187137 gemeinsam teilweise;187138 Anschlussfrage. Hauptziel nur Kontext. MA-072:187139 mit MA-070/077 teilweise verknüpft; Hauptziel nur Kontext.",
+      "audit_evidence": "MA-062: Hauptzielkontext Kennen.187124 nur im Ausschnitt vertraute Zeitinformation deuten geprüft;keine vollständige Zieldeckung. Alle weiteren Unterziele offen. MA-063:187125/187126 nur qualitative Dauer und Ganzstundenvergleich;keine Vollabdeckung. MA-064:187127 bleibt Anschlussfrage mit positiven Tages-/Wochen-/Kalenderbezügen;keine neue Deckung. MA-065:187128/187130 teilweise,keine Vollabdeckung. MA-066:Kalendertag187131 teilweise mit MA-073;diese übergeordnete Zeile nur Kontext,keine zusätzliche Zeilenprüfung. MA-067:187133 vorbereitender qualitativer Teilanschluss;Hauptziel bleibt Kontext. MA-068:187132 teilweise als Minutenmessung;Hauptziel nur Kontext. MA-069:187134 teilweise als Ganzstundenschätzung; Hauptziel nur Kontext. MA-070:187135 nur im Grundfall1h=60min teilweise geprüft; Hauptziel bleibt Kontext. MA-071:187136/187137 gemeinsam teilweise;187138 Anschlussfrage. Hauptziel nur Kontext. MA-072:187139 mit MA-070/077 teilweise verknüpft; Hauptziel nur Kontext. MA-278 · Abschlussprüfung offen, nächster Fortsetzungspunkt.",
       "remaining_scope": ""
     },
     {
