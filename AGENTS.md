@@ -1307,3 +1307,9 @@ GS 1/2 ab 1922 und 1923 zu Längen mit 187114 und 187115 gegen beide FSP-Bänder
 MA-276 schließt 1922 als Kontext sowie 1923, 187114, 187115 und 187117 mit Teildeckung ab. MA-004, MA-062 und MA-064 bestätigt, MA-214 bis MA-217 ergänzt. 217 Karten, davon 144 stufengleich und 73 stufenübergreifend. 165 von 489 Zeilen entschieden. Ausstehend 329 → 324, davon 233 Erstprüfungen und 91 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 1/2 ab 1924 Messen, 187118 Stützpunkte und 187119 Schätzen gegen beide FSP-Bänder prüfen.
+
+## MA-277 · Messen, Stützpunkte und Schätzen
+
+MA-277 schließt 1924, 187118 und 187119 mit Teildeckung ab. MA-063 bis MA-066 geprüft, MA-218 bis MA-220 ergänzt. 220 Karten, davon 145 stufengleich und 75 stufenübergreifend. 168 von 489 Zeilen entschieden. Ausstehend 324 → 321, davon 233 Erstprüfungen und 88 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 1/2 ab 187121 Längensachaufgaben und 187122 Fachbegriffe gegen beide FSP-Bänder prüfen. 187120 ist in MA-235 entschieden.
