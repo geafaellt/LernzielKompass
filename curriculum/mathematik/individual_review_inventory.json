@@ -1,5 +1,5 @@
 {
-  "version": "MA-279",
+  "version": "MA-280",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,15 +41,15 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 174,
-    "closure_review_required": 82,
+    "decided_with_limits": 177,
+    "closure_review_required": 79,
     "open_connection_decision": 0,
-    "pending_row_decisions": 315,
+    "pending_row_decisions": 312,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 135,
-        "closure_review_required": 17
+        "decided_with_limits": 138,
+        "closure_review_required": 14
       },
       "3": {
         "closure_review_required": 63,
@@ -2761,12 +2761,12 @@
       "target": "Erfassen und Darstellen von Zeitpunkten",
       "remarks": "Schreibung der Uhrzeit nach DIN 5008 12:00 Uhr; 07:30 Uhr; 9 Uhr",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187128",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-280 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. MA-071 stufengleich über Ablesen und Einstellen voller Stunden. MA-234 ergänzt die umgangssprachliche Differenzierung. MA-072 und MA-235 stufenübergreifend für das Ablesen und die eindeutige Tageszeitangabe in der eigenen Zeitplanung. 37994 und 35552 betreffen Ereignisse bzw. Zeitpunktbestimmung, keine freie Anzeigeübertragung. Keine vollständige GS-Deckung. DIN 5008 steht in der GS-Bemerkung. Amtliche Formulierungen bei 35549 tragen keine entsprechende Normforderung. Kalenderdatum gesondert unter 187131. Fachbezogene Angaben ohne zusätzliche Rechengrenze.",
       "audit_present": true,
-      "audit_cards": "MA-071;MA-072",
-      "audit_evidence": "MA-065: teilweise geprüft. MA-071 volle Stunden ablesen/einstellen37995 unter Einblick37986,stufengleich;MA-072 Fünf-Minuten-Ablesen als didaktische Auswahl aus minutengenau35549 unter Anwenden35539,stufenübergreifend. GS Kennen187123. Keine neue FSP-Kompetenz für wiederverwendetes35549 gezählt. Rest: Weitere Darstellungen von Zeitpunkten, selbstständiges Einstellen nichtvoller Stunden, DIN-Schreibweise und Kalenderdatum187131 bleiben offen. MA-071 nur Ablesen/Einstellen voller Stunden;MA-072 nur Ablesen im Fünf-Minuten-Raster. Zeitpunkte nicht mit Dauern verwechseln. MA-066:Kalendertag187131 teilweise mit MA-073;diese übergeordnete Zeile nur Kontext,keine zusätzliche Zeilenprüfung. MA-279 · Abschlussprüfung offen, nächster Fortsetzungspunkt.",
-      "remaining_scope": "Weitere Darstellungen von Zeitpunkten, selbstständiges Einstellen nichtvoller Stunden, DIN-Schreibweise und Kalenderdatum187131 bleiben offen. MA-071 nur Ablesen/Einstellen voller Stunden;MA-072 nur Ablesen im Fünf-Minuten-Raster. Zeitpunkte nicht mit Dauern verwechseln."
+      "audit_cards": "MA-071;MA-072;MA-234;MA-235",
+      "audit_evidence": "MA-280 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. MA-071 stufengleich über Ablesen und Einstellen voller Stunden. MA-234 ergänzt die umgangssprachliche Differenzierung. MA-072 und MA-235 stufenübergreifend für das Ablesen und die eindeutige Tageszeitangabe in der eigenen Zeitplanung. 37994 und 35552 betreffen Ereignisse bzw. Zeitpunktbestimmung, keine freie Anzeigeübertragung. Keine vollständige GS-Deckung. DIN 5008 steht in der GS-Bemerkung. Amtliche Formulierungen bei 35549 tragen keine entsprechende Normforderung. Kalenderdatum gesondert unter 187131. Fachbezogene Angaben ohne zusätzliche Rechengrenze.",
+      "remaining_scope": "Keine vollständige GS-Deckung. DIN 5008 steht in der GS-Bemerkung. Amtliche Formulierungen bei 35549 tragen keine entsprechende Normforderung. Kalenderdatum gesondert unter 187131."
     },
     {
       "gs_id": "page912_187130",
@@ -2777,12 +2777,12 @@
       "target": "5-Minuten-Genauigkeit",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187130",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-280 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. 37995 trägt volle Stunden. Viertel, halb und dreiviertel sowie 24-Stundeneinteilung sind Differenzierung in der Bemerkung. MA-234 gilt nur bei geklärter örtlicher Sprechweise. 35549 verlangt minutengenaues Ablesen. MA-072 und MA-235 begrenzen die gemeinsame Auswahl auf das GS-Raster. Analog- und Digitalanzeigen sowie 24-Stunden-Angabe sind Bemerkungen. MA-230 ist bereits dem Erkunden zugeordnet. Keine durchgehende Fünf-Minuten-Forderung in FSP 1/2. Kein Einstellen nichtvoller Stunden oder freier Wechsel sämtlicher Darstellungen durch 35549 belegt. Tagesabschnitt muss eindeutig sein. Fachbezogene Angaben ohne zusätzliche Rechengrenze.",
       "audit_present": true,
-      "audit_cards": "MA-071;MA-072",
-      "audit_evidence": "MA-065: teilweise geprüft. MA-071 volle Stunden ablesen/einstellen37995 unter Einblick37986,stufengleich;MA-072 Fünf-Minuten-Ablesen als didaktische Auswahl aus minutengenau35549 unter Anwenden35539,stufenübergreifend. GS Kennen187123. Keine neue FSP-Kompetenz für wiederverwendetes35549 gezählt. Rest: Das Ablesen im Fünf-Minuten-Raster ist durch MA-072 begrenzt zugeordnet; MA-071 umfasst nur volle Stunden. Einstellen und weitere Darstellungen nichtvoller Stunden sowie Transfer zwischen Anzeigen und normgerechter Schreibweise bleiben offen. FSP1/2-Differenzierung halb/viertel/dreiviertel37995 bleibt positiver Teilbezug, kein Beleg für sämtliche Fünf-Minuten-Schritte.",
-      "remaining_scope": "Das Ablesen im Fünf-Minuten-Raster ist durch MA-072 begrenzt zugeordnet; MA-071 umfasst nur volle Stunden. Einstellen und weitere Darstellungen nichtvoller Stunden sowie Transfer zwischen Anzeigen und normgerechter Schreibweise bleiben offen. FSP1/2-Differenzierung halb/viertel/dreiviertel37995 bleibt positiver Teilbezug, kein Beleg für sämtliche Fünf-Minuten-Schritte."
+      "audit_cards": "MA-071;MA-072;MA-234;MA-235",
+      "audit_evidence": "MA-280 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. 37995 trägt volle Stunden. Viertel, halb und dreiviertel sowie 24-Stundeneinteilung sind Differenzierung in der Bemerkung. MA-234 gilt nur bei geklärter örtlicher Sprechweise. 35549 verlangt minutengenaues Ablesen. MA-072 und MA-235 begrenzen die gemeinsame Auswahl auf das GS-Raster. Analog- und Digitalanzeigen sowie 24-Stunden-Angabe sind Bemerkungen. MA-230 ist bereits dem Erkunden zugeordnet. Keine durchgehende Fünf-Minuten-Forderung in FSP 1/2. Kein Einstellen nichtvoller Stunden oder freier Wechsel sämtlicher Darstellungen durch 35549 belegt. Tagesabschnitt muss eindeutig sein. Fachbezogene Angaben ohne zusätzliche Rechengrenze.",
+      "remaining_scope": "Keine durchgehende Fünf-Minuten-Forderung in FSP 1/2. Kein Einstellen nichtvoller Stunden oder freier Wechsel sämtlicher Darstellungen durch 35549 belegt. Tagesabschnitt muss eindeutig sein."
     },
     {
       "gs_id": "page912_187131",
@@ -2793,12 +2793,12 @@
       "target": "Ablesen und Angeben des Datums am Kalender",
       "remarks": "➔ SU, Kl. 1/2, LB 5 ➔ SU, Kl. 1/2, LB 6",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187131",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-280 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. MA-073 stufengleich unter Beherrschen 37931 für routiniertes Herausfinden und Darstellen von Umweltdaten nach 37959. Kalender steht in der Bemerkung. Zugängliche Tageszahl und Monatsname bei geklärtem Jahr erforderlich. 35461 nennt Kalender als Beispiel für Zahlen bis 100. Das liefert keinen zusätzlichen Beleg für selbstständige Datumsangaben oder Jahreszahlen. Kein hinreichender Beleg für selbstständiges Lesen und Schreiben der Jahreszahl, Normschreibung, Wechsel zwischen Kalenderformen oder Kalenderrechnung. Zahlenraum bis 100 ist keine Datumsgrenze. Fachbezogene Angaben ohne zusätzliche Rechengrenze.",
       "audit_present": true,
       "audit_cards": "MA-073",
-      "audit_evidence": "MA-066: teilweise geprüft,stufengleich. Kalendertag mit zugänglicher Tageszahl/Monatsbezeichnung bei geklärtem Jahr entnehmen und angeben. FSP37959 Herausfinden/Darstellen unter Beherrschen37931,Kalender in Bemerkung. GS Kennen187123,187128 Kontext. Fachspezifischer Geltungsbereich,keine erfundene Zahlengrenze. Rest: Selbstständiges Lesen/Schreiben der Jahreszahl, normgerechte oder unterschiedliche Datumsschreibweisen, Transfer zwischen Kalenderformen und weitere selbstständige Datumsorientierung bleiben offen. MA-073 entnimmt nur einen Kalendertag mit bekanntem Monatsbezug bei vorgegebenem Jahr; keine vollständige GS-Zieldeckung. Kalenderrechnen ist nicht mitbelegt. FSP3/4-Kalenderkontext35461 bleibt positiver zusätzlicher Bezug, wird hier nicht als Jahreszahlen- oder Vollabdeckungsbeleg verwendet.",
-      "remaining_scope": "Selbstständiges Lesen/Schreiben der Jahreszahl, normgerechte oder unterschiedliche Datumsschreibweisen, Transfer zwischen Kalenderformen und weitere selbstständige Datumsorientierung bleiben offen. MA-073 entnimmt nur einen Kalendertag mit bekanntem Monatsbezug bei vorgegebenem Jahr; keine vollständige GS-Zieldeckung. Kalenderrechnen ist nicht mitbelegt. FSP3/4-Kalenderkontext35461 bleibt positiver zusätzlicher Bezug, wird hier nicht als Jahreszahlen- oder Vollabdeckungsbeleg verwendet."
+      "audit_evidence": "MA-280 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. MA-073 stufengleich unter Beherrschen 37931 für routiniertes Herausfinden und Darstellen von Umweltdaten nach 37959. Kalender steht in der Bemerkung. Zugängliche Tageszahl und Monatsname bei geklärtem Jahr erforderlich. 35461 nennt Kalender als Beispiel für Zahlen bis 100. Das liefert keinen zusätzlichen Beleg für selbstständige Datumsangaben oder Jahreszahlen. Kein hinreichender Beleg für selbstständiges Lesen und Schreiben der Jahreszahl, Normschreibung, Wechsel zwischen Kalenderformen oder Kalenderrechnung. Zahlenraum bis 100 ist keine Datumsgrenze. Fachbezogene Angaben ohne zusätzliche Rechengrenze.",
+      "remaining_scope": "Kein hinreichender Beleg für selbstständiges Lesen und Schreiben der Jahreszahl, Normschreibung, Wechsel zwischen Kalenderformen oder Kalenderrechnung. Zahlenraum bis 100 ist keine Datumsgrenze."
     },
     {
       "gs_id": "page912_187132",
@@ -2813,7 +2813,7 @@
       "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
       "audit_present": true,
       "audit_cards": "MA-075",
-      "audit_evidence": "MA-068: teilweise geprüft,stufenübergreifend. Messbemerkung35547 unter Anwenden35539;GS Kennen187123. Ganze Minuten/direkter Messwert didaktisch,Zahlenbereich vorab,alle Zwischen-/Endwerte darin. Keine Höchstdauer. Rest: Kalendermessung,Stundenmessung,weitere Messauflösungen,selbstständige Instrumenten-/Einheitenwahl und rechnerisches Ermitteln aus Uhrzeiten bleiben offen. MA-075 nur Dauermesswert in didaktisch gewählten ganzen Minuten bei vorab festgelegtem Zahlenraum. FSP1/2-Ermitteln von Zeitspanne/-punkt37994 bleibt positiver weiterer Bezug,kein pauschaler Nichtanschluss. Keine Höchstdauer oder vollständige GS-Zieldeckung belegt.",
+      "audit_evidence": "MA-068: teilweise geprüft,stufenübergreifend. Messbemerkung35547 unter Anwenden35539;GS Kennen187123. Ganze Minuten/direkter Messwert didaktisch,Zahlenbereich vorab,alle Zwischen-/Endwerte darin. Keine Höchstdauer. Rest: Kalendermessung,Stundenmessung,weitere Messauflösungen,selbstständige Instrumenten-/Einheitenwahl und rechnerisches Ermitteln aus Uhrzeiten bleiben offen. MA-075 nur Dauermesswert in didaktisch gewählten ganzen Minuten bei vorab festgelegtem Zahlenraum. FSP1/2-Ermitteln von Zeitspanne/-punkt37994 bleibt positiver weiterer Bezug,kein pauschaler Nichtanschluss. Keine Höchstdauer oder vollständige GS-Zieldeckung belegt. MA-280 · Abschlussprüfung offen, nächster Fortsetzungspunkt.",
       "remaining_scope": "Kalendermessung,Stundenmessung,weitere Messauflösungen,selbstständige Instrumenten-/Einheitenwahl und rechnerisches Ermitteln aus Uhrzeiten bleiben offen. MA-075 nur Dauermesswert in didaktisch gewählten ganzen Minuten bei vorab festgelegtem Zahlenraum. FSP1/2-Ermitteln von Zeitspanne/-punkt37994 bleibt positiver weiterer Bezug,kein pauschaler Nichtanschluss. Keine Höchstdauer oder vollständige GS-Zieldeckung belegt."
     },
     {

@@ -1,9 +1,9 @@
 {
-  "last_batch": "MA-279",
+  "last_batch": "MA-280",
   "complete": false,
   "counts": {
-    "cards": 233,
-    "cross_band": 82
+    "cards": 235,
+    "cross_band": 83
   },
   "source_plans": {
     "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
@@ -4699,8 +4699,8 @@
       "remarks": "Experimentieren mit Schrittlänge, Daumenbreite, Handspanne, Armlänge länger, kürzer, gleich lang"
     }
   },
-  "next_id": "page912_187128",
-  "next_step": "GS 1/2 ab 187128 Zeitpunkte mit 187130 Uhrzeiten und 187131 Kalenderdatum gegen beide FSP-Bänder prüfen.",
+  "next_id": "page912_187132",
+  "next_step": "GS 1/2 ab 187132 Messen, 187133 Stützpunkte und 187134 Schätzen von Zeitspannen gegen beide FSP-Bänder prüfen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -5095,7 +5095,7 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_279.json",
+  "last_review_file": "review_batch_280.json",
   "open_questions": [],
   "remaining_scopes": [
     {
@@ -5606,21 +5606,24 @@
     },
     {
       "gs_id": "page912_187128",
-      "scope": "Weitere Darstellungen von Zeitpunkten, selbstständiges Einstellen nichtvoller Stunden, DIN-Schreibweise und Kalenderdatum187131 bleiben offen. MA-071 nur Ablesen/Einstellen voller Stunden;MA-072 nur Ablesen im Fünf-Minuten-Raster. Zeitpunkte nicht mit Dauern verwechseln.",
-      "status": "offen",
-      "review": "MA-065"
+      "scope": "Keine vollständige GS-Deckung. DIN 5008 steht in der GS-Bemerkung. Amtliche Formulierungen bei 35549 tragen keine entsprechende Normforderung. Kalenderdatum gesondert unter 187131.",
+      "status": "documented_limits_not_open",
+      "review": "MA-065",
+      "review_file": "review_batch_280.json"
     },
     {
       "gs_id": "page912_187130",
-      "scope": "Das Ablesen im Fünf-Minuten-Raster ist durch MA-072 begrenzt zugeordnet; MA-071 umfasst nur volle Stunden. Einstellen und weitere Darstellungen nichtvoller Stunden sowie Transfer zwischen Anzeigen und normgerechter Schreibweise bleiben offen. FSP1/2-Differenzierung halb/viertel/dreiviertel37995 bleibt positiver Teilbezug, kein Beleg für sämtliche Fünf-Minuten-Schritte.",
-      "status": "offen",
-      "review": "MA-065"
+      "scope": "Keine durchgehende Fünf-Minuten-Forderung in FSP 1/2. Kein Einstellen nichtvoller Stunden oder freier Wechsel sämtlicher Darstellungen durch 35549 belegt. Tagesabschnitt muss eindeutig sein.",
+      "status": "documented_limits_not_open",
+      "review": "MA-065",
+      "review_file": "review_batch_280.json"
     },
     {
       "gs_id": "page912_187131",
-      "scope": "Selbstständiges Lesen/Schreiben der Jahreszahl, normgerechte oder unterschiedliche Datumsschreibweisen, Transfer zwischen Kalenderformen und weitere selbstständige Datumsorientierung bleiben offen. MA-073 entnimmt nur einen Kalendertag mit bekanntem Monatsbezug bei vorgegebenem Jahr; keine vollständige GS-Zieldeckung. Kalenderrechnen ist nicht mitbelegt. FSP3/4-Kalenderkontext35461 bleibt positiver zusätzlicher Bezug, wird hier nicht als Jahreszahlen- oder Vollabdeckungsbeleg verwendet.",
-      "status": "offen",
-      "review": "MA-066"
+      "scope": "Kein hinreichender Beleg für selbstständiges Lesen und Schreiben der Jahreszahl, Normschreibung, Wechsel zwischen Kalenderformen oder Kalenderrechnung. Zahlenraum bis 100 ist keine Datumsgrenze.",
+      "status": "documented_limits_not_open",
+      "review": "MA-066",
+      "review_file": "review_batch_280.json"
     },
     {
       "gs_id": "page912_187133",
@@ -9433,6 +9436,36 @@
       ],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Kein allgemeiner Minutenvergleich aus dem minutengenauen Uhrlesen 35549. Keine Bruchstunden, Mischangaben, eigenständige Messung, Umrechnung oder Rechnung. Die Einheitenbeziehung ist keine Höchstdauer."
+    },
+    "page912_187128": {
+      "review": "MA-280",
+      "cards": [
+        "MA-071",
+        "MA-072",
+        "MA-234",
+        "MA-235"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine vollständige GS-Deckung. DIN 5008 steht in der GS-Bemerkung. Amtliche Formulierungen bei 35549 tragen keine entsprechende Normforderung. Kalenderdatum gesondert unter 187131."
+    },
+    "page912_187130": {
+      "review": "MA-280",
+      "cards": [
+        "MA-071",
+        "MA-072",
+        "MA-234",
+        "MA-235"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine durchgehende Fünf-Minuten-Forderung in FSP 1/2. Kein Einstellen nichtvoller Stunden oder freier Wechsel sämtlicher Darstellungen durch 35549 belegt. Tagesabschnitt muss eindeutig sein."
+    },
+    "page912_187131": {
+      "review": "MA-280",
+      "cards": [
+        "MA-073"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Kein hinreichender Beleg für selbstständiges Lesen und Schreiben der Jahreszahl, Normschreibung, Wechsel zwischen Kalenderformen oder Kalenderrechnung. Zahlenraum bis 100 ist keine Datumsgrenze."
     }
   },
   "user_requested_priority": {
@@ -9462,15 +9495,15 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 174,
-      "closure_review_required": 82,
+      "decided_with_limits": 177,
+      "closure_review_required": 79,
       "open_connection_decision": 0,
-      "pending_row_decisions": 315,
+      "pending_row_decisions": 312,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 135,
-          "closure_review_required": 17
+          "decided_with_limits": 138,
+          "closure_review_required": 14
         },
         "3": {
           "closure_review_required": 63,

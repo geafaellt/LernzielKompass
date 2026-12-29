@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-28.2",
+  "version": "MA-2026-12-28.3",
   "checked_on": "2026-12-28",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -8308,7 +8308,7 @@
       "fsp_anchor": "FSP Lernen Mathematik Kl. 1/2 · Lernbereich 3: Natur entdecken und erleben · Umweltdaten herausfinden und darstellen37959 unter Beherrschen37931; Kalender in der Bemerkung",
       "gs_operator": "Kennen",
       "fsp_operator": "Beherrschen",
-      "operator_relation": "GS: Kennen · FSP: Beherrschen. Stufenbandpassender Teilanschluss GS 1/2 → FSP 1/2: einen Kalendertag bei vorab geklärtem Monat und Jahr aus einer vertrauten Kalenderdarstellung ablesen und mit Monatsbezug angeben. GS187131 steht unter Zeitpunkte187128 und Kennen187123. FSP37959 nennt Herausfinden und Darstellen von Umweltdaten unter Beherrschen37931; Kalender ist ein Beispiel in der Bemerkung. Die Eingrenzung auf zugängliche Tageszahlen und Monatsbezeichnung ist didaktisch, keine amtliche Datums- oder Zahlenraumgrenze. MA-068 deutet eine bereits zugängliche Zeitinformation; hier wird die konkrete Kalenderangabe erst entnommen und angegeben. Derselbe FSP-Beleg wird wiederverwendet, nicht als neue FSP-Kompetenz gezählt. Keine vollständige GS-Zieldeckung: selbstständiges Lesen/Schreiben der Jahreszahl, normgerechte Datumsschreibweise, verschiedene Kalender und Kalenderrechnen bleiben gesondert zu prüfen.",
+      "operator_relation": "GS: Kennen · FSP: Beherrschen. Stufenbandpassender Teilanschluss GS 1/2 → FSP 1/2: einen Kalendertag bei vorab geklärtem Monat und Jahr aus einer vertrauten Kalenderdarstellung ablesen und mit Monatsbezug angeben. GS187131 steht unter Zeitpunkte187128 und Kennen187123. FSP37959 nennt Herausfinden und Darstellen von Umweltdaten unter Beherrschen37931; Kalender ist ein Beispiel in der Bemerkung. Die Eingrenzung auf zugängliche Tageszahlen und Monatsbezeichnung ist didaktisch, keine amtliche Datums- oder Zahlenraumgrenze. MA-068 deutet eine bereits zugängliche Zeitinformation; hier wird die konkrete Kalenderangabe erst entnommen und angegeben. Derselbe FSP-Beleg wird wiederverwendet, nicht als neue FSP-Kompetenz gezählt. Keine vollständige GS-Zieldeckung: selbstständiges Lesen/Schreiben der Jahreszahl, normgerechte Datumsschreibweise, der Wechsel zwischen Kalenderformen und Kalenderrechnen sind durch diese Zeile nicht hinreichend belegt.",
       "gs_target_ids": [
         "page912_187123",
         "page912_187128",
@@ -8334,7 +8334,7 @@
         "relation": "same-band"
       },
       "content_review_required": true,
-      "app_review_message": "Stufenbandpassender Teilanschluss GS 1/2 → FSP 1/2: einen Kalendertag bei vorab geklärtem Monat und Jahr aus einer vertrauten Kalenderdarstellung ablesen und mit Monatsbezug angeben. GS187131 steht unter Zeitpunkte187128 und Kennen187123. FSP37959 nennt Herausfinden und Darstellen von Umweltdaten unter Beherrschen37931; Kalender ist ein Beispiel in der Bemerkung. Die Eingrenzung auf zugängliche Tageszahlen und Monatsbezeichnung ist didaktisch, keine amtliche Datums- oder Zahlenraumgrenze. MA-068 deutet eine bereits zugängliche Zeitinformation; hier wird die konkrete Kalenderangabe erst entnommen und angegeben. Derselbe FSP-Beleg wird wiederverwendet, nicht als neue FSP-Kompetenz gezählt. Keine vollständige GS-Zieldeckung: selbstständiges Lesen/Schreiben der Jahreszahl, normgerechte Datumsschreibweise, verschiedene Kalender und Kalenderrechnen bleiben gesondert zu prüfen.",
+      "app_review_message": "Stufenbandpassender Teilanschluss GS 1/2 → FSP 1/2: einen Kalendertag bei vorab geklärtem Monat und Jahr aus einer vertrauten Kalenderdarstellung ablesen und mit Monatsbezug angeben. GS187131 steht unter Zeitpunkte187128 und Kennen187123. FSP37959 nennt Herausfinden und Darstellen von Umweltdaten unter Beherrschen37931; Kalender ist ein Beispiel in der Bemerkung. Die Eingrenzung auf zugängliche Tageszahlen und Monatsbezeichnung ist didaktisch, keine amtliche Datums- oder Zahlenraumgrenze. MA-068 deutet eine bereits zugängliche Zeitinformation; hier wird die konkrete Kalenderangabe erst entnommen und angegeben. Derselbe FSP-Beleg wird wiederverwendet, nicht als neue FSP-Kompetenz gezählt. Keine vollständige GS-Zieldeckung: selbstständiges Lesen/Schreiben der Jahreszahl, normgerechte Datumsschreibweise, der Wechsel zwischen Kalenderformen und Kalenderrechnen sind durch diese Zeile nicht hinreichend belegt.",
       "shared_object_suggestion": "Ein bestimmter Tag im Kalender: Tageszahl und Monat bezeichnen ihn im geklärten Jahr.",
       "fine_goals": [
         {
@@ -21471,6 +21471,154 @@
         "batch": "MA-279",
         "decision": "unspecified",
         "target_limit_explicit": false
+      }
+    },
+    {
+      "id": "MA-234",
+      "subject": "Mathematik",
+      "theme": "Halbe und Viertelstunden als Uhrzeiten verstehen",
+      "app_area": "MA-page912_1753",
+      "status": "Stufengleicher Teilanschluss · FSP-Differenzierung",
+      "gs_anchor": "GS 1/2 · Kennen (187123) · Zeitpunkte (187128) · Fünf-Minuten-Genauigkeit (187130)",
+      "fsp_anchor": "FSP Lernen 1/2 · Einblick gewinnen (37986) · Differenzierung in der Bemerkung zu vollen Stunden (37995)",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Einblick gewinnen",
+      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Stufengleicher Teilanschluss · FSP-Differenzierung. Nur bei passender Differenzierung. 37995 fordert volle Stunden. Halb, viertel und dreiviertel stehen als umgangssprachliche Differenzierung in der Bemerkung. Die Zuordnung zu ausgewählten Zeitpunkten des GS-Fünf-Minuten-Rasters ist didaktisch gewählt. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_187123",
+        "page912_187128",
+        "page912_187130"
+      ],
+      "fsp_target_ids": [
+        "page139_37986",
+        "page139_37995"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187123",
+        "Q-MA-page912_187128",
+        "Q-MA-page912_187130",
+        "Q-MA-page139_37986",
+        "Q-MA-page139_37995"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "1/2"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher Teilanschluss · FSP-Differenzierung. Nur bei passender Differenzierung. 37995 fordert volle Stunden. Halb, viertel und dreiviertel stehen als umgangssprachliche Differenzierung in der Bemerkung. Die Zuordnung zu ausgewählten Zeitpunkten des GS-Fünf-Minuten-Rasters ist didaktisch gewählt. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Zusammenhang zwischen einer vertrauten Zeitangabe und der gemeinten Stunde.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind ordnet vertraute Ausdrücke für Viertel-, Halb- und Dreiviertelstunden dem gemeinten Zeitpunkt im Tagesablauf zu.",
+          "criterion": "Die Zuordnung berücksichtigt die örtlich geklärte Sprechweise und die richtige Bezugsstunde. Die Minutenposition entspricht 15, 30 oder 45 Minuten nach der vollen Stunde. Sprechweise und Tagesabschnitt vorab klären. Nur die Minutenpositionen 15, 30 und 45. Keine Dauerbrüche, keine weiteren Fünf-Minuten-Schritte und kein Einstellen nichtvoller Stunden.",
+          "status": "Didaktische Konkretisierung des Zeitpunkts, keine allgemeine Zahlenraumgrenze."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind ordnet bei passender Differenzierung mit Unterstützung vertraute Ausdrücke für Viertel-, Halb- und Dreiviertelstunden dem gemeinten Zeitpunkt im Tagesablauf zu.",
+          "criterion": "Die Zuordnung berücksichtigt die örtlich geklärte Sprechweise und die richtige Bezugsstunde. Die Minutenposition entspricht 15, 30 oder 45 Minuten nach der vollen Stunde. Nur bei passender FSP-Differenzierung. Sprechweise und Tagesabschnitt vorab klären. Nur die Minutenpositionen 15, 30 und 45. Keine Dauerbrüche, keine weiteren Fünf-Minuten-Schritte und kein Einstellen nichtvoller Stunden.",
+          "scope_status": "domain_specific",
+          "status": "Didaktische Konkretisierung des Zeitpunkts, keine allgemeine Zahlenraumgrenze."
+        }
+      ],
+      "fsp_scope": {
+        "status": "domain_specific",
+        "summary": "FSP-Differenzierung · Viertel-, Halb- und Dreiviertelstunden",
+        "detail": "Nur bei passender Differenzierung. 37995 fordert volle Stunden. Halb, viertel und dreiviertel stehen als umgangssprachliche Differenzierung in der Bemerkung. Die Zuordnung zu ausgewählten Zeitpunkten des GS-Fünf-Minuten-Rasters ist didaktisch gewählt. Uhrzeitangaben sind keine Rechengrenzen.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_37995"
+        ],
+        "planning_rule": "Nur bei passender FSP-Differenzierung. Sprechweise und Tagesabschnitt vorab klären. Nur die Minutenpositionen 15, 30 und 45. Keine Dauerbrüche, keine weiteren Fünf-Minuten-Schritte und kein Einstellen nichtvoller Stunden. Keine Zeitspannenrechnung oder weiteren Zwischenwerte. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "187128 und 187130 unter Kennen aus 187123. Die Auswahl ist didaktisch begrenzt.",
+        "fsp": "Nur bei passender Differenzierung. 37995 fordert volle Stunden. Halb, viertel und dreiviertel stehen als umgangssprachliche Differenzierung in der Bemerkung. Die Zuordnung zu ausgewählten Zeitpunkten des GS-Fünf-Minuten-Rasters ist didaktisch gewählt.",
+        "fsp_remark_anchors": [
+          "page139_37995"
+        ],
+        "context_only_gs_ids": [
+          "page912_187123"
+        ]
+      }
+    },
+    {
+      "id": "MA-235",
+      "subject": "Mathematik",
+      "theme": "Uhrzeiten im Tagesverlauf eindeutig angeben",
+      "app_area": "MA-page912_1753",
+      "status": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4",
+      "gs_anchor": "GS 1/2 · Kennen (187123) · Zeitpunkte (187128) · Fünf-Minuten-Genauigkeit (187130)",
+      "fsp_anchor": "FSP Lernen 3/4 · Anwenden (35539) · minutengenaues Ablesen (35549) mit 24-Stunden-Angabe in der Bemerkung",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Anwenden",
+      "operator_relation": "GS: Kennen · FSP: Anwenden. Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35549 verlangt minutengenaues Ablesen. 24-Stunden-Angabe sowie amtliche und umgangssprachliche Formulierungen stehen in der Bemerkung. Der Wechsel zur eindeutigen Tageszeitangabe konkretisiert das Darstellen. Die GS-Bemerkung zu 187128 nennt DIN 5008. Ein entsprechender FSP-Schreibstandard ist nicht belegt. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_187123",
+        "page912_187128",
+        "page912_187130"
+      ],
+      "fsp_target_ids": [
+        "page139_35539",
+        "page139_35549"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187123",
+        "Q-MA-page912_187128",
+        "Q-MA-page912_187130",
+        "Q-MA-page139_35539",
+        "Q-MA-page139_35549"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35549 verlangt minutengenaues Ablesen. 24-Stunden-Angabe sowie amtliche und umgangssprachliche Formulierungen stehen in der Bemerkung. Der Wechsel zur eindeutigen Tageszeitangabe konkretisiert das Darstellen. Die GS-Bemerkung zu 187128 nennt DIN 5008. Ein entsprechender FSP-Schreibstandard ist nicht belegt. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Eindeutiger Zeitpunkt bei gleicher Zeigerstellung am Vor- und Nachmittag.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind gibt bei einer vertrauten Alltagssituation einen abgelesenen Zeitpunkt im Fünf-Minuten-Raster passend zum Tagesabschnitt in der 24-Stunden-Zählung an.",
+          "criterion": "Die Stunde passt zum geklärten Tagesabschnitt. Der Minutenwert bleibt gleich. Gleiche Zeigerstellungen in verschiedenen Tageshälften führen zu den jeweils zutreffenden Stundenangaben. Die gemeinsame Auswahl umfasst Minutenwerte von 00 bis 55 in Fünferschritten. FSP 35549 geht mit minutengenauem Ablesen darüber hinaus. Stunden von 00 bis 23 als didaktische Darstellung innerhalb eines Tages. Kein Tageswechsel oder DIN-Schreibnachweis.",
+          "status": "Didaktische Konkretisierung des Zeitpunkts, keine allgemeine Zahlenraumgrenze."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind gibt bei einer neuen Situation der eigenen Zeitplanung einen abgelesenen Zeitpunkt im Fünf-Minuten-Raster passend zum Tagesabschnitt in der 24-Stunden-Zählung an.",
+          "criterion": "Die Stunde passt zum geklärten Tagesabschnitt. Der Minutenwert bleibt gleich. Gleiche Zeigerstellungen in verschiedenen Tageshälften führen zu den jeweils zutreffenden Stundenangaben. Die gemeinsame Auswahl umfasst Minutenwerte von 00 bis 55 in Fünferschritten. FSP 35549 geht mit minutengenauem Ablesen darüber hinaus. Stunden von 00 bis 23 als didaktische Darstellung innerhalb eines Tages. Kein Tageswechsel oder DIN-Schreibnachweis.",
+          "scope_status": "domain_specific",
+          "status": "Didaktische Konkretisierung des Zeitpunkts, keine allgemeine Zahlenraumgrenze."
+        }
+      ],
+      "fsp_scope": {
+        "status": "domain_specific",
+        "summary": "24-Stunden-Angabe · Fünf-Minuten-Ausschnitt",
+        "detail": "35549 verlangt minutengenaues Ablesen. 24-Stunden-Angabe sowie amtliche und umgangssprachliche Formulierungen stehen in der Bemerkung. Der Wechsel zur eindeutigen Tageszeitangabe konkretisiert das Darstellen. Die GS-Bemerkung zu 187128 nennt DIN 5008. Ein entsprechender FSP-Schreibstandard ist nicht belegt. Uhrzeitangaben sind keine Rechengrenzen.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_35549"
+        ],
+        "planning_rule": "Die gemeinsame Auswahl umfasst Minutenwerte von 00 bis 55 in Fünferschritten. FSP 35549 geht mit minutengenauem Ablesen darüber hinaus. Stunden von 00 bis 23 als didaktische Darstellung innerhalb eines Tages. Kein Tageswechsel oder DIN-Schreibnachweis. Keine Zeitspannenrechnung oder weiteren Zwischenwerte. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "187128 und 187130 unter Kennen aus 187123. Die Auswahl ist didaktisch begrenzt.",
+        "fsp": "35549 verlangt minutengenaues Ablesen. 24-Stunden-Angabe sowie amtliche und umgangssprachliche Formulierungen stehen in der Bemerkung. Der Wechsel zur eindeutigen Tageszeitangabe konkretisiert das Darstellen. Die GS-Bemerkung zu 187128 nennt DIN 5008. Ein entsprechender FSP-Schreibstandard ist nicht belegt.",
+        "fsp_remark_anchors": [
+          "page139_35549"
+        ],
+        "context_only_gs_ids": [
+          "page912_187123"
+        ]
       }
     }
   ]
