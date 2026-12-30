@@ -6,7 +6,7 @@ Lernzielebenen wie „Kennen“ oder „Anwenden“ beschreiben die Anforderunge
 
 **[Veröffentlichte App öffnen](https://geafaellt.github.io/LernzielKompass/)** · **[Aktueller Mathematik-Prüfstand](curriculum/mathematik/README.md)** · **Fachlicher Deutsch-Prüfstand: DE-UZ-052 vom 03.11.2026**
 
-**Stand vom 29.12.2026 · App 1.537 · MA-281 · 551 Anschlusskarten für die Grundschule.** Die Angaben in der Übersicht sind eine Momentaufnahme. Den jeweils letzten Prüfschritt, die nächste Aufgabe und die Nachweise zur veröffentlichten Version enthält das [laufende Prüfprotokoll](curriculum/mathematik/review_progress.json). Frühere Versionsangaben dokumentieren die Entwicklung.
+**Stand vom 30.12.2026 · App 1.538 · MA-282 · 553 Anschlusskarten für die Grundschule.** Die Angaben in der Übersicht sind eine Momentaufnahme. Den jeweils letzten Prüfschritt, die nächste Aufgabe und die Nachweise zur veröffentlichten Version enthält das [laufende Prüfprotokoll](curriculum/mathematik/review_progress.json). Frühere Versionsangaben dokumentieren die Entwicklung.
 
 [Zum Fächervergleich](#umfang-der-vorhandenen-lehrplanvergleiche) · [Zur Rückwärtsprüfung FSP → GS](curriculum/fsp-rueckwaerts/README.md)
 
@@ -48,18 +48,18 @@ App 1.322 enthält einen aufklappbaren, nach Fach filterbaren Informationsbereic
 | --- | --- | --- |
 | Sachunterricht, Grundschule 1–4 | 135 Anschlusskarten; GS Sachunterricht ↔ FSP Deutsch-Heimatkunde/Sachunterricht, ausschließlich Stufenbänder 1/2 und 3/4; Datenbasis v2.46 | Der dokumentierte ZA-Prüfumfang wurde bearbeitet; die Projektverantwortliche hat die 21 ZA-Punkte am 23.10.2026 inhaltlich freigegeben. Das ist keine amtliche Freigabe und keine Aussage vollständiger Zieldeckung. Der Bestand bleibt bei den Deutsch-Erweiterungen unverändert. |
 | Deutsch, Grundschule 1–4 | 178 Anschlusskarten; GS 1/2, 3 und 4 ↔ FSP Deutsch-Heimatkunde/Sachunterricht 1/2 und 3/4 | Quellenbasierter Abgleichsentwurf; dokumentierte Einzelprüfung einschließlich Anschlussfragen abgeschlossen. Grenzen und Restumfang siehe unten. |
-| Mathematik, Grundschule 1–4 | 238 Anschlusskarten, davon 153 im passenden Stufenband und 85 stufenübergreifend | [MA-281](curriculum/mathematik/review_batch_281.json) · Die Einzelprüfung läuft. [Prüfstand und Fortsetzung](curriculum/mathematik/review_progress.json) |
+| Mathematik, Grundschule 1–4 | 240 Anschlusskarten, davon 153 im passenden Stufenband und 87 stufenübergreifend | [MA-282](curriculum/mathematik/review_batch_282.json) · Die Einzelprüfung läuft. [Prüfstand und Fortsetzung](curriculum/mathematik/review_progress.json) |
 | Oberschule und weitere Fächer | Weitere Entwicklungsbereiche | Die Oberschule bleibt in der Auswahl deaktiviert. |
 
 Die FSP-Stufenbänder werden nicht als Einzelklassen interpretiert. Stufenübergreifende Zuordnungen und notwendige Wahlbereiche sind zu beachten. Sekundarstufenanschlüsse gehören nicht zum aktuellen Deutsch-Abgleich.
 
 Grundlagen sind die sächsischen Lehrpläne GS Deutsch (Fassung 2026), GS Sachunterricht (Überarbeitung 2019) und FSP Lernen Deutsch-Heimatkunde/Sachunterricht (2019). Der Sächsische Rechtschreibrahmen 2025 wird im Deutsch-Abgleich ergänzend zur fachlichen Abgrenzung herangezogen; er erzeugt keine zusätzlichen FSP-Ziele. Quellenanker und gesicherte Fassungen sind im Repository dokumentiert.
 
-### Mathematik im Überblick (MA-281)
+### Mathematik im Überblick (MA-282)
 
-Von 489 GS-Zeilen sind 180 mit dokumentierten Grenzen entschieden. Für 76 bereits bearbeitete Zeilen steht die Abschlussprüfung aus. 233 weitere Zeilen benötigen eine erste Einzelprüfung. Die 309 ausstehenden Entscheidungen sind keine Aussage zur Anzahl fehlender Karten. Im gesonderten Fragenregister ist derzeit keine Frage offen.
+Von 489 GS-Zeilen sind 183 mit dokumentierten Grenzen entschieden. Für 73 bereits bearbeitete Zeilen steht die Abschlussprüfung aus. 233 weitere Zeilen benötigen eine erste Einzelprüfung. Die 306 ausstehenden Entscheidungen sind keine Aussage zur Anzahl fehlender Karten. Im gesonderten Fragenregister ist derzeit keine Frage offen.
 
-GS 1/2 ab 187135 Einheitenwahl und Umrechnen, 187136 und 187137 Zeitspannenrechnung gegen beide FSP-Bänder prüfen. 187138 ist in MA-237 entschieden.
+GS 1/2 ab 187139 Fachbegriffe zur Zeit mit beiden FSP-Bändern und allen zugeordneten Karten abgleichen.
 
 Die [Rückwärtsprüfung](curriculum/fsp-rueckwaerts/pruefliste.csv) betrachtet zusätzlich jedes FSP-Ziel aus Sicht der Förderschule. Die 616 FSP-Zeilen werden getrennt von den 489 GS-Mathematikzeilen gezählt.
 
@@ -1586,3 +1586,9 @@ GS 1/2 ab 187132 Messen, 187133 Stützpunkte und 187134 Schätzen von Zeitspanne
 MA-281 schließt 187132 bis 187134 mit Teildeckung ab. MA-074 bis MA-076 geprüft, MA-236 bis MA-238 ergänzt. 238 Karten, davon 153 stufengleich und 85 stufenübergreifend. 180 von 489 Zeilen entschieden. Ausstehend 312 → 309, davon 233 Erstprüfungen und 76 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 1/2 ab 187135 Einheitenwahl und Umrechnen, 187136 und 187137 Zeitspannenrechnung gegen beide FSP-Bänder prüfen. 187138 ist in MA-237 entschieden.
+
+## MA-282 · Zeiteinheiten und Zeitspannenrechnung
+
+MA-282 schließt 187135 bis 187137 mit Teildeckung ab. MA-077 und MA-078 geprüft, MA-239 und MA-240 ergänzt. 240 Karten, davon 153 stufengleich und 87 stufenübergreifend. 183 von 489 Zeilen entschieden. Ausstehend 309 → 306, davon 233 Erstprüfungen und 73 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 1/2 ab 187139 Fachbegriffe zur Zeit mit beiden FSP-Bändern und allen zugeordneten Karten abgleichen.

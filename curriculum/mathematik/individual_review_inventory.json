@@ -1,5 +1,5 @@
 {
-  "version": "MA-281",
+  "version": "MA-282",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,15 +41,15 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 180,
-    "closure_review_required": 76,
+    "decided_with_limits": 183,
+    "closure_review_required": 73,
     "open_connection_decision": 0,
-    "pending_row_decisions": 309,
+    "pending_row_decisions": 306,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 141,
-        "closure_review_required": 11
+        "decided_with_limits": 144,
+        "closure_review_required": 8
       },
       "3": {
         "closure_review_required": 63,
@@ -2857,12 +2857,12 @@
       "target": "Wählen von passenden Einheiten und Umrechnen in benachbarte Einheiten",
       "remarks": "entscheiden können, welche die größere Einheit ist",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187135",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-282 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. MA-077 bestätigt den Grundfall 1 h ↔ 60 min nach 35547. Messen ist dort Bemerkung. Die Entscheidung über die größere Einheit steht in der GS-Bemerkung. Voraussetzung ist die Unterscheidung von Uhrzeit und Dauer. 37994 und 37995 belegen keine Umrechnung. Keine allgemeine Einheitenwahl, kein gesondertes Vergleichsziel und keine freie Umrechnung weiterer Werte. Kalenderbezüge 37959 und 35461 tragen keine Umrechnungsregel. Nur das belegte Wertepaar ohne weitere Rechenschritte. Keine allgemeine Höchstdauer. Bei numerischen Dauern alle Angaben sowie Zwischen- und Endwerte vorab begrenzen. 1 h = 60 min ist eine Einheitenbeziehung.",
       "audit_present": true,
       "audit_cards": "MA-077",
-      "audit_evidence": "MA-070: teilweise geprüft, stufenübergreifend. Beziehung1h=60min in Ziel35547 unter Anwenden35539; GS Kennen187123. Fachspezifischer Geltungsbereich, keine Höchstdauer. Rest: Allgemeine Wahl passender Zeiteinheiten, Entscheidung über die größere Einheit als eigenständige Anforderung, Umrechnen anderer Stunden-/Minutenwerte sowie Tag, Woche, Monat und Jahr bleiben offen. MA-077 umfasst nur die ausdrücklich belegte Gleichwertigkeit 1 h ↔ 60 min im FSP-Kontext eigener Zeitplanung. Keine allgemeine Umrechnungsvorschrift, Höchstdauer oder vollständige GS-Zieldeckung abgeleitet. FSP1/2-Dauer- und Uhrbezüge bleiben positive Vorbezüge. MA-281 · Abschlussprüfung offen, nächster Fortsetzungspunkt.",
-      "remaining_scope": "Allgemeine Wahl passender Zeiteinheiten, Entscheidung über die größere Einheit als eigenständige Anforderung, Umrechnen anderer Stunden-/Minutenwerte sowie Tag, Woche, Monat und Jahr bleiben offen. MA-077 umfasst nur die ausdrücklich belegte Gleichwertigkeit 1 h ↔ 60 min im FSP-Kontext eigener Zeitplanung. Keine allgemeine Umrechnungsvorschrift, Höchstdauer oder vollständige GS-Zieldeckung abgeleitet. FSP1/2-Dauer- und Uhrbezüge bleiben positive Vorbezüge."
+      "audit_evidence": "MA-282 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. MA-077 bestätigt den Grundfall 1 h ↔ 60 min nach 35547. Messen ist dort Bemerkung. Die Entscheidung über die größere Einheit steht in der GS-Bemerkung. Voraussetzung ist die Unterscheidung von Uhrzeit und Dauer. 37994 und 37995 belegen keine Umrechnung. Keine allgemeine Einheitenwahl, kein gesondertes Vergleichsziel und keine freie Umrechnung weiterer Werte. Kalenderbezüge 37959 und 35461 tragen keine Umrechnungsregel. Nur das belegte Wertepaar ohne weitere Rechenschritte. Keine allgemeine Höchstdauer. Bei numerischen Dauern alle Angaben sowie Zwischen- und Endwerte vorab begrenzen. 1 h = 60 min ist eine Einheitenbeziehung.",
+      "remaining_scope": "Keine allgemeine Einheitenwahl, kein gesondertes Vergleichsziel und keine freie Umrechnung weiterer Werte. Kalenderbezüge 37959 und 35461 tragen keine Umrechnungsregel. Nur das belegte Wertepaar ohne weitere Rechenschritte."
     },
     {
       "gs_id": "page912_187136",
@@ -2873,12 +2873,12 @@
       "target": "Lösen von Sachaufgaben mit einfacher Struktur und Rechnen mit Zeitspannen in Sachsituationen",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187136",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-282 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. MA-078 erfasst die Dauer. 35552 nennt daneben das Bestimmen eines Zeitpunkts. MA-239 und MA-240 konkretisieren je einen fehlenden Zeitpunkt bei bekannter Dauer und eindeutigem anderem Zeitpunkt. FSP 1/2 nennt Dauer, Anfang und Ende (37994), das Ermitteln in der Bemerkung. Der Bezug ist vorbereitend (MA-069), keine spezifische Rechenforderung. Nur einfache Beziehungen von Anfang, Ende und Dauer am selben Tag. Keine vollständige Deckung anderer Sachstrukturen. Minutenfall 187138 bereits in MA-237 entschieden. Keine allgemeine Höchstdauer. Bei numerischen Dauern alle Angaben sowie Zwischen- und Endwerte vorab begrenzen. 1 h = 60 min ist eine Einheitenbeziehung.",
       "audit_present": true,
-      "audit_cards": "MA-078",
-      "audit_evidence": "MA-071: gemeinsam mit der hierarchisch zugehörigen Zeile187136/187137 teilweise geprüft, ein stufenübergreifender Anschluss. Zeitspannenberechnung35552 unter Anwenden35539, volle Stunden in Bemerkung. GS Kennen187123. Rest: MA-078 begrenzt auf Berechnen der Dauer zwischen zwei bekannten vollen Uhrstunden desselben Tages mit eindeutiger Reihenfolge und vorab festgelegtem Zahlenraum. Bestimmen fehlender Anfangs-/Endzeitpunkte, Tageswechsel, weitere Strukturen der Sachsituation und der Minutenfall187138 bleiben offen. Keine maximale Dauer oder vollständige GS-Zieldeckung abgeleitet.",
-      "remaining_scope": "MA-078 begrenzt auf Berechnen der Dauer zwischen zwei bekannten vollen Uhrstunden desselben Tages mit eindeutiger Reihenfolge und vorab festgelegtem Zahlenraum. Bestimmen fehlender Anfangs-/Endzeitpunkte, Tageswechsel, weitere Strukturen der Sachsituation und der Minutenfall187138 bleiben offen. Keine maximale Dauer oder vollständige GS-Zieldeckung abgeleitet."
+      "audit_cards": "MA-078;MA-239;MA-240",
+      "audit_evidence": "MA-282 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. MA-078 erfasst die Dauer. 35552 nennt daneben das Bestimmen eines Zeitpunkts. MA-239 und MA-240 konkretisieren je einen fehlenden Zeitpunkt bei bekannter Dauer und eindeutigem anderem Zeitpunkt. FSP 1/2 nennt Dauer, Anfang und Ende (37994), das Ermitteln in der Bemerkung. Der Bezug ist vorbereitend (MA-069), keine spezifische Rechenforderung. Nur einfache Beziehungen von Anfang, Ende und Dauer am selben Tag. Keine vollständige Deckung anderer Sachstrukturen. Minutenfall 187138 bereits in MA-237 entschieden. Keine allgemeine Höchstdauer. Bei numerischen Dauern alle Angaben sowie Zwischen- und Endwerte vorab begrenzen. 1 h = 60 min ist eine Einheitenbeziehung.",
+      "remaining_scope": "Nur einfache Beziehungen von Anfang, Ende und Dauer am selben Tag. Keine vollständige Deckung anderer Sachstrukturen. Minutenfall 187138 bereits in MA-237 entschieden."
     },
     {
       "gs_id": "page912_187137",
@@ -2889,12 +2889,12 @@
       "target": "Anfangs- und Endzeitpunkte sind volle Stunden",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187137",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-282 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. 187137 schränkt 187136 auf volle Anfangs- und Endstunden ein. 35552 belegt die Rechnung und Zeitpunktbestimmung, volle Stunden stehen in der Bemerkung. Der bekannte Anfang und das bekannte Ende tragen MA-078. Bei gegebener ganzer Stundendauer ist jeweils nur einer der beiden Zeitpunkte bekannt (MA-239 bzw. MA-240). 37995 belegt Ablesen und Einstellen, 37994 die Ereignisstruktur, keine ausdrückliche Zeitspannenrechnung. Eindeutige Tageszuordnung und Reihenfolge vorausgesetzt. Kein Tageswechsel oder Minutenanteil. 35549 belegt minutengenaues Ablesen, keine Minutenrechnung. Keine bestimmte Strategie aus 35552 ableitbar. Keine allgemeine Höchstdauer. Bei numerischen Dauern alle Angaben sowie Zwischen- und Endwerte vorab begrenzen. 1 h = 60 min ist eine Einheitenbeziehung.",
       "audit_present": true,
-      "audit_cards": "MA-078",
-      "audit_evidence": "MA-071: gemeinsam mit der hierarchisch zugehörigen Zeile187136/187137 teilweise geprüft, ein stufenübergreifender Anschluss. Zeitspannenberechnung35552 unter Anwenden35539, volle Stunden in Bemerkung. GS Kennen187123. Rest: MA-078 begrenzt auf Berechnen der Dauer zwischen zwei bekannten vollen Uhrstunden desselben Tages mit eindeutiger Reihenfolge und vorab festgelegtem Zahlenraum. Bestimmen fehlender Anfangs-/Endzeitpunkte, Tageswechsel, weitere Strukturen der Sachsituation und der Minutenfall187138 bleiben offen. Keine maximale Dauer oder vollständige GS-Zieldeckung abgeleitet.",
-      "remaining_scope": "MA-078 begrenzt auf Berechnen der Dauer zwischen zwei bekannten vollen Uhrstunden desselben Tages mit eindeutiger Reihenfolge und vorab festgelegtem Zahlenraum. Bestimmen fehlender Anfangs-/Endzeitpunkte, Tageswechsel, weitere Strukturen der Sachsituation und der Minutenfall187138 bleiben offen. Keine maximale Dauer oder vollständige GS-Zieldeckung abgeleitet."
+      "audit_cards": "MA-078;MA-239;MA-240",
+      "audit_evidence": "MA-282 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. 187137 schränkt 187136 auf volle Anfangs- und Endstunden ein. 35552 belegt die Rechnung und Zeitpunktbestimmung, volle Stunden stehen in der Bemerkung. Der bekannte Anfang und das bekannte Ende tragen MA-078. Bei gegebener ganzer Stundendauer ist jeweils nur einer der beiden Zeitpunkte bekannt (MA-239 bzw. MA-240). 37995 belegt Ablesen und Einstellen, 37994 die Ereignisstruktur, keine ausdrückliche Zeitspannenrechnung. Eindeutige Tageszuordnung und Reihenfolge vorausgesetzt. Kein Tageswechsel oder Minutenanteil. 35549 belegt minutengenaues Ablesen, keine Minutenrechnung. Keine bestimmte Strategie aus 35552 ableitbar. Keine allgemeine Höchstdauer. Bei numerischen Dauern alle Angaben sowie Zwischen- und Endwerte vorab begrenzen. 1 h = 60 min ist eine Einheitenbeziehung.",
+      "remaining_scope": "Eindeutige Tageszuordnung und Reihenfolge vorausgesetzt. Kein Tageswechsel oder Minutenanteil. 35549 belegt minutengenaues Ablesen, keine Minutenrechnung. Keine bestimmte Strategie aus 35552 ableitbar."
     },
     {
       "gs_id": "page912_187138",
@@ -2925,7 +2925,7 @@
       "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
       "audit_present": true,
       "audit_cards": "MA-070;MA-077",
-      "audit_evidence": "MA-072: teilweise geprüft. MA-070 länger/kürzer beim Vergleich voller Stundendauern als sprachliche Konkretisierung von FSP35552; MA-077 Stunde(h)/Minute(min) ausschließlich im Wertepaar1h=60min aus35547. Beide bestehenden Karten bleiben stufenübergreifend; keine zusätzlichen Karten oder vollständige Begriffsliste. Rest: Tag, Woche, Monat, Jahr, Uhr und Kalender als eigenständiger fachsprachlicher Gebrauch sowie Verwendung von Stunde/Minute und Vergleichsausdrücken außerhalb der begrenzten Karten bleiben offen. Die Begriffe nur im Quellentext oder in einem Kartentitel zu finden, belegt noch keine vollständige Zieldeckung. Stufengleiche Tages-/Wochen-, Ereignis-, Uhr- und Kalenderbezüge bleiben positive Kandidaten; keine pauschalen Nichtanschlüsse.",
+      "audit_evidence": "MA-072: teilweise geprüft. MA-070 länger/kürzer beim Vergleich voller Stundendauern als sprachliche Konkretisierung von FSP35552; MA-077 Stunde(h)/Minute(min) ausschließlich im Wertepaar1h=60min aus35547. Beide bestehenden Karten bleiben stufenübergreifend; keine zusätzlichen Karten oder vollständige Begriffsliste. Rest: Tag, Woche, Monat, Jahr, Uhr und Kalender als eigenständiger fachsprachlicher Gebrauch sowie Verwendung von Stunde/Minute und Vergleichsausdrücken außerhalb der begrenzten Karten bleiben offen. Die Begriffe nur im Quellentext oder in einem Kartentitel zu finden, belegt noch keine vollständige Zieldeckung. Stufengleiche Tages-/Wochen-, Ereignis-, Uhr- und Kalenderbezüge bleiben positive Kandidaten; keine pauschalen Nichtanschlüsse. MA-282 · Abschlussprüfung offen, nächster Fortsetzungspunkt.",
       "remaining_scope": "Tag, Woche, Monat, Jahr, Uhr und Kalender als eigenständiger fachsprachlicher Gebrauch sowie Verwendung von Stunde/Minute und Vergleichsausdrücken außerhalb der begrenzten Karten bleiben offen. Die Begriffe nur im Quellentext oder in einem Kartentitel zu finden, belegt noch keine vollständige Zieldeckung. Stufengleiche Tages-/Wochen-, Ereignis-, Uhr- und Kalenderbezüge bleiben positive Kandidaten; keine pauschalen Nichtanschlüsse."
     },
     {

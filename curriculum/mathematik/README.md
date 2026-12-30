@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-281
+# Mathematik-Abgleich · MA-282
 
-**Aktueller Fortsetzungspunkt MA-281** GS 1/2 ab 187135 Einheitenwahl und Umrechnen, 187136 und 187137 Zeitspannenrechnung gegen beide FSP-Bänder prüfen. 187138 ist in MA-237 entschieden.
+**Aktueller Fortsetzungspunkt MA-282** GS 1/2 ab 187139 Fachbegriffe zur Zeit mit beiden FSP-Bändern und allen zugeordneten Karten abgleichen.
 
-MA-281 schließt 187132 bis 187134 mit Teildeckung ab. MA-074 bis MA-076 geprüft, MA-236 bis MA-238 ergänzt. 238 Karten, davon 153 stufengleich und 85 stufenübergreifend. 180 von 489 Zeilen entschieden. Ausstehend 312 → 309, davon 233 Erstprüfungen und 76 Abschlussprüfungen. Keine offenen Registerfragen.
+MA-282 schließt 187135 bis 187137 mit Teildeckung ab. MA-077 und MA-078 geprüft, MA-239 und MA-240 ergänzt. 240 Karten, davon 153 stufengleich und 87 stufenübergreifend. 183 von 489 Zeilen entschieden. Ausstehend 309 → 306, davon 233 Erstprüfungen und 73 Abschlussprüfungen. Keine offenen Registerfragen.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -3128,3 +3128,9 @@ GS 1/2 ab 187132 Messen, 187133 Stützpunkte und 187134 Schätzen von Zeitspanne
 MA-281 schließt 187132 bis 187134 mit Teildeckung ab. MA-074 bis MA-076 geprüft, MA-236 bis MA-238 ergänzt. 238 Karten, davon 153 stufengleich und 85 stufenübergreifend. 180 von 489 Zeilen entschieden. Ausstehend 312 → 309, davon 233 Erstprüfungen und 76 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 1/2 ab 187135 Einheitenwahl und Umrechnen, 187136 und 187137 Zeitspannenrechnung gegen beide FSP-Bänder prüfen. 187138 ist in MA-237 entschieden.
+
+## MA-282 · Zeiteinheiten und Zeitspannenrechnung
+
+MA-282 schließt 187135 bis 187137 mit Teildeckung ab. MA-077 und MA-078 geprüft, MA-239 und MA-240 ergänzt. 240 Karten, davon 153 stufengleich und 87 stufenübergreifend. 183 von 489 Zeilen entschieden. Ausstehend 309 → 306, davon 233 Erstprüfungen und 73 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 1/2 ab 187139 Fachbegriffe zur Zeit mit beiden FSP-Bändern und allen zugeordneten Karten abgleichen.

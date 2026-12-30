@@ -1,0 +1,195 @@
+{
+  "id": "MA-282",
+  "date": "2026-12-30",
+  "base_commit": "6022b2b725d0303a5b0f7fa8c8f9940d31ba2dfa",
+  "decisions": {
+    "page912_187135": "MA-282 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. MA-077 bestätigt den Grundfall 1 h ↔ 60 min nach 35547. Messen ist dort Bemerkung. Die Entscheidung über die größere Einheit steht in der GS-Bemerkung. Voraussetzung ist die Unterscheidung von Uhrzeit und Dauer. 37994 und 37995 belegen keine Umrechnung. Keine allgemeine Einheitenwahl, kein gesondertes Vergleichsziel und keine freie Umrechnung weiterer Werte. Kalenderbezüge 37959 und 35461 tragen keine Umrechnungsregel. Nur das belegte Wertepaar ohne weitere Rechenschritte. Keine allgemeine Höchstdauer. Bei numerischen Dauern alle Angaben sowie Zwischen- und Endwerte vorab begrenzen. 1 h = 60 min ist eine Einheitenbeziehung.",
+    "page912_187136": "MA-282 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. MA-078 erfasst die Dauer. 35552 nennt daneben das Bestimmen eines Zeitpunkts. MA-239 und MA-240 konkretisieren je einen fehlenden Zeitpunkt bei bekannter Dauer und eindeutigem anderem Zeitpunkt. FSP 1/2 nennt Dauer, Anfang und Ende (37994), das Ermitteln in der Bemerkung. Der Bezug ist vorbereitend (MA-069), keine spezifische Rechenforderung. Nur einfache Beziehungen von Anfang, Ende und Dauer am selben Tag. Keine vollständige Deckung anderer Sachstrukturen. Minutenfall 187138 bereits in MA-237 entschieden. Keine allgemeine Höchstdauer. Bei numerischen Dauern alle Angaben sowie Zwischen- und Endwerte vorab begrenzen. 1 h = 60 min ist eine Einheitenbeziehung.",
+    "page912_187137": "MA-282 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. 187137 schränkt 187136 auf volle Anfangs- und Endstunden ein. 35552 belegt die Rechnung und Zeitpunktbestimmung, volle Stunden stehen in der Bemerkung. Der bekannte Anfang und das bekannte Ende tragen MA-078. Bei gegebener ganzer Stundendauer ist jeweils nur einer der beiden Zeitpunkte bekannt (MA-239 bzw. MA-240). 37995 belegt Ablesen und Einstellen, 37994 die Ereignisstruktur, keine ausdrückliche Zeitspannenrechnung. Eindeutige Tageszuordnung und Reihenfolge vorausgesetzt. Kein Tageswechsel oder Minutenanteil. 35549 belegt minutengenaues Ablesen, keine Minutenrechnung. Keine bestimmte Strategie aus 35552 ableitbar. Keine allgemeine Höchstdauer. Bei numerischen Dauern alle Angaben sowie Zwischen- und Endwerte vorab begrenzen. 1 h = 60 min ist eine Einheitenbeziehung."
+  },
+  "limitations": [
+    "Keine allgemeine Einheitenwahl, kein gesondertes Vergleichsziel und keine freie Umrechnung weiterer Werte. Kalenderbezüge 37959 und 35461 tragen keine Umrechnungsregel. Nur das belegte Wertepaar ohne weitere Rechenschritte.",
+    "Nur einfache Beziehungen von Anfang, Ende und Dauer am selben Tag. Keine vollständige Deckung anderer Sachstrukturen. Minutenfall 187138 bereits in MA-237 entschieden.",
+    "Eindeutige Tageszuordnung und Reihenfolge vorausgesetzt. Kein Tageswechsel oder Minutenanteil. 35549 belegt minutengenaues Ablesen, keine Minutenrechnung. Keine bestimmte Strategie aus 35552 ableitbar."
+  ],
+  "source_review": {
+    "checked_online": true,
+    "method": "Amtliche HTML-Tabellen einschließlich Bemerkungen und Begriffsdefinitionen geprüft. Keine neue PDF-Sichtprüfung."
+  },
+  "source_excerpts": {
+    "page912_187123": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187123",
+      "target": "Kennen des Umgangs mit der Größe Zeit in Alltagssituationen",
+      "remarks": ""
+    },
+    "page912_187135": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187135",
+      "target": "Wählen von passenden Einheiten und Umrechnen in benachbarte Einheiten",
+      "remarks": "entscheiden können, welche die größere Einheit ist"
+    },
+    "page912_187136": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187136",
+      "target": "Lösen von Sachaufgaben mit einfacher Struktur und Rechnen mit Zeitspannen in Sachsituationen",
+      "remarks": ""
+    },
+    "page912_187137": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187137",
+      "target": "Anfangs- und Endzeitpunkte sind volle Stunden",
+      "remarks": ""
+    },
+    "page912_187138": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187138",
+      "target": "Anfangs- und Endzeitpunkte liegen innerhalb derselben Stunde",
+      "remarks": ""
+    },
+    "page912_187139": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187139",
+      "target": "Verwenden der Fachbegriffe: Stunde (h), Minute (min), Tag, Woche, Monat, Jahr, Uhr, Kalender, „… dauert kürzer als …“, „… dauert länger als …“",
+      "remarks": ""
+    },
+    "page139_37931": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37931",
+      "target": "Beherrschen von Zählhandlungen beim Erkunden der Natur",
+      "remarks": "Naturmaterialien, Applikationen ⇒ Sprachförderung ⇒ Bildung für nachhaltige Entwicklung"
+    },
+    "page139_37959": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37959",
+      "target": "Herausfinden, Veranschaulichen, Darstellen und Deuten von Daten in der Umwelt",
+      "remarks": "Uhr, Kalender, Straßenbahn- und Buslinien, Würfel, Farbkasten"
+    },
+    "page139_37986": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37986",
+      "target": "Einblick gewinnen in den Umgang mit der Zeit in Alltagssituationen",
+      "remarks": "➔ MU, Kl. 1/2, LB 1"
+    },
+    "page139_37989": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37989",
+      "target": "Einteilen der Zeit im Tages- und Wochenablauf",
+      "remarks": "Entwickeln des Gefühls für Zeitspannen Pünktlichkeit, Zeit für sich und für andere Stilleerfahrungen, Zeitbeschränkung Stundenplan, Wochenende, Feiertage ⇒ Wahrnehmungsförderung ➔ DE - HKS, Kl. 1/2, LB 5"
+    },
+    "page139_37994": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37994",
+      "target": "Dauer von Ereignissen, deren Anfang und Ende",
+      "remarks": "Zeitspanne, -punkt ermitteln Ferien, Schultag, Unterrichtsstunde"
+    },
+    "page139_37995": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37995",
+      "target": "Ablesen und Einstellen von vollen Stunden an der Uhr",
+      "remarks": "verschiedene Uhren Differenzierung: 24-Stundeneinteilung, umgangssprachlich „halb, viertel, dreiviertel“ ⇒ Sprachförderung"
+    },
+    "page139_35461": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35461",
+      "target": "Beherrschen der Zahlen bis 100 in Alltagssituationen",
+      "remarks": "Darstellen auf gegenständlich-praktischer, anschaulich-bildlicher und symbolisch-sprachlicher Ebene Seitenzahlen von Büchern, Schülerzahlen, Entfernungen, Preise, Kalender, Zeitangaben"
+    },
+    "page139_35539": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35539",
+      "target": "Anwenden von Zeitvorstellungen auf das Planen der eigenen Zeit",
+      "remarks": "Schul- und Freizeit ⇒ Werteorientierung ➔ ETH, Kl. 3/4, LB 4"
+    },
+    "page139_35547": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35547",
+      "target": "Beziehung: 1 Stunde (h) = 60 Minuten (min)",
+      "remarks": "Messen der Zeit nach Stunden und Minuten"
+    },
+    "page139_35549": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35549",
+      "target": "minutengenaues Ablesen der Uhr",
+      "remarks": "24-Stunden-Angabe, Analog- und Digitalanzeigen amtliche und umgangssprachliche Formulierungen verwenden ➔ DE - HKS, Kl. 3/4, LB 5"
+    },
+    "page139_35552": {
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35552",
+      "target": "Zeitspannen schätzen, vergleichen und berechnen, Zeitpunkt bestimmen",
+      "remarks": "in vollen Stunden Zeitgefühl weiterentwickeln"
+    }
+  },
+  "cards_rechecked": [
+    "MA-077",
+    "MA-078"
+  ],
+  "new_cards": [
+    "MA-239",
+    "MA-240"
+  ],
+  "modified_cards": [
+    "MA-078"
+  ],
+  "counts": {
+    "cards": 240,
+    "sources": 368,
+    "new_first_reviews": 0,
+    "newly_closed_row_decisions": 3,
+    "open_questions": 0
+  },
+  "individual_review_counts_before": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 180,
+    "closure_review_required": 76,
+    "open_connection_decision": 0,
+    "pending_row_decisions": 309,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 141,
+        "closure_review_required": 11
+      },
+      "3": {
+        "closure_review_required": 63,
+        "decided_with_limits": 37,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "individual_review_counts_after": {
+    "total": 489,
+    "not_individually_audited": 233,
+    "decided_with_limits": 183,
+    "closure_review_required": 73,
+    "open_connection_decision": 0,
+    "pending_row_decisions": 306,
+    "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 144,
+        "closure_review_required": 8
+      },
+      "3": {
+        "closure_review_required": 63,
+        "decided_with_limits": 37,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "not_individually_audited": 116,
+        "closure_review_required": 2,
+        "decided_with_limits": 2
+      }
+    }
+  },
+  "next_step": "GS 1/2 ab 187139 Fachbegriffe zur Zeit mit beiden FSP-Bändern und allen zugeordneten Karten abgleichen.",
+  "tests": {
+    "local_pass": [
+      "update-mathematik.py",
+      "check-deutsch.py",
+      "prepare-pages.py",
+      "check-mathematik.py",
+      "check-mathematik-inventory.py",
+      "test-mathematik-scope.py",
+      "check-learning-levels.cjs (1106 Kartenseiten)",
+      "check-mathematik-browser.cjs in fünf getrennten Gruppen (temporäre Kopie, 120 s Zeitlimit, Tastatur, alle 404 Klassen-Karten-Paare für 240 Karten einzeln nachgezählt, unveränderte Prüfaussagen)",
+      "MA-077, MA-078, MA-239 und MA-240 für Klasse 1 und 2 bis zur Planung",
+      "HTML-Dateien bytegleich"
+    ],
+    "limitations": "Durchgehender Browserlauf mit 30 s Zeitlimit abgebrochen. Erste Gruppe nach Zeitüberschreitung bei MA-065 erfolgreich wiederholt."
+  },
+  "publication": {
+    "status": "pending",
+    "app_changed": true,
+    "app_version": "1.538"
+  }
+}
