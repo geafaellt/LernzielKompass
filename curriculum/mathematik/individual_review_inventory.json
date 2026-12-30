@@ -1,5 +1,5 @@
 {
-  "version": "MA-280",
+  "version": "MA-281",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,15 +41,15 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 177,
-    "closure_review_required": 79,
+    "decided_with_limits": 180,
+    "closure_review_required": 76,
     "open_connection_decision": 0,
-    "pending_row_decisions": 312,
+    "pending_row_decisions": 309,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 138,
-        "closure_review_required": 14
+        "decided_with_limits": 141,
+        "closure_review_required": 11
       },
       "3": {
         "closure_review_required": 63,
@@ -2809,12 +2809,12 @@
       "target": "sachadäquates Messen von Zeitspannen mit den Messinstrumenten Uhr und Kalender",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187132",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-281 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. MA-075 und MA-236 stufenübergreifend für unmittelbar gemessene Dauern in ganzen Minuten bzw. ganzen Stunden. 35547 belegt die Einheitenbeziehung. Das Messen steht in der Bemerkung. Die Auflösung ist didaktisch gewählt. 37994 trägt das Ermitteln einer Ereignisdauer vorbereitend, 37995 und 35549 das Uhrlesen. Daraus folgt keine eigenständige numerische Dauermessung. Keine Kalendermessung aus den Kalenderbeispielen 37959 oder 35461 ableitbar. Kein Nachweis freier Instrumentenwahl, anderer Auflösungen oder einer Dauermessung durch bloße Differenzrechnung. Keine allgemeine Höchstdauer. Bei numerischen Dauern alle Angaben sowie Zwischen- und Endwerte vorab begrenzen. 1 h = 60 min ist eine Einheitenbeziehung.",
       "audit_present": true,
-      "audit_cards": "MA-075",
-      "audit_evidence": "MA-068: teilweise geprüft,stufenübergreifend. Messbemerkung35547 unter Anwenden35539;GS Kennen187123. Ganze Minuten/direkter Messwert didaktisch,Zahlenbereich vorab,alle Zwischen-/Endwerte darin. Keine Höchstdauer. Rest: Kalendermessung,Stundenmessung,weitere Messauflösungen,selbstständige Instrumenten-/Einheitenwahl und rechnerisches Ermitteln aus Uhrzeiten bleiben offen. MA-075 nur Dauermesswert in didaktisch gewählten ganzen Minuten bei vorab festgelegtem Zahlenraum. FSP1/2-Ermitteln von Zeitspanne/-punkt37994 bleibt positiver weiterer Bezug,kein pauschaler Nichtanschluss. Keine Höchstdauer oder vollständige GS-Zieldeckung belegt. MA-280 · Abschlussprüfung offen, nächster Fortsetzungspunkt.",
-      "remaining_scope": "Kalendermessung,Stundenmessung,weitere Messauflösungen,selbstständige Instrumenten-/Einheitenwahl und rechnerisches Ermitteln aus Uhrzeiten bleiben offen. MA-075 nur Dauermesswert in didaktisch gewählten ganzen Minuten bei vorab festgelegtem Zahlenraum. FSP1/2-Ermitteln von Zeitspanne/-punkt37994 bleibt positiver weiterer Bezug,kein pauschaler Nichtanschluss. Keine Höchstdauer oder vollständige GS-Zieldeckung belegt."
+      "audit_cards": "MA-075;MA-236",
+      "audit_evidence": "MA-281 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. MA-075 und MA-236 stufenübergreifend für unmittelbar gemessene Dauern in ganzen Minuten bzw. ganzen Stunden. 35547 belegt die Einheitenbeziehung. Das Messen steht in der Bemerkung. Die Auflösung ist didaktisch gewählt. 37994 trägt das Ermitteln einer Ereignisdauer vorbereitend, 37995 und 35549 das Uhrlesen. Daraus folgt keine eigenständige numerische Dauermessung. Keine Kalendermessung aus den Kalenderbeispielen 37959 oder 35461 ableitbar. Kein Nachweis freier Instrumentenwahl, anderer Auflösungen oder einer Dauermessung durch bloße Differenzrechnung. Keine allgemeine Höchstdauer. Bei numerischen Dauern alle Angaben sowie Zwischen- und Endwerte vorab begrenzen. 1 h = 60 min ist eine Einheitenbeziehung.",
+      "remaining_scope": "Keine Kalendermessung aus den Kalenderbeispielen 37959 oder 35461 ableitbar. Kein Nachweis freier Instrumentenwahl, anderer Auflösungen oder einer Dauermessung durch bloße Differenzrechnung."
     },
     {
       "gs_id": "page912_187133",
@@ -2825,12 +2825,12 @@
       "target": "Aufbauen von Stützpunktvorstellungen und Stützpunktwissen zu Zeitspannen",
       "remarks": "typische Repräsentanten: Stunden an einem Unterrichtstag, Dauer von Tätigkeiten, 5-Minuten-Pause",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187133",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-281 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. MA-074 stufengleich vorbereitend für das Wiedererkennen einer konkret erfahrenen Unterrichtsdauer aus 37989 und 37994. Unterrichtsstunde und Zeitgefühl sind Bemerkungsbezüge. MA-237 stufenübergreifend für den Vergleich mit einer bereits gesicherten Bezugsdauer in vollen Stunden aus 35552. Die Nutzung als Stützpunkt ist didaktisch abgeleitet. Eine Unterrichtsstunde ist keine feste Zeitstunde. Die GS-Beispiele zur Fünf-Minuten-Pause und Unterrichtsstundenzahl sind keine FSP-Vorgaben. Keine pauschale Tätigkeitsdauer, kein vollständiger Nachweis selbstständigen Stützpunktaufbaus. Keine allgemeine Höchstdauer. Bei numerischen Dauern alle Angaben sowie Zwischen- und Endwerte vorab begrenzen. 1 h = 60 min ist eine Einheitenbeziehung.",
       "audit_present": true,
-      "audit_cards": "MA-074",
-      "audit_evidence": "MA-067: vorbereitend teilweise geprüft,stufengleich. Vertraute Unterrichtsdauer als qualitative Zeitvorstellung wiedererkennen;FSP37989/37994 unter Einblick37986,GS Kennen187123. Zeitgefühl/Unterrichtsstunde sind Bemerkungsbezüge;Wiedererkennen ist didaktische Konkretisierung. Fachspezifisch,keine feste Minuten-/Zahlengrenze. Rest: Numerisch gesicherte Stützpunkte, weitere typische Repräsentanten einschließlich5-Minuten-Pause, Stundenanzahl eines Unterrichtstages und Übertragung auf neue Dauern bleiben offen. MA-074 umfasst nur Wiedererkennen der konkret vertrauten Unterrichtsdauer als qualitative Vorbereitung. FSP3/4-Schätzen35552 mit Bemerkungsgrenze volle Stunden ist ein positiver weiter zu prüfender Anschluss;MA-070 deckt nur Vergleichen bereits bekannter Dauern. Keine pauschale45-/60-Minuten-Dauer und keine vollständige GS-Zieldeckung.",
-      "remaining_scope": "Numerisch gesicherte Stützpunkte, weitere typische Repräsentanten einschließlich5-Minuten-Pause, Stundenanzahl eines Unterrichtstages und Übertragung auf neue Dauern bleiben offen. MA-074 umfasst nur Wiedererkennen der konkret vertrauten Unterrichtsdauer als qualitative Vorbereitung. FSP3/4-Schätzen35552 mit Bemerkungsgrenze volle Stunden ist ein positiver weiter zu prüfender Anschluss;MA-070 deckt nur Vergleichen bereits bekannter Dauern. Keine pauschale45-/60-Minuten-Dauer und keine vollständige GS-Zieldeckung."
+      "audit_cards": "MA-074;MA-237",
+      "audit_evidence": "MA-281 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. MA-074 stufengleich vorbereitend für das Wiedererkennen einer konkret erfahrenen Unterrichtsdauer aus 37989 und 37994. Unterrichtsstunde und Zeitgefühl sind Bemerkungsbezüge. MA-237 stufenübergreifend für den Vergleich mit einer bereits gesicherten Bezugsdauer in vollen Stunden aus 35552. Die Nutzung als Stützpunkt ist didaktisch abgeleitet. Eine Unterrichtsstunde ist keine feste Zeitstunde. Die GS-Beispiele zur Fünf-Minuten-Pause und Unterrichtsstundenzahl sind keine FSP-Vorgaben. Keine pauschale Tätigkeitsdauer, kein vollständiger Nachweis selbstständigen Stützpunktaufbaus. Keine allgemeine Höchstdauer. Bei numerischen Dauern alle Angaben sowie Zwischen- und Endwerte vorab begrenzen. 1 h = 60 min ist eine Einheitenbeziehung.",
+      "remaining_scope": "Eine Unterrichtsstunde ist keine feste Zeitstunde. Die GS-Beispiele zur Fünf-Minuten-Pause und Unterrichtsstundenzahl sind keine FSP-Vorgaben. Keine pauschale Tätigkeitsdauer, kein vollständiger Nachweis selbstständigen Stützpunktaufbaus."
     },
     {
       "gs_id": "page912_187134",
@@ -2841,12 +2841,12 @@
       "target": "Schätzen von Zeitspannen",
       "remarks": "Stützpunktvorstellungen nutzen",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187134",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-281 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. MA-238 stufengleich vorbereitend über Zeitgefühl in der Bemerkung zu 37989 und Ereignisdauer 37994. Nur qualitative Einschätzung gegenüber einem vertrauten Bezug. MA-076 stufenübergreifend für das ausdrücklich belegte Schätzen nach 35552. Volle Stunden stehen in der Bemerkung. Stützpunktbezug ist GS-Bemerkung und didaktische Eingrenzung im FSP. Weder die Messbemerkung 35547 noch minutengenaues Ablesen 35549 oder die Sprachvarianten 37995 tragen ein zusätzliches Schätzziel in Minuten oder Bruchstunden. Plausibilitätsbereich vorher klären, keine feste Fehlertoleranz belegt. Keine allgemeine Höchstdauer. Bei numerischen Dauern alle Angaben sowie Zwischen- und Endwerte vorab begrenzen. 1 h = 60 min ist eine Einheitenbeziehung.",
       "audit_present": true,
-      "audit_cards": "MA-076",
-      "audit_evidence": "MA-069: teilweise geprüft, stufenübergreifend. Schätzen35552 unter Anwenden35539; volle Stunden in Bemerkung. GS Kennen187123; Stützpunktbezug in Bemerkung187134. Zahlenraum und Plausibilitätsbereich didaktisch, keine Höchstdauer. Rest: Schätzen von Minuten- oder Bruchstundendauern und weitere Situationen bleiben offen. MA-076 umfasst nur volle Stunden im FSP-Kontext eigener Zeitplanung mit vorab festgelegtem Zahlenraum und situativem Plausibilitätsbereich. FSP1/2-Zeitgefühl37989 und Ereignisdauer37994 bleiben positive vorbereitende Bezüge; kein pauschaler Nichtanschluss. Keine Höchstdauer und keine vollständige GS-Zieldeckung belegt.",
-      "remaining_scope": "Schätzen von Minuten- oder Bruchstundendauern und weitere Situationen bleiben offen. MA-076 umfasst nur volle Stunden im FSP-Kontext eigener Zeitplanung mit vorab festgelegtem Zahlenraum und situativem Plausibilitätsbereich. FSP1/2-Zeitgefühl37989 und Ereignisdauer37994 bleiben positive vorbereitende Bezüge; kein pauschaler Nichtanschluss. Keine Höchstdauer und keine vollständige GS-Zieldeckung belegt."
+      "audit_cards": "MA-076;MA-238",
+      "audit_evidence": "MA-281 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. MA-238 stufengleich vorbereitend über Zeitgefühl in der Bemerkung zu 37989 und Ereignisdauer 37994. Nur qualitative Einschätzung gegenüber einem vertrauten Bezug. MA-076 stufenübergreifend für das ausdrücklich belegte Schätzen nach 35552. Volle Stunden stehen in der Bemerkung. Stützpunktbezug ist GS-Bemerkung und didaktische Eingrenzung im FSP. Weder die Messbemerkung 35547 noch minutengenaues Ablesen 35549 oder die Sprachvarianten 37995 tragen ein zusätzliches Schätzziel in Minuten oder Bruchstunden. Plausibilitätsbereich vorher klären, keine feste Fehlertoleranz belegt. Keine allgemeine Höchstdauer. Bei numerischen Dauern alle Angaben sowie Zwischen- und Endwerte vorab begrenzen. 1 h = 60 min ist eine Einheitenbeziehung.",
+      "remaining_scope": "Weder die Messbemerkung 35547 noch minutengenaues Ablesen 35549 oder die Sprachvarianten 37995 tragen ein zusätzliches Schätzziel in Minuten oder Bruchstunden. Plausibilitätsbereich vorher klären, keine feste Fehlertoleranz belegt."
     },
     {
       "gs_id": "page912_187135",
@@ -2861,7 +2861,7 @@
       "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
       "audit_present": true,
       "audit_cards": "MA-077",
-      "audit_evidence": "MA-070: teilweise geprüft, stufenübergreifend. Beziehung1h=60min in Ziel35547 unter Anwenden35539; GS Kennen187123. Fachspezifischer Geltungsbereich, keine Höchstdauer. Rest: Allgemeine Wahl passender Zeiteinheiten, Entscheidung über die größere Einheit als eigenständige Anforderung, Umrechnen anderer Stunden-/Minutenwerte sowie Tag, Woche, Monat und Jahr bleiben offen. MA-077 umfasst nur die ausdrücklich belegte Gleichwertigkeit 1 h ↔ 60 min im FSP-Kontext eigener Zeitplanung. Keine allgemeine Umrechnungsvorschrift, Höchstdauer oder vollständige GS-Zieldeckung abgeleitet. FSP1/2-Dauer- und Uhrbezüge bleiben positive Vorbezüge.",
+      "audit_evidence": "MA-070: teilweise geprüft, stufenübergreifend. Beziehung1h=60min in Ziel35547 unter Anwenden35539; GS Kennen187123. Fachspezifischer Geltungsbereich, keine Höchstdauer. Rest: Allgemeine Wahl passender Zeiteinheiten, Entscheidung über die größere Einheit als eigenständige Anforderung, Umrechnen anderer Stunden-/Minutenwerte sowie Tag, Woche, Monat und Jahr bleiben offen. MA-077 umfasst nur die ausdrücklich belegte Gleichwertigkeit 1 h ↔ 60 min im FSP-Kontext eigener Zeitplanung. Keine allgemeine Umrechnungsvorschrift, Höchstdauer oder vollständige GS-Zieldeckung abgeleitet. FSP1/2-Dauer- und Uhrbezüge bleiben positive Vorbezüge. MA-281 · Abschlussprüfung offen, nächster Fortsetzungspunkt.",
       "remaining_scope": "Allgemeine Wahl passender Zeiteinheiten, Entscheidung über die größere Einheit als eigenständige Anforderung, Umrechnen anderer Stunden-/Minutenwerte sowie Tag, Woche, Monat und Jahr bleiben offen. MA-077 umfasst nur die ausdrücklich belegte Gleichwertigkeit 1 h ↔ 60 min im FSP-Kontext eigener Zeitplanung. Keine allgemeine Umrechnungsvorschrift, Höchstdauer oder vollständige GS-Zieldeckung abgeleitet. FSP1/2-Dauer- und Uhrbezüge bleiben positive Vorbezüge."
     },
     {

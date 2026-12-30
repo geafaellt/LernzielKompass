@@ -1331,3 +1331,9 @@ GS 1/2 ab 187128 Zeitpunkte mit 187130 Uhrzeiten und 187131 Kalenderdatum gegen 
 MA-280 schließt 187128, 187130 und 187131 mit Teildeckung ab. MA-071 bis MA-073 geprüft, MA-234 und MA-235 ergänzt. 235 Karten, davon 152 stufengleich und 83 stufenübergreifend. 177 von 489 Zeilen entschieden. Ausstehend 315 → 312, davon 233 Erstprüfungen und 79 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 1/2 ab 187132 Messen, 187133 Stützpunkte und 187134 Schätzen von Zeitspannen gegen beide FSP-Bänder prüfen.
+
+## MA-281 · Zeitspannen messen und schätzen
+
+MA-281 schließt 187132 bis 187134 mit Teildeckung ab. MA-074 bis MA-076 geprüft, MA-236 bis MA-238 ergänzt. 238 Karten, davon 153 stufengleich und 85 stufenübergreifend. 180 von 489 Zeilen entschieden. Ausstehend 312 → 309, davon 233 Erstprüfungen und 76 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 1/2 ab 187135 Einheitenwahl und Umrechnen, 187136 und 187137 Zeitspannenrechnung gegen beide FSP-Bänder prüfen. 187138 ist in MA-237 entschieden.
