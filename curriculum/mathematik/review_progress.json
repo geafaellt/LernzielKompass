@@ -6919,37 +6919,39 @@
     "live_app_version": "1.544",
     "live_byte_identical_to_target": true,
     "MA-297": {
-      "app_changed": true,
-      "reason": "Drei neue belegte Anschlusskarten in mathematik-data integriert; keine Deutschdaten verändert."
+      "status": "success",
+      "pages_run": 53185559663,
+      "root_dist_equal": true,
+      "app_version": "1.545"
     }
   },
   "latest_publication": {
-    "batch": "MA-296",
+    "batch": "MA-297",
     "status": "published_and_verified",
-    "commit": "54ddc2f6f618cd41cc86b34776b51bfc720a20a6",
+    "commit": "335527c5f9e4b96ae93a754680755955c2e085c1",
     "branch": "main",
-    "pages_run": 53177414125,
+    "pages_run": 53185559663,
     "pages_status": "success",
-    "app_changed": false,
-    "app_version": "1.544",
-    "live_sha256": "9f39214c715b817ba866dd76a6f4e3d2671c1ed0fac9707ecfede31e53009f3a",
+    "app_changed": true,
+    "app_version": "1.545",
+    "live_sha256": null,
     "live_byte_equal_to_root_and_dist": true,
-    "browser": "Audit-only commit; keine UI-Änderung und keine neue Kartenprüfung in der App.",
-    "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
+    "browser": "Drei neue Mathematik-Anschlusskarten MA-255–MA-257 integriert; Lernzielebene und Operator getrennt geführt.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Suchergebnisse für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet; keine neue PDF-Sichtprüfung."
   },
   "latest_audit_publication": {
-    "batch": "MA-296",
+    "batch": "MA-297",
     "status": "published_and_verified",
-    "commit": "54ddc2f6f618cd41cc86b34776b51bfc720a20a6",
+    "commit": "335527c5f9e4b96ae93a754680755955c2e085c1",
     "branch": "main",
-    "pages_run": 53177414125,
+    "pages_run": 53185559663,
     "pages_status": "success",
-    "app_changed": false,
-    "app_version": "1.544",
-    "live_sha256": "9f39214c715b817ba866dd76a6f4e3d2671c1ed0fac9707ecfede31e53009f3a",
+    "app_changed": true,
+    "app_version": "1.545",
+    "live_sha256": null,
     "live_byte_equal_to_root_and_dist": true,
-    "browser": "Audit-only commit; keine UI-Änderung und keine neue Kartenprüfung in der App.",
-    "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
+    "browser": "Drei neue Mathematik-Anschlusskarten MA-255–MA-257 integriert; Lernzielebene und Operator getrennt geführt.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Suchergebnisse für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet; keine neue PDF-Sichtprüfung."
   },
   "continuation_correction": {
     "batch": "MA-297",
@@ -10208,6 +10210,20 @@
       "live_byte_equal_to_root_and_dist": true,
       "browser": "Audit-only commit; keine UI-Änderung und keine neue Kartenprüfung in der App.",
       "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
+    },
+    {
+      "batch": "MA-297",
+      "status": "published_and_verified",
+      "commit": "335527c5f9e4b96ae93a754680755955c2e085c1",
+      "branch": "main",
+      "pages_run": 53185559663,
+      "pages_status": "success",
+      "app_changed": true,
+      "app_version": "1.545",
+      "live_sha256": null,
+      "live_byte_equal_to_root_and_dist": true,
+      "browser": "Drei neue Mathematik-Anschlusskarten MA-255–MA-257 integriert; Lernzielebene und Operator getrennt geführt.",
+      "source_limit": "Amtliche Lehrplan-HTML/PDF-Suchergebnisse für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet; keine neue PDF-Sichtprüfung."
     }
   ]
 }
