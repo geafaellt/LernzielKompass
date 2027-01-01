@@ -1,9 +1,9 @@
 {
-  "last_batch": "MA-284",
+  "last_batch": "MA-285",
   "complete": false,
   "counts": {
-    "cards": 246,
-    "cross_band": 89
+    "cards": 250,
+    "cross_band": 91
   },
   "source_plans": {
     "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
@@ -4699,8 +4699,8 @@
       "remarks": "Experimentieren mit Schrittlänge, Daumenbreite, Handspanne, Armlänge länger, kürzer, gleich lang"
     }
   },
-  "next_id": "page912_187140",
-  "next_step": "GS 1/2 ab 187140 bis 187142 zum Lesen von Tabellen und Schaubildern mit beiden FSP-Bändern abgleichen.",
+  "next_id": "page912_187143",
+  "next_step": "GS 1/2 ab 187143 Hauptziel zur Kombinatorik mit den Entscheidungen zu 187144 bis 187146 und beiden FSP-Bändern abgleichen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -5095,7 +5095,7 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_284.json",
+  "last_review_file": "review_batch_285.json",
   "open_questions": [],
   "remaining_scopes": [
     {
@@ -5690,15 +5690,17 @@
     },
     {
       "gs_id": "page912_187141",
-      "scope": "Andere Datenarten und Einheiten, komplexere Tabellenstrukturen sowie Werteentnahme aus Schaubildern einschließlich Diagrammskalen bleiben offen. MA-081 nur bereits eingetragene Anzahlen in einer überschaubaren additiven Sachaufgabentabelle mit geklärten Überschriften. Keine allgemeine Tabellen-/Diagrammlesekompetenz und keine Wertevergleichsdeckung.",
-      "status": "offen",
-      "review": "MA-076"
+      "scope": "Kein Beleg für selbstständige Skalenauswahl, Zwischenwerte aus nicht markierten Teilungen, Einheitenumrechnung oder mehrdimensionale Tabellen. Vorhandene Werte, bekannte Überschriften bzw. geklärte Darstellung erforderlich. MA-081 und MA-247 bis 20 aus 37739, MA-249 bis 100 aus 35415 didaktisch einschließlich aller Einträge und relevanten Zwischen- und Endwerte.",
+      "status": "documented_limits_not_open",
+      "review": "MA-076",
+      "review_file": "review_batch_285.json"
     },
     {
       "gs_id": "page912_187142",
-      "scope": "Andere Datenarten und Einheiten, unbekannte oder erst zu ermittelnde Vergleichswerte, komplexere Tabellen und Diagramme einschließlich Skaleninterpretation bleiben offen. MA-082 nur bekannte ganze Anzahlen im Naturkontext mit geklärter Tabellenbedeutung. Keine Differenzberechnung, allgemeine Tabellenlesekompetenz oder vollständige GS-Zieldeckung.",
-      "status": "offen",
-      "review": "MA-077"
+      "scope": "Keine verdeckten Werte, Differenzberechnung, zusammengesetzten Skalen, Teilzeichen oder Vergleich verschiedener Einheiten. Gleicher Zählgegenstand erforderlich. MA-082 und MA-248 bis 20 didaktisch aus 37739. MA-250 bis 100 ausdrücklich in 35461. Alle Werte einschließlich relevanter Zwischen- und Endwerte innerhalb des jeweiligen Rahmens.",
+      "status": "documented_limits_not_open",
+      "review": "MA-077",
+      "review_file": "review_batch_285.json"
     },
     {
       "gs_id": "page912_187151",
@@ -9568,6 +9570,32 @@
       ],
       "status": "reviewed_with_documented_limits",
       "remaining_scope": "Kein freier Strukturentwurf, keine eigenständige Wahl eines Formats, keine Kreuztabellen oder beliebigen Datenarten. MA-080 und MA-245 bis 20 aus 37739, MA-246 bis 100 aus 35415, jeweils didaktisch einschließlich aller Einträge, Bestände bzw. Teile und Summe sowie Zwischen- und Endwerte."
+    },
+    "page912_187140": {
+      "review": "MA-285",
+      "cards": [],
+      "status": "reviewed_context_with_documented_limits",
+      "remaining_scope": "Keine allgemeine Lesekompetenz für alle Datenformen. Die Beispiele Tabellen und Mengenvergleiche im Wahlbereich Tierwelt (35582, 35586) begründen kein zusätzliches allgemeines Leseziel."
+    },
+    "page912_187141": {
+      "review": "MA-285",
+      "cards": [
+        "MA-081",
+        "MA-247",
+        "MA-249"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Kein Beleg für selbstständige Skalenauswahl, Zwischenwerte aus nicht markierten Teilungen, Einheitenumrechnung oder mehrdimensionale Tabellen. Vorhandene Werte, bekannte Überschriften bzw. geklärte Darstellung erforderlich. MA-081 und MA-247 bis 20 aus 37739, MA-249 bis 100 aus 35415 didaktisch einschließlich aller Einträge und relevanten Zwischen- und Endwerte."
+    },
+    "page912_187142": {
+      "review": "MA-285",
+      "cards": [
+        "MA-082",
+        "MA-248",
+        "MA-250"
+      ],
+      "status": "reviewed_with_documented_limits",
+      "remaining_scope": "Keine verdeckten Werte, Differenzberechnung, zusammengesetzten Skalen, Teilzeichen oder Vergleich verschiedener Einheiten. Gleicher Zählgegenstand erforderlich. MA-082 und MA-248 bis 20 didaktisch aus 37739. MA-250 bis 100 ausdrücklich in 35461. Alle Werte einschließlich relevanter Zwischen- und Endwerte innerhalb des jeweiligen Rahmens."
     }
   },
   "user_requested_priority": {
@@ -9597,15 +9625,15 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 187,
-      "closure_review_required": 69,
+      "decided_with_limits": 190,
+      "closure_review_required": 66,
       "open_connection_decision": 0,
-      "pending_row_decisions": 302,
+      "pending_row_decisions": 299,
       "by_grade": {
         "1/2": {
           "not_individually_audited": 43,
-          "decided_with_limits": 148,
-          "closure_review_required": 4
+          "decided_with_limits": 151,
+          "closure_review_required": 1
         },
         "3": {
           "closure_review_required": 63,

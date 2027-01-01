@@ -1,5 +1,5 @@
 {
-  "version": "MA-284",
+  "version": "MA-285",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,15 +41,15 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 187,
-    "closure_review_required": 69,
+    "decided_with_limits": 190,
+    "closure_review_required": 66,
     "open_connection_decision": 0,
-    "pending_row_decisions": 302,
+    "pending_row_decisions": 299,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 148,
-        "closure_review_required": 4
+        "decided_with_limits": 151,
+        "closure_review_required": 1
       },
       "3": {
         "closure_review_required": 63,
@@ -3017,12 +3017,12 @@
       "target": "Einblick gewinnen in das Lesen von Tabellen und Schaubildern",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187140",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-285 · Mit dokumentierten Grenzen abgeschlossen. GS Einblick gewinnen aus 187140 als grundlegende Orientierung. Hauptzielkontext für 187141 und 187142. Keine eigene Karte oder zusätzliche Kompetenz aus den Unterzielen. FSP 1/2 und 3/4 tragen jeweils Informationsauswahl unter Einblick gewinnen (37896 bzw. 35504) und begrenzte Daten- bzw. Mengenbezüge unter Beherrschen (37931 bzw. 35461). Keine allgemeine Lesekompetenz für alle Datenformen. Die Beispiele Tabellen und Mengenvergleiche im Wahlbereich Tierwelt (35582, 35586) begründen kein zusätzliches allgemeines Leseziel. Die GS-Datenzeilen enthalten keine eigene Obergrenze. GS bis 100 bezieht sich auf 1833 und 1842.",
       "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "MA-077: Hauptzielkontext Einblick gewinnen, keine eigenständige Zieldeckung. 187141 teilweise durch MA-081; 187142 teilweise durch MA-082. Andere Datenarten, komplexere Tabellen und Schaubilder offen. MA-284 · Abschlussprüfung offen, nächster Fortsetzungspunkt.",
-      "remaining_scope": ""
+      "audit_evidence": "MA-285 · Mit dokumentierten Grenzen abgeschlossen. GS Einblick gewinnen aus 187140 als grundlegende Orientierung. Hauptzielkontext für 187141 und 187142. Keine eigene Karte oder zusätzliche Kompetenz aus den Unterzielen. FSP 1/2 und 3/4 tragen jeweils Informationsauswahl unter Einblick gewinnen (37896 bzw. 35504) und begrenzte Daten- bzw. Mengenbezüge unter Beherrschen (37931 bzw. 35461). Keine allgemeine Lesekompetenz für alle Datenformen. Die Beispiele Tabellen und Mengenvergleiche im Wahlbereich Tierwelt (35582, 35586) begründen kein zusätzliches allgemeines Leseziel. Die GS-Datenzeilen enthalten keine eigene Obergrenze. GS bis 100 bezieht sich auf 1833 und 1842.",
+      "remaining_scope": "Keine allgemeine Lesekompetenz für alle Datenformen. Die Beispiele Tabellen und Mengenvergleiche im Wahlbereich Tierwelt (35582, 35586) begründen kein zusätzliches allgemeines Leseziel."
     },
     {
       "gs_id": "page912_187141",
@@ -3033,12 +3033,12 @@
       "target": "Entnehmen von konkreten Werten aus einer Tabelle oder einem Schaubild",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187141",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-285 · Mit dokumentierten Grenzen abgeschlossen. GS Einblick gewinnen aus 187140 als grundlegende Orientierung. MA-081 bestätigt das Entnehmen bekannter Teil- oder Gesamtanzahlen nach 37898 und der Tabellenbemerkung 37908 unter Einblick gewinnen 37896. MA-247 stufengleich über Herausfinden und Deuten von Umweltdaten 37959 unter Beherrschen 37931. Geklärte Gruppen und gemeinsame Einerschrittskala ab null sind didaktische Voraussetzungen. MA-249 stufenübergreifend für die wesentliche Anzahl unter weiteren Angaben nach 35508 unter Einblick gewinnen 35504. Tabelle ist Bemerkung zu 35509. Die vorhandene Tabelle ist didaktisch gewählt, gestützt durch Tabellieren in 35415. Kein Beleg für selbstständige Skalenauswahl, Zwischenwerte aus nicht markierten Teilungen, Einheitenumrechnung oder mehrdimensionale Tabellen. Vorhandene Werte, bekannte Überschriften bzw. geklärte Darstellung erforderlich. MA-081 und MA-247 bis 20 aus 37739, MA-249 bis 100 aus 35415 didaktisch einschließlich aller Einträge und relevanten Zwischen- und Endwerte. Die GS-Datenzeilen enthalten keine eigene Obergrenze. GS bis 100 bezieht sich auf 1833 und 1842.",
       "audit_present": true,
-      "audit_cards": "MA-081",
-      "audit_evidence": "MA-076: teilweise geprüft, stufenbandpassend. Wesentliche Angaben 37898 und Tabellenbemerkung 37908 unter Einblick gewinnen 37896. Bereits eingetragene Teil-/Gesamtanzahl einer Sachaufgabentabelle mit Bedeutung entnehmen, keine Berechnung oder Tabellenproduktion. FSP bis 20 aus 37739 abgeleitet; GS bis 20 didaktisch gewählt. Rest: Andere Datenarten und Einheiten, komplexere Tabellenstrukturen sowie Werteentnahme aus Schaubildern einschließlich Diagrammskalen bleiben offen. MA-081 nur bereits eingetragene Anzahlen in einer überschaubaren additiven Sachaufgabentabelle mit geklärten Überschriften. Keine allgemeine Tabellen-/Diagrammlesekompetenz und keine Wertevergleichsdeckung.",
-      "remaining_scope": "Andere Datenarten und Einheiten, komplexere Tabellenstrukturen sowie Werteentnahme aus Schaubildern einschließlich Diagrammskalen bleiben offen. MA-081 nur bereits eingetragene Anzahlen in einer überschaubaren additiven Sachaufgabentabelle mit geklärten Überschriften. Keine allgemeine Tabellen-/Diagrammlesekompetenz und keine Wertevergleichsdeckung."
+      "audit_cards": "MA-081;MA-247;MA-249",
+      "audit_evidence": "MA-285 · Mit dokumentierten Grenzen abgeschlossen. GS Einblick gewinnen aus 187140 als grundlegende Orientierung. MA-081 bestätigt das Entnehmen bekannter Teil- oder Gesamtanzahlen nach 37898 und der Tabellenbemerkung 37908 unter Einblick gewinnen 37896. MA-247 stufengleich über Herausfinden und Deuten von Umweltdaten 37959 unter Beherrschen 37931. Geklärte Gruppen und gemeinsame Einerschrittskala ab null sind didaktische Voraussetzungen. MA-249 stufenübergreifend für die wesentliche Anzahl unter weiteren Angaben nach 35508 unter Einblick gewinnen 35504. Tabelle ist Bemerkung zu 35509. Die vorhandene Tabelle ist didaktisch gewählt, gestützt durch Tabellieren in 35415. Kein Beleg für selbstständige Skalenauswahl, Zwischenwerte aus nicht markierten Teilungen, Einheitenumrechnung oder mehrdimensionale Tabellen. Vorhandene Werte, bekannte Überschriften bzw. geklärte Darstellung erforderlich. MA-081 und MA-247 bis 20 aus 37739, MA-249 bis 100 aus 35415 didaktisch einschließlich aller Einträge und relevanten Zwischen- und Endwerte. Die GS-Datenzeilen enthalten keine eigene Obergrenze. GS bis 100 bezieht sich auf 1833 und 1842.",
+      "remaining_scope": "Kein Beleg für selbstständige Skalenauswahl, Zwischenwerte aus nicht markierten Teilungen, Einheitenumrechnung oder mehrdimensionale Tabellen. Vorhandene Werte, bekannte Überschriften bzw. geklärte Darstellung erforderlich. MA-081 und MA-247 bis 20 aus 37739, MA-249 bis 100 aus 35415 didaktisch einschließlich aller Einträge und relevanten Zwischen- und Endwerte."
     },
     {
       "gs_id": "page912_187142",
@@ -3049,12 +3049,12 @@
       "target": "Vergleichen von Werten innerhalb einer Tabelle oder eines Diagramms",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187142",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-285 · Mit dokumentierten Grenzen abgeschlossen. GS Einblick gewinnen aus 187140 als grundlegende Orientierung. MA-082 bestätigt für Tabellen mit bekannten Anzahlen. MA-248 ergänzt den Vergleich direkt ablesbarer Anzahlen im selben Diagramm. Stufengleich 37956 innerhalb 37937 und Datendeutung 37959 unter Beherrschen 37931. Der Zeichenvergleich bleibt auf FSP-Seite verankert. MA-250 stufenübergreifend über den Mengenvergleich 35463 unter Beherrschen 35461. Die Bemerkung stützt das Zuordnen von Zahlen zu dargestellten Mengen. Das Bilddiagramm mit einem Zeichen je Objekt ist didaktisch gewählt. Keine verdeckten Werte, Differenzberechnung, zusammengesetzten Skalen, Teilzeichen oder Vergleich verschiedener Einheiten. Gleicher Zählgegenstand erforderlich. MA-082 und MA-248 bis 20 didaktisch aus 37739. MA-250 bis 100 ausdrücklich in 35461. Alle Werte einschließlich relevanter Zwischen- und Endwerte innerhalb des jeweiligen Rahmens. Die GS-Datenzeilen enthalten keine eigene Obergrenze. GS bis 100 bezieht sich auf 1833 und 1842.",
       "audit_present": true,
-      "audit_cards": "MA-082",
-      "audit_evidence": "MA-077: teilweise geprüft, stufenbandpassend. Zahlenvergleich 37956 und Umweltdaten deuten 37959 unter Beherrschen 37931, Zahlbegriffsbildung 37937. Bekannte Anzahlen im Naturkontext vergleichen; Tabellenform ausdrücklich didaktisch gewählt. Beide Zielzeilen ohne eigene Obergrenze; FSP bis 20 aus 37739 abgeleitet, GS bis 20 didaktisch gewählt. Rest: Andere Datenarten und Einheiten, unbekannte oder erst zu ermittelnde Vergleichswerte, komplexere Tabellen und Diagramme einschließlich Skaleninterpretation bleiben offen. MA-082 nur bekannte ganze Anzahlen im Naturkontext mit geklärter Tabellenbedeutung. Keine Differenzberechnung, allgemeine Tabellenlesekompetenz oder vollständige GS-Zieldeckung.",
-      "remaining_scope": "Andere Datenarten und Einheiten, unbekannte oder erst zu ermittelnde Vergleichswerte, komplexere Tabellen und Diagramme einschließlich Skaleninterpretation bleiben offen. MA-082 nur bekannte ganze Anzahlen im Naturkontext mit geklärter Tabellenbedeutung. Keine Differenzberechnung, allgemeine Tabellenlesekompetenz oder vollständige GS-Zieldeckung."
+      "audit_cards": "MA-082;MA-248;MA-250",
+      "audit_evidence": "MA-285 · Mit dokumentierten Grenzen abgeschlossen. GS Einblick gewinnen aus 187140 als grundlegende Orientierung. MA-082 bestätigt für Tabellen mit bekannten Anzahlen. MA-248 ergänzt den Vergleich direkt ablesbarer Anzahlen im selben Diagramm. Stufengleich 37956 innerhalb 37937 und Datendeutung 37959 unter Beherrschen 37931. Der Zeichenvergleich bleibt auf FSP-Seite verankert. MA-250 stufenübergreifend über den Mengenvergleich 35463 unter Beherrschen 35461. Die Bemerkung stützt das Zuordnen von Zahlen zu dargestellten Mengen. Das Bilddiagramm mit einem Zeichen je Objekt ist didaktisch gewählt. Keine verdeckten Werte, Differenzberechnung, zusammengesetzten Skalen, Teilzeichen oder Vergleich verschiedener Einheiten. Gleicher Zählgegenstand erforderlich. MA-082 und MA-248 bis 20 didaktisch aus 37739. MA-250 bis 100 ausdrücklich in 35461. Alle Werte einschließlich relevanter Zwischen- und Endwerte innerhalb des jeweiligen Rahmens. Die GS-Datenzeilen enthalten keine eigene Obergrenze. GS bis 100 bezieht sich auf 1833 und 1842.",
+      "remaining_scope": "Keine verdeckten Werte, Differenzberechnung, zusammengesetzten Skalen, Teilzeichen oder Vergleich verschiedener Einheiten. Gleicher Zählgegenstand erforderlich. MA-082 und MA-248 bis 20 didaktisch aus 37739. MA-250 bis 100 ausdrücklich in 35461. Alle Werte einschließlich relevanter Zwischen- und Endwerte innerhalb des jeweiligen Rahmens."
     },
     {
       "gs_id": "page912_187143",
@@ -3069,7 +3069,7 @@
       "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
       "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "MA240: Hauptzielkontext Einblick gewinnen. Unterzeilen187144/187145 mit begrenztem geometrischem AnschlussMA161,187146 ohne hinreichend belegten direkten Wortanschluss abgeschlossen. Hauptziel hier nur Kontext; keine zusätzliche abgeschlossene Einzelentscheidung gezählt.",
+      "audit_evidence": "MA240: Hauptzielkontext Einblick gewinnen. Unterzeilen187144/187145 mit begrenztem geometrischem AnschlussMA161,187146 ohne hinreichend belegten direkten Wortanschluss abgeschlossen. Hauptziel hier nur Kontext; keine zusätzliche abgeschlossene Einzelentscheidung gezählt. MA-285 · Abschlussprüfung offen, nächster Fortsetzungspunkt.",
       "remaining_scope": ""
     },
     {

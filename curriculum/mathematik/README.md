@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-284
+# Mathematik-Abgleich · MA-285
 
-**Aktueller Fortsetzungspunkt MA-284** GS 1/2 ab 187140 bis 187142 zum Lesen von Tabellen und Schaubildern mit beiden FSP-Bändern abgleichen.
+**Aktueller Fortsetzungspunkt MA-285** GS 1/2 ab 187143 Hauptziel zur Kombinatorik mit den Entscheidungen zu 187144 bis 187146 und beiden FSP-Bändern abgleichen.
 
-MA-284 schließt 1959 bis 1961 ab. MA-079 und MA-080 bestätigt, MA-244 bis MA-246 ergänzt. 246 Karten, davon 157 stufengleich und 89 stufenübergreifend. 187 von 489 Zeilen entschieden. Ausstehend 305 → 302, davon 233 Erstprüfungen und 69 Abschlussprüfungen. Keine offenen Registerfragen.
+MA-285 schließt 187140 bis 187142 ab. MA-081 und MA-082 geprüft, MA-247 bis MA-250 ergänzt. 250 Karten, davon 159 stufengleich und 91 stufenübergreifend. 190 von 489 Zeilen entschieden. Ausstehend 302 → 299, davon 233 Erstprüfungen und 66 Abschlussprüfungen. Keine offenen Registerfragen.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -3146,3 +3146,9 @@ GS 1/2 ab 1959, 1960 und 1961 zum Sammeln und Darstellen von Daten mit beiden FS
 MA-284 schließt 1959 bis 1961 ab. MA-079 und MA-080 bestätigt, MA-244 bis MA-246 ergänzt. 246 Karten, davon 157 stufengleich und 89 stufenübergreifend. 187 von 489 Zeilen entschieden. Ausstehend 305 → 302, davon 233 Erstprüfungen und 69 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 1/2 ab 187140 bis 187142 zum Lesen von Tabellen und Schaubildern mit beiden FSP-Bändern abgleichen.
+
+## MA-285 · Tabellen und Schaubilder lesen
+
+MA-285 schließt 187140 bis 187142 ab. MA-081 und MA-082 geprüft, MA-247 bis MA-250 ergänzt. 250 Karten, davon 159 stufengleich und 91 stufenübergreifend. 190 von 489 Zeilen entschieden. Ausstehend 302 → 299, davon 233 Erstprüfungen und 66 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 1/2 ab 187143 Hauptziel zur Kombinatorik mit den Entscheidungen zu 187144 bis 187146 und beiden FSP-Bändern abgleichen.
