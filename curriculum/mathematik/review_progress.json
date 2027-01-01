@@ -1,8 +1,8 @@
 {
-  "last_batch": "MA-297",
+  "last_batch": "MA-298",
   "complete": false,
   "counts": {
-    "cards": 257,
+    "cards": 260,
     "cross_band": 91
   },
   "source_plans": {
@@ -4699,8 +4699,8 @@
       "remarks": "Experimentieren mit Schrittlänge, Daumenbreite, Handspanne, Armlänge länger, kürzer, gleich lang"
     }
   },
-  "next_id": "page912_2109",
-  "next_step": "GS 3 Zahl und Operation bei page912_2109 (Sachaufgaben/Mathematisieren) beginnen und danach die offenen Lösungswegzeilen ab page912_187227 bündeln; MA-297 endete nach der Grundaufgaben-/Kontrollgruppe.",
+  "next_id": "page912_2117",
+  "next_step": "GS 3 Größen und Messen ab page912_2117 (Länge) fortsetzen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -6923,6 +6923,10 @@
       "pages_run": 53185559663,
       "root_dist_equal": true,
       "app_version": "1.545"
+    },
+    "MA-298": {
+      "app_changed": true,
+      "reason": "Drei neue belegte Anschlusskarten MA-258–MA-260; Deutschdaten unverändert."
     }
   },
   "latest_publication": {
@@ -6954,9 +6958,9 @@
     "source_limit": "Amtliche Lehrplan-HTML/PDF-Suchergebnisse für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet; keine neue PDF-Sichtprüfung."
   },
   "continuation_correction": {
-    "batch": "MA-297",
-    "reason": "Vor dem Speichern erneut aus dem aktuellen Inventar gelesen: page912_2109 steht vor 187227 und bleibt als erste offene Zeile erhalten.",
-    "next_id": "page912_2109"
+    "batch": "MA-298",
+    "reason": "Zwölf Erstprüfungen im GS-3-Block Sachaufgaben/Spiele und Geld; beide FSP-Bänder gemeinsam bewertet.",
+    "next_id": "page912_2117"
   },
   "operator_evidence": {
     "page139_35456": {
@@ -6976,6 +6980,10 @@
     "MA-297": {
       "checked_on": "2027-01-01",
       "rule": "Sächsische Kategorien als Lernzielebene; Operator nur für konkrete Zielhandlungen. Neue Karten verwenden gs_learning_level/fsp_learning_level; gs_operator/fsp_operator bleiben leer."
+    },
+    "MA-298": {
+      "checked_on": "2027-01-01",
+      "rule": "Sächsische Kategorien als Lernzielebene; Operator nur für konkrete Zielhandlungen. Neue Karten führen learning_level-Felder und leere operator-Felder."
     }
   },
   "resolved_connection_questions": [
@@ -8480,6 +8488,56 @@
       "page912_187226": {
         "learning_level": "aus Hauptziel/Elternziel übernommen",
         "operator": "konkrete Zielhandlung getrennt dokumentiert"
+      }
+    },
+    "MA-298": {
+      "page912_2109": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187227": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187228": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187229": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187230": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187231": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187232": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187233": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187234": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187235": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2110": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2111": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
       }
     }
   },
@@ -10134,11 +10192,11 @@
   },
   "individual_review_inventory": {
     "total": 489,
-    "not_individually_audited": 178,
-    "decided_with_limits": 311,
+    "not_individually_audited": 166,
+    "decided_with_limits": 323,
     "closure_review_required": 0,
     "open_connection_decision": 0,
-    "pending_row_decisions": 178
+    "pending_row_decisions": 166
   },
   "publication_history": [
     {
