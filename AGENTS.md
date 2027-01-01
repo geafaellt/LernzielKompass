@@ -1343,3 +1343,9 @@ GS 1/2 ab 187135 Einheitenwahl und Umrechnen, 187136 und 187137 Zeitspannenrechn
 MA-282 schließt 187135 bis 187137 mit Teildeckung ab. MA-077 und MA-078 geprüft, MA-239 und MA-240 ergänzt. 240 Karten, davon 153 stufengleich und 87 stufenübergreifend. 183 von 489 Zeilen entschieden. Ausstehend 309 → 306, davon 233 Erstprüfungen und 73 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 1/2 ab 187139 Fachbegriffe zur Zeit mit beiden FSP-Bändern und allen zugeordneten Karten abgleichen.
+
+## MA-283 · Fachbegriffe zur Zeit
+
+MA-283 schließt 187139 mit Teildeckung ab. MA-070 und MA-077 bestätigt, MA-231 erweitert, MA-241 bis MA-243 ergänzt. 243 Karten, davon 155 stufengleich und 88 stufenübergreifend. 184 von 489 Zeilen entschieden. Ausstehend 306 → 305, davon 233 Erstprüfungen und 72 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 1/2 ab 1959, 1960 und 1961 zum Sammeln und Darstellen von Daten mit beiden FSP-Bändern abgleichen.

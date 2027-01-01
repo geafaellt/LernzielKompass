@@ -1,5 +1,5 @@
 {
-  "version": "MA-282",
+  "version": "MA-283",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,15 +41,15 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 183,
-    "closure_review_required": 73,
+    "decided_with_limits": 184,
+    "closure_review_required": 72,
     "open_connection_decision": 0,
-    "pending_row_decisions": 306,
+    "pending_row_decisions": 305,
     "by_grade": {
       "1/2": {
         "not_individually_audited": 43,
-        "decided_with_limits": 144,
-        "closure_review_required": 8
+        "decided_with_limits": 145,
+        "closure_review_required": 7
       },
       "3": {
         "closure_review_required": 63,
@@ -2921,12 +2921,12 @@
       "target": "Verwenden der Fachbegriffe: Stunde (h), Minute (min), Tag, Woche, Monat, Jahr, Uhr, Kalender, „… dauert kürzer als …“, „… dauert länger als …“",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187139",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-283 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. MA-241 konkretisiert Tag und Woche sprachlich im vertrauten Ablauf nach 37989. MA-242 stützt Uhr und Kalender auf das sichere Deuten bekannter Daten (37959 unter Beherrschen 37931, beide Quellen nur Bemerkungsbeispiele). 37995 belegt volle Uhrstunden, 35549 minutengenaues Ablesen. Beide tragen keine allgemeine Begriffsliste. MA-231 ergänzt stufengleich die Vergleichssprache bei gemeinsamem Beginn (37989 und 37994). MA-070 bleibt für volle Stundendauern über 35552 mit der Eingrenzung aus der Bemerkung. Die sprachliche Form ist jeweils didaktisch. MA-077 bindet h und min an das Wertepaar aus 35547, MA-243 an die dort genannten Zeichen und Einheiten in der eigenen Zeitplanung ohne Rechnung. Keine Pflicht zum wörtlichen Satzbau im FSP. Bekannte Abläufe, Quellen und Dauerbezüge vorausgesetzt. Kalender in 35461 und Tageseinteilung in 35545 sind Bemerkungen. Keine eigenständige Verwendung von Monat und Jahr in den beiden Bändern belegt. Keine Kalenderrechnung oder freie Umrechnung. Die Nennung in späteren Bändern bleibt außerhalb dieses Vergleichs. Keine allgemeine Höchstdauer. Bei numerischen Dauern alle Angaben sowie Zwischen- und Endwerte vorab begrenzen. 1 h = 60 min ist eine Einheitenbeziehung.",
       "audit_present": true,
-      "audit_cards": "MA-070;MA-077",
-      "audit_evidence": "MA-072: teilweise geprüft. MA-070 länger/kürzer beim Vergleich voller Stundendauern als sprachliche Konkretisierung von FSP35552; MA-077 Stunde(h)/Minute(min) ausschließlich im Wertepaar1h=60min aus35547. Beide bestehenden Karten bleiben stufenübergreifend; keine zusätzlichen Karten oder vollständige Begriffsliste. Rest: Tag, Woche, Monat, Jahr, Uhr und Kalender als eigenständiger fachsprachlicher Gebrauch sowie Verwendung von Stunde/Minute und Vergleichsausdrücken außerhalb der begrenzten Karten bleiben offen. Die Begriffe nur im Quellentext oder in einem Kartentitel zu finden, belegt noch keine vollständige Zieldeckung. Stufengleiche Tages-/Wochen-, Ereignis-, Uhr- und Kalenderbezüge bleiben positive Kandidaten; keine pauschalen Nichtanschlüsse. MA-282 · Abschlussprüfung offen, nächster Fortsetzungspunkt.",
-      "remaining_scope": "Tag, Woche, Monat, Jahr, Uhr und Kalender als eigenständiger fachsprachlicher Gebrauch sowie Verwendung von Stunde/Minute und Vergleichsausdrücken außerhalb der begrenzten Karten bleiben offen. Die Begriffe nur im Quellentext oder in einem Kartentitel zu finden, belegt noch keine vollständige Zieldeckung. Stufengleiche Tages-/Wochen-, Ereignis-, Uhr- und Kalenderbezüge bleiben positive Kandidaten; keine pauschalen Nichtanschlüsse."
+      "audit_cards": "MA-070;MA-077;MA-231;MA-241;MA-242;MA-243",
+      "audit_evidence": "MA-283 · Mit Teildeckung abgeschlossen. GS Kennen aus 187123 im gelernten Kontext. FSP 1/2 Einblick gewinnen aus 37986 als Orientierung, FSP 3/4 Anwenden aus 35539 als Transfer auf neue Planungssituationen. MA-241 konkretisiert Tag und Woche sprachlich im vertrauten Ablauf nach 37989. MA-242 stützt Uhr und Kalender auf das sichere Deuten bekannter Daten (37959 unter Beherrschen 37931, beide Quellen nur Bemerkungsbeispiele). 37995 belegt volle Uhrstunden, 35549 minutengenaues Ablesen. Beide tragen keine allgemeine Begriffsliste. MA-231 ergänzt stufengleich die Vergleichssprache bei gemeinsamem Beginn (37989 und 37994). MA-070 bleibt für volle Stundendauern über 35552 mit der Eingrenzung aus der Bemerkung. Die sprachliche Form ist jeweils didaktisch. MA-077 bindet h und min an das Wertepaar aus 35547, MA-243 an die dort genannten Zeichen und Einheiten in der eigenen Zeitplanung ohne Rechnung. Keine Pflicht zum wörtlichen Satzbau im FSP. Bekannte Abläufe, Quellen und Dauerbezüge vorausgesetzt. Kalender in 35461 und Tageseinteilung in 35545 sind Bemerkungen. Keine eigenständige Verwendung von Monat und Jahr in den beiden Bändern belegt. Keine Kalenderrechnung oder freie Umrechnung. Die Nennung in späteren Bändern bleibt außerhalb dieses Vergleichs. Keine allgemeine Höchstdauer. Bei numerischen Dauern alle Angaben sowie Zwischen- und Endwerte vorab begrenzen. 1 h = 60 min ist eine Einheitenbeziehung.",
+      "remaining_scope": "Keine Pflicht zum wörtlichen Satzbau im FSP. Bekannte Abläufe, Quellen und Dauerbezüge vorausgesetzt. Kalender in 35461 und Tageseinteilung in 35545 sind Bemerkungen. Keine eigenständige Verwendung von Monat und Jahr in den beiden Bändern belegt. Keine Kalenderrechnung oder freie Umrechnung. Die Nennung in späteren Bändern bleibt außerhalb dieses Vergleichs."
     },
     {
       "gs_id": "page912_1959",
@@ -2941,7 +2941,7 @@
       "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
       "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "MA-075: Hauptzielkontext Kennen, keine eigenständige Zieldeckung. 1960/1961 jeweils teilweise belegt; für 1962 und 1963 nach Einzeluntersuchung konkrete Anschlussfragen offen. Keine Vollabdeckung des Blocks.",
+      "audit_evidence": "MA-075: Hauptzielkontext Kennen, keine eigenständige Zieldeckung. 1960/1961 jeweils teilweise belegt; für 1962 und 1963 nach Einzeluntersuchung konkrete Anschlussfragen offen. Keine Vollabdeckung des Blocks. MA-283 · Abschlussprüfung offen, nächster Fortsetzungspunkt.",
       "remaining_scope": ""
     },
     {

@@ -1,7 +1,7 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2026-12-30.1",
-  "checked_on": "2026-12-30",
+  "version": "MA-2026-12-31.1",
+  "checked_on": "2026-12-31",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
   "areas": [
@@ -21241,14 +21241,15 @@
       "theme": "Dauern bei gemeinsamem Beginn vergleichen",
       "app_area": "MA-page912_1753",
       "status": "Stufengleicher Teilanschluss",
-      "gs_anchor": "GS 1/2 · Kennen (187123) · Erfassen, Vergleichen, Ordnen und Darstellen von Zeitspannen (187125)",
+      "gs_anchor": "GS 1/2 · Kennen (187123) · Erfassen, Vergleichen, Ordnen und Darstellen von Zeitspannen (187125) · Vergleichssprache (187139)",
       "fsp_anchor": "FSP Lernen 1/2 · Einblick gewinnen in den Umgang mit der Zeit in Alltagssituationen (37986) · Einteilen der Zeit im Tages- und Wochenablauf (37989) · Dauer von Ereignissen, deren Anfang und Ende (37994)",
       "gs_operator": "Kennen",
       "fsp_operator": "Einblick gewinnen",
-      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Stufengleicher Teilanschluss. 37994 nennt Dauer, Anfang und Ende. Zeitgefühl steht bei 37989 in der Bemerkung. Der qualitative Vergleich bei gemeinsamem Beginn ist ein vorbereitender didaktischer Teilanschluss. Für den qualitativen Vergleich ist kein Zahlenraum maßgeblich. Keine vollständige GS-Zieldeckung.",
+      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Stufengleicher Teilanschluss. 37994 nennt Dauer, Anfang und Ende. Zeitgefühl steht bei 37989 in der Bemerkung. Der qualitative Vergleich bei gemeinsamem Beginn ist ein vorbereitender didaktischer Teilanschluss. Für den qualitativen Vergleich ist kein Zahlenraum maßgeblich. Keine vollständige GS-Zieldeckung. Die Ausdrücke „dauert länger als“ und „dauert kürzer als“ aus 187139 sind didaktische Vergleichssprache. FSP 1/2 schreibt keinen Satzbau vor.",
       "gs_target_ids": [
         "page912_187123",
-        "page912_187125"
+        "page912_187125",
+        "page912_187139"
       ],
       "fsp_target_ids": [
         "page139_37986",
@@ -21260,7 +21261,8 @@
         "Q-MA-page912_187125",
         "Q-MA-page139_37986",
         "Q-MA-page139_37989",
-        "Q-MA-page139_37994"
+        "Q-MA-page139_37994",
+        "Q-MA-page912_187139"
       ],
       "stage_alignment": {
         "gs_anchor_grade": "1/2",
@@ -21271,19 +21273,19 @@
         "relation": "same-band"
       },
       "content_review_required": true,
-      "app_review_message": "Stufengleicher Teilanschluss. 37994 nennt Dauer, Anfang und Ende. Zeitgefühl steht bei 37989 in der Bemerkung. Der qualitative Vergleich bei gemeinsamem Beginn ist ein vorbereitender didaktischer Teilanschluss. Für den qualitativen Vergleich ist kein Zahlenraum maßgeblich. Keine vollständige GS-Zieldeckung.",
+      "app_review_message": "Stufengleicher Teilanschluss. 37994 nennt Dauer, Anfang und Ende. Zeitgefühl steht bei 37989 in der Bemerkung. Der qualitative Vergleich bei gemeinsamem Beginn ist ein vorbereitender didaktischer Teilanschluss. Für den qualitativen Vergleich ist kein Zahlenraum maßgeblich. Keine vollständige GS-Zieldeckung. Die Ausdrücke „dauert länger als“ und „dauert kürzer als“ aus 187139 sind didaktische Vergleichssprache. FSP 1/2 schreibt keinen Satzbau vor.",
       "shared_object_suggestion": "Zusammenhang zwischen gemeinsamem Beginn, Endreihenfolge und Dauer.",
       "fine_goals": [
         {
           "track": "Grundschule",
           "goal": "Das Kind unterscheidet bei zwei gleichzeitig begonnenen Ereignissen, welches länger dauert oder ob beide gleich lange dauern.",
-          "criterion": "Bei gleichem Beginn entspricht das spätere Ende der längeren Dauer. Bei gleichzeitigem Ende sind beide Dauern gleich. Nur gemeinsam beginnende Ereignisse mit eindeutigem Ende. Keine Maßzahlen, Zeitrechnung oder Übertragung auf verschiedene Anfangszeiten.",
+          "criterion": "Bei gleichem Beginn entspricht das spätere Ende der längeren Dauer. Bei gleichzeitigem Ende sind beide Dauern gleich. Nur gemeinsam beginnende Ereignisse mit eindeutigem Ende. Keine Maßzahlen, Zeitrechnung oder Übertragung auf verschiedene Anfangszeiten. Bei ungleichen Dauern passt die Aussage „dauert länger als“ oder „dauert kürzer als“ zur Reihenfolge der beiden Ereignisse und ihrer Enden. Sinngleiche Formulierungen sind möglich.",
           "status": "Didaktische Konkretisierung. Für den qualitativen Vergleich ist kein Zahlenraum maßgeblich."
         },
         {
           "track": "FSP Lernen",
           "goal": "Das Kind unterscheidet mit bedarfsgerechter Unterstützung bei zwei gleichzeitig begonnenen Ereignissen, welches länger dauert oder ob beide gleich lange dauern.",
-          "criterion": "Bei gleichem Beginn entspricht das spätere Ende der längeren Dauer. Bei gleichzeitigem Ende sind beide Dauern gleich. Nur gemeinsam beginnende Ereignisse mit eindeutigem Ende. Keine Maßzahlen, Zeitrechnung oder Übertragung auf verschiedene Anfangszeiten.",
+          "criterion": "Bei gleichem Beginn entspricht das spätere Ende der längeren Dauer. Bei gleichzeitigem Ende sind beide Dauern gleich. Nur gemeinsam beginnende Ereignisse mit eindeutigem Ende. Keine Maßzahlen, Zeitrechnung oder Übertragung auf verschiedene Anfangszeiten. Bei ungleichen Dauern passt die Aussage „dauert länger als“ oder „dauert kürzer als“ zur Reihenfolge der beiden Ereignisse und ihrer Enden. Sinngleiche Formulierungen sind möglich.",
           "scope_status": "not_applicable",
           "status": "Didaktische Konkretisierung. Für den qualitativen Vergleich ist kein Zahlenraum maßgeblich."
         }
@@ -21300,7 +21302,7 @@
         "planning_rule": "Nur gemeinsam beginnende Ereignisse mit eindeutigem Ende. Keine Maßzahlen, Zeitrechnung oder Übertragung auf verschiedene Anfangszeiten. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
       },
       "evidence_classification": {
-        "gs": "GS 1/2 · Kennen (187123) · Erfassen, Vergleichen, Ordnen und Darstellen von Zeitspannen (187125)",
+        "gs": "GS 1/2 · Kennen (187123) · Erfassen, Vergleichen, Ordnen und Darstellen von Zeitspannen (187125) Vergleichssprache aus 187139 bei gemeinsamem Beginn.",
         "fsp": "37994 nennt Dauer, Anfang und Ende. Zeitgefühl steht bei 37989 in der Bemerkung. Der qualitative Vergleich bei gemeinsamem Beginn ist ein vorbereitender didaktischer Teilanschluss.",
         "fsp_remark_anchors": [
           "page139_37989"
@@ -21983,6 +21985,218 @@
         "fsp_remark_anchors": [
           "page139_35552"
         ],
+        "context_only_gs_ids": [
+          "page912_187123"
+        ]
+      }
+    },
+    {
+      "id": "MA-241",
+      "subject": "Mathematik",
+      "theme": "Tag und Woche im vertrauten Ablauf",
+      "app_area": "MA-page912_1753",
+      "status": "Stufengleicher Teilanschluss GS 1/2 → FSP 1/2",
+      "gs_anchor": "GS 1/2 · Kennen (187123) · Fachbegriffe zur Zeit (187139) · Tag und Woche im vertrauten Ablauf",
+      "fsp_anchor": "FSP Lernen 1/2 · Einblick gewinnen (37986) · Einteilen der Zeit im Tages- und Wochenablauf (37989)",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Einblick gewinnen",
+      "operator_relation": "GS: Kennen · FSP: Einblick gewinnen. Stufengleicher Teilanschluss GS 1/2 → FSP 1/2. 37989 nennt die Einteilung im Tages- und Wochenablauf. Die Wörter Tag und Woche dienen hier der ersten Orientierung in vertrauten Abläufen. Der Fachwortgebrauch ist didaktisch konkretisiert. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_187123",
+        "page912_187139"
+      ],
+      "fsp_target_ids": [
+        "page139_37986",
+        "page139_37989"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187123",
+        "Q-MA-page912_187139",
+        "Q-MA-page139_37986",
+        "Q-MA-page139_37989"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "1/2"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher Teilanschluss GS 1/2 → FSP 1/2. 37989 nennt die Einteilung im Tages- und Wochenablauf. Die Wörter Tag und Woche dienen hier der ersten Orientierung in vertrauten Abläufen. Der Fachwortgebrauch ist didaktisch konkretisiert. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Ein einzelner Tag als Teil einer Woche.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Im vertrauten Alltag verwendet das Kind die Wörter Tag und Woche passend für einen vertrauten Tagesablauf und den zugehörigen Wochenablauf.",
+          "criterion": "Tag bezeichnet den einzelnen Tag, Woche den übergeordneten Zeitraum. Die Zuordnung passt zum bekannten Ablauf. Nur vertraute zeitliche Bezüge. Keine Anzahl von Tagen, Namen von Wochentagen oder Umrechnungen voraussetzen.",
+          "status": "Didaktische Konkretisierung. GS 1/2 · Kennen (187123) · Fachbegriffe zur Zeit (187139) · Tag und Woche im vertrauten Ablauf"
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Mit Unterstützung verwendet das Kind die Wörter Tag und Woche passend für einen vertrauten Tagesablauf und den zugehörigen Wochenablauf.",
+          "criterion": "Tag bezeichnet den einzelnen Tag, Woche den übergeordneten Zeitraum. Die Zuordnung passt zum bekannten Ablauf. Nur vertraute zeitliche Bezüge. Keine Anzahl von Tagen, Namen von Wochentagen oder Umrechnungen voraussetzen.",
+          "scope_status": "not_applicable",
+          "status": "Didaktische Konkretisierung. 37989 nennt die Einteilung im Tages- und Wochenablauf. Die Wörter Tag und Woche dienen hier der ersten Orientierung in vertrauten Abläufen."
+        }
+      ],
+      "fsp_scope": {
+        "status": "not_applicable",
+        "summary": "Tag und Woche im vertrauten Ablauf · ohne Rechnung",
+        "detail": "37989 nennt die Einteilung im Tages- und Wochenablauf. Die Wörter Tag und Woche dienen hier der ersten Orientierung in vertrauten Abläufen. Für die Wortbedeutung ist kein Rechenzahlenraum maßgeblich.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_37989"
+        ],
+        "planning_rule": "Nur vertraute zeitliche Bezüge. Keine Anzahl von Tagen, Namen von Wochentagen oder Umrechnungen voraussetzen. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (187123) · Fachbegriffe zur Zeit (187139) · Tag und Woche im vertrauten Ablauf",
+        "fsp": "37989 nennt die Einteilung im Tages- und Wochenablauf. Die Wörter Tag und Woche dienen hier der ersten Orientierung in vertrauten Abläufen.",
+        "fsp_remark_anchors": [],
+        "context_only_gs_ids": [
+          "page912_187123"
+        ]
+      }
+    },
+    {
+      "id": "MA-242",
+      "subject": "Mathematik",
+      "theme": "Uhr und Kalender als Quellen von Zeitangaben",
+      "app_area": "MA-page912_1753",
+      "status": "Stufengleicher Teilanschluss GS 1/2 → FSP 1/2",
+      "gs_anchor": "GS 1/2 · Kennen (187123) · Fachbegriffe zur Zeit (187139) · Uhr und Kalender als Quellen von Zeitangaben",
+      "fsp_anchor": "FSP Lernen Mathematik Kl. 1/2 · Lernbereich 3: Natur entdecken und erleben · Umweltdaten deuten37959 unter Beherrschen37931; Uhr und Kalender in der Bemerkung",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Beherrschen",
+      "operator_relation": "GS: Kennen · FSP: Beherrschen. Stufengleicher Teilanschluss GS 1/2 → FSP 1/2. 37959 nennt das Deuten von Umweltdaten. Uhr und Kalender sind Bemerkungsbeispiele. Beherrschen aus 37931 bezieht sich auf den übergeordneten Bereich, nicht auf eine eigene FSP-Wortliste. Der Fachwortgebrauch ist didaktisch konkretisiert. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_187123",
+        "page912_187139"
+      ],
+      "fsp_target_ids": [
+        "page139_37931",
+        "page139_37959"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187123",
+        "Q-MA-page912_187139",
+        "Q-MA-page139_37931",
+        "Q-MA-page139_37959"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "1/2"
+        ],
+        "relation": "same-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufengleicher Teilanschluss GS 1/2 → FSP 1/2. 37959 nennt das Deuten von Umweltdaten. Uhr und Kalender sind Bemerkungsbeispiele. Beherrschen aus 37931 bezieht sich auf den übergeordneten Bereich, nicht auf eine eigene FSP-Wortliste. Der Fachwortgebrauch ist didaktisch konkretisiert. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Der Bezug einer vertrauten Zeitangabe zur Uhr oder zum Kalender.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Im vertrauten Alltag verwendet das Kind beim Deuten vertrauter Angaben die Begriffe Uhr und Kalender passend zur jeweiligen Quelle.",
+          "criterion": "Die Zuordnung gelingt sicher. Uhr bezieht sich auf die Quelle der Uhrzeit und Kalender auf die Quelle der Tagesangabe. Die Quelle bleibt von der Angabe unterscheidbar. Nur bereits verstandene, eindeutig zugeordnete Angaben. Keine zusätzliche Ablesegenauigkeit, Datumsnotation, Monats- oder Jahreskenntnis.",
+          "status": "Didaktische Konkretisierung. GS 1/2 · Kennen (187123) · Fachbegriffe zur Zeit (187139) · Uhr und Kalender als Quellen von Zeitangaben"
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Im vertrauten Umweltzusammenhang verwendet das Kind beim Deuten vertrauter Angaben die Begriffe Uhr und Kalender passend zur jeweiligen Quelle.",
+          "criterion": "Die Zuordnung gelingt sicher. Uhr bezieht sich auf die Quelle der Uhrzeit und Kalender auf die Quelle der Tagesangabe. Die Quelle bleibt von der Angabe unterscheidbar. Nur bereits verstandene, eindeutig zugeordnete Angaben. Keine zusätzliche Ablesegenauigkeit, Datumsnotation, Monats- oder Jahreskenntnis.",
+          "scope_status": "not_applicable",
+          "status": "Didaktische Konkretisierung. 37959 nennt das Deuten von Umweltdaten. Uhr und Kalender sind Bemerkungsbeispiele. Beherrschen aus 37931 bezieht sich auf den übergeordneten Bereich, nicht auf eine eigene FSP-Wortliste."
+        }
+      ],
+      "fsp_scope": {
+        "status": "not_applicable",
+        "summary": "Uhr und Kalender als Quellen von Zeitangaben · ohne Rechnung",
+        "detail": "37959 nennt das Deuten von Umweltdaten. Uhr und Kalender sind Bemerkungsbeispiele. Beherrschen aus 37931 bezieht sich auf den übergeordneten Bereich, nicht auf eine eigene FSP-Wortliste. Für die Wortbedeutung ist kein Rechenzahlenraum maßgeblich.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_37959"
+        ],
+        "planning_rule": "Nur bereits verstandene, eindeutig zugeordnete Angaben. Keine zusätzliche Ablesegenauigkeit, Datumsnotation, Monats- oder Jahreskenntnis. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (187123) · Fachbegriffe zur Zeit (187139) · Uhr und Kalender als Quellen von Zeitangaben",
+        "fsp": "37959 nennt das Deuten von Umweltdaten. Uhr und Kalender sind Bemerkungsbeispiele. Beherrschen aus 37931 bezieht sich auf den übergeordneten Bereich, nicht auf eine eigene FSP-Wortliste.",
+        "fsp_remark_anchors": [
+          "page139_37959"
+        ],
+        "context_only_gs_ids": [
+          "page912_187123"
+        ]
+      }
+    },
+    {
+      "id": "MA-243",
+      "subject": "Mathematik",
+      "theme": "Stunde und Minute mit ihren Einheitenzeichen",
+      "app_area": "MA-page912_1753",
+      "status": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4",
+      "gs_anchor": "GS 1/2 · Kennen (187123) · Fachbegriffe zur Zeit (187139) · Stunde und Minute mit ihren Einheitenzeichen",
+      "fsp_anchor": "FSP Lernen Mathematik Kl. 3/4 · Lernbereich 4: Wünsche, Träume, Fantasie · Beziehung 1 h = 60 min35547 unter Anwenden35539",
+      "gs_operator": "Kennen",
+      "fsp_operator": "Anwenden",
+      "operator_relation": "GS: Kennen · FSP: Anwenden. Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35547 nennt Stunde (h) und Minute (min) ausdrücklich in einer Einheitenbeziehung. Die Zuordnung der Zeichen zu ihren Bedeutungen ist ein sprachlicher Ausschnitt. Der Fachwortgebrauch ist didaktisch konkretisiert. Keine vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_187123",
+        "page912_187139"
+      ],
+      "fsp_target_ids": [
+        "page139_35539",
+        "page139_35547"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187123",
+        "Q-MA-page912_187139",
+        "Q-MA-page139_35539",
+        "Q-MA-page139_35547"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "1/2",
+        "gs_curriculum_band": "1/2",
+        "fsp_curriculum_bands": [
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Stufenübergreifender Teilanschluss GS 1/2 → FSP 3/4. 35547 nennt Stunde (h) und Minute (min) ausdrücklich in einer Einheitenbeziehung. Die Zuordnung der Zeichen zu ihren Bedeutungen ist ein sprachlicher Ausschnitt. Der Fachwortgebrauch ist didaktisch konkretisiert. Keine vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Die Bedeutung der Zeichen h und min bei Zeitspannen.",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Im vertrauten Alltag verwendet das Kind für bekannte Dauern die Bezeichnungen Stunde und Minute mit dem jeweils passenden Zeichen.",
+          "criterion": "h bezeichnet Stunde und min bezeichnet Minute. Die Zeichen gehören zu Zeitspannen und werden nicht als Uhrzeit gedeutet. Nur Einheitennamen und ihre Zeichen. Keine Maßzahlen, Umrechnung oder zusätzliche Messung. Die Beziehung 1 h = 60 min gibt keine Höchstdauer vor.",
+          "status": "Didaktische Konkretisierung. GS 1/2 · Kennen (187123) · Fachbegriffe zur Zeit (187139) · Stunde und Minute mit ihren Einheitenzeichen"
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "In einer neuen Situation der eigenen Zeitplanung verwendet das Kind für bekannte Dauern die Bezeichnungen Stunde und Minute mit dem jeweils passenden Zeichen.",
+          "criterion": "h bezeichnet Stunde und min bezeichnet Minute. Die Zeichen gehören zu Zeitspannen und werden nicht als Uhrzeit gedeutet. Nur Einheitennamen und ihre Zeichen. Keine Maßzahlen, Umrechnung oder zusätzliche Messung. Die Beziehung 1 h = 60 min gibt keine Höchstdauer vor.",
+          "scope_status": "domain_specific",
+          "status": "Didaktische Konkretisierung. 35547 nennt Stunde (h) und Minute (min) ausdrücklich in einer Einheitenbeziehung. Die Zuordnung der Zeichen zu ihren Bedeutungen ist ein sprachlicher Ausschnitt."
+        }
+      ],
+      "fsp_scope": {
+        "status": "domain_specific",
+        "summary": "Stunde und Minute mit ihren Einheitenzeichen · ohne Rechnung",
+        "detail": "35547 nennt Stunde (h) und Minute (min) ausdrücklich in einer Einheitenbeziehung. Die Zuordnung der Zeichen zu ihren Bedeutungen ist ein sprachlicher Ausschnitt. Für die Wortbedeutung ist kein Rechenzahlenraum maßgeblich.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_35547"
+        ],
+        "planning_rule": "Nur Einheitennamen und ihre Zeichen. Keine Maßzahlen, Umrechnung oder zusätzliche Messung. Die Beziehung 1 h = 60 min gibt keine Höchstdauer vor. Eigene Entwürfe gesondert prüfen. Freitext wird nicht automatisch validiert."
+      },
+      "evidence_classification": {
+        "gs": "GS 1/2 · Kennen (187123) · Fachbegriffe zur Zeit (187139) · Stunde und Minute mit ihren Einheitenzeichen",
+        "fsp": "35547 nennt Stunde (h) und Minute (min) ausdrücklich in einer Einheitenbeziehung. Die Zuordnung der Zeichen zu ihren Bedeutungen ist ein sprachlicher Ausschnitt.",
+        "fsp_remark_anchors": [],
         "context_only_gs_ids": [
           "page912_187123"
         ]
