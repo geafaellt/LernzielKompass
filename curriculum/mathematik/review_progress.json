@@ -1,8 +1,8 @@
 {
-  "last_batch": "MA-298",
+  "last_batch": "MA-299",
   "complete": false,
   "counts": {
-    "cards": 260,
+    "cards": 262,
     "cross_band": 91
   },
   "source_plans": {
@@ -4699,8 +4699,8 @@
       "remarks": "Experimentieren mit Schrittlänge, Daumenbreite, Handspanne, Armlänge länger, kürzer, gleich lang"
     }
   },
-  "next_id": "page912_2117",
-  "next_step": "GS 3 Größen und Messen ab page912_2117 (Länge) fortsetzen.",
+  "next_id": "page912_187247",
+  "next_step": "GS 3 Größen und Messen ab page912_187247 (Zeit) fortsetzen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -6929,6 +6929,10 @@
       "pages_run": 53191910436,
       "root_dist_equal": true,
       "app_version": "1.546"
+    },
+    "MA-299": {
+      "app_changed": true,
+      "reason": "Zwei neue belegte Anschlusskarten MA-261–MA-262; Deutschdaten unverändert."
     }
   },
   "latest_publication": {
@@ -6960,9 +6964,9 @@
     "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "continuation_correction": {
-    "batch": "MA-298",
-    "reason": "Zwölf Erstprüfungen im GS-3-Block Sachaufgaben/Spiele und Geld; beide FSP-Bänder gemeinsam bewertet.",
-    "next_id": "page912_2117"
+    "batch": "MA-299",
+    "reason": "Zwölf Erstprüfungen im GS-3-Längenblock; 187236 als eigenständige Tabellen-/Diagramm-Restfrage dokumentiert, Längenanschlüsse separat bilanziert.",
+    "next_id": "page912_187247"
   },
   "operator_evidence": {
     "page139_35456": {
@@ -6986,6 +6990,10 @@
     "MA-298": {
       "checked_on": "2027-01-01",
       "rule": "Sächsische Kategorien als Lernzielebene; Operator nur für konkrete Zielhandlungen. Neue Karten führen learning_level-Felder und leere operator-Felder."
+    },
+    "MA-299": {
+      "checked_on": "2027-01-01",
+      "rule": "Sächsische Kategorien als Lernzielebene; Operator nur für konkrete Zielhandlungen."
     }
   },
   "resolved_connection_questions": [
@@ -8538,6 +8546,56 @@
         "operator": "Zielhandlung getrennt"
       },
       "page912_2111": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      }
+    },
+    "MA-299": {
+      "page912_187236": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2117": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2118": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187237": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187238": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187239": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187240": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187241": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187242": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187243": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187244": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187245": {
         "learning_level": "aus Hauptziel dokumentiert",
         "operator": "Zielhandlung getrennt"
       }
@@ -10194,11 +10252,11 @@
   },
   "individual_review_inventory": {
     "total": 489,
-    "not_individually_audited": 166,
-    "decided_with_limits": 323,
+    "not_individually_audited": 154,
+    "decided_with_limits": 335,
     "closure_review_required": 0,
     "open_connection_decision": 0,
-    "pending_row_decisions": 166
+    "pending_row_decisions": 154
   },
   "publication_history": [
     {
