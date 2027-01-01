@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2027-01-01.8",
+  "version": "MA-2027-01-01.9",
   "checked_on": "2027-01-01",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2467,6 +2467,54 @@
       "id": "Q-MA-page912_187245",
       "title": "GS Mathematik Kl. 3 · Sachaufgaben mit Längen",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187245",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_2132",
+      "title": "GS Mathematik Kl. 3 · Fachbegriff Kilometer",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2132",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187248",
+      "title": "GS Mathematik Kl. 3 · Zeitspannen vergleichen, ordnen und schätzen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187248",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187249",
+      "title": "GS Mathematik Kl. 3 · Sekunde",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187249",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187250",
+      "title": "GS Mathematik Kl. 3 · Sekunden- und Minutengenauigkeit",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187250",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187251",
+      "title": "GS Mathematik Kl. 3 · Zeitbruchteile",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187251",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187254",
+      "title": "GS Mathematik Kl. 3 · Zeiteinheiten wählen und umrechnen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187254",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187255",
+      "title": "GS Mathematik Kl. 3 · Zeit-Sachaufgaben",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187255",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187256",
+      "title": "GS Mathematik Kl. 3 · Fachbegriffe der Zeit",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187256",
       "version": "2026"
     }
   ],
@@ -23756,7 +23804,7 @@
       "theme": "Kilometer, Schreibweisen und Einheiten",
       "app_area": "MA-page912_2000",
       "status": "Begrenzter Anschluss · erster Prüfstand",
-      "gs_anchor": "GS Mathematik Kl. 3 · Kilometer; mit zwei Einheiten; Stellenwerttafel; in Kommaschreibweise; Bruchteile ½ cm, ½ m, ½ km; Wählen von passenden Einheiten und Umrechnen in benachbarte Maßeinheiten",
+      "gs_anchor": "GS Mathematik Kl. 3 · Kilometer; mit zwei Einheiten; Stellenwerttafel; in Kommaschreibweise; Bruchteile ½ cm, ½ m, ½ km; Wählen von passenden Einheiten und Umrechnen in benachbarte Maßeinheiten; Verwenden des Fachbegriffs Kilometer (km)",
       "fsp_anchor": "FSP Lernen · page139_37974, page139_35518",
       "gs_learning_level": "Kennen",
       "fsp_learning_level": "Kennen / Übertragen",
@@ -23769,7 +23817,8 @@
         "page912_187239",
         "page912_187240",
         "page912_187241",
-        "page912_187244"
+        "page912_187244",
+        "page912_2132"
       ],
       "fsp_target_ids": [
         "page139_37974",
@@ -23783,7 +23832,8 @@
         "Q-MA-page912_187241",
         "Q-MA-page912_187244",
         "Q-MA-page139_37974",
-        "Q-MA-page139_35518"
+        "Q-MA-page139_35518",
+        "Q-MA-page912_2132"
       ],
       "stage_alignment": {
         "gs_anchor_grade": "3",
@@ -23822,6 +23872,165 @@
           "Q-MA-page139_35518"
         ],
         "planning_rule": "Kilometer-Repräsentant und begrenzte Meter-Kommaschreibweise; keine gemischten Einheiten, Umrechnung oder Längenbruchteile als FSP-Anschluss."
+      }
+    },
+    {
+      "id": "MA-263",
+      "subject": "Mathematik",
+      "theme": "Zeitspannen, Zeitpunkte und Zeitbegriffe",
+      "app_area": "MA-page912_2000",
+      "status": "Begrenzter Anschluss · erster Prüfstand",
+      "gs_anchor": "GS Mathematik Kl. 3 · Beherrschen des Umgangs mit der Größe Zeit in Alltagssituationen; Erfassen, Vergleichen, Ordnen, Darstellen und Schätzen von Zeitspannen; Sekunde; Sekunden- und Minutengenauigkeit; Bruchteile ¼ h, ½ h, ¾ h; Erfassen, Ordnen und Darstellen von Zeitpunkten in Minutengenauigkeit; sachadäquates Messen von Zeitspannen und Ablesen von Zeitpunkten; Verwenden der Fachbegriffe: Sekunde (s), Zeitpunkt, Zeitspanne, „… ist früher als …“, „… ist später als …“",
+      "fsp_anchor": "FSP Lernen · page139_37986, page139_37989, page139_37995, page139_35539, page139_35547, page139_35552",
+      "gs_learning_level": "Kennen",
+      "fsp_learning_level": "Einblick gewinnen / Kennen / Anwenden",
+      "gs_operator": "",
+      "fsp_operator": "",
+      "operator_relation": "Lernzielebene: Kennen (GS); FSP-Kategorie: Einblick gewinnen/Kennen/Anwenden. Operator nur für konkrete Zielhandlungen. Nur bekannte Uhren, einfache Zeitspannen und begrenzte Fachbegriffe; keine vollständige Sekunden-/Bruch- oder Kalendersystematik.",
+      "gs_target_ids": [
+        "page912_187247",
+        "page912_187248",
+        "page912_187249",
+        "page912_187250",
+        "page912_187251",
+        "page912_187252",
+        "page912_187253",
+        "page912_187256"
+      ],
+      "fsp_target_ids": [
+        "page139_37986",
+        "page139_37989",
+        "page139_37995",
+        "page139_35539",
+        "page139_35547",
+        "page139_35552"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187247",
+        "Q-MA-page912_187248",
+        "Q-MA-page912_187249",
+        "Q-MA-page912_187250",
+        "Q-MA-page912_187251",
+        "Q-MA-page912_187252",
+        "Q-MA-page912_187253",
+        "Q-MA-page912_187256",
+        "Q-MA-page139_37986",
+        "Q-MA-page139_37989",
+        "Q-MA-page139_37995",
+        "Q-MA-page139_35539",
+        "Q-MA-page139_35547",
+        "Q-MA-page139_35552"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "3",
+        "gs_curriculum_band": "3",
+        "fsp_curriculum_bands": [
+          "1/2",
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Nur bekannte Uhren, einfache Zeitspannen und begrenzte Fachbegriffe; keine vollständige Sekunden-/Bruch- oder Kalendersystematik.",
+      "shared_object_suggestion": "Vertraute Uhrzeiten, Zeitspannen und zeitliche Abfolgen",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind bearbeitet zeitspannen, zeitpunkte und zeitbegriffe im begrenzten Aufgabenbestand.",
+          "criterion": "Nur bekannte Uhren, einfache Zeitspannen und begrenzte Fachbegriffe; keine vollständige Sekunden-/Bruch- oder Kalendersystematik.",
+          "status": "Didaktische Konkretisierung; keine vollständige GS-Zieldeckung."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind bearbeitet zeitspannen, zeitpunkte und zeitbegriffe im belegten FSP-Ausschnitt.",
+          "criterion": "Nur bekannte Uhren, einfache Zeitspannen und begrenzte Fachbegriffe; keine vollständige Sekunden-/Bruch- oder Kalendersystematik.",
+          "scope_status": "domain_specific",
+          "status": "Didaktische Konkretisierung."
+        }
+      ],
+      "fsp_scope": {
+        "status": "domain_specific",
+        "summary": "Nur bekannte Uhren, einfache Zeitspannen und begrenzte Fachbegriffe; keine vollständige Sekunden-/Bruch- oder Kalendersystematik.",
+        "detail": "FSP 1/2 und 3/4 gemeinsam geprüft.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_37986",
+          "Q-MA-page139_37989",
+          "Q-MA-page139_37995",
+          "Q-MA-page139_35539",
+          "Q-MA-page139_35547",
+          "Q-MA-page139_35552"
+        ],
+        "planning_rule": "Nur bekannte Uhren, einfache Zeitspannen und begrenzte Fachbegriffe; keine vollständige Sekunden-/Bruch- oder Kalendersystematik."
+      }
+    },
+    {
+      "id": "MA-264",
+      "subject": "Mathematik",
+      "theme": "Zeiteinheiten und Zeit-Sachaufgaben",
+      "app_area": "MA-page912_2000",
+      "status": "Begrenzter Anschluss · erster Prüfstand",
+      "gs_anchor": "GS Mathematik Kl. 3 · Wählen von passenden Einheiten und Umrechnen über die jeweils benachbarte Einheit hinaus; Lösen von Sachaufgaben und Rechnen mit Zeitspannen in Sachsituationen unter Nutzung von Tabellen, Skizzen und Diagrammen",
+      "fsp_anchor": "FSP Lernen · page139_37986, page139_35547, page139_35552",
+      "gs_learning_level": "Kennen",
+      "fsp_learning_level": "Einblick gewinnen / Kennen / Anwenden",
+      "gs_operator": "",
+      "fsp_operator": "",
+      "operator_relation": "Lernzielebene: Kennen (GS); FSP-Kategorie: Einblick gewinnen/Kennen/Anwenden. Operator nur für konkrete Zielhandlungen. Nur bekannte Nachbareinheit und einfache Sachaufgabe; keine mehrstufige Umrechnung, freie Tabellen-/Diagrammmodellierung oder vollständige GS-Zieldeckung.",
+      "gs_target_ids": [
+        "page912_187254",
+        "page912_187255"
+      ],
+      "fsp_target_ids": [
+        "page139_37986",
+        "page139_35547",
+        "page139_35552"
+      ],
+      "source_ids": [
+        "Q-MA-page912_187254",
+        "Q-MA-page912_187255",
+        "Q-MA-page139_37986",
+        "Q-MA-page139_35547",
+        "Q-MA-page139_35552"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "3",
+        "gs_curriculum_band": "3",
+        "fsp_curriculum_bands": [
+          "1/2",
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Nur bekannte Nachbareinheit und einfache Sachaufgabe; keine mehrstufige Umrechnung, freie Tabellen-/Diagrammmodellierung oder vollständige GS-Zieldeckung.",
+      "shared_object_suggestion": "Eine einfache Zeitgeschichte mit vorgegebener Einheit und klarer Frage",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind bearbeitet zeiteinheiten und zeit-sachaufgaben im begrenzten Aufgabenbestand.",
+          "criterion": "Nur bekannte Nachbareinheit und einfache Sachaufgabe; keine mehrstufige Umrechnung, freie Tabellen-/Diagrammmodellierung oder vollständige GS-Zieldeckung.",
+          "status": "Didaktische Konkretisierung; keine vollständige GS-Zieldeckung."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind bearbeitet zeiteinheiten und zeit-sachaufgaben im belegten FSP-Ausschnitt.",
+          "criterion": "Nur bekannte Nachbareinheit und einfache Sachaufgabe; keine mehrstufige Umrechnung, freie Tabellen-/Diagrammmodellierung oder vollständige GS-Zieldeckung.",
+          "scope_status": "domain_specific",
+          "status": "Didaktische Konkretisierung."
+        }
+      ],
+      "fsp_scope": {
+        "status": "domain_specific",
+        "summary": "Nur bekannte Nachbareinheit und einfache Sachaufgabe; keine mehrstufige Umrechnung, freie Tabellen-/Diagrammmodellierung oder vollständige GS-Zieldeckung.",
+        "detail": "FSP 1/2 und 3/4 gemeinsam geprüft.",
+        "max_value": null,
+        "source_ids": [
+          "Q-MA-page139_37986",
+          "Q-MA-page139_35547",
+          "Q-MA-page139_35552"
+        ],
+        "planning_rule": "Nur bekannte Nachbareinheit und einfache Sachaufgabe; keine mehrstufige Umrechnung, freie Tabellen-/Diagrammmodellierung oder vollständige GS-Zieldeckung."
       }
     }
   ]
