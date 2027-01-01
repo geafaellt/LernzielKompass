@@ -1,6 +1,6 @@
-# Mathematik-Abgleich · MA-295
+# Mathematik-Abgleich · MA-296
 
-**Aktueller Fortsetzungspunkt MA-295** GS 1/2 Raum und Form ab 1827 zu geometrischen Körpern fortführen.
+**Aktueller Fortsetzungspunkt MA-296** GS 3 Zahl und Operation ab 2089 zu Multiplikation und Division fortführen.
 
 MA-293 schließt fünf Abschlussprüfungen und sechs Erstprüfungen ab. 254 Karten unverändert. 262 von 489 Zeilen entschieden; 227 Erstprüfungen verbleiben, keine Abschlussprüfungen. Keine offenen Registerfragen.
 
@@ -3193,8 +3193,8 @@ MA-291 schließt zwölf GS-3-Zeilen ab: 2038, 2044 und 187182–187191. Beide FS
 
 Nächster Fortsetzungspunkt: GS 3 ab 187192–187196 zu Bündelungsprinzip, Stellenwert, Null, Darstellungsvernetzung und Fachbegriffen; bestehende MA-118/119-Grenzen von neuen Erstprüfungen trennen.
 
-## MA-295 · Würfelgebäude, Geradenbeziehungen und Muster
+## MA-296 · Körper und Achsensymmetrie
 
-MA-295 bearbeitet zwölf Erstprüfungen. Direkte FSP-Bezüge zu Würfelbau, Lagefachwörtern und Musterfortsetzung sowie begründete Nichtanschlüsse bei Parallelität, Senkrecht, rechtem Winkel und aktivem Fachwortkatalog sind getrennt dokumentiert. 254 Karten bleiben unverändert.
+MA-296 bearbeitet zwölf Erstprüfungen des GS-1/2-Raum-und-Form-Blocks. Körpermerkmale und Achsensymmetrie wurden gegen beide FSP-Bänder geprüft; aktive Fachwortpflichten bleiben von Inhaltsanschlüssen getrennt. 254 Karten bleiben unverändert. Damit sind die offenen GS-1/2-Raum-und-Form-Erstprüfungen bilanziert.
 
-Nächster Fortsetzungspunkt: GS 1/2 ab 1827 zu geometrischen Körpern.
+Nächster Fortsetzungspunkt: GS 3 Zahl und Operation ab 2089 zu Multiplikation und Division.

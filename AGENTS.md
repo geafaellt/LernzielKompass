@@ -1402,8 +1402,8 @@ MA-291 schließt zwölf GS-3-Zeilen ab: 2038, 2044 und 187182–187191. Beide FS
 
 Nächster Fortsetzungspunkt: GS 3 ab 187192–187196 zu Bündelungsprinzip, Stellenwert, Null, Darstellungsvernetzung und Fachbegriffen; bestehende MA-118/119-Grenzen von neuen Erstprüfungen trennen.
 
-## MA-295 · Würfelgebäude, Geradenbeziehungen und Muster
+## MA-296 · Körper und Achsensymmetrie
 
-MA-295 schließt zwölf Erstprüfungen ab. 254 Karten unverändert; 287 von 489 Zeilen entschieden, 202 Erstprüfungen offen, keine Abschlussprüfungen.
+MA-296 schließt zwölf Erstprüfungen ab. 254 Karten unverändert; 299 von 489 Zeilen entschieden, 190 Erstprüfungen offen, keine Abschlussprüfungen.
 
-GS 1/2 ab 1827 zu geometrischen Körpern fortführen.
+GS 3 Zahl und Operation ab 2089 zu Multiplikation und Division fortführen.

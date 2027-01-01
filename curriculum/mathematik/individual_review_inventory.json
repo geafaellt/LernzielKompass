@@ -1,5 +1,5 @@
 {
-  "version": "MA-295",
+  "version": "MA-296",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -40,11 +40,11 @@
   },
   "counts": {
     "total": 489,
-    "not_individually_audited": 202,
-    "decided_with_limits": 287,
+    "not_individually_audited": 190,
+    "decided_with_limits": 299,
     "closure_review_required": 0,
     "open_connection_decision": 0,
-    "pending_row_decisions": 202,
+    "pending_row_decisions": 190,
     "by_grade": {
       "3": {
         "decided_with_limits": 100,
@@ -57,8 +57,8 @@
         "not_individually_audited": 116
       },
       "1/2": {
-        "decided_with_limits": 183,
-        "not_individually_audited": 12
+        "decided_with_limits": 195,
+        "not_individually_audited": 0
       }
     }
   },
@@ -744,12 +744,12 @@
       "target": "Kennen geometrischer Körper",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1827",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-296 Erstprüfung: GS „Kennen geometrischer Körper“ (page912_1827), Lernzielebene Kennen. FSP1/2 wurde mit allgemeinen Objektmerkmalen geprüft; FSP3/4 35456 trägt Merkmale von Würfel, Quader und Kugel. Begrenzter Körperanschluss, keine vollständige Körperkunde.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-296 Erstprüfung: GS „Kennen geometrischer Körper“ (page912_1827), Lernzielebene Kennen. FSP1/2 wurde mit allgemeinen Objektmerkmalen geprüft; FSP3/4 35456 trägt Merkmale von Würfel, Quader und Kugel. Begrenzter Körperanschluss, keine vollständige Körperkunde.",
+      "remaining_scope": "Keine allgemeine Körperklassifikation, Netze, Perspektivwechsel oder Fachwortpflicht."
     },
     {
       "gs_id": "page912_1828",
@@ -760,12 +760,12 @@
       "target": "Erkennen, Benennen, Beschreiben, Darstellen und Herstellen von Körpern",
       "remarks": "in der Umwelt entdecken Vollmodelle, Flächenmodelle, Kantenmodelle",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1828",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-296 Erstprüfung: GS „Erkennen, Benennen, Beschreiben, Darstellen und Herstellen von Körpern“ (page912_1828), Zielhandlungen unter Kennen. FSP3/4 35454/35456 stützt Körper entdecken, unterscheiden und Merkmale; FSP1/2 nur begrenzte Objektarbeit. Gemeinsamer Gegenstand: bekannte Körper an Real- oder Modellobjekten.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-296 Erstprüfung: GS „Erkennen, Benennen, Beschreiben, Darstellen und Herstellen von Körpern“ (page912_1828), Zielhandlungen unter Kennen. FSP3/4 35454/35456 stützt Körper entdecken, unterscheiden und Merkmale; FSP1/2 nur begrenzte Objektarbeit. Gemeinsamer Gegenstand: bekannte Körper an Real- oder Modellobjekten.",
+      "remaining_scope": "Keine vollständige Herstellung, Modellvielfalt, Schrägbilder oder Volumenanforderung."
     },
     {
       "gs_id": "page912_187003",
@@ -776,12 +776,12 @@
       "target": "Würfel",
       "remarks": "Würfelgebäude und Baupläne Würfel als besonderer Quader",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187003",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-296 Erstprüfung: GS „Würfel“ (page912_187003). FSP3/4 35456 nennt Würfelmerkmale; FSP1/2 wurde gemeinsam geprüft, ohne gleichlautendes Würfelziel. Würfel als bekannter Körper ist begrenzt anschlussfähig.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-296 Erstprüfung: GS „Würfel“ (page912_187003). FSP3/4 35456 nennt Würfelmerkmale; FSP1/2 wurde gemeinsam geprüft, ohne gleichlautendes Würfelziel. Würfel als bekannter Körper ist begrenzt anschlussfähig.",
+      "remaining_scope": "Würfelnetze, Bauplanprüfung, Volumen und aktive Namenspflicht bleiben außerhalb."
     },
     {
       "gs_id": "page912_187004",
@@ -792,12 +792,12 @@
       "target": "Quader",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187004",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-296 Erstprüfung: GS „Quader“ (page912_187004). FSP3/4 35456 nennt Quadermerkmale; FSP1/2 wurde gemeinsam geprüft, ohne gleichlautendes Quaderziel. Qualitativer Körperanschluss begrenzt dokumentiert.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-296 Erstprüfung: GS „Quader“ (page912_187004). FSP3/4 35456 nennt Quadermerkmale; FSP1/2 wurde gemeinsam geprüft, ohne gleichlautendes Quaderziel. Qualitativer Körperanschluss begrenzt dokumentiert.",
+      "remaining_scope": "Keine vollständige Merkmalsliste, Netze, Volumen oder freie Konstruktion."
     },
     {
       "gs_id": "page912_187005",
@@ -808,12 +808,12 @@
       "target": "Kugel",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187005",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-296 Erstprüfung: GS „Kugel“ (page912_187005). FSP3/4 35456 nennt Kugel als bekannten Körper; FSP1/2 wurde gemeinsam geprüft, ohne gleichlautende Kugelzeile. Begrenzter Wiedererkennungsanschluss.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-296 Erstprüfung: GS „Kugel“ (page912_187005). FSP3/4 35456 nennt Kugel als bekannten Körper; FSP1/2 wurde gemeinsam geprüft, ohne gleichlautende Kugelzeile. Begrenzter Wiedererkennungsanschluss.",
+      "remaining_scope": "Keine vollständige Körperklassifikation, Oberflächen-/Volumenbezüge oder aktive Fachwortpflicht."
     },
     {
       "gs_id": "page912_1829",
@@ -824,12 +824,12 @@
       "target": "Vergleichen von Eigenschaften",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1829",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-296 Erstprüfung: GS „Vergleichen von Eigenschaften“ (page912_1829) unter Kennen. FSP3/4 35454/35456 trägt Unterscheiden nach Merkmalen sowie Würfel-/Quader-/Kugelmerkmale; FSP1/2 allgemeine Objektmerkmale wurden mitgeprüft. Begrenzter Vergleich bekannter Körper.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-296 Erstprüfung: GS „Vergleichen von Eigenschaften“ (page912_1829) unter Kennen. FSP3/4 35454/35456 trägt Unterscheiden nach Merkmalen sowie Würfel-/Quader-/Kugelmerkmale; FSP1/2 allgemeine Objektmerkmale wurden mitgeprüft. Begrenzter Vergleich bekannter Körper.",
+      "remaining_scope": "Keine vollständige Eigenschaftssystematik, Messung, Sortierregel oder Begründungspflicht."
     },
     {
       "gs_id": "page912_187007",
@@ -840,12 +840,12 @@
       "target": "Verwenden der Fachbegriffe: Körper, Würfel, Quader, Kugel, Ecke, Kante, Fläche, rund, eckig, Höhe, Breite, Tiefe",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187007",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-296 Erstprüfung: GS aktive Fachbegriffe „Körper, Würfel, Quader, Kugel, Ecke, Kante, Fläche, rund, eckig, Höhe, Breite, Tiefe“ (page912_187007). FSP3/4 trägt einzelne Körper- und Merkmalsbezüge, aber keinen vollständig gleichlautenden aktiven Wortkatalog; FSP1/2 noch weniger. Inhalt und aktive Benennung werden getrennt.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-296 Erstprüfung: GS aktive Fachbegriffe „Körper, Würfel, Quader, Kugel, Ecke, Kante, Fläche, rund, eckig, Höhe, Breite, Tiefe“ (page912_187007). FSP3/4 trägt einzelne Körper- und Merkmalsbezüge, aber keinen vollständig gleichlautenden aktiven Wortkatalog; FSP1/2 noch weniger. Inhalt und aktive Benennung werden getrennt.",
+      "remaining_scope": "Kein vollständiger Fachwortanschluss, keine zusätzliche Mess-/Längenpflicht."
     },
     {
       "gs_id": "page912_187012",
@@ -856,12 +856,12 @@
       "target": "Einblick gewinnen in Achsensymmetrie und Geradenspiegelung",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187012",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-296 Erstprüfung: GS „Einblick gewinnen in Achsensymmetrie und Geradenspiegelung“ (page912_187012), Lernzielebene Einblick gewinnen. FSP3/4 35432–35434 belegt Spiegelbilder, Symmetrien und Spiegelachse; FSP1/2 Muster-/Objektbezüge wurden mitgeprüft, ohne gleichlautende Symmetriezeile. Begrenzter stufengleicher Inhaltsanschluss.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-296 Erstprüfung: GS „Einblick gewinnen in Achsensymmetrie und Geradenspiegelung“ (page912_187012), Lernzielebene Einblick gewinnen. FSP3/4 35432–35434 belegt Spiegelbilder, Symmetrien und Spiegelachse; FSP1/2 Muster-/Objektbezüge wurden mitgeprüft, ohne gleichlautende Symmetriezeile. Begrenzter stufengleicher Inhaltsanschluss.",
+      "remaining_scope": "Keine vollständige Abbildungsklassifikation, freie Achsensuche in allen Figuren oder Fachwortpflicht."
     },
     {
       "gs_id": "page912_187014",
@@ -872,12 +872,12 @@
       "target": "Entdecken von Spiegelungen und Symmetrien in der Umwelt",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187014",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-296 Erstprüfung: GS „Entdecken von Spiegelungen und Symmetrien in der Umwelt“ (page912_187014) unter Einblick gewinnen. FSP3/4 35432/35433 nennt Spiegelbilder und Symmetrien in Ornamenten/Gebäuden; FSP1/2 wurde gemeinsam geprüft. Umweltbezug ist anschlussfähig, aber nicht vollständig.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-296 Erstprüfung: GS „Entdecken von Spiegelungen und Symmetrien in der Umwelt“ (page912_187014) unter Einblick gewinnen. FSP3/4 35432/35433 nennt Spiegelbilder und Symmetrien in Ornamenten/Gebäuden; FSP1/2 wurde gemeinsam geprüft. Umweltbezug ist anschlussfähig, aber nicht vollständig.",
+      "remaining_scope": "Keine vollständige Umweltrecherche, Symmetrieklassifikation oder Beweisführung."
     },
     {
       "gs_id": "page912_187025",
@@ -888,12 +888,12 @@
       "target": "Erkennen und Einzeichnen von Symmetrieachsen innerhalb ebener Figuren",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187025",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-296 Erstprüfung: GS „Erkennen und Einzeichnen von Symmetrieachsen innerhalb ebener Figuren“ (page912_187025) unter Einblick gewinnen. FSP3/4 35434 belegt Finden der Spiegelachse; 35433 Symmetrieherstellung. FSP1/2 ohne gleichlautende Achsenzeile. Begrenzter Spiegelachsenanschluss.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-296 Erstprüfung: GS „Erkennen und Einzeichnen von Symmetrieachsen innerhalb ebener Figuren“ (page912_187025) unter Einblick gewinnen. FSP3/4 35434 belegt Finden der Spiegelachse; 35433 Symmetrieherstellung. FSP1/2 ohne gleichlautende Achsenzeile. Begrenzter Spiegelachsenanschluss.",
+      "remaining_scope": "Keine beliebigen Figuren, mehrere Achsen, exakte Zeichentoleranzen oder vollständige Achsensymmetriekompetenz."
     },
     {
       "gs_id": "page912_187028",
@@ -904,12 +904,12 @@
       "target": "Herstellen von symmetrischen Figuren durch spiegelbildliches Ergänzen",
       "remarks": "Zeichnen, Klecksen, Faltschnitte Verbindung zum Halbieren und Verdoppeln ⇒ ästhetisches Empfinden ➔ LB Zahl und Operation",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187028",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-296 Erstprüfung: GS „Herstellen von symmetrischen Figuren durch spiegelbildliches Ergänzen“ (page912_187028) unter Einblick gewinnen. FSP3/4 35433/35434 stützt Symmetrien, Spiegelachse und Herstellen; FSP1/2 wurde gemeinsam geprüft, ohne gleichlautenden Pflichtauftrag. Begrenzter Ergänzungsausschnitt.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-296 Erstprüfung: GS „Herstellen von symmetrischen Figuren durch spiegelbildliches Ergänzen“ (page912_187028) unter Einblick gewinnen. FSP3/4 35433/35434 stützt Symmetrien, Spiegelachse und Herstellen; FSP1/2 wurde gemeinsam geprüft, ohne gleichlautenden Pflichtauftrag. Begrenzter Ergänzungsausschnitt.",
+      "remaining_scope": "Keine vollständige Gestaltungsfreiheit, Kombinationen von Abbildungen oder aktive Fachwortpflicht."
     },
     {
       "gs_id": "page912_187029",
@@ -920,12 +920,12 @@
       "target": "Verwenden der Fachbegriffe: spiegeln, Spiegelbild, Symmetrie, symmetrisch, Symmetrieachse, Spiegelachse",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187029",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-296 Erstprüfung: GS aktive Fachbegriffe „spiegeln, Spiegelbild, Symmetrie, symmetrisch, Symmetrieachse, Spiegelachse“ (page912_187029). FSP3/4 enthält Spiegelbild/Symmetrie/Spiegelachse in den Inhaltszeilen, aber keinen Nachweis eines vollständigen aktiven Wortkatalogs; FSP1/2 wurde mitgeprüft. Inhaltsanschluss und produktive Wortpflicht getrennt.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-296 Erstprüfung: GS aktive Fachbegriffe „spiegeln, Spiegelbild, Symmetrie, symmetrisch, Symmetrieachse, Spiegelachse“ (page912_187029). FSP3/4 enthält Spiegelbild/Symmetrie/Spiegelachse in den Inhaltszeilen, aber keinen Nachweis eines vollständigen aktiven Wortkatalogs; FSP1/2 wurde mitgeprüft. Inhaltsanschluss und produktive Wortpflicht getrennt.",
+      "remaining_scope": "Keine vollständige FSP-Fachwortpflicht; didaktische Wortwahl bleibt Lehrkraftentscheidung."
     },
     {
       "gs_id": "page912_1833",
