@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-289
+# Mathematik-Abgleich · MA-290
 
-**Aktueller Fortsetzungspunkt MA-289** GS 3 ab 187177 bis 187180 zu Ornamenten und Symmetrien prüfen. Rahmenentscheidungen 2022 und 2023 separat berücksichtigen.
+**Aktueller Fortsetzungspunkt MA-290** GS 3 Zahl und Operation ab 2038 und 2044, anschließend 187182 ff. mit beiden FSP-Bändern prüfen.
 
-MA-289 schließt 2030, 187170 bis 187176 und 2032 bis 2035 ab. MA-253 und MA-254 ergänzt. 254 Karten, davon 163 stufengleich und 91 stufenübergreifend. 227 von 489 Zeilen entschieden. Ausstehend 274 → 262, davon 233 Erstprüfungen und 29 Abschlussprüfungen. Keine offenen Registerfragen.
+MA-290 schließt 2022, 2023 und 187177 bis 187180 ab. 254 Mathematikkarten unverändert. 233 von 489 Zeilen entschieden. Ausstehend 262 → 256, davon 233 Erstprüfungen und 23 Abschlussprüfungen.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -3178,3 +3178,10 @@ GS 3 ab 2030 geometrische Körper und Unterziele 187170 ff. mit beiden FSP-Bänd
 MA-289 schließt 2030, 187170 bis 187176 und 2032 bis 2035 ab. MA-253 und MA-254 ergänzt. 254 Karten, davon 163 stufengleich und 91 stufenübergreifend. 227 von 489 Zeilen entschieden. Ausstehend 274 → 262, davon 233 Erstprüfungen und 29 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 3 ab 187177 bis 187180 zu Ornamenten und Symmetrien prüfen. Rahmenentscheidungen 2022 und 2023 separat berücksichtigen.
+
+
+## MA-290 · Zeichnen, Ornamente und Symmetrien
+
+MA-290 schließt 2022, 2023 und 187177 bis 187180 ab. 254 Mathematikkarten unverändert. 233 von 489 Zeilen entschieden. Ausstehend 262 → 256, davon 233 Erstprüfungen und 23 Abschlussprüfungen.
+
+GS 3 Zahl und Operation ab 2038 und 2044, anschließend 187182 ff. mit beiden FSP-Bändern prüfen.

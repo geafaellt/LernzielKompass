@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-289",
+  "last_batch": "MA-290",
   "complete": false,
   "counts": {
     "cards": 254,
@@ -4699,8 +4699,8 @@
       "remarks": "Experimentieren mit Schrittlänge, Daumenbreite, Handspanne, Armlänge länger, kürzer, gleich lang"
     }
   },
-  "next_id": "page912_187177",
-  "next_step": "GS 3 ab 187177 bis 187180 zu Ornamenten und Symmetrien prüfen. Rahmenentscheidungen 2022 und 2023 separat berücksichtigen.",
+  "next_id": "page912_2038",
+  "next_step": "GS 3 Zahl und Operation ab 2038 und 2044, anschließend 187182 ff. mit beiden FSP-Bändern prüfen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -5095,7 +5095,7 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_289.json",
+  "last_review_file": "review_batch_290.json",
   "open_questions": [],
   "remaining_scopes": [
     {
@@ -5752,9 +5752,10 @@
     },
     {
       "gs_id": "page912_2023",
-      "scope": "MA-092 trägt eine in ganzen Zentimetern bestimmte, punktbegrenzte Einzelstrecke. MA-093/094 ergänzen ausschließlich parallele gegenüberliegende bzw. rechtwinklige benachbarte Rechteckseiten; FSP-Darstellen bzw. Erkennen bleibt von GS-Zeichnen getrennt. Allgemeine Geraden-/Streckenanordnungen außerhalb des Rechtecks, frei vorgegebene Abstände und Konstruktionsbedingungen,187161 schneiden einander sowie weitere Längen-/Genauigkeitsansprüche einschließlich der GS-Bemerkung Millimetergenauigkeit bleiben offen. Keine FSP-Zeichentoleranz aus der GS-Bemerkung ableiten. MA-090:187161 nach Erstprüfung als konkrete Anschlussfrage offen geführt; kein zusätzlicher Kartenbezug und kein Nichtanschluss aus fehlender Karte abgeleitet.",
-      "status": "offen",
-      "review": "MA-090"
+      "scope": "MA-092 bestätigt für eine durch zwei Endpunkte begrenzte Strecke bekannter Länge. GS Beherrschen aus 2022, FSP 3/4 Übertragen aus 35511 im Umweltbezug. 35516 nennt das Zeichnen und Messen in ganzen Zentimetern. Das ist eine Längenangabe und keine Fehlertoleranz. Die GS-Bemerkung zur Millimetergenauigkeit gilt nicht automatisch für FSP. Weder das allgemeine Darstellen in FSP 1/2 noch 35516 belegt das Zeichnen unbegrenzter Geraden. 187159–187161 behalten ihre gesonderten Entscheidungen.",
+      "status": "documented_limits_not_open",
+      "review": "MA-090",
+      "review_file": "review_batch_290.json"
     },
     {
       "gs_id": "page912_187159",
@@ -5935,21 +5936,24 @@
     },
     {
       "gs_id": "page912_187178",
-      "scope": "MA-106 erfasst eigene Bandornamente mit Längsspiegelachse; MA-107 ergänzt die gleiche Verschiebung aufeinanderfolgender Motive. Weitere Strukturen und vollständiger Beschreibungsumfang bleiben offen. Keine vollständige GS-Zieldeckung: nur die gleiche Verschiebung aufeinanderfolgender Motive eines eigenen Bandmusters. Drehsymmetrie, Kombinationen von Abbildungen, weitere Ornamentstrukturen und vollständige Beschreibung bleiben außerhalb. Die Achsensymmetrie-Karte MA-106 bleibt eigenständig; eine Spiegelachse wird hier nicht gefordert. GS muss die Verschiebungsbeziehung bewusst nutzen und sachgerecht beschreiben; regelmäßiges Aussehen allein belegt diese Kompetenz nicht. FSP 35535 enthält keinen gleichlautenden eigenen Beschreibungs-, Transformationsklassifikations- oder Fachwortauftrag. Die getrennte Entscheidung zu 187180 bleibt erhalten. Keine formale Vektornotation und kein vollständiger Nachweis der Hauptziele Übertragen oder Gestalten/Problemlösen.",
-      "status": "offen",
-      "review": "MA-109"
+      "scope": "MA-106 und MA-107 bestätigt. GS Übertragen aus 187177. FSP 3/4 Gestalten aus 35521, Erfinden und Vervollständigen unter 35535. Gemeinsam sind ein wiederkehrendes Motiv und seine Fortsetzung im Band mit gemeinsamer Längsachse oder gleichbleibender Verschiebung. FSP 1/2 nennt im Wahlbereich die Fortsetzung eigener Muster, ohne verbindlichen Bandbezug. Das eigenständige Beschreiben der Regel ist durch das Gestalten allein nicht belegt. MA-108 betrifft kein zusätzliches Bandziel.",
+      "status": "documented_limits_not_open",
+      "review": "MA-109",
+      "review_file": "review_batch_290.json"
     },
     {
       "gs_id": "page912_187179",
-      "scope": "MA-106: gemeinsame Längsspiegelachse; MA-107: gleiche Verschiebung im Bandmuster; MA-108: halbe Drehung im ebenen Ornament. Die Anschlussfrage ist nur über diese begrenzten Ausschnitte geklärt, nicht die ganze Zielzeile. Keine vollständige GS-Zieldeckung: nur die halbe Drehung des gewählten ebenen Ornaments um ein festes Zentrum. Andere Drehweiten, wechselnde Zentren, Kombinationen von Abbildungen, systematisches Klassifizieren und sämtliche Bandornamentvarianten bleiben außerhalb. Die Karte deckt 187178 (Bandornamente entwickeln, beschreiben und fortsetzen) nicht zusätzlich ab. MA-106 und MA-107 behalten ihre eigenen Achsen- und Schiebesymmetrieausschnitte. GS muss bekannte Drehsymmetrie bewusst nutzen; bloße zufällige Deckung genügt nicht. FSP erhält keinen zusätzlichen verbindlichen Beschreibungs-, Transformationsklassifikations- oder Fachwortauftrag; 187180 bleibt getrennt entschieden. Kein vollständiger Nachweis der Hauptziele Übertragen oder Gestalten/Problemlösen.",
-      "status": "offen",
-      "review": "MA-110"
+      "scope": "GS Übertragen aus 187177. MA-106 für Spiegelung an der Längsachse, MA-107 für gleiche Verschiebung im Band und MA-108 für eine halbe Drehung um ein festes Zentrum bestätigt. FSP 3/4 LB 1 stützt Spiegelbezüge, 35535 unter Gestalten (35521) das symmetrische Muster. Verschiebung und halbe Drehung sind didaktische Konkretisierungen. Der Hinweis auf Richtungsänderungen in FSP 1/2 begründet keine Klassifikation. Keine beliebigen Drehwinkel, Abbildungsfolgen oder wechselnden Zentren abgedeckt.",
+      "status": "documented_limits_not_open",
+      "review": "MA-110",
+      "review_file": "review_batch_290.json"
     },
     {
       "gs_id": "page912_187180",
-      "scope": "Keine direkte Kartenabdeckung des aktiven Fachwortauftrags187180. Inhaltliche Spiegel-/Ornamentanschlüsse aufMA-002,MA-088,MA-098,MA-099 undMA-106 bleiben unverändert; sie belegen keine zusätzliche aktive Wortpflicht. Der Schiebe-/Drehsymmetrie-Teil187179 bleibt offen. Eine didaktische Einführung der Wörter ist nicht ausgeschlossen.",
+      "scope": "Kein direkter Anschluss an die aktive Verwendung der drei GS-Fachbegriffe unter Übertragen. Gespiegelt ist inhaltlich durch Spiegelbilder in FSP 3/4 gestützt. Gedreht folgt sprachlich nicht aus Richtungsänderung in FSP 1/2. Verschoben folgt sprachlich nicht aus Wiederholung oder Musterfortsetzung. Beide Bänder erlauben die didaktische Wortwahl, verlangen hier aber nicht diese drei Wörter als aktive Fachbegriffe. Die Inhaltsentscheidungen zu 187179 sind abgeschlossen.",
       "status": "kein direkter Anschluss",
-      "review": "MA-108"
+      "review": "MA-108",
+      "review_file": "review_batch_290.json"
     },
     {
       "gs_id": "page912_2038",
@@ -9940,24 +9944,24 @@
     "counts": {
       "total": 489,
       "not_individually_audited": 233,
-      "decided_with_limits": 227,
-      "closure_review_required": 29,
+      "decided_with_limits": 233,
+      "closure_review_required": 23,
       "open_connection_decision": 0,
-      "pending_row_decisions": 262,
+      "pending_row_decisions": 256,
       "by_grade": {
-        "1/2": {
-          "not_individually_audited": 43,
-          "decided_with_limits": 152
-        },
         "3": {
-          "decided_with_limits": 73,
-          "closure_review_required": 27,
+          "decided_with_limits": 79,
+          "closure_review_required": 21,
           "not_individually_audited": 74
         },
         "4": {
           "not_individually_audited": 116,
           "closure_review_required": 2,
           "decided_with_limits": 2
+        },
+        "1/2": {
+          "not_individually_audited": 43,
+          "decided_with_limits": 152
         }
       }
     },
