@@ -1,5 +1,5 @@
 {
-  "version": "MA-287",
+  "version": "MA-288",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -41,24 +41,24 @@
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 212,
-    "closure_review_required": 44,
+    "decided_with_limits": 215,
+    "closure_review_required": 41,
     "open_connection_decision": 0,
-    "pending_row_decisions": 277,
+    "pending_row_decisions": 274,
     "by_grade": {
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 152
+      },
       "3": {
-        "decided_with_limits": 58,
-        "closure_review_required": 42,
+        "decided_with_limits": 61,
+        "closure_review_required": 39,
         "not_individually_audited": 74
       },
       "4": {
         "not_individually_audited": 116,
         "closure_review_required": 2,
         "decided_with_limits": 2
-      },
-      "1/2": {
-        "not_individually_audited": 43,
-        "decided_with_limits": 152
       }
     }
   },
@@ -3592,12 +3592,12 @@
       "target": "Ergänzen, Zusammensetzen von Flächen",
       "remarks": "flächengleiche Figuren",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187166",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-288 · Mit Teildeckung abgeschlossen. GS Einblick gewinnen aus 2027 als grundlegende Orientierung. Erfassen 2028 ist Zielhandlung. MA-099 bestätigt das symmetrische Zusammensetzen zweier kongruenter Rechtecke. MA-251 ergänzt eine fehlende Spiegelhälfte an einer bekannten Achse. FSP 3/4 Kennen aus 35432 im vertrauten Kontext, Herstellen von Symmetrien 35433. Halbieren 35434 ist die Gegenrichtung. FSP 1/2 Figuren und Muster 37844 sowie Flächengestaltung 38011/38015 und FSP 3/4 Fantasieformen 35535 stützen Gestaltung, aber keine allgemeine Flächengleichheit. Keine Lücken oder Überlappungen, feste gemeinsame Randseite. Flächengleiche Figuren stehen in der GS-Bemerkung. Keine allgemeine Flächenerhaltung durch Umlegen, beliebige Ergänzungen, nichtkongruente Zerlegungen oder Maßzahlen belegt. Keine eigene GS-Zahlgrenze in der Geometriezeile.",
       "audit_present": true,
-      "audit_cards": "MA-099",
-      "audit_evidence": "MA-097: erstmals begrenzt geprüft. Stufenbandpassender Teilanschluss GS3 → FSP3/4: zwei deckungsgleiche rechteckige Teilflächen zu einer achsensymmetrischen Rechteckfläche zusammensetzen. GS187166 nennt Ergänzen und Zusammensetzen von Flächen unter Einblick gewinnen2027 und Erfassen2028; flächengleiche Figuren steht in der Bemerkung. FSP35433 nennt ausdrücklich Entdecken und Herstellen von Symmetrien unter Kennen von Spiegelbildern35432. Ausgewählt wird das Herstellen, nicht allein das Erkennen einer vorhandenen Achse. Die beiden Rechteckteile und ihre spiegelbildliche Anordnung sind didaktische Konkretisierungen; die Quellen schreiben keine bestimmte Rechteckzerlegung vor. Die Teilflächen stimmen in Form und Größe überein und haben deshalb denselben Flächeninhalt. Diese mathematische Eigenschaft konkretisiert hier nur die flächengleichen Teilfiguren; unterschiedliche flächengleiche Gesamtfiguren sind nicht mit erfasst. Einblick gewinnen und Kennen sind die amtlichen Lernzielebenen. Ergänzen, Zusammensetzen, Entdecken und Herstellen sind Zielhandlungen. Keine vollständige GS-Zieldeckung und kein vollständiger Nachweis der übergeordneten Lernzielebenen. Voraussetzungen: Vorausgesetzt sind vertraute, deckungsgleiche Rechteckflächen und ein geklärter Bezug zwischen Teilfläche und Gesamtfläche. Die gemeinsame vollständige Seite bildet in der ausgewählten Anordnung die Spiegelachse der Gesamtfigur. Die Innenbereiche der Teilflächen überlappen nicht; es bleiben keine Lücken und keine zusätzlichen oder entfernten Flächenteile. Gleiche Form und Größe allein reicht für die Symmetrieanordnung nicht aus: Auch die Lage beider Teile zur gemeinsamen Achse muss passen. Rest: Ergänzen beliebiger fehlender Flächenstücke, Zusammensetzen nicht kongruenter Teilfiguren, mehrteilige und nicht symmetrische Zusammensetzungen, nicht deckungsgleiche flächengleiche Gesamtfiguren, systematische Umlegungen mit Flächenerhaltung und quantitative Flächenmaßverfahren bleiben offen. Die GS-Bemerkung flächengleiche Figuren ist nur am gewählten kongruenten Teilflächenpaar konkretisiert, nicht vollständig ausgeschöpft. Weitere Vergleichs- und Zerlegungsreste aus187164/187165 sowie Auszählen187167 und Schätzen187168 werden nicht automatisch mitgeprüft.",
-      "remaining_scope": "Ergänzen beliebiger fehlender Flächenstücke, Zusammensetzen nicht kongruenter Teilfiguren, mehrteilige und nicht symmetrische Zusammensetzungen, nicht deckungsgleiche flächengleiche Gesamtfiguren, systematische Umlegungen mit Flächenerhaltung und quantitative Flächenmaßverfahren bleiben offen. Die GS-Bemerkung flächengleiche Figuren ist nur am gewählten kongruenten Teilflächenpaar konkretisiert, nicht vollständig ausgeschöpft. Weitere Vergleichs- und Zerlegungsreste aus187164/187165 sowie Auszählen187167 und Schätzen187168 werden nicht automatisch mitgeprüft."
+      "audit_cards": "MA-099;MA-251",
+      "audit_evidence": "MA-288 · Mit Teildeckung abgeschlossen. GS Einblick gewinnen aus 2027 als grundlegende Orientierung. Erfassen 2028 ist Zielhandlung. MA-099 bestätigt das symmetrische Zusammensetzen zweier kongruenter Rechtecke. MA-251 ergänzt eine fehlende Spiegelhälfte an einer bekannten Achse. FSP 3/4 Kennen aus 35432 im vertrauten Kontext, Herstellen von Symmetrien 35433. Halbieren 35434 ist die Gegenrichtung. FSP 1/2 Figuren und Muster 37844 sowie Flächengestaltung 38011/38015 und FSP 3/4 Fantasieformen 35535 stützen Gestaltung, aber keine allgemeine Flächengleichheit. Keine Lücken oder Überlappungen, feste gemeinsame Randseite. Flächengleiche Figuren stehen in der GS-Bemerkung. Keine allgemeine Flächenerhaltung durch Umlegen, beliebige Ergänzungen, nichtkongruente Zerlegungen oder Maßzahlen belegt. Keine eigene GS-Zahlgrenze in der Geometriezeile.",
+      "remaining_scope": "Keine Lücken oder Überlappungen, feste gemeinsame Randseite. Flächengleiche Figuren stehen in der GS-Bemerkung. Keine allgemeine Flächenerhaltung durch Umlegen, beliebige Ergänzungen, nichtkongruente Zerlegungen oder Maßzahlen belegt."
     },
     {
       "gs_id": "page912_187167",
@@ -3608,12 +3608,12 @@
       "target": "Auszählen",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187167",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-288 · Mit Teildeckung abgeschlossen. GS Einblick gewinnen aus 2027 als grundlegende Orientierung. Erfassen 2028 ist Zielhandlung. MA-100 bestätigt das sichere Auszählen ganzer, kongruenter Quadrate einer vollständig gegliederten Alltagsfläche. FSP 3/4 Beherrschen aus 35461 ausdrücklich bis 100. Zählen 35466, Menge-Zahl-Zuordnung in der Bemerkung 35463. FSP 1/2 Zählhandlungen 37931/37944 sind ein positiver Vorbezug. Der stufengleiche Beleg trägt denselben Kern. Keine Lücken oder Überlappungen. GS bis 100 didaktisch, alle Zählstände einschließlich Endanzahl bis 100. Andere kongruente Teile wären dieselbe Zählidee. Ungleiche oder unvollständige Stücke, Wahl und Wechsel der Einheit, cm² und m² sind durch Abzählen nicht gedeckt. Keine eigene GS-Zahlgrenze in der Geometriezeile.",
       "audit_present": true,
       "audit_cards": "MA-100",
-      "audit_evidence": "MA-098: erstmals begrenzt geprüft. Stufenbandpassender Teilanschluss GS3 → FSP3/4: die Anzahl eindeutig abgegrenzter, gleich großer Teilflächen einer vollständig gegliederten Alltagsfläche bestimmen. GS187167 nennt Auszählen unter Erfassen2028 und Einblick gewinnen2027 in Flächeninhalt und Umfang. Die Auswahl einer lückenlosen Zerlegung in kongruente Quadrate ist eine didaktische Konkretisierung, keine wörtliche Forderung dieser GS3-Zeile. FSP35466 nennt Zählen und Abzählen unter Beherrschen der Zahlen bis 100 in Alltagssituationen35461; die Menge-Zahl-Zuordnung steht in der Bemerkung35463. Eine gegliederte Alltagsfläche ist hier die didaktisch gewählte Darstellung einer endlichen Menge. GS Einblick gewinnen und FSP Beherrschen sind die amtlichen Lernzielebenen; Auszählen, Zählen und Zuordnen sind Zielhandlungen. FSP ausdrücklich bis100 aus dem Hauptziel; GS187167 und2027/2028 ohne eigene numerische Obergrenze, GS-Feinziel bis100 didaktisch eingegrenzt. Die1000-Grenze des anderen GS-Zahlziels wird nicht als Grenze dieser Geometriezeile übernommen. Keine vollständige GS-Zieldeckung: FSP belegt die Anzahlbestimmung, nicht die Deutung als Flächenmaß, die Wahl einer Flächeneinheit oder cm²/m². Die höhere FSP-Lernzielebene beim Zählen ist keine Gleichsetzung der unterschiedlich weit gefassten Hauptziele. Voraussetzungen: Die betrachtete Alltagsfläche ist bereits vollständig in eindeutig erkennbare kongruente quadratische Teilflächen gegliedert. Alle Teile sind ganz, gleich groß und gehören zur Gesamtfläche; ihre Innenbereiche überlappen nicht und es fehlen keine Zwischenräume. Die gesamte Teilflächenmenge ist bekannt. Gleiche Größe ist Voraussetzung der GS-Flächendeutung, keine zusätzlich belegte FSP-Messleistung. Es werden Teilflächen, nicht Gitterpunkte, Begrenzungslinien oder nur Randteile gezählt. Kein bestimmtes Material, Auslege-, Markier- oder Zählverfahren wird vorgegeben. Rest: Andere Gliederungen, verschieden große oder unvollständige Teile, selbstständiges Herstellen einer passenden Zerlegung, Auswahl und Wechsel von Flächeneinheiten, Flächenvergleiche mit wechselnder Einheit, cm²/m², Umfang, Multiplikationsformeln und allgemeine Flächenmaßverfahren bleiben offen. FSP-Anzahl und GS-Flächenmaßdeutung werden nicht gleichgesetzt. Schätzen187168 und Bestimmen/Vergleichen von Umfängen187169 sind nicht mitgeprüft; frühere Vergleichs-, Zerlegungs- und Zusammensetzungsreste bleiben bestehen. MA243 Aktualisierung:187168 separat aufMA163 für den Umfangsschätzaspekt abgeschlossen; frühere Offen-Vermerke hierzu sind historisch. Diese Zeile wird hier nicht erneut abschließend gezählt.",
-      "remaining_scope": "Andere Gliederungen, verschieden große oder unvollständige Teile, selbstständiges Herstellen einer passenden Zerlegung, Auswahl und Wechsel von Flächeneinheiten, Flächenvergleiche mit wechselnder Einheit, cm²/m², Umfang, Multiplikationsformeln und allgemeine Flächenmaßverfahren bleiben offen. FSP-Anzahl und GS-Flächenmaßdeutung werden nicht gleichgesetzt. Schätzen187168 und Bestimmen/Vergleichen von Umfängen187169 sind nicht mitgeprüft; frühere Vergleichs-, Zerlegungs- und Zusammensetzungsreste bleiben bestehen."
+      "audit_evidence": "MA-288 · Mit Teildeckung abgeschlossen. GS Einblick gewinnen aus 2027 als grundlegende Orientierung. Erfassen 2028 ist Zielhandlung. MA-100 bestätigt das sichere Auszählen ganzer, kongruenter Quadrate einer vollständig gegliederten Alltagsfläche. FSP 3/4 Beherrschen aus 35461 ausdrücklich bis 100. Zählen 35466, Menge-Zahl-Zuordnung in der Bemerkung 35463. FSP 1/2 Zählhandlungen 37931/37944 sind ein positiver Vorbezug. Der stufengleiche Beleg trägt denselben Kern. Keine Lücken oder Überlappungen. GS bis 100 didaktisch, alle Zählstände einschließlich Endanzahl bis 100. Andere kongruente Teile wären dieselbe Zählidee. Ungleiche oder unvollständige Stücke, Wahl und Wechsel der Einheit, cm² und m² sind durch Abzählen nicht gedeckt. Keine eigene GS-Zahlgrenze in der Geometriezeile.",
+      "remaining_scope": "Keine Lücken oder Überlappungen. GS bis 100 didaktisch, alle Zählstände einschließlich Endanzahl bis 100. Andere kongruente Teile wären dieselbe Zählidee. Ungleiche oder unvollständige Stücke, Wahl und Wechsel der Einheit, cm² und m² sind durch Abzählen nicht gedeckt."
     },
     {
       "gs_id": "page912_187168",
@@ -3640,12 +3640,12 @@
       "target": "Bestimmen und Vergleichen von Umfängen",
       "remarks": "mit einem Faden",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187169",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-288 · Mit Teildeckung abgeschlossen. GS Einblick gewinnen aus 2027 als grundlegende Orientierung. Erfassen 2028 ist Zielhandlung. MA-101 für Dreiecke und MA-252 für Rechtecke. FSP 3/4 Übertragen aus 35511 in vergleichbaren Umweltsituationen. 35514, 35515, 35516 und 35520 tragen das Messen, Vergleichen und Rechnen mit Längen in ganzen cm. Der geschlossene Rand ist didaktisch konkretisiert. 35525 betrifft gegenüberliegende Seiten, nicht den Gesamtumfang. FSP 1/2 37961/37967/37974/37976 trägt einen Längenvorbezug in Metern. Vorrang für die stufengleiche Zentimeterfassung. Alle Seiten, Teilsummen und jeder einzelne Umfang bis 100 in ganzen cm. Didaktisch aus 35415, keine Höchstlänge. Beide Gesamtlängen getrennt vergleichen. Keine gebogenen Ränder, Kommameter 35518, Umrechnung oder allgemeine Umfangsformel. Faden nur GS-Bemerkung. Schätzen separat MA-243. Keine eigene GS-Zahlgrenze in der Geometriezeile.",
       "audit_present": true,
-      "audit_cards": "MA-101",
-      "audit_evidence": "MA-100: bounded_connection. GS3 → FSP3/4: Gesamte Randlängen zweier dreieckiger Alltagsbegrenzungen in ganzen Zentimetern bestimmen und vergleichen. Der Umfang ist mathematisch die Summe aller drei Seitenlängen; jede Seite geht genau einmal ein. Diese konkrete Verbindung von Längenmessen und Längenrechnung ist didaktisch abgeleitet, kein wörtlich genanntes FSP-Umfangsziel. GS deutet die Gesamtlänge als Umfang, FSP überträgt Längenwissen auf die geklärte Umweltsituation. Kein Flächeninhalt, keine Umfangsformel, keine Umrechnung und kein Schätzauftrag. Faden steht nur in der GS-Bemerkung und wird nicht als Hilfsmittel vorgeschlagen. Dreiecksform und Rechenrahmen bis 100 einschließlich aller Seiten, Teilsummen und Gesamtumfänge sind didaktische Eingrenzungen. Der Rahmen stammt aus dem übergreifenden FSP-Zahlziel35415, nicht aus einer amtlichen Höchstlänge. Die zwei Umfänge werden verglichen, nicht zu einer weiteren Summe addiert. GS187169 und2027/2028 nennen keine eigene Zahlenobergrenze; bis100 ist auch für das GS-Feinziel didaktisch gewählt. Die1000-Grenze des anderen GS-Zahlziels wird nicht als eigene Umfangsgrenze ausgegeben. Keine vollständige GS-Zieldeckung: andere Figuren, gebogene Begrenzungen, andere Einheiten und Verfahren sowie weitergehende Umfangsvergleiche bleiben offen. Voraussetzungen: Vorher zwei nicht entartete dreieckige Alltagsbegrenzungen mit klaren Randabschnitten wählen. Alle Seiten, Teil- und Gesamtsummen bleiben ganze Zentimeterwerte bis100. Jede Seite zählt genau einmal. Keine gemischten Einheiten, Umrechnung, Flächenmaß- oder Umfangsformel. Die gesamte Randlänge bleibt vom Flächeninhalt getrennt. Aufgaben, Lernhandlungen und Hilfsmittel bestimmt ausschließlich die Lehrkraft. Seiten müssen eine reale nicht entartete Dreiecksbegrenzung bilden; beliebige Zahlentripel genügen nicht. Die beiden Umfänge werden nur verglichen und nicht addiert. Messgenauigkeit vorab didaktisch klären; keine amtliche Toleranz erfinden. Eigene Lehrkraftentwürfe bleiben erhalten und gesondert fachlich zu prüfen; Freitext ist nicht automatisch fachlich validiert. Rest:  GS187169 und2027/2028 nennen keine eigene Zahlenobergrenze; bis100 ist auch für das GS-Feinziel didaktisch gewählt. Die1000-Grenze des anderen GS-Zahlziels wird nicht als eigene Umfangsgrenze ausgegeben. Keine vollständige GS-Zieldeckung: andere Figuren, gebogene Begrenzungen, andere Einheiten und Verfahren sowie weitergehende Umfangsvergleiche bleiben offen. Schätzen187168 bleibt gesondert offen; exakte Bestimmung ersetzt keinen Schätznachweis. MA243 Aktualisierung:187168 separat aufMA163 für den Umfangsschätzaspekt abgeschlossen; frühere Offen-Vermerke hierzu sind historisch. Diese Zeile wird hier nicht erneut abschließend gezählt.",
-      "remaining_scope": " GS187169 und2027/2028 nennen keine eigene Zahlenobergrenze; bis100 ist auch für das GS-Feinziel didaktisch gewählt. Die1000-Grenze des anderen GS-Zahlziels wird nicht als eigene Umfangsgrenze ausgegeben. Keine vollständige GS-Zieldeckung: andere Figuren, gebogene Begrenzungen, andere Einheiten und Verfahren sowie weitergehende Umfangsvergleiche bleiben offen. Schätzen187168 bleibt gesondert offen; exakte Bestimmung ersetzt keinen Schätznachweis."
+      "audit_cards": "MA-101;MA-252",
+      "audit_evidence": "MA-288 · Mit Teildeckung abgeschlossen. GS Einblick gewinnen aus 2027 als grundlegende Orientierung. Erfassen 2028 ist Zielhandlung. MA-101 für Dreiecke und MA-252 für Rechtecke. FSP 3/4 Übertragen aus 35511 in vergleichbaren Umweltsituationen. 35514, 35515, 35516 und 35520 tragen das Messen, Vergleichen und Rechnen mit Längen in ganzen cm. Der geschlossene Rand ist didaktisch konkretisiert. 35525 betrifft gegenüberliegende Seiten, nicht den Gesamtumfang. FSP 1/2 37961/37967/37974/37976 trägt einen Längenvorbezug in Metern. Vorrang für die stufengleiche Zentimeterfassung. Alle Seiten, Teilsummen und jeder einzelne Umfang bis 100 in ganzen cm. Didaktisch aus 35415, keine Höchstlänge. Beide Gesamtlängen getrennt vergleichen. Keine gebogenen Ränder, Kommameter 35518, Umrechnung oder allgemeine Umfangsformel. Faden nur GS-Bemerkung. Schätzen separat MA-243. Keine eigene GS-Zahlgrenze in der Geometriezeile.",
+      "remaining_scope": "Alle Seiten, Teilsummen und jeder einzelne Umfang bis 100 in ganzen cm. Didaktisch aus 35415, keine Höchstlänge. Beide Gesamtlängen getrennt vergleichen. Keine gebogenen Ränder, Kommameter 35518, Umrechnung oder allgemeine Umfangsformel. Faden nur GS-Bemerkung. Schätzen separat MA-243."
     },
     {
       "gs_id": "page912_2029",
@@ -3676,7 +3676,7 @@
       "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
       "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "MA-102: Hauptziel Kennen nur Kontext, keine Kartenabdeckung oder neue Erstzählung.187170/187171/187174 im Pyramiden-Quader-Ausschnitt verbunden;187172/187173/187175 und übrige Anteile offen. MA-103 ergänzt Kegel-/Zylindervergleich187172/187173; Hauptziel bleibt nur Kontext.187175 und weitergehende Zielanteile offen.",
+      "audit_evidence": "MA-102: Hauptziel Kennen nur Kontext, keine Kartenabdeckung oder neue Erstzählung.187170/187171/187174 im Pyramiden-Quader-Ausschnitt verbunden;187172/187173/187175 und übrige Anteile offen. MA-103 ergänzt Kegel-/Zylindervergleich187172/187173; Hauptziel bleibt nur Kontext.187175 und weitergehende Zielanteile offen. MA-288 · Abschlussprüfung offen, nächster Fortsetzungspunkt.",
       "remaining_scope": ""
     },
     {

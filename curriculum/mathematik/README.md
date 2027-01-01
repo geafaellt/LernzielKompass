@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-285
+# Mathematik-Abgleich · MA-288
 
-**Aktueller Fortsetzungspunkt MA-285** GS 1/2 ab 187143 Hauptziel zur Kombinatorik mit den Entscheidungen zu 187144 bis 187146 und beiden FSP-Bändern abgleichen.
+**Aktueller Fortsetzungspunkt MA-288** GS 3 ab 2030 geometrische Körper und Unterziele 187170 ff. mit beiden FSP-Bändern prüfen. Noch offene Rahmenentscheidungen 2022 und 2023 separat berücksichtigen.
 
-MA-285 schließt 187140 bis 187142 ab. MA-081 und MA-082 geprüft, MA-247 bis MA-250 ergänzt. 250 Karten, davon 159 stufengleich und 91 stufenübergreifend. 190 von 489 Zeilen entschieden. Ausstehend 302 → 299, davon 233 Erstprüfungen und 66 Abschlussprüfungen. Keine offenen Registerfragen.
+MA-288 schließt 187166, 187167 und 187169 ab. 187168 war in MA-243 entschieden. MA-251 und MA-252 ergänzt. 252 Karten, davon 161 stufengleich und 91 stufenübergreifend. 215 von 489 Zeilen entschieden. Ausstehend 277 → 274, davon 233 Erstprüfungen und 41 Abschlussprüfungen. Keine offenen Registerfragen.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -3166,3 +3166,9 @@ Nächster Fortsetzungspunkt: GS 3 ab 187159–187161 zu Lagebeziehungen und Zeic
 MA-287 schließt zwölf GS-3-Zeilen im Lernbereich Raum und Form ab: 187159, 187160, 187447–187452, 2027, 2028 und 187164–187165. Beide FSP-Bänder wurden je Zeile gemeinsam ausgewertet. MA-093 bis MA-098 bleiben unverändert; 187452 erhält keinen direkten FSP-Fachwortanschluss, 2027/2028 bleiben reine Hauptziel-/Unterzielkontexte. Keine neuen Karten. 212 von 489 Zeilen sind entschieden; 277 Entscheidungen verbleiben (233 Erstprüfungen, 44 Abschlussprüfungen), 0 Registerfragen. App und Deutsch-Abschluss DE-UZ-052 bleiben unverändert.
 
 Nächster Fortsetzungspunkt: GS 3 ab 187166–187169 zu Flächen ergänzen, Auszählen und Umfängen; den begrenzten Symmetrie-/Dreiecksbezug von allgemeiner Flächenmaßkompetenz trennen.
+
+## MA-288 · Flächen und Umfänge
+
+MA-288 schließt 187166, 187167 und 187169 ab. 187168 war in MA-243 entschieden. MA-251 und MA-252 ergänzt. 252 Karten, davon 161 stufengleich und 91 stufenübergreifend. 215 von 489 Zeilen entschieden. Ausstehend 277 → 274, davon 233 Erstprüfungen und 41 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 3 ab 2030 geometrische Körper und Unterziele 187170 ff. mit beiden FSP-Bändern prüfen. Noch offene Rahmenentscheidungen 2022 und 2023 separat berücksichtigen.
