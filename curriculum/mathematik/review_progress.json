@@ -6937,36 +6937,38 @@
       "app_version": "1.547"
     },
     "MA-300": {
-      "app_changed": true,
-      "reason": "Zwei neue belegte Anschlusskarten MA-263–MA-264; MA-262 um Kilometer-Fachbegriff ergänzt."
+      "status": "success",
+      "pages_run": 53205994961,
+      "root_dist_equal": true,
+      "app_version": "1.548"
     }
   },
   "latest_publication": {
-    "batch": "MA-299",
+    "batch": "MA-300",
     "status": "published_and_verified",
-    "commit": "e312c7e91899fb180bdd58b71c4040a8cb335b6f",
+    "commit": "fb2dabbe62d2c4ffcce916ecb86cdff4fbf3fb4e",
     "branch": "main",
-    "pages_run": 53199350713,
+    "pages_run": 53205994961,
     "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.547",
+    "app_version": "1.548",
     "live_sha256": null,
     "live_byte_equal_to_root_and_dist": true,
-    "browser": "Zwei neue Mathematik-Anschlusskarten MA-261–MA-262 integriert; die Tabellen-/Diagramm-Restfrage bleibt separat dokumentiert.",
+    "browser": "Zwei neue Mathematik-Anschlusskarten MA-263–MA-264 integriert; MA-262 um den Kilometer-Fachbegriff ergänzt.",
     "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "latest_audit_publication": {
-    "batch": "MA-299",
+    "batch": "MA-300",
     "status": "published_and_verified",
-    "commit": "e312c7e91899fb180bdd58b71c4040a8cb335b6f",
+    "commit": "fb2dabbe62d2c4ffcce916ecb86cdff4fbf3fb4e",
     "branch": "main",
-    "pages_run": 53199350713,
+    "pages_run": 53205994961,
     "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.547",
+    "app_version": "1.548",
     "live_sha256": null,
     "live_byte_equal_to_root_and_dist": true,
-    "browser": "Zwei neue Mathematik-Anschlusskarten MA-261–MA-262 integriert; die Tabellen-/Diagramm-Restfrage bleibt separat dokumentiert.",
+    "browser": "Zwei neue Mathematik-Anschlusskarten MA-263–MA-264 integriert; MA-262 um den Kilometer-Fachbegriff ergänzt.",
     "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "continuation_correction": {
@@ -10425,6 +10427,20 @@
       "live_sha256": null,
       "live_byte_equal_to_root_and_dist": true,
       "browser": "Zwei neue Mathematik-Anschlusskarten MA-261–MA-262 integriert; die Tabellen-/Diagramm-Restfrage bleibt separat dokumentiert.",
+      "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
+    },
+    {
+      "batch": "MA-300",
+      "status": "published_and_verified",
+      "commit": "fb2dabbe62d2c4ffcce916ecb86cdff4fbf3fb4e",
+      "branch": "main",
+      "pages_run": 53205994961,
+      "pages_status": "success",
+      "app_changed": true,
+      "app_version": "1.548",
+      "live_sha256": null,
+      "live_byte_equal_to_root_and_dist": true,
+      "browser": "Zwei neue Mathematik-Anschlusskarten MA-263–MA-264 integriert; MA-262 um den Kilometer-Fachbegriff ergänzt.",
       "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
     }
   ]
