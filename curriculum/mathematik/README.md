@@ -1,6 +1,6 @@
-# Mathematik-Abgleich · MA-293
+# Mathematik-Abgleich · MA-294
 
-**Aktueller Fortsetzungspunkt MA-293** GS 1/2 Raum und Form ab 1776 zu gedanklicher Orientierung, Wegen und Figuren in Erstprüfungen fortführen.
+**Aktueller Fortsetzungspunkt MA-294** GS 1/2 Raum und Form ab 186964 zu parallelen und senkrechten Geraden sowie weiteren linearen Figuren fortführen.
 
 MA-293 schließt fünf Abschlussprüfungen und sechs Erstprüfungen ab. 254 Karten unverändert. 262 von 489 Zeilen entschieden; 227 Erstprüfungen verbleiben, keine Abschlussprüfungen. Keine offenen Registerfragen.
 
@@ -3193,8 +3193,8 @@ MA-291 schließt zwölf GS-3-Zeilen ab: 2038, 2044 und 187182–187191. Beide FS
 
 Nächster Fortsetzungspunkt: GS 3 ab 187192–187196 zu Bündelungsprinzip, Stellenwert, Null, Darstellungsvernetzung und Fachbegriffen; bestehende MA-118/119-Grenzen von neuen Erstprüfungen trennen.
 
-## MA-293 · Addition, Kontrolle und Raum-Lage-Erstprüfungen
+## MA-294 · Raumorientierung, Wege und lineare Figuren
 
-MA-293 trennt fünf Abschlussprüfungen von sechs Erstprüfungen. Die Karten MA-001, MA-084, MA-120 und MA-123 wurden erneut geprüft; keine Karte wurde neu angelegt oder verändert. 262 von 489 Zeilen sind entschieden; 227 Erstprüfungen bleiben offen, Abschlussprüfungen sind abgearbeitet.
+MA-294 bearbeitet dreizehn Erstprüfungen der GS 1/2. Direkte FSP-Bezüge zu Raumorientierung, Wegen und Strecken sowie begründete Nichtanschlüsse bei Punkt, Strahl und Punktlage sind getrennt dokumentiert. 254 Karten bleiben unverändert; keine neue Karte wurde angelegt.
 
-Nächster Fortsetzungspunkt: GS 1/2 Raum und Form ab 1776 zu gedanklicher Orientierung, Wegen und Figuren.
+Nächster Fortsetzungspunkt: GS 1/2 ab 186964 zu parallelen und senkrechten Geraden.
