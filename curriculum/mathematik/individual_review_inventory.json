@@ -40,27 +40,11 @@
   },
   "counts": {
     "total": 489,
-    "not_individually_audited": 190,
-    "decided_with_limits": 299,
+    "not_individually_audited": 178,
+    "decided_with_limits": 311,
     "closure_review_required": 0,
     "open_connection_decision": 0,
-    "pending_row_decisions": 190,
-    "by_grade": {
-      "3": {
-        "decided_with_limits": 100,
-        "closure_review_required": 0,
-        "not_individually_audited": 74
-      },
-      "4": {
-        "decided_with_limits": 4,
-        "closure_review_required": 0,
-        "not_individually_audited": 116
-      },
-      "1/2": {
-        "decided_with_limits": 195,
-        "not_individually_audited": 0
-      }
-    }
+    "pending_row_decisions": 178
   },
   "rows": [
     {
@@ -4792,12 +4776,12 @@
       "target": "Beherrschen der Grundaufgaben der Multiplikation und Division",
       "remarks": "arithmetische Basisfakten",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2089",
-      "status": "not_individually_audited",
+      "status": "decided_with_limits",
       "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
-      "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_present": true,
+      "audit_cards": "MA-255",
+      "audit_evidence": "Originalwortlaut „Beherrschen der Grundaufgaben der Multiplikation und Division“; GS-Fundstelle page912_2089, Klassenstufe 3, Lernbereich 2, Lernzielebene Beherrschen. FSP 3/4: page139_35443 „Grundaufgaben des kleinen Einmaleins“ sowie page139_35441 zur Beziehung Multiplikation/Division und page139_35447 zur Kontrolle durch Umkehroperation; FSP 1/2 gemeinsam geprüft, dort nur Addition/Subtraktion und Einspluseins. Gemeinsamer Lerngegenstand sind kleine Multiplikations-/Divisionsaufgaben und ihre Umkehrbeziehung. Der Anschluss bleibt auf die ausdrücklich genannten Grundaufgaben und passende Umkehroperationen begrenzt; keine vollständige GS-Beherrschung, keine schriftlichen Verfahren, kein freier Zahlenraum.",
+      "remaining_scope": "Anschluss nur an FSP 3/4: Grundaufgaben des kleinen Einmaleins und Umkehroperationen; FSP 1/2 weist keinen direkten Multiplikations-/Divisionszielblock aus. Keine vollständige GS-Basisfaktenabdeckung und kein Zahlenraumtransfer."
     },
     {
       "gs_id": "page912_187222",
@@ -4808,12 +4792,12 @@
       "target": "automatisiertes Lösen",
       "remarks": "Lern- und Übungssoftware ⇒ Medienbildung",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187222",
-      "status": "not_individually_audited",
+      "status": "decided_with_limits",
       "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
-      "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_present": true,
+      "audit_cards": "MA-257",
+      "audit_evidence": "Originalwortlaut „automatisiertes Lösen“; GS-Fundstelle page912_187222, Klassenstufe 3, Lernbereich 2, Unterziel unter dem GS-Lernziel „Beherrschen der Grundaufgaben …“. Lernzielebene des GS-Hauptziels: Beherrschen; „automatisiertes Lösen“ ist die Zielhandlung, kein eigener Operator. FSP 3/4: page139_35444 „Rechenhandlungen mit Hilfe digitaler Medien“/Lern- und Übungssoftware; FSP 1/2 gemeinsam geprüft, dort nur allgemeine Bedienhandlungen für mathematische Aufgaben. Gemeinsamer Lerngegenstand ist die digitale Übung bereits eingeführter Multiplikations-/Divisionsaufgaben. Umfang: digitale Übung und Rückmeldung im bekannten Aufgabenbestand; keine Begründung, Transfer, freie Softwarewahl oder Lehrkraftaufgabe.",
+      "remaining_scope": "Direkter Medienanschluss nur für Lern- und Übungssoftware im FSP 3/4; FSP 1/2 nennt digitale Bedienhandlungen allgemein, aber keine multiplikative Aufgabenmenge. Keine automatische oder selbstständige Lernsoftware-Nutzung aus dem Fachwort."
     },
     {
       "gs_id": "page912_2090",
@@ -4824,12 +4808,12 @@
       "target": "Einblick gewinnen in Beziehungen zwischen den Rechenoperationen",
       "remarks": "Operationsverständnis",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2090",
-      "status": "not_individually_audited",
+      "status": "decided_with_limits",
       "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
-      "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_present": true,
+      "audit_cards": "MA-255",
+      "audit_evidence": "Originalwortlaut „Einblick gewinnen in Beziehungen zwischen den Rechenoperationen“; GS-Fundstelle page912_2090, Klassenstufe 3, Lernbereich 2, Lernzielebene Einblick gewinnen. FSP 3/4: page139_35441 „Beziehung zwischen Multiplikation und Division“ unter dem Lernzielbereich „Kennen von Rechenhandlungen“; FSP 1/2 gemeinsam geprüft, dort Addition/Subtraktion und Umkehren, aber kein ausdrücklicher Multiplikations-/Divisionsblock. Gemeinsamer Lerngegenstand ist eine konkrete Umkehrbeziehung zwischen Multiplikation und Division. Umfang und Grenze: bekannte Aufgabenfamilien und Verteilen/Rückgängigmachen; kein vollständiger Relationsbegriff, keine schriftlichen Algorithmen und keine allgemeine Rechenoperationssystematik.",
+      "remaining_scope": "Teilanschluss an FSP 3/4 für die Beziehung Multiplikation/Division; FSP 1/2 behandelt nur additive Umkehrbeziehungen. Keine vollständige Operationsvernetzung und keine Übertragung auf alle Rechenoperationen."
     },
     {
       "gs_id": "page912_2093",
@@ -4840,12 +4824,12 @@
       "target": "Finden und Erklären von Rechenvorteilen und Rechenfehlern",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2093",
-      "status": "not_individually_audited",
+      "status": "decided_with_limits",
       "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
-      "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_present": true,
+      "audit_cards": "MA-256",
+      "audit_evidence": "Originalwortlaut „Finden und Erklären von Rechenvorteilen und Rechenfehlern“; GS-Fundstelle page912_2093, Klassenstufe 3, Lernbereich 2, Unterziel unter Lernzielebene Einblick gewinnen/Operationsverständnis. FSP 3/4: page139_35442 „Entdecken und Nutzen verschiedener Lösungswege“ mit Ausprobieren und Werten; page139_35447 stützt Kontrolle. FSP 1/2 gemeinsam geprüft, dort Kontrollieren durch Umkehren/Erfahrungswerte nur im additiven Ausschnitt. Gemeinsamer Lerngegenstand sind bekannte multiplikative Aufgaben, Lösungswege und deren Plausibilität. Umfang: einfache Vorteile/Fehler in ausgewählten Aufgaben; keine vollständige Strategienvielfalt, keine freie Verfahrenswahl oder allgemeine Beweisleistung.",
+      "remaining_scope": "Begrenzter Anschluss an FSP 3/4 über das Finden, Ausprobieren und Werten verschiedener Lösungswege; Rechenfehlerdiagnose bleibt auf den konkreten bekannten Aufgabenbestand begrenzt. FSP 1/2 nur additive Kontrollbezüge."
     },
     {
       "gs_id": "page912_2094",
@@ -4856,12 +4840,12 @@
       "target": "Nutzen der Vorrangregel beim Rechnen mit zwei unterschiedlichen Rechen­operationen",
       "remarks": "Punkt- vor Strichrechnung",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2094",
-      "status": "not_individually_audited",
+      "status": "decided_with_limits",
       "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "Originalwortlaut „Nutzen der Vorrangregel beim Rechnen mit zwei unterschiedlichen Rechenoperationen“; GS-Fundstelle page912_2094, Klassenstufe 3, Lernbereich 2, Lernzielebene Nutzen/Anwenden der Regel als Zielhandlung. FSP 3/4: page139_35416-Block gemeinsam geprüft (35441–35447), dort keine Vorrangregel; FSP 1/2 ebenfalls ohne entsprechenden Multiplikations-/Divisions- oder Punkt-vor-Strich-Zielbeleg. Gemeinsamer Lerngegenstand wäre die Reihenfolge gemischter Operationen, ist amtlich in diesem FSP-Ausschnitt nicht belegt. Grenze: keine erfundene Verbindung über allgemeines Operationsverständnis.",
+      "remaining_scope": "Kein direkter Anschluss in den geprüften FSP-Bändern: eine Vorrangregel für zwei unterschiedliche Rechenoperationen ist im FSP-3/4-Multiplikationsblock und im FSP-1/2-Ausschnitt nicht ausgewiesen. Nichtanschluss dokumentiert, keine Aussage über Unterrichtsverbot."
     },
     {
       "gs_id": "page912_2095",
@@ -4872,12 +4856,12 @@
       "target": "Kennen des schriftlichen Verfahrens der Multiplikation",
       "remarks": "Rechenverfahren",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2095",
-      "status": "not_individually_audited",
+      "status": "decided_with_limits",
       "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "Originalwortlaut „Kennen des schriftlichen Verfahrens der Multiplikation“; GS-Fundstelle page912_2095, Klassenstufe 3, Lernbereich 2, Lernzielebene Kennen. FSP 3/4: page139_35439–35443 nennt Rechenhandlungen, Grundaufgaben und Darstellungen, aber kein schriftliches Multiplikationsverfahren; FSP 1/2 gemeinsam geprüft, dort Addition/Subtraktion im Zahlenraum bis 20. Gemeinsamer Lerngegenstand „schriftlicher Algorithmus“ nicht belegt. Keine Gleichsetzung mit dem FSP-Fachwortschatz oder mit gegenständlich-bildlichem Rechnen.",
+      "remaining_scope": "Kein direkter Anschluss: schriftliches Multiplikationsverfahren ist in den beiden geprüften FSP-Bändern nicht als entsprechendes Unterziel belegt. Grundaufgaben und bildhafte Darstellungen ersetzen keinen schriftlichen Algorithmus."
     },
     {
       "gs_id": "page912_2096",
@@ -4888,12 +4872,12 @@
       "target": "Multiplizieren mit dreistelligem ersten und einstelligem zweiten Faktor",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2096",
-      "status": "not_individually_audited",
+      "status": "decided_with_limits",
       "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "Originalwortlaut „Multiplizieren mit dreistelligem ersten und einstelligem zweiten Faktor“; GS-Fundstelle page912_2096, Klassenstufe 3, Lernbereich 2, Unterziel unter Kennen des schriftlichen Verfahrens. FSP 3/4: page139_35440–35443 enthält additive Grundvorstellungen und kleine Einmaleinsaufgaben, nicht dreistellige Faktoren; FSP 1/2 gemeinsam geprüft, kein Multiplikationsziel. Gemeinsamer Lerngegenstand Multiplikation ist nur abstrakt, der konkrete Faktorumfang und das Verfahren sind nicht gemeinsam belegt. Nichtanschluss bezieht sich auf diese Zeile, nicht auf jede multiplikative Förderung.",
+      "remaining_scope": "Kein direkter Anschluss: dreistelliger erster und einstelligem zweiter Faktor liegt außerhalb des belegten FSP-3/4-Ausschnitts (Grundaufgaben/gegenständliches Rechnen) und FSP 1/2. Kein Zahlenraumtransfer."
     },
     {
       "gs_id": "page912_187223",
@@ -4904,12 +4888,12 @@
       "target": "Veranschaulichen des stellenweisen Multiplizierens",
       "remarks": "Stellenwerttafel",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187223",
-      "status": "not_individually_audited",
+      "status": "decided_with_limits",
       "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "Originalwortlaut „Veranschaulichen des stellenweisen Multiplizierens“; GS-Fundstelle page912_187223, Klassenstufe 3, Lernbereich 2, Unterziel unter dem schriftlichen Multiplikationsverfahren. Lernzielebene des übergeordneten GS-Ziels: Kennen; „Veranschaulichen“ ist Zielhandlung. FSP 3/4: page139_35440–35442 gemeinsam geprüft; gegenständlich/bildlich dargestellte gleiche Summanden und Strategien, aber kein stellenweises Multiplizieren mit Stellenwerttafel. FSP 1/2 nur additive Darstellungen. Gemeinsamer Gegenstand bleibt auf elementare Veranschaulichung begrenzt; der konkrete Stellenwert-/Algorithmusausschnitt ist Nichtanschluss.",
+      "remaining_scope": "Kein direkter Anschluss für das stellenweise Multiplizieren mit dreistelligem Faktor. FSP 3/4 belegt Darstellungen und Strategien kleinerer Aufgaben, aber keine Stellenwerttafel als schriftliches Verfahren; FSP 1/2 ohne Multiplikationsziel."
     },
     {
       "gs_id": "page912_187224",
@@ -4920,12 +4904,12 @@
       "target": "Beschreiben des Multiplikationsalgorithmus’",
       "remarks": "⇒ informatische Vorbildung",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187224",
-      "status": "not_individually_audited",
+      "status": "decided_with_limits",
       "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "Originalwortlaut „Beschreiben des Multiplikationsalgorithmus’“; GS-Fundstelle page912_187224, Klassenstufe 3, Lernbereich 2, Unterziel unter dem schriftlichen Verfahren. Lernzielebene des Hauptziels: Kennen; „Beschreiben“ ist konkrete Zielhandlung. FSP 3/4: page139_35441–35442 gemeinsam geprüft, Versprachlichen und Lösungswege beziehen sich auf konkrete Rechenhandlungen, nicht auf einen schriftlichen Multiplikationsalgorithmus; FSP 1/2 ohne Multiplikationsziel. Gemeinsamer Lerngegenstand Algorithmusbeschreibung fehlt. Keine Überdehnung des allgemeinen Sprachbezugs.",
+      "remaining_scope": "Kein direkter Anschluss für das Beschreiben des Multiplikationsalgorithmus. FSP 3/4 nennt das Versprachlichen von Rechenhandlungen und Lösungswegen, aber keinen schriftlichen Algorithmus; FSP 1/2 ebenfalls nicht."
     },
     {
       "gs_id": "page912_2098",
@@ -4936,12 +4920,12 @@
       "target": "Kennen von Überschlags- und Kontrollverfahren bei schriftlichen Rechenverfahren",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2098",
-      "status": "not_individually_audited",
+      "status": "decided_with_limits",
       "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
-      "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_present": true,
+      "audit_cards": "MA-255",
+      "audit_evidence": "Originalwortlaut „Kennen von Überschlags- und Kontrollverfahren bei schriftlichen Rechenverfahren“; GS-Fundstelle page912_2098, Klassenstufe 3, Lernbereich 2, Lernzielebene Kennen. FSP 3/4: page139_35447 „Kontrollieren der Rechenergebnisse durch Umkehroperation bei Divisionsaufgaben“ und Vergleich mit Erfahrungswerten; FSP 1/2 page139_37889 nur allgemeines Umkehren/Erfahrungswerte im additiven Ausschnitt. Gemeinsamer Lerngegenstand ist die Plausibilitätskontrolle einer bekannten Division. Umfang: Umkehroperation/Erfahrungsvergleich; kein schriftlicher Algorithmus, keine allgemeine Überschlagsbildung oder Übertragung auf alle Rechenarten.",
+      "remaining_scope": "Begrenzter Anschluss an FSP 3/4 über Kontrollieren durch Umkehroperation und Erfahrungsvergleich, insbesondere bei Divisionsaufgaben. Überschlag bei schriftlichen Verfahren und vollständige GS-Kontrollverfahren bleiben außerhalb; FSP 1/2 nur additive Kontrolle."
     },
     {
       "gs_id": "page912_187225",
@@ -4952,12 +4936,12 @@
       "target": "Eingrenzen von Ergebnissen durch Überschlagsbildung",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187225",
-      "status": "not_individually_audited",
+      "status": "decided_with_limits",
       "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
-      "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_present": true,
+      "audit_cards": "MA-255",
+      "audit_evidence": "Originalwortlaut „Eingrenzen von Ergebnissen durch Überschlagsbildung“; GS-Fundstelle page912_187225, Klassenstufe 3, Lernbereich 2, Unterziel unter dem schriftlichen Kontrollblock. Lernzielebene des Hauptziels: Kennen; „Eingrenzen“ ist Zielhandlung. FSP 3/4: page139_35447 nennt Vergleichen mit Erfahrungswerten und Kontrolle; FSP 1/2 page139_37889 ebenfalls nur additiv. Gemeinsamer Lerngegenstand ist die grobe Plausibilitätsprüfung einer bekannten Aufgabe. Keine freie Überschlagsstrategie, keine gesicherte obere/untere Schranke und keine vollständige GS-Zieldeckung.",
+      "remaining_scope": "Teilanschluss an FSP 3/4 über Vergleich mit Erfahrungswerten bei bekannten multiplikativen/divisiven Aufgaben; Überschlagsbildung und frei einzugrenzende Ergebnisse sind nicht vollständig gedeckt. FSP 1/2 nur additive Erfahrungsvergleiche."
     },
     {
       "gs_id": "page912_187226",
@@ -4968,12 +4952,12 @@
       "target": "Kontrollieren von Lösungen durch Umkehroperation",
       "remarks": "Gewohnheit zur Selbstkontrolle",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187226",
-      "status": "not_individually_audited",
+      "status": "decided_with_limits",
       "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
-      "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_present": true,
+      "audit_cards": "MA-255",
+      "audit_evidence": "Originalwortlaut „Kontrollieren von Lösungen durch Umkehroperation“; GS-Fundstelle page912_187226, Klassenstufe 3, Lernbereich 2, Unterziel unter dem schriftlichen Kontrollblock. Lernzielebene des Hauptziels: Kennen; „Kontrollieren“ ist konkrete Zielhandlung. FSP 3/4: page139_35447 nennt ausdrücklich die Umkehroperation bei Divisionsaufgaben sowie Partner-/Selbstkontrolle; FSP 1/2 page139_37889 nennt Umkehren und Erfahrungsvergleich für den additiven Ausschnitt. Gemeinsamer Lerngegenstand ist das Rückprüfen einer bekannten Division. Umfang: konkrete Umkehroperation; keine allgemeine schriftliche Kontrolle, keine Taschenrechnerpflicht und keine vollständige GS-Zielabdeckung.",
+      "remaining_scope": "Direkter, aber begrenzter Anschluss an FSP 3/4 für die Kontrolle von Divisionslösungen durch Umkehroperation. FSP 1/2 bietet nur additive Umkehrkontrolle. Keine vollständige Selbstkontrollroutine und kein Transfer auf schriftliche Verfahren."
     },
     {
       "gs_id": "page912_2109",

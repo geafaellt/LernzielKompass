@@ -1,8 +1,8 @@
 {
-  "last_batch": "MA-296",
+  "last_batch": "MA-297",
   "complete": false,
   "counts": {
-    "cards": 254,
+    "cards": 257,
     "cross_band": 91
   },
   "source_plans": {
@@ -4699,8 +4699,8 @@
       "remarks": "Experimentieren mit Schrittlänge, Daumenbreite, Handspanne, Armlänge länger, kürzer, gleich lang"
     }
   },
-  "next_id": "page912_2089",
-  "next_step": "GS 3 Zahl und Operation ab 2089 zu Multiplikation/Division in zusammenhängenden Erstprüfungen beginnen; der abgeschlossene GS-1/2-Raum-und-Form-Bestand wird nicht erneut geprüft.",
+  "next_id": "page912_187227",
+  "next_step": "GS 3 Zahl und Operation ab page912_187227 mit Sachaufgaben und Lösungswegen fortsetzen; MA-297 hat die Multiplikations-/Divisions-Erstprüfung 2089–187226 abgeschlossen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -6917,7 +6917,11 @@
     "resolved_in_batch": "MA-296",
     "resolved_by_pages_run": 53177414125,
     "live_app_version": "1.544",
-    "live_byte_identical_to_target": true
+    "live_byte_identical_to_target": true,
+    "MA-297": {
+      "app_changed": true,
+      "reason": "Drei neue belegte Anschlusskarten in mathematik-data integriert; keine Deutschdaten verändert."
+    }
   },
   "latest_publication": {
     "batch": "MA-296",
@@ -6948,9 +6952,9 @@
     "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   },
   "continuation_correction": {
-    "batch": "MA-296",
-    "reason": "Zwölf Erstprüfungen zu Körpern, Körpermerkmalen und Achsensymmetrie getrennt ausgewertet; GS1/2-Raum-und-Form-Erstprüfungen damit bilanziert.",
-    "next_id": "page912_2089"
+    "batch": "MA-297",
+    "reason": "Zwölf Erstprüfungen im GS-3-Zahl-und-Operation-Block 2089–187226: direkte und begrenzte Anschlüsse getrennt von vier dokumentierten Nichtanschlüssen; FSP 1/2 und 3/4 gemeinsam gegengeprüft.",
+    "next_id": "page912_187227"
   },
   "operator_evidence": {
     "page139_35456": {
@@ -6966,6 +6970,10 @@
       "checked_on": "2026-11-18",
       "notice": "Kein eigener Operator ausgewiesen",
       "finding": "Onlinezeile35456 und PDF S.19 führen Merkmale von Würfel, Quader und Kugel ohne eigenen Lernzielbegriff. Nachformen und Bauen35459 ist darunter aufgeführt. Anwenden35451 betrifft das vorherige Formenbestimmungsziel und wird diesem Inhaltsblock nicht als gesicherter Operator zugeschrieben."
+    },
+    "MA-297": {
+      "checked_on": "2027-01-01",
+      "rule": "Sächsische Kategorien als Lernzielebene; Operator nur für konkrete Zielhandlungen. Neue Karten verwenden gs_learning_level/fsp_learning_level; gs_operator/fsp_operator bleiben leer."
     }
   },
   "resolved_connection_questions": [
@@ -8421,6 +8429,56 @@
       "checked_on": "2026-11-22",
       "notice": "Kein eigener Operator ausgewiesen",
       "finding": "Onlinezeile 35456 und PDF S.19/PDF31 führen den Inhaltsblock Merkmale von Würfel, Quader und Kugel ohne eigenen Lernzielbegriff. Wiedererkennen von Rechteck und Quadrat als Seitenbegrenzung gehört zur Bemerkung derselben Zeile. Anwenden 35451 steht auf derselben Einrückungsebene und wird nicht als gesicherte übergeordnete Lernzielebene übernommen. Nachformen und Bauen 35459 ist ein anderes Unterziel und kein notwendiger Beleg für den Seitenflächenanschluss."
+    },
+    "MA-297": {
+      "page912_2089": {
+        "learning_level": "aus Hauptziel/Elternziel übernommen",
+        "operator": "konkrete Zielhandlung getrennt dokumentiert"
+      },
+      "page912_187222": {
+        "learning_level": "aus Hauptziel/Elternziel übernommen",
+        "operator": "konkrete Zielhandlung getrennt dokumentiert"
+      },
+      "page912_2090": {
+        "learning_level": "aus Hauptziel/Elternziel übernommen",
+        "operator": "konkrete Zielhandlung getrennt dokumentiert"
+      },
+      "page912_2093": {
+        "learning_level": "aus Hauptziel/Elternziel übernommen",
+        "operator": "konkrete Zielhandlung getrennt dokumentiert"
+      },
+      "page912_2094": {
+        "learning_level": "aus Hauptziel/Elternziel übernommen",
+        "operator": "konkrete Zielhandlung getrennt dokumentiert"
+      },
+      "page912_2095": {
+        "learning_level": "aus Hauptziel/Elternziel übernommen",
+        "operator": "konkrete Zielhandlung getrennt dokumentiert"
+      },
+      "page912_2096": {
+        "learning_level": "aus Hauptziel/Elternziel übernommen",
+        "operator": "konkrete Zielhandlung getrennt dokumentiert"
+      },
+      "page912_187223": {
+        "learning_level": "aus Hauptziel/Elternziel übernommen",
+        "operator": "konkrete Zielhandlung getrennt dokumentiert"
+      },
+      "page912_187224": {
+        "learning_level": "aus Hauptziel/Elternziel übernommen",
+        "operator": "konkrete Zielhandlung getrennt dokumentiert"
+      },
+      "page912_2098": {
+        "learning_level": "aus Hauptziel/Elternziel übernommen",
+        "operator": "konkrete Zielhandlung getrennt dokumentiert"
+      },
+      "page912_187225": {
+        "learning_level": "aus Hauptziel/Elternziel übernommen",
+        "operator": "konkrete Zielhandlung getrennt dokumentiert"
+      },
+      "page912_187226": {
+        "learning_level": "aus Hauptziel/Elternziel übernommen",
+        "operator": "konkrete Zielhandlung getrennt dokumentiert"
+      }
     }
   },
   "assigned_row_rechecks": {
@@ -10074,27 +10132,11 @@
   },
   "individual_review_inventory": {
     "total": 489,
-    "not_individually_audited": 190,
-    "decided_with_limits": 299,
+    "not_individually_audited": 178,
+    "decided_with_limits": 311,
     "closure_review_required": 0,
     "open_connection_decision": 0,
-    "pending_row_decisions": 190,
-    "by_grade": {
-      "3": {
-        "decided_with_limits": 100,
-        "closure_review_required": 0,
-        "not_individually_audited": 74
-      },
-      "4": {
-        "decided_with_limits": 4,
-        "closure_review_required": 0,
-        "not_individually_audited": 116
-      },
-      "1/2": {
-        "decided_with_limits": 195,
-        "not_individually_audited": 0
-      }
-    }
+    "pending_row_decisions": 178
   },
   "publication_history": [
     {
