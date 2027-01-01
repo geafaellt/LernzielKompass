@@ -6901,45 +6901,45 @@
     }
   },
   "publication_recheck": {
-    "batch": "MA-287",
+    "batch": "MA-291",
     "status": "resolved",
-    "app_version": "1.541",
-    "commit": "d19f78fc0c70277992cbeff161e5baaa4e8a04c7",
+    "app_version": "1.543",
+    "commit": "f051f1e622a965f4dbc354f0d7a4152dbc889264",
     "required_checks": [
       "Pages run for audit commit",
       "existing root/dist app bytes remain unchanged"
     ],
-    "resolved_in_batch": "MA-287",
-    "resolved_by_pages_run": 53141857710,
-    "live_app_version": "1.541",
+    "resolved_in_batch": "MA-291",
+    "resolved_by_pages_run": 53149054687,
+    "live_app_version": "1.543",
     "live_byte_identical_to_target": true
   },
   "latest_publication": {
-    "batch": "MA-289",
+    "batch": "MA-291",
     "status": "published_and_verified",
-    "commit": "eb5d6ed2930b5019068483abf18aebaa22e2b963",
+    "commit": "f051f1e622a965f4dbc354f0d7a4152dbc889264",
     "branch": "main",
-    "pages_run": 53144707469,
+    "pages_run": 53149054687,
     "pages_status": "success",
-    "app_changed": true,
+    "app_changed": false,
     "app_version": "1.543",
     "live_sha256": "427f6080d3a98e7c2214a0684a9c5a9366de890ed2ed6ea5059ef925bb1fc9ee",
     "live_byte_equal_to_root_and_dist": true,
-    "browser": "Live MA-102 bis MA-105, MA-253 und MA-254 für Klasse 3 bis zur Planung per Tastatur bestanden.",
+    "browser": "Audit-only commit; keine UI-Änderung und keine neue Kartenprüfung in der App.",
     "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   },
   "latest_audit_publication": {
-    "batch": "MA-287",
+    "batch": "MA-291",
     "status": "published_and_verified",
-    "commit": "d19f78fc0c70277992cbeff161e5baaa4e8a04c7",
+    "commit": "f051f1e622a965f4dbc354f0d7a4152dbc889264",
     "branch": "main",
-    "pages_run": 53141857710,
+    "pages_run": 53149054687,
     "pages_status": "success",
     "app_changed": false,
-    "app_version": "1.541",
-    "live_sha256": "2f5e9f1d2954e8dd6f93d4faa3427f86812e7d07431fac858b002f4e5c731baa",
+    "app_version": "1.543",
+    "live_sha256": "427f6080d3a98e7c2214a0684a9c5a9366de890ed2ed6ea5059ef925bb1fc9ee",
     "live_byte_equal_to_root_and_dist": true,
-    "browser": "Audit-only commit; keine UI-Änderung und kein neuer Browserlauf.",
+    "browser": "Audit-only commit; keine UI-Änderung und keine neue Kartenprüfung in der App.",
     "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   },
   "continuation_correction": {
@@ -10058,5 +10058,21 @@
       "closure_review_required": "Altbestand vermischt offene Inhaltsfrage und dokumentierte Deckungsgrenze; fachliche Abschlussprüfung noch nötig. Keine Zahl tatsächlich unbelegter Anschlüsse behauptet.",
       "decided_with_limits": "Prüfentscheidung mit Grenzen dokumentiert; keine vollständige GS-Deckung behauptet."
     }
-  }
+  },
+  "publication_history": [
+    {
+      "batch": "MA-291",
+      "status": "published_and_verified",
+      "commit": "f051f1e622a965f4dbc354f0d7a4152dbc889264",
+      "branch": "main",
+      "pages_run": 53149054687,
+      "pages_status": "success",
+      "app_changed": false,
+      "app_version": "1.543",
+      "live_sha256": "427f6080d3a98e7c2214a0684a9c5a9366de890ed2ed6ea5059ef925bb1fc9ee",
+      "live_byte_equal_to_root_and_dist": true,
+      "browser": "Audit-only commit; keine UI-Änderung und keine neue Kartenprüfung in der App.",
+      "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
+    }
+  ]
 }
