@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-288
+# Mathematik-Abgleich · MA-289
 
-**Aktueller Fortsetzungspunkt MA-288** GS 3 ab 2030 geometrische Körper und Unterziele 187170 ff. mit beiden FSP-Bändern prüfen. Noch offene Rahmenentscheidungen 2022 und 2023 separat berücksichtigen.
+**Aktueller Fortsetzungspunkt MA-289** GS 3 ab 187177 bis 187180 zu Ornamenten und Symmetrien prüfen. Rahmenentscheidungen 2022 und 2023 separat berücksichtigen.
 
-MA-288 schließt 187166, 187167 und 187169 ab. 187168 war in MA-243 entschieden. MA-251 und MA-252 ergänzt. 252 Karten, davon 161 stufengleich und 91 stufenübergreifend. 215 von 489 Zeilen entschieden. Ausstehend 277 → 274, davon 233 Erstprüfungen und 41 Abschlussprüfungen. Keine offenen Registerfragen.
+MA-289 schließt 2030, 187170 bis 187176 und 2032 bis 2035 ab. MA-253 und MA-254 ergänzt. 254 Karten, davon 163 stufengleich und 91 stufenübergreifend. 227 von 489 Zeilen entschieden. Ausstehend 274 → 262, davon 233 Erstprüfungen und 29 Abschlussprüfungen. Keine offenen Registerfragen.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -3172,3 +3172,9 @@ Nächster Fortsetzungspunkt: GS 3 ab 187166–187169 zu Flächen ergänzen, Ausz
 MA-288 schließt 187166, 187167 und 187169 ab. 187168 war in MA-243 entschieden. MA-251 und MA-252 ergänzt. 252 Karten, davon 161 stufengleich und 91 stufenübergreifend. 215 von 489 Zeilen entschieden. Ausstehend 277 → 274, davon 233 Erstprüfungen und 41 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 3 ab 2030 geometrische Körper und Unterziele 187170 ff. mit beiden FSP-Bändern prüfen. Noch offene Rahmenentscheidungen 2022 und 2023 separat berücksichtigen.
+
+## MA-289 · Körper und Körpernetze
+
+MA-289 schließt 2030, 187170 bis 187176 und 2032 bis 2035 ab. MA-253 und MA-254 ergänzt. 254 Karten, davon 163 stufengleich und 91 stufenübergreifend. 227 von 489 Zeilen entschieden. Ausstehend 274 → 262, davon 233 Erstprüfungen und 29 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 3 ab 187177 bis 187180 zu Ornamenten und Symmetrien prüfen. Rahmenentscheidungen 2022 und 2023 separat berücksichtigen.
