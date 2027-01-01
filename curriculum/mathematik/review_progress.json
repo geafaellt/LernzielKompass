@@ -6906,25 +6906,25 @@
     }
   },
   "publication_recheck": {
-    "batch": "MA-295",
+    "batch": "MA-296",
     "status": "resolved",
     "app_version": "1.544",
-    "commit": "168044cedaedcb8e1b8281623997d138a3e01878",
+    "commit": "54ddc2f6f618cd41cc86b34776b51bfc720a20a6",
     "required_checks": [
       "Pages run for audit commit",
       "existing root/dist app bytes remain unchanged"
     ],
-    "resolved_in_batch": "MA-295",
-    "resolved_by_pages_run": 53170311991,
+    "resolved_in_batch": "MA-296",
+    "resolved_by_pages_run": 53177414125,
     "live_app_version": "1.544",
     "live_byte_identical_to_target": true
   },
   "latest_publication": {
-    "batch": "MA-295",
+    "batch": "MA-296",
     "status": "published_and_verified",
-    "commit": "168044cedaedcb8e1b8281623997d138a3e01878",
+    "commit": "54ddc2f6f618cd41cc86b34776b51bfc720a20a6",
     "branch": "main",
-    "pages_run": 53170311991,
+    "pages_run": 53177414125,
     "pages_status": "success",
     "app_changed": false,
     "app_version": "1.544",
@@ -6934,11 +6934,11 @@
     "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   },
   "latest_audit_publication": {
-    "batch": "MA-295",
+    "batch": "MA-296",
     "status": "published_and_verified",
-    "commit": "168044cedaedcb8e1b8281623997d138a3e01878",
+    "commit": "54ddc2f6f618cd41cc86b34776b51bfc720a20a6",
     "branch": "main",
-    "pages_run": 53170311991,
+    "pages_run": 53177414125,
     "pages_status": "success",
     "app_changed": false,
     "app_version": "1.544",
@@ -10145,6 +10145,20 @@
       "commit": "168044cedaedcb8e1b8281623997d138a3e01878",
       "branch": "main",
       "pages_run": 53170311991,
+      "pages_status": "success",
+      "app_changed": false,
+      "app_version": "1.544",
+      "live_sha256": "9f39214c715b817ba866dd76a6f4e3d2671c1ed0fac9707ecfede31e53009f3a",
+      "live_byte_equal_to_root_and_dist": true,
+      "browser": "Audit-only commit; keine UI-Änderung und keine neue Kartenprüfung in der App.",
+      "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
+    },
+    {
+      "batch": "MA-296",
+      "status": "published_and_verified",
+      "commit": "54ddc2f6f618cd41cc86b34776b51bfc720a20a6",
+      "branch": "main",
+      "pages_run": 53177414125,
       "pages_status": "success",
       "app_changed": false,
       "app_version": "1.544",
