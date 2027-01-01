@@ -1,5 +1,5 @@
 {
-  "version": "MA-285",
+  "version": "MA-286",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -19,12 +19,6 @@
     "open_connection_decision": 24,
     "pending_row_decisions": 433,
     "by_grade": {
-      "1/2": {
-        "not_individually_audited": 43,
-        "decided_with_limits": 24,
-        "closure_review_required": 108,
-        "open_connection_decision": 20
-      },
       "3": {
         "closure_review_required": 66,
         "open_connection_decision": 4,
@@ -35,31 +29,35 @@
         "not_individually_audited": 116,
         "closure_review_required": 2,
         "decided_with_limits": 2
+      },
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 24,
+        "closure_review_required": 108,
+        "open_connection_decision": 20
       }
     }
   },
   "counts": {
     "total": 489,
     "not_individually_audited": 233,
-    "decided_with_limits": 190,
-    "closure_review_required": 66,
-    "open_connection_decision": 0,
-    "pending_row_decisions": 299,
+    "decided_with_limits": 200,
+    "closure_review_required": 56,
+    "pending_row_decisions": 289,
     "by_grade": {
-      "1/2": {
-        "not_individually_audited": 43,
-        "decided_with_limits": 151,
-        "closure_review_required": 1
-      },
       "3": {
-        "closure_review_required": 63,
-        "decided_with_limits": 37,
+        "decided_with_limits": 46,
+        "closure_review_required": 54,
         "not_individually_audited": 74
       },
       "4": {
         "not_individually_audited": 116,
         "closure_review_required": 2,
         "decided_with_limits": 2
+      },
+      "1/2": {
+        "not_individually_audited": 43,
+        "decided_with_limits": 152
       }
     }
   },
@@ -3065,12 +3063,12 @@
       "target": "Einblick gewinnen in kombinatorische Denkweisen",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187143",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut GS 1/2: „Einblick gewinnen in kombinatorische Denkweisen“ (page912_187143), Lernzielebene „Einblick gewinnen“. Der Hauptzieltext ist der Rahmen für 187144–187146, aber kein zusätzliches eigenes Kombinations-Unterziel. Beide FSP-Bänder wurden gemeinsam gegengeprüft: FSP 1/2 trägt im gewählten Wahlbereich 4 „Zahlenzauberei“ den Lernzielebenen-Kontext „Einblick gewinnen“ (38021) mit Probieren (38022) und Skizze (38037); FSP 3/4 trägt nur allgemeine Knobel-/Lösungswegbezüge (35571, 35577, 35578, 35580), keinen gleichartigen direkten Kombinatorik-Wortlaut. MA-161 bleibt der begrenzte, stufengleiche geometrische Teilanschluss zu 187144/187145; 187146 bleibt ohne direkten FSP-Fachwortanschluss. Gemeinsamer Lerngegenstand ist damit nur der didaktisch begrenzte Suchraum mit verschiedenen zulässigen Anordnungen, nicht Kombinatorik allgemein. Umfang: Hauptziel nur Kontext, keine eigene Karte und keine zusätzliche Zählung. Grenzen: keine vollständige Aufzählung aller Möglichkeiten, keine geordnete Liste/Tabelle, keine Zählformel, keine Übertragung auf beliebige kombinatorische Fälle und keine aktive FSP-Verwendung des Fachbegriffs „Kombination“.",
       "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "MA240: Hauptzielkontext Einblick gewinnen. Unterzeilen187144/187145 mit begrenztem geometrischem AnschlussMA161,187146 ohne hinreichend belegten direkten Wortanschluss abgeschlossen. Hauptziel hier nur Kontext; keine zusätzliche abgeschlossene Einzelentscheidung gezählt. MA-285 · Abschlussprüfung offen, nächster Fortsetzungspunkt.",
-      "remaining_scope": ""
+      "audit_evidence": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut GS 1/2: „Einblick gewinnen in kombinatorische Denkweisen“ (page912_187143), Lernzielebene „Einblick gewinnen“. Der Hauptzieltext ist der Rahmen für 187144–187146, aber kein zusätzliches eigenes Kombinations-Unterziel. Beide FSP-Bänder wurden gemeinsam gegengeprüft: FSP 1/2 trägt im gewählten Wahlbereich 4 „Zahlenzauberei“ den Lernzielebenen-Kontext „Einblick gewinnen“ (38021) mit Probieren (38022) und Skizze (38037); FSP 3/4 trägt nur allgemeine Knobel-/Lösungswegbezüge (35571, 35577, 35578, 35580), keinen gleichartigen direkten Kombinatorik-Wortlaut. MA-161 bleibt der begrenzte, stufengleiche geometrische Teilanschluss zu 187144/187145; 187146 bleibt ohne direkten FSP-Fachwortanschluss. Gemeinsamer Lerngegenstand ist damit nur der didaktisch begrenzte Suchraum mit verschiedenen zulässigen Anordnungen, nicht Kombinatorik allgemein. Umfang: Hauptziel nur Kontext, keine eigene Karte und keine zusätzliche Zählung. Grenzen: keine vollständige Aufzählung aller Möglichkeiten, keine geordnete Liste/Tabelle, keine Zählformel, keine Übertragung auf beliebige kombinatorische Fälle und keine aktive FSP-Verwendung des Fachbegriffs „Kombination“.",
+      "remaining_scope": "keine vollständige Aufzählung aller Möglichkeiten, keine geordnete Liste/Tabelle, keine Zählformel, keine Übertragung auf beliebige kombinatorische Fälle und keine aktive FSP-Verwendung des Fachbegriffs „Kombination“."
     },
     {
       "gs_id": "page912_187144",
@@ -3193,12 +3191,12 @@
       "target": "Übertragen des Wissens über Lagebeziehungen auf Möglichkeiten zur gedanklichen Orientierung und des Operierens im Raum",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2012",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut GS 3: „Übertragen des Wissens über Lagebeziehungen auf Möglichkeiten zur gedanklichen Orientierung und des Operierens im Raum“ (page912_2012), Lernzielebene „Übertragen“. Beide FSP-Bänder wurden gemeinsam geprüft. Die vorhandenen Karten MA-083 bis MA-091 greifen einzelne räumliche Ausschnitte auf; es gibt keinen belegten gemeinsamen FSP-Gesamtanschluss für das gesamte Hauptziel. Gemeinsamer Lerngegenstand ist nur jeweils der in den Einzelkarten ausgewiesene räumliche Gegenstand (Orientierung, ebene Darstellung, Würfelaufbau, Umbau, Spiegelstruktur oder bekannte Fehlanzahl). Umfang: Hauptziel bleibt Kontext und erhält keine eigene Karte oder zusätzliche Zählung. Grenzen: keine pauschale Deckung des gedanklichen Perspektivwechsels, des Operierens mit beliebigen räumlichen Objekten, längerer Wege, komplexer Gebäude oder allgemeiner Strategien; offene Restbreiten sind dokumentierte Grenzen, keine unbestimmte Anschlussfrage.",
       "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "MA-085: Hauptzielkontext Übertragen, keine eigenständige Zieldeckung.187151 teilweise MA-083;187152/187153/187154 teilweise MA-084;187155 teilweise MA-085;187156 teilweise MA-086 undMA-089;187157 teilweise MA-088;187158 teilweise MA-087 undMA-089. Weitere Restumfänge offen. MA-086:187153/187154 zusätzlich teilweise MA-090; Hauptziel weiterhin nur Kontext, Rest offen. MA-087:187152 zusätzlich teilweise MA-091; weiterhin nur Hauptzielkontext, keine Vollabdeckung.",
-      "remaining_scope": ""
+      "audit_evidence": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut GS 3: „Übertragen des Wissens über Lagebeziehungen auf Möglichkeiten zur gedanklichen Orientierung und des Operierens im Raum“ (page912_2012), Lernzielebene „Übertragen“. Beide FSP-Bänder wurden gemeinsam geprüft. Die vorhandenen Karten MA-083 bis MA-091 greifen einzelne räumliche Ausschnitte auf; es gibt keinen belegten gemeinsamen FSP-Gesamtanschluss für das gesamte Hauptziel. Gemeinsamer Lerngegenstand ist nur jeweils der in den Einzelkarten ausgewiesene räumliche Gegenstand (Orientierung, ebene Darstellung, Würfelaufbau, Umbau, Spiegelstruktur oder bekannte Fehlanzahl). Umfang: Hauptziel bleibt Kontext und erhält keine eigene Karte oder zusätzliche Zählung. Grenzen: keine pauschale Deckung des gedanklichen Perspektivwechsels, des Operierens mit beliebigen räumlichen Objekten, längerer Wege, komplexer Gebäude oder allgemeiner Strategien; offene Restbreiten sind dokumentierte Grenzen, keine unbestimmte Anschlussfrage.",
+      "remaining_scope": "keine pauschale Deckung des gedanklichen Perspektivwechsels, des Operierens mit beliebigen räumlichen Objekten, längerer Wege, komplexer Gebäude oder allgemeiner Strategien; offene Restbreiten sind dokumentierte Grenzen, keine unbestimmte Anschlussfrage."
     },
     {
       "gs_id": "page912_187151",
@@ -3209,12 +3207,12 @@
       "target": "Beschreiben von Lagebeziehungen und Wegen aus unterschiedlichen Perspektiven",
       "remarks": "gedanklich und in realen räumlichen Situationen ➔ SU, Kl. 3, LB 5 ➔ SPO",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187151",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut: „Beschreiben von Lagebeziehungen und Wegen aus unterschiedlichen Perspektiven“ (page912_187151); keine eigene Lernzielebene in der Unterzeile, daher GS-Lernzielebene „Übertragen“ aus page912_2012. MA-083 bleibt der einzelne bedingte Teilanschluss: FSP 1/2 Wahlbereich 1 „Einkaufsbummel“, Lernzielebene „Anwenden“ aus 35554 mit räumlicher Orientierung und Sprachbezug 35415. FSP 3/4 wurde mitgeprüft, liefert aber keinen engeren direkten Beleg für die gesamte Perspektiv- und Wegbreite. Gemeinsamer Lerngegenstand: qualitative Orientierung zu/in Einkaufseinrichtungen im tatsächlich gewählten Wahlbereich. Umfang: begrenzte Lage-/Wegbeschreibung in diesem Kontext. Grenzen: keine vollständige Perspektivübernahme, keine längeren oder beliebigen Wege, keine allgemeine Karten-/Realraumzuordnung und kein pauschaler Pflichtbereichsanschluss; Wahlbereich bleibt Voraussetzung.",
       "audit_present": true,
       "audit_cards": "MA-083",
-      "audit_evidence": "MA-080: teilweise geprüft, stufenbandpassender bedingter Anschluss im Wahlbereich1 Einkaufsbummel. Orientierung35563 unter Anwenden35554 mit ausdrücklich räumlichem Perspektiv-/Sprachziel35415. Qualitative Lagebeziehung; kein numerischer Zahlenraum maßgeblich. Rest: Weitere räumliche Situationen und längere Wegbeschreibungen, die ganze Breite gedanklicher und realer Perspektivwechsel sowie ebene Darstellungen187152 und Würfelgebäude187153–187158 bleiben außerhalb von MA-083. Der FSP-Anschluss ist auf Orientierung zu/in Einkaufseinrichtungen im tatsächlich gewählten Wahlbereich1 begrenzt. Kein pauschaler Pflichtbereichsanschluss.",
-      "remaining_scope": "Weitere räumliche Situationen und längere Wegbeschreibungen, die ganze Breite gedanklicher und realer Perspektivwechsel sowie ebene Darstellungen187152 und Würfelgebäude187153–187158 bleiben außerhalb von MA-083. Der FSP-Anschluss ist auf Orientierung zu/in Einkaufseinrichtungen im tatsächlich gewählten Wahlbereich1 begrenzt. Kein pauschaler Pflichtbereichsanschluss."
+      "audit_evidence": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut: „Beschreiben von Lagebeziehungen und Wegen aus unterschiedlichen Perspektiven“ (page912_187151); keine eigene Lernzielebene in der Unterzeile, daher GS-Lernzielebene „Übertragen“ aus page912_2012. MA-083 bleibt der einzelne bedingte Teilanschluss: FSP 1/2 Wahlbereich 1 „Einkaufsbummel“, Lernzielebene „Anwenden“ aus 35554 mit räumlicher Orientierung und Sprachbezug 35415. FSP 3/4 wurde mitgeprüft, liefert aber keinen engeren direkten Beleg für die gesamte Perspektiv- und Wegbreite. Gemeinsamer Lerngegenstand: qualitative Orientierung zu/in Einkaufseinrichtungen im tatsächlich gewählten Wahlbereich. Umfang: begrenzte Lage-/Wegbeschreibung in diesem Kontext. Grenzen: keine vollständige Perspektivübernahme, keine längeren oder beliebigen Wege, keine allgemeine Karten-/Realraumzuordnung und kein pauschaler Pflichtbereichsanschluss; Wahlbereich bleibt Voraussetzung.",
+      "remaining_scope": "keine vollständige Perspektivübernahme, keine längeren oder beliebigen Wege, keine allgemeine Karten-/Realraumzuordnung und kein pauschaler Pflichtbereichsanschluss; Wahlbereich bleibt Voraussetzung."
     },
     {
       "gs_id": "page912_187152",
@@ -3225,12 +3223,12 @@
       "target": "Nutzen von ebenen Darstellungen",
       "remarks": "Wege, Pläne, Ansichten",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187152",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut: „Nutzen von ebenen Darstellungen“ (page912_187152), Bemerkung „Wege, Pläne, Ansichten“; GS-Lernzielebene aus page912_2012: „Übertragen“. MA-084 bleibt auf den vorgegebenen Bauplan zum einzelnen Würfelturm begrenzt; MA-091 ergänzt stufenübergreifend GS 3 → FSP 1/2 das qualitative Erkennen eines zulässigen Wegabschnitts in einer vertrauten ebenen Labyrinthdarstellung (FSP-Lernzielebene „Kennen“ aus 37980). FSP 3/4 wurde gemeinsam geprüft, ohne einen allgemeineren direkten Darstellungs-/Kartenanschluss zu belegen. Gemeinsamer Lerngegenstand ist jeweils eine bekannte ebene Darstellung mit geklärten Zeichen. Umfang: ein vorgegebener Bauplan bzw. ein begrenzter Wegabschnitt. Grenzen: kein allgemeines Kartenlesen, keine Plan-Realraum-Zuordnung, Ansichtenvergleich, Maßstab, numerische Wegbewertung oder vollständige Labyrinthstrategie.",
       "audit_present": true,
       "audit_cards": "MA-084;MA-091",
-      "audit_evidence": "MA-087: konkreter zusätzlicher Teilanschluss nach Prüfung beider FSP-Bänder. Stufenübergreifender begrenzter Anschluss GS 3 → FSP 1/2. GS Übertragen stammt aus2012, FSP Kennen aus37980. GS187152 nennt Nutzen von ebenen Darstellungen; Wege, Pläne und Ansichten stehen in der Bemerkung. FSP37980 nennt Labyrinthspiele als Bemerkungsbeispiel zu Spielhandlungen mit mathematischen Inhalten im Pflichtbereich. Gewählt wird das Erkennen eines nach bekannten Regeln zulässigen Wegabschnitts in einer ebenen Darstellung eines vertrauten Labyrinthspiels. Die ebene Darstellungsform, die bekannten Zeichen und die Beschränkung auf einen Wegabschnitt sind didaktische Konkretisierungen, keine wörtlichen FSP-Unterziele. GS bezieht bekannte Lagebeziehungen auf die Darstellung; FSP erkennt den Zusammenhang von dargestelltem Durchgang und zulässiger Spielhandlung. Keine vollständige GS-Zieldeckung: weder allgemeines Kartenlesen noch Plan-Realraum-Zuordnung, Ansichtenvergleich, Maßstab, kürzester Weg oder selbstständige Lösung eines ganzen Labyrinths werden behauptet. Ein kleinerer FSP-Zahlenraum ist nicht der Grund der Stufenüberschreitung; der gewählte Ausschnitt ist nichtnumerisch. Voraussetzungen: Vertrautes Labyrinthspiel mit bereits bekannten Regeln und eindeutiger ebener Darstellung. Ausgangsposition, benachbarte Zielposition, Durchgänge und Begrenzungen sowie ihre Zeichenbedeutung sind geklärt. Betrachtet wird nur die Zulässigkeit eines Wegabschnitts innerhalb dieser Darstellung, kein Bezug zu einem realen Gelände. Rest: MA-084 trägt den vorgegebenen Bauplan zum Würfelturm; MA-091 ergänzt qualitatives Erkennen eines zulässigen Wegabschnitts in einer ebenen Labyrinthdarstellung. Allgemeines Kartenlesen, Zuordnung ebener Wegpläne zu realen Räumen, Ansichtenvergleich, neue Darstellungskonventionen, Maßstäbe, numerische Wegbewertung und vollständige/optimale Labyrinth-Lösungsstrategien bleiben außerhalb dieser Karten. Die allgemeinen Orientierungsbelege allein tragen diese zusätzlichen Anforderungen nicht. Spätere ausdrückliche Karten-/Wegeskizzenziele38158/38371 gehören5/6 und werden nicht vorgezogen; dies schließt andere begrenzt belegbare Ausschnitte in1/2 oder3/4 nicht pauschal aus.",
-      "remaining_scope": "MA-084 trägt den vorgegebenen Bauplan zum Würfelturm; MA-091 ergänzt qualitatives Erkennen eines zulässigen Wegabschnitts in einer ebenen Labyrinthdarstellung. Allgemeines Kartenlesen, Zuordnung ebener Wegpläne zu realen Räumen, Ansichtenvergleich, neue Darstellungskonventionen, Maßstäbe, numerische Wegbewertung und vollständige/optimale Labyrinth-Lösungsstrategien bleiben außerhalb dieser Karten. Die allgemeinen Orientierungsbelege allein tragen diese zusätzlichen Anforderungen nicht. Spätere ausdrückliche Karten-/Wegeskizzenziele38158/38371 gehören5/6 und werden nicht vorgezogen; dies schließt andere begrenzt belegbare Ausschnitte in1/2 oder3/4 nicht pauschal aus."
+      "audit_evidence": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut: „Nutzen von ebenen Darstellungen“ (page912_187152), Bemerkung „Wege, Pläne, Ansichten“; GS-Lernzielebene aus page912_2012: „Übertragen“. MA-084 bleibt auf den vorgegebenen Bauplan zum einzelnen Würfelturm begrenzt; MA-091 ergänzt stufenübergreifend GS 3 → FSP 1/2 das qualitative Erkennen eines zulässigen Wegabschnitts in einer vertrauten ebenen Labyrinthdarstellung (FSP-Lernzielebene „Kennen“ aus 37980). FSP 3/4 wurde gemeinsam geprüft, ohne einen allgemeineren direkten Darstellungs-/Kartenanschluss zu belegen. Gemeinsamer Lerngegenstand ist jeweils eine bekannte ebene Darstellung mit geklärten Zeichen. Umfang: ein vorgegebener Bauplan bzw. ein begrenzter Wegabschnitt. Grenzen: kein allgemeines Kartenlesen, keine Plan-Realraum-Zuordnung, Ansichtenvergleich, Maßstab, numerische Wegbewertung oder vollständige Labyrinthstrategie.",
+      "remaining_scope": "kein allgemeines Kartenlesen, keine Plan-Realraum-Zuordnung, Ansichtenvergleich, Maßstab, numerische Wegbewertung oder vollständige Labyrinthstrategie."
     },
     {
       "gs_id": "page912_187153",
@@ -3241,12 +3239,12 @@
       "target": "Herstellen von Würfelgebäuden nach Bauplänen und umgekehrt",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187153",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut: „Herstellen von Würfelgebäuden nach Bauplänen und umgekehrt“ (page912_187153); GS-Lernzielebene aus page912_2012: „Übertragen“. MA-084 trägt die Richtung vorgegebener Bauplan → einzelner Würfelturm; MA-090 ergänzt GS 3 → FSP 3/4 als didaktische Differenzierung bekannter einzelner Turm → eigener ebener Bauplan. FSP 1/2 wurde mitgeprüft, ohne gleichwertigen direkten Bauplanbeleg. FSP 3/4 bezieht sich auf den Inhaltsblock Nachformen/Bauen (35456/35459); „eigene Baupläne“ steht in der Bemerkung, nicht als eigene Lernzielebene. Gemeinsamer Lerngegenstand: ein einzelner vollständig bekannter Würfelturm bei bekannter Plankonvention und Orientierung. Umfang: begrenzte Hin- und Rückrichtung. Grenzen: keine komplexen Gebäude, verdeckten Würfel, neuen Plankonventionen, freie Gebäudeerfindung oder vollständige GS-Zieldeckung.",
       "audit_present": true,
       "audit_cards": "MA-084;MA-090",
-      "audit_evidence": "MA-086: bestehender Teilanschluss MA-084 erhalten und um eigene Bauplanrichtung MA-090 ergänzt. Stufenbandpassender begrenzter Anschluss GS 3 → FSP 3/4. GS Übertragen stammt aus Hauptziel 2012. GS 187153 nennt die Richtung Würfelgebäude → Bauplan ausdrücklich; eigene Pläne entwerfen steht zusätzlich in der Bemerkung zu 187154. FSP 35459 nennt Finden eigener Baupläne als Differenzierung in der Bemerkung zu Nachformen und Bauen, nicht als eigenständiges Hauptziel. Der Inhaltsblock 35456/35459 weist keinen eigenen Operator aus. Gewählt wird ein eigener ebener Bauplan zu einem bekannten einzelnen Würfelturm bei bekannter Plankonvention und eindeutig festgelegter Orientierung. Diese Auswahl und die Ergebnismerkmale sind didaktische Konkretisierungen der Differenzierung. Keine vollständige GS-Zieldeckung und keine allgemeine Verpflichtung aller FSP-Lernenden zu dieser Differenzierung. Beide Bauzielzeilen nennen keine numerische Obergrenze. Zahlen- und Darstellungsbereich einschließlich gesamter Würfelanzahl und relevanter Zwischen-/Endwerte vorab festlegen; weder 100 aus anderen FSP-Zahlzielen noch eine Metergrenze aus dem benachbarten Körpervergleich übernehmen. Voraussetzungen: Ein einzelner Würfelturm mit vollständig bekanntem Aufbau und bekannter Würfelanzahl; keine unbekannten verdeckten Würfel oder mehrdeutigen Ansichten. Bedeutung der Planzeichen, räumlicher Bezug und Orientierung der Darstellung sind bekannt. Die Lehrkraft wählt die FSP-Differenzierung passend zu den Lernvoraussetzungen und legt den Zahlen- und Darstellungsbereich vorab fest. Rest: MA-084 trägt vorgegebener Bauplan → einzelner Würfelturm; MA-090 ergänzt bekannter einzelner Würfelturm → eigener Bauplan nach bekannten Regeln als FSP-Differenzierung. Mehrteilige/komplexere Würfelgebäude, freie Erfindung eines noch nicht bekannten Gebäudes, neue Plankonventionen, unbekannte verdeckte Würfel und weitergehende räumliche Operationen bleiben offen. Keine vollständige Zieldeckung.",
-      "remaining_scope": "MA-084 trägt vorgegebener Bauplan → einzelner Würfelturm; MA-090 ergänzt bekannter einzelner Würfelturm → eigener Bauplan nach bekannten Regeln als FSP-Differenzierung. Mehrteilige/komplexere Würfelgebäude, freie Erfindung eines noch nicht bekannten Gebäudes, neue Plankonventionen, unbekannte verdeckte Würfel und weitergehende räumliche Operationen bleiben offen. Keine vollständige Zieldeckung."
+      "audit_evidence": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut: „Herstellen von Würfelgebäuden nach Bauplänen und umgekehrt“ (page912_187153); GS-Lernzielebene aus page912_2012: „Übertragen“. MA-084 trägt die Richtung vorgegebener Bauplan → einzelner Würfelturm; MA-090 ergänzt GS 3 → FSP 3/4 als didaktische Differenzierung bekannter einzelner Turm → eigener ebener Bauplan. FSP 1/2 wurde mitgeprüft, ohne gleichwertigen direkten Bauplanbeleg. FSP 3/4 bezieht sich auf den Inhaltsblock Nachformen/Bauen (35456/35459); „eigene Baupläne“ steht in der Bemerkung, nicht als eigene Lernzielebene. Gemeinsamer Lerngegenstand: ein einzelner vollständig bekannter Würfelturm bei bekannter Plankonvention und Orientierung. Umfang: begrenzte Hin- und Rückrichtung. Grenzen: keine komplexen Gebäude, verdeckten Würfel, neuen Plankonventionen, freie Gebäudeerfindung oder vollständige GS-Zieldeckung.",
+      "remaining_scope": "keine komplexen Gebäude, verdeckten Würfel, neuen Plankonventionen, freie Gebäudeerfindung oder vollständige GS-Zieldeckung."
     },
     {
       "gs_id": "page912_187154",
@@ -3257,12 +3255,12 @@
       "target": "Zueinander-in-Beziehung-Setzen von Würfelgebäude und Bauplan",
       "remarks": "Baupläne lesen, eigene Pläne entwerfen",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187154",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut: „Zueinander-in-Beziehung-Setzen von Würfelgebäude und Bauplan“ (page912_187154), Bemerkung „Baupläne lesen, eigene Pläne entwerfen“; GS-Lernzielebene aus page912_2012: „Übertragen“. MA-084 und MA-090 bleiben die begrenzten, einzeln belegten Richtungen. FSP 1/2 wurde mitgeprüft; FSP 3/4 trägt den eigenen Plan nur als Differenzierung/Bemerkung zu 35459, nicht als eigenständige Lernzielebene. Gemeinsamer Lerngegenstand: Übereinstimmung eines bekannten einzelnen Turms mit einer bekannten ebenen Plankonvention. Umfang: Zuordnung eines vorgegebenen Plans und begrenzte eigene Planrichtung. Grenzen: keine allgemeine Ansichten-/Gebäudezuordnung, keine selbstständige Entwicklung weiterer Konventionen und keine Pläne komplexer Gebäude.",
       "audit_present": true,
       "audit_cards": "MA-084;MA-090",
-      "audit_evidence": "MA-086: bestehender Teilanschluss MA-084 erhalten und um eigene Bauplanrichtung MA-090 ergänzt. Stufenbandpassender begrenzter Anschluss GS 3 → FSP 3/4. GS Übertragen stammt aus Hauptziel 2012. GS 187153 nennt die Richtung Würfelgebäude → Bauplan ausdrücklich; eigene Pläne entwerfen steht zusätzlich in der Bemerkung zu 187154. FSP 35459 nennt Finden eigener Baupläne als Differenzierung in der Bemerkung zu Nachformen und Bauen, nicht als eigenständiges Hauptziel. Der Inhaltsblock 35456/35459 weist keinen eigenen Operator aus. Gewählt wird ein eigener ebener Bauplan zu einem bekannten einzelnen Würfelturm bei bekannter Plankonvention und eindeutig festgelegter Orientierung. Diese Auswahl und die Ergebnismerkmale sind didaktische Konkretisierungen der Differenzierung. Keine vollständige GS-Zieldeckung und keine allgemeine Verpflichtung aller FSP-Lernenden zu dieser Differenzierung. Beide Bauzielzeilen nennen keine numerische Obergrenze. Zahlen- und Darstellungsbereich einschließlich gesamter Würfelanzahl und relevanter Zwischen-/Endwerte vorab festlegen; weder 100 aus anderen FSP-Zahlzielen noch eine Metergrenze aus dem benachbarten Körpervergleich übernehmen. Voraussetzungen: Ein einzelner Würfelturm mit vollständig bekanntem Aufbau und bekannter Würfelanzahl; keine unbekannten verdeckten Würfel oder mehrdeutigen Ansichten. Bedeutung der Planzeichen, räumlicher Bezug und Orientierung der Darstellung sind bekannt. Die Lehrkraft wählt die FSP-Differenzierung passend zu den Lernvoraussetzungen und legt den Zahlen- und Darstellungsbereich vorab fest. Rest: MA-084 trägt die Zuordnung eines vorgegebenen Plans zum Würfelturm; MA-090 ergänzt die Übereinstimmung eines eigenen Plans mit einem bekannten einzelnen Turm nach bekannten Darstellungsregeln. Selbstständiges Entschlüsseln oder Entwickeln weiterer Plankonventionen, allgemeine Ansichten-/Gebäudezuordnung und Pläne komplexerer Gebäude bleiben offen.",
-      "remaining_scope": "MA-084 trägt die Zuordnung eines vorgegebenen Plans zum Würfelturm; MA-090 ergänzt die Übereinstimmung eines eigenen Plans mit einem bekannten einzelnen Turm nach bekannten Darstellungsregeln. Selbstständiges Entschlüsseln oder Entwickeln weiterer Plankonventionen, allgemeine Ansichten-/Gebäudezuordnung und Pläne komplexerer Gebäude bleiben offen."
+      "audit_evidence": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut: „Zueinander-in-Beziehung-Setzen von Würfelgebäude und Bauplan“ (page912_187154), Bemerkung „Baupläne lesen, eigene Pläne entwerfen“; GS-Lernzielebene aus page912_2012: „Übertragen“. MA-084 und MA-090 bleiben die begrenzten, einzeln belegten Richtungen. FSP 1/2 wurde mitgeprüft; FSP 3/4 trägt den eigenen Plan nur als Differenzierung/Bemerkung zu 35459, nicht als eigenständige Lernzielebene. Gemeinsamer Lerngegenstand: Übereinstimmung eines bekannten einzelnen Turms mit einer bekannten ebenen Plankonvention. Umfang: Zuordnung eines vorgegebenen Plans und begrenzte eigene Planrichtung. Grenzen: keine allgemeine Ansichten-/Gebäudezuordnung, keine selbstständige Entwicklung weiterer Konventionen und keine Pläne komplexer Gebäude.",
+      "remaining_scope": "keine allgemeine Ansichten-/Gebäudezuordnung, keine selbstständige Entwicklung weiterer Konventionen und keine Pläne komplexer Gebäude."
     },
     {
       "gs_id": "page912_187155",
@@ -3273,12 +3271,12 @@
       "target": "Verändern",
       "remarks": "Zerlegen, Zusammensetzen, Umbauen",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187155",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut: „Verändern“ (page912_187155), Bemerkung „Zerlegen, Zusammensetzen, Umbauen“; GS-Lernzielebene aus page912_2012: „Übertragen“. MA-085 bleibt der begrenzte Anschluss im bekannten Würfelaufbau: räumlicher Umbau zu einer vorab geklärten Zielanordnung. FSP 1/2 und 3/4 wurden gemeinsam geprüft; FSP 3/4 nennt Umbauen als Differenzierung in 35459, aber ohne eigene zusätzliche Lernzielebene für den Inhaltsblock. Gemeinsamer Lerngegenstand: ein vorhandener Würfelaufbau und eine bekannte Zielanordnung. Umfang: qualitativer Umbau, keine numerische Grenze. Grenzen: keine weiteren Zerlege-/Zusammensetzungsarten, keine freie Zielform- oder Planentwicklung, kein gedankliches Operieren mit nicht zugänglichen Würfeln sowie keine Anzahl-/Höhen-/Mengenerhaltungsbegründung.",
       "audit_present": true,
       "audit_cards": "MA-085",
-      "audit_evidence": "MA-082: teilweise geprüft, stufenbandpassender räumlicher Anschluss. Verändern187155 enthält Umbauen als GS-Bemerkungsbeispiel. Im FSP steht Umbauen ausdrücklich als Differenzierung in der Bemerkung zu Nachformen und Bauen35459. Gewählt wird die räumliche Veränderung eines vorhandenen Würfelaufbaus zu einer bekannten, nichtnumerisch beschriebenen Zielanordnung. FSP35456/35459 ohne eigenen Operator. Keine numerischen Anforderungen oder erfundene Zahlgrenze. Rest: Weitere Arten des Zerlegens und Zusammensetzens, selbstständige Entwicklung einer Zielform oder eines Plans, gedankliches Operieren mit nicht zugänglichen Würfeln sowie Anzahl-, Höhen- und Mengenerhaltungsbegründungen bleiben offen. MA-085 nur räumlicher Umbau nach geklärter Zielanordnung.",
-      "remaining_scope": "Weitere Arten des Zerlegens und Zusammensetzens, selbstständige Entwicklung einer Zielform oder eines Plans, gedankliches Operieren mit nicht zugänglichen Würfeln sowie Anzahl-, Höhen- und Mengenerhaltungsbegründungen bleiben offen. MA-085 nur räumlicher Umbau nach geklärter Zielanordnung."
+      "audit_evidence": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut: „Verändern“ (page912_187155), Bemerkung „Zerlegen, Zusammensetzen, Umbauen“; GS-Lernzielebene aus page912_2012: „Übertragen“. MA-085 bleibt der begrenzte Anschluss im bekannten Würfelaufbau: räumlicher Umbau zu einer vorab geklärten Zielanordnung. FSP 1/2 und 3/4 wurden gemeinsam geprüft; FSP 3/4 nennt Umbauen als Differenzierung in 35459, aber ohne eigene zusätzliche Lernzielebene für den Inhaltsblock. Gemeinsamer Lerngegenstand: ein vorhandener Würfelaufbau und eine bekannte Zielanordnung. Umfang: qualitativer Umbau, keine numerische Grenze. Grenzen: keine weiteren Zerlege-/Zusammensetzungsarten, keine freie Zielform- oder Planentwicklung, kein gedankliches Operieren mit nicht zugänglichen Würfeln sowie keine Anzahl-/Höhen-/Mengenerhaltungsbegründung.",
+      "remaining_scope": "keine weiteren Zerlege-/Zusammensetzungsarten, keine freie Zielform- oder Planentwicklung, kein gedankliches Operieren mit nicht zugänglichen Würfeln sowie keine Anzahl-/Höhen-/Mengenerhaltungsbegründung."
     },
     {
       "gs_id": "page912_187156",
@@ -3289,12 +3287,12 @@
       "target": "Ergänzen zum vollständigen Quader",
       "remarks": "Anzahl fehlender Würfel ermitteln",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187156",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut: „Ergänzen zum vollständigen Quader“ (page912_187156), Bemerkung „Anzahl fehlender Würfel ermitteln“; GS-Lernzielebene aus page912_2012: „Übertragen“. MA-086 bleibt der qualitative Ergänzungsbezug; MA-089 ergänzt die bekannte Fehlanzahl als Subtraktion bekannter Gesamt-/Teilmenge bis 100 auf FSP 3/4 (Lernzielebene „Übertragen“ aus 35470/35479). FSP 1/2 wurde mitgeprüft, ohne gleichwertigen direkten Gesamt-/Teilanzahlbeleg für diesen Quaderfall. Gemeinsamer Lerngegenstand: vertrauter Zielquader mit vollständig bekannter Gesamtmenge und bekannter passender Teilmenge. Umfang: eine begrenzte Subtraktion bis 100; diese Grenze ist im FSP-Unterziel belegt. Grenzen: keine verdeckten Innenwürfel, unbekannte Gesamtmenge, mehrere Zielquader, Bauplanproduktion, Maß-/Volumenbezüge oder andere Zahlenräume.",
       "audit_present": true,
       "audit_cards": "MA-086;MA-089",
-      "audit_evidence": "MA-085: bestehender Teilanschluss erhalten und um bekannte Fehlanzahl durch Subtraktion ergänzt. Stufenbandpassender Teilanschluss GS 3 → FSP 3/4. GS Übertragen stammt aus 2012, FSP Übertragen aus 35470. GS 187156 nennt Ergänzen zum vollständigen Quader; Anzahl fehlender Würfel ermitteln steht in der Bemerkung. GS 187158 nennt Bestimmen von Anzahlen; Rechenoperationen und Terme sind dort Bemerkungsbezug. FSP 35479 nennt Addieren und Subtrahieren ausdrücklich bis 100. Gewählt wird die Subtraktion einer bekannten passenden Teilmenge von der bekannten Gesamtmenge eines vertrauten Zielquaders. Diese konkrete Sachsituation und ihre Teil-Ganzes-Deutung sind didaktische Konkretisierungen. Gesamtanzahl minus vorhandene Anzahl ergibt die fehlende Anzahl; vorhandene Würfel müssen zu den bekannten Zielpositionen gehören. Keine unbekannte Gesamtmenge aus verdeckten Würfeln, Bauplänen, Maßen oder Volumenformeln erschließen. FSP bis 100 ist eine Grenze der Unterzielzeile, nicht aus dem übergreifenden Bandziel abgeleitet. Die GS-Geometriezeilen nennen keine eigene Obergrenze; bis 100 ist für das gespeicherte GS-Feinziel didaktisch gewählt. Keine vollständige GS-Zieldeckung und keine automatische Übernahme einer Grenze bis 1 000 aus anderen GS-Zahlzielen. Rest: MA-086 trägt qualitative Ergänzung eines bekannten Quaders; MA-089 ergänzt die fehlende Anzahl als Subtraktion bekannter Gesamt-/Teilmengen bis100. Offen bleiben erst zu erschließende verdeckte Ziel-/Innenwürfel, unbekannte Gesamtanzahlen, mehrere mögliche Zielquader, selbstständige Zielbestimmung, Bauplanproduktion, Maß-/Volumenbeziehungen und andere Zahlenräume. Kein allgemeines Verfahren zum Ermitteln unbekannter Quaderanzahlen.",
-      "remaining_scope": "MA-086 trägt qualitative Ergänzung eines bekannten Quaders; MA-089 ergänzt die fehlende Anzahl als Subtraktion bekannter Gesamt-/Teilmengen bis100. Offen bleiben erst zu erschließende verdeckte Ziel-/Innenwürfel, unbekannte Gesamtanzahlen, mehrere mögliche Zielquader, selbstständige Zielbestimmung, Bauplanproduktion, Maß-/Volumenbeziehungen und andere Zahlenräume. Kein allgemeines Verfahren zum Ermitteln unbekannter Quaderanzahlen."
+      "audit_evidence": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut: „Ergänzen zum vollständigen Quader“ (page912_187156), Bemerkung „Anzahl fehlender Würfel ermitteln“; GS-Lernzielebene aus page912_2012: „Übertragen“. MA-086 bleibt der qualitative Ergänzungsbezug; MA-089 ergänzt die bekannte Fehlanzahl als Subtraktion bekannter Gesamt-/Teilmenge bis 100 auf FSP 3/4 (Lernzielebene „Übertragen“ aus 35470/35479). FSP 1/2 wurde mitgeprüft, ohne gleichwertigen direkten Gesamt-/Teilanzahlbeleg für diesen Quaderfall. Gemeinsamer Lerngegenstand: vertrauter Zielquader mit vollständig bekannter Gesamtmenge und bekannter passender Teilmenge. Umfang: eine begrenzte Subtraktion bis 100; diese Grenze ist im FSP-Unterziel belegt. Grenzen: keine verdeckten Innenwürfel, unbekannte Gesamtmenge, mehrere Zielquader, Bauplanproduktion, Maß-/Volumenbezüge oder andere Zahlenräume.",
+      "remaining_scope": "keine verdeckten Innenwürfel, unbekannte Gesamtmenge, mehrere Zielquader, Bauplanproduktion, Maß-/Volumenbezüge oder andere Zahlenräume."
     },
     {
       "gs_id": "page912_187157",
@@ -3305,12 +3303,12 @@
       "target": "Erkennen von Mustern und Strukturen",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187157",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut: „Erkennen von Mustern und Strukturen“ (page912_187157), GS-Lernzielebene aus page912_2012: „Übertragen“. MA-088 bleibt der begrenzte stufenbandpassende Anschluss GS 3 → FSP 3/4: spiegelgleiche Struktur in einer festgelegten geraden Vorderansicht eines bekannten Würfelgebäudes bei geklärter Mittellinie; FSP-Lernzielebene „Kennen“ aus 35432/35433. FSP 1/2 wurde gemeinsam geprüft; Gegenstandsreihung/Muster liefert keinen gleich bestimmten Anschluss für die gewählte Spiegelstruktur. Gemeinsamer Lerngegenstand: sichtbare symmetrische Vorderansicht. Umfang: qualitatives Erkennen, keine Zahlen- oder Messgrenze. Grenzen: keine Symmetrieebene des 3D-Körpers, Tiefen-/Schichtstrukturen, Perspektivwechsel, Achsensuche, Herstellen symmetrischer Bauten oder numerische Musterbeziehungen.",
       "audit_present": true,
       "audit_cards": "MA-088",
-      "audit_evidence": "MA-084: erneut geprüft, konkrete Anschlussfrage aus MA-083 durch begrenzten stufenpassenden Symmetrieanschluss entschieden. Stufenbandpassender begrenzter Anschluss GS 3 → FSP 3/4. GS Übertragen stammt aus 2012; FSP Kennen stammt aus Kennen von Spiegelbildern 35432. Entdecken und Herstellen von Symmetrien 35433 ist ein Unterziel; an Gebäuden steht in der Bemerkung. Ausgewählt wird nur das Entdecken einer spiegelgleichen Struktur in einer festgelegten geraden Vorderansicht eines bekannten Würfelgebäudes. Die Vorderansicht und eine bereits geklärte Mittellinie sind didaktische Eingrenzungen, kein wörtlicher FSP-Sonderauftrag. Bekannte Lagebeziehungen werden auf diese sichtbare Struktur bezogen. Eine symmetrische Ansicht belegt keine Symmetrieebene und keine vollständige Symmetrie des dreidimensionalen Körpers. Keine vollständige GS-Zieldeckung: andere Muster, Tiefen- und Schichtstrukturen, Perspektivwechsel, Achsensuche und das Herstellen symmetrischer Bauten bleiben offen. Keine Anzahl-, Mess-, Winkel- oder Rechenanforderung; eine numerische Obergrenze ist für diesen qualitativen Ausschnitt nicht maßgeblich und wird aus keinem Zahlziel übernommen. Rest: MA-088 trägt nur das Erkennen einer spiegelgleichen Struktur in der festgelegten Vorderansicht an bekannter Mittellinie. Andere Wiederholungs-, Reihen-, Gitter- und Schichtstrukturen, Tiefenbeziehungen und Symmetrieebenen des Körpers, andere Ansichten/Perspektivwechsel, Achsensuche, das Herstellen symmetrischer Bauten und numerische Musterbeziehungen bleiben offen. FSP1/2 Gegenstandsreihung38016 bleibt positiver Kandidat für andere Teilstrukturen, kein begründeter Nichtanschluss.",
-      "remaining_scope": "MA-088 trägt nur das Erkennen einer spiegelgleichen Struktur in der festgelegten Vorderansicht an bekannter Mittellinie. Andere Wiederholungs-, Reihen-, Gitter- und Schichtstrukturen, Tiefenbeziehungen und Symmetrieebenen des Körpers, andere Ansichten/Perspektivwechsel, Achsensuche, das Herstellen symmetrischer Bauten und numerische Musterbeziehungen bleiben offen. FSP1/2 Gegenstandsreihung38016 bleibt positiver Kandidat für andere Teilstrukturen, kein begründeter Nichtanschluss."
+      "audit_evidence": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut: „Erkennen von Mustern und Strukturen“ (page912_187157), GS-Lernzielebene aus page912_2012: „Übertragen“. MA-088 bleibt der begrenzte stufenbandpassende Anschluss GS 3 → FSP 3/4: spiegelgleiche Struktur in einer festgelegten geraden Vorderansicht eines bekannten Würfelgebäudes bei geklärter Mittellinie; FSP-Lernzielebene „Kennen“ aus 35432/35433. FSP 1/2 wurde gemeinsam geprüft; Gegenstandsreihung/Muster liefert keinen gleich bestimmten Anschluss für die gewählte Spiegelstruktur. Gemeinsamer Lerngegenstand: sichtbare symmetrische Vorderansicht. Umfang: qualitatives Erkennen, keine Zahlen- oder Messgrenze. Grenzen: keine Symmetrieebene des 3D-Körpers, Tiefen-/Schichtstrukturen, Perspektivwechsel, Achsensuche, Herstellen symmetrischer Bauten oder numerische Musterbeziehungen.",
+      "remaining_scope": "keine Symmetrieebene des 3D-Körpers, Tiefen-/Schichtstrukturen, Perspektivwechsel, Achsensuche, Herstellen symmetrischer Bauten oder numerische Musterbeziehungen."
     },
     {
       "gs_id": "page912_187158",
@@ -3321,12 +3319,12 @@
       "target": "Bestimmen von Anzahlen",
       "remarks": "Zuordnen von Rechen­operationen und Termen ➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang ➔ LB Zahl und Operation",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187158",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut: „Bestimmen von Anzahlen“ (page912_187158), Bemerkung „Zuordnen von Rechenoperationen und Termen“; GS-Lernzielebene aus page912_2012: „Übertragen“. MA-087 trägt vorhandene, eindeutig identifizierbare Würfelanzahlen; MA-089 ergänzt die Fehlanzahl aus bekannten Gesamt-/Teilmengen durch passende Subtraktion bis 100 mit FSP 3/4 (Lernzielebene „Übertragen“ aus 35470/35479). FSP 1/2 wurde mitgeprüft, ohne gleichwertigen Beleg für die ausgewählte Quaderanzahl-/Subtraktionsverbindung. Gemeinsamer Lerngegenstand: bekannte Würfelanzahl bzw. bekannte Gesamt-/Teilmenge im vertrauten Quaderfall. Umfang: begrenzte Anzahlerfassung und eine passende Subtraktion bis 100. Grenzen: keine verdeckten Anzahlen, Schicht-/Reihenberechnungen, Multiplikation, weitere Operationszuordnungen, allgemeine Term-/Darstellungswechsel oder andere Zahlenräume.",
       "audit_present": true,
       "audit_cards": "MA-087;MA-089",
-      "audit_evidence": "MA-085: bestehender Teilanschluss erhalten und um bekannte Fehlanzahl durch Subtraktion ergänzt. Stufenbandpassender Teilanschluss GS 3 → FSP 3/4. GS Übertragen stammt aus 2012, FSP Übertragen aus 35470. GS 187156 nennt Ergänzen zum vollständigen Quader; Anzahl fehlender Würfel ermitteln steht in der Bemerkung. GS 187158 nennt Bestimmen von Anzahlen; Rechenoperationen und Terme sind dort Bemerkungsbezug. FSP 35479 nennt Addieren und Subtrahieren ausdrücklich bis 100. Gewählt wird die Subtraktion einer bekannten passenden Teilmenge von der bekannten Gesamtmenge eines vertrauten Zielquaders. Diese konkrete Sachsituation und ihre Teil-Ganzes-Deutung sind didaktische Konkretisierungen. Gesamtanzahl minus vorhandene Anzahl ergibt die fehlende Anzahl; vorhandene Würfel müssen zu den bekannten Zielpositionen gehören. Keine unbekannte Gesamtmenge aus verdeckten Würfeln, Bauplänen, Maßen oder Volumenformeln erschließen. FSP bis 100 ist eine Grenze der Unterzielzeile, nicht aus dem übergreifenden Bandziel abgeleitet. Die GS-Geometriezeilen nennen keine eigene Obergrenze; bis 100 ist für das gespeicherte GS-Feinziel didaktisch gewählt. Keine vollständige GS-Zieldeckung und keine automatische Übernahme einer Grenze bis 1 000 aus anderen GS-Zahlzielen. Rest: MA-087 trägt vorhandene, eindeutig identifizierbare Würfelanzahlen bis100; MA-089 ergänzt die fehlende Anzahl aus bekannten Gesamt-/Teilmengen durch passende Subtraktion bis100. Offen bleiben unbekannte verdeckte Anzahlen, aus Plänen erst zu erschließende Mengen, Schicht-/Reihenberechnungen, Multiplikation, weitere Operationszuordnungen und allgemeine Term-/Darstellungswechsel sowie andere Zahlenräume.",
-      "remaining_scope": "MA-087 trägt vorhandene, eindeutig identifizierbare Würfelanzahlen bis100; MA-089 ergänzt die fehlende Anzahl aus bekannten Gesamt-/Teilmengen durch passende Subtraktion bis100. Offen bleiben unbekannte verdeckte Anzahlen, aus Plänen erst zu erschließende Mengen, Schicht-/Reihenberechnungen, Multiplikation, weitere Operationszuordnungen und allgemeine Term-/Darstellungswechsel sowie andere Zahlenräume."
+      "audit_evidence": "MA-286 · Abschlussprüfung abgeschlossen. Originalwortlaut: „Bestimmen von Anzahlen“ (page912_187158), Bemerkung „Zuordnen von Rechenoperationen und Termen“; GS-Lernzielebene aus page912_2012: „Übertragen“. MA-087 trägt vorhandene, eindeutig identifizierbare Würfelanzahlen; MA-089 ergänzt die Fehlanzahl aus bekannten Gesamt-/Teilmengen durch passende Subtraktion bis 100 mit FSP 3/4 (Lernzielebene „Übertragen“ aus 35470/35479). FSP 1/2 wurde mitgeprüft, ohne gleichwertigen Beleg für die ausgewählte Quaderanzahl-/Subtraktionsverbindung. Gemeinsamer Lerngegenstand: bekannte Würfelanzahl bzw. bekannte Gesamt-/Teilmenge im vertrauten Quaderfall. Umfang: begrenzte Anzahlerfassung und eine passende Subtraktion bis 100. Grenzen: keine verdeckten Anzahlen, Schicht-/Reihenberechnungen, Multiplikation, weitere Operationszuordnungen, allgemeine Term-/Darstellungswechsel oder andere Zahlenräume.",
+      "remaining_scope": "keine verdeckten Anzahlen, Schicht-/Reihenberechnungen, Multiplikation, weitere Operationszuordnungen, allgemeine Term-/Darstellungswechsel oder andere Zahlenräume."
     },
     {
       "gs_id": "page912_2022",
