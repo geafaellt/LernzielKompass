@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-300",
+  "last_batch": "MA-301",
   "complete": false,
   "counts": {
     "cards": 264,
@@ -4699,8 +4699,8 @@
       "remarks": "Experimentieren mit Schrittlänge, Daumenbreite, Handspanne, Armlänge länger, kürzer, gleich lang"
     }
   },
-  "next_id": "page912_2133",
-  "next_step": "GS 3 Größen und Messen ab page912_2133 (Masse) fortsetzen.",
+  "next_id": "page912_2170",
+  "next_step": "GS 3 Daten und Zufall ab page912_2170 fortsetzen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -6306,6 +6306,11 @@
       "version": "2019",
       "kind": "stage_goals",
       "grade": "3/4"
+    },
+    "MA-301": {
+      "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
+      "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139",
+      "finding": "FSP 1/2 und 3/4 Pflichtbereiche belegen Währung, Länge und Zeit; Massebelege erschienen nur in späterem 5/6-Material und wurden nicht verwendet."
     }
   },
   "fsp_scope_policy": {
@@ -6941,6 +6946,10 @@
       "pages_run": 53205994961,
       "root_dist_equal": true,
       "app_version": "1.548"
+    },
+    "MA-301": {
+      "app_changed": false,
+      "reason": "Audit-only: elf Nichtanschlüsse im GS-3-Masseblock dokumentiert; keine neue Anschlusskarte."
     }
   },
   "latest_publication": {
@@ -6972,9 +6981,9 @@
     "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "continuation_correction": {
-    "batch": "MA-300",
-    "reason": "Elf Erstprüfungen: der offene Kilometer-Fachbegriff wurde abgeschlossen, danach der GS-3-Zeitblock ausgewertet; beide FSP-Bänder gemeinsam geprüft.",
-    "next_id": "page912_2133"
+    "batch": "MA-301",
+    "reason": "Elf Erstprüfungen zum GS-3-Masseblock. FSP 1/2 und 3/4 zeigen keinen belegten Masseanschluss; FSP-5/6-Belege wurden ausdrücklich nicht vorgezogen.",
+    "next_id": "page912_2170"
   },
   "operator_evidence": {
     "page139_35456": {
@@ -7004,6 +7013,10 @@
       "rule": "Sächsische Kategorien als Lernzielebene; Operator nur für konkrete Zielhandlungen."
     },
     "MA-300": {
+      "checked_on": "2027-01-01",
+      "rule": "Sächsische Kategorien als Lernzielebene; Operator nur für konkrete Zielhandlungen."
+    },
+    "MA-301": {
       "checked_on": "2027-01-01",
       "rule": "Sächsische Kategorien als Lernzielebene; Operator nur für konkrete Zielhandlungen."
     }
@@ -8655,6 +8668,52 @@
       },
       "page912_187256": {
         "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      }
+    },
+    "MA-301": {
+      "page912_2133": {
+        "learning_level": "aus GS-Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2134": {
+        "learning_level": "aus GS-Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187257": {
+        "learning_level": "aus GS-Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187258": {
+        "learning_level": "aus GS-Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187259": {
+        "learning_level": "aus GS-Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2135": {
+        "learning_level": "aus GS-Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187260": {
+        "learning_level": "aus GS-Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187261": {
+        "learning_level": "aus GS-Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187262": {
+        "learning_level": "aus GS-Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187263": {
+        "learning_level": "aus GS-Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187264": {
+        "learning_level": "aus GS-Hauptziel dokumentiert",
         "operator": "Zielhandlung getrennt"
       }
     }
@@ -10310,11 +10369,11 @@
   },
   "individual_review_inventory": {
     "total": 489,
-    "not_individually_audited": 143,
-    "decided_with_limits": 346,
+    "not_individually_audited": 132,
+    "decided_with_limits": 357,
     "closure_review_required": 0,
     "open_connection_decision": 0,
-    "pending_row_decisions": 143
+    "pending_row_decisions": 132
   },
   "publication_history": [
     {
