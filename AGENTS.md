@@ -1394,3 +1394,10 @@ GS 3 ab 187177 bis 187180 zu Ornamenten und Symmetrien prüfen. Rahmenentscheidu
 MA-290 schließt 2022, 2023 und 187177 bis 187180 ab. 254 Mathematikkarten unverändert. 233 von 489 Zeilen entschieden. Ausstehend 262 → 256, davon 233 Erstprüfungen und 23 Abschlussprüfungen.
 
 GS 3 Zahl und Operation ab 2038 und 2044, anschließend 187182 ff. mit beiden FSP-Bändern prüfen.
+
+
+## MA-291 · Abschlussprüfung Zahlbedeutungen und Zahlbeziehungen
+
+MA-291 schließt zwölf GS-3-Zeilen ab: 2038, 2044 und 187182–187191. Beide FSP-Bänder wurden je Zeile gemeinsam ausgewertet. Die bestehenden Karten MA-016/017 und MA-109 bis MA-117 bleiben unverändert; für 187190 wurde kein direkter FSP-Anschluss bestätigt. 245 von 489 Zeilen sind entschieden; 244 Entscheidungen verbleiben (233 Erstprüfungen, 11 Abschlussprüfungen), 0 Registerfragen. App und Deutsch-Abschluss DE-UZ-052 bleiben unverändert.
+
+Nächster Fortsetzungspunkt: GS 3 ab 187192–187196 zu Bündelungsprinzip, Stellenwert, Null, Darstellungsvernetzung und Fachbegriffen; bestehende MA-118/119-Grenzen von neuen Erstprüfungen trennen.
