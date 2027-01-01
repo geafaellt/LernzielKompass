@@ -6925,37 +6925,39 @@
       "app_version": "1.545"
     },
     "MA-298": {
-      "app_changed": true,
-      "reason": "Drei neue belegte Anschlusskarten MA-258–MA-260; Deutschdaten unverändert."
+      "status": "success",
+      "pages_run": 53191910436,
+      "root_dist_equal": true,
+      "app_version": "1.546"
     }
   },
   "latest_publication": {
-    "batch": "MA-297",
+    "batch": "MA-298",
     "status": "published_and_verified",
-    "commit": "335527c5f9e4b96ae93a754680755955c2e085c1",
+    "commit": "74ac750040f0b23676fa1c1d06db36fc87c105b8",
     "branch": "main",
-    "pages_run": 53185559663,
+    "pages_run": 53191910436,
     "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.545",
+    "app_version": "1.546",
     "live_sha256": null,
     "live_byte_equal_to_root_and_dist": true,
-    "browser": "Drei neue Mathematik-Anschlusskarten MA-255–MA-257 integriert; Lernzielebene und Operator getrennt geführt.",
-    "source_limit": "Amtliche Lehrplan-HTML/PDF-Suchergebnisse für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet; keine neue PDF-Sichtprüfung."
+    "browser": "Drei neue Mathematik-Anschlusskarten MA-258–MA-260 integriert; Lernzielebene und Operator getrennt geführt.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "latest_audit_publication": {
-    "batch": "MA-297",
+    "batch": "MA-298",
     "status": "published_and_verified",
-    "commit": "335527c5f9e4b96ae93a754680755955c2e085c1",
+    "commit": "74ac750040f0b23676fa1c1d06db36fc87c105b8",
     "branch": "main",
-    "pages_run": 53185559663,
+    "pages_run": 53191910436,
     "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.545",
+    "app_version": "1.546",
     "live_sha256": null,
     "live_byte_equal_to_root_and_dist": true,
-    "browser": "Drei neue Mathematik-Anschlusskarten MA-255–MA-257 integriert; Lernzielebene und Operator getrennt geführt.",
-    "source_limit": "Amtliche Lehrplan-HTML/PDF-Suchergebnisse für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet; keine neue PDF-Sichtprüfung."
+    "browser": "Drei neue Mathematik-Anschlusskarten MA-258–MA-260 integriert; Lernzielebene und Operator getrennt geführt.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "continuation_correction": {
     "batch": "MA-298",
@@ -10282,6 +10284,20 @@
       "live_byte_equal_to_root_and_dist": true,
       "browser": "Drei neue Mathematik-Anschlusskarten MA-255–MA-257 integriert; Lernzielebene und Operator getrennt geführt.",
       "source_limit": "Amtliche Lehrplan-HTML/PDF-Suchergebnisse für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet; keine neue PDF-Sichtprüfung."
+    },
+    {
+      "batch": "MA-298",
+      "status": "published_and_verified",
+      "commit": "74ac750040f0b23676fa1c1d06db36fc87c105b8",
+      "branch": "main",
+      "pages_run": 53191910436,
+      "pages_status": "success",
+      "app_changed": true,
+      "app_version": "1.546",
+      "live_sha256": null,
+      "live_byte_equal_to_root_and_dist": true,
+      "browser": "Drei neue Mathematik-Anschlusskarten MA-258–MA-260 integriert; Lernzielebene und Operator getrennt geführt.",
+      "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
     }
   ]
 }
