@@ -1402,8 +1402,8 @@ MA-291 schließt zwölf GS-3-Zeilen ab: 2038, 2044 und 187182–187191. Beide FS
 
 Nächster Fortsetzungspunkt: GS 3 ab 187192–187196 zu Bündelungsprinzip, Stellenwert, Null, Darstellungsvernetzung und Fachbegriffen; bestehende MA-118/119-Grenzen von neuen Erstprüfungen trennen.
 
-## MA-292 · Stellenwert und Zahlendarstellungen
+## MA-293 · Addition, Kontrolle und Raum-Lage-Erstprüfungen
 
-MA-292 schließt 2055 und 187192 bis 187196 ab. MA-118 und MA-119 präzisiert. 254 Karten unverändert. 251 von 489 Zeilen entschieden. Ausstehend 244 → 238, davon 233 Erstprüfungen und 5 Abschlussprüfungen. Keine offenen Registerfragen.
+MA-293 schließt fünf Abschlussprüfungen und sechs Erstprüfungen ab. 254 Karten unverändert; MA-001, MA-084, MA-120 und MA-123 erneut geprüft. 262 von 489 Zeilen entschieden, 227 Erstprüfungen offen, keine Abschlussprüfungen.
 
-GS 3 ab 2064 mit 2065 und 187198 zur Addition und Subtraktion prüfen. Bereits entschiedene Unterzeilen nicht erneut zählen.
+GS 1/2 Raum und Form ab 1776 zu gedanklicher Orientierung, Wegen und Figuren fortführen.

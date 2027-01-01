@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-292",
+  "last_batch": "MA-293",
   "complete": false,
   "counts": {
     "cards": 254,
@@ -4699,8 +4699,8 @@
       "remarks": "Experimentieren mit Schrittlänge, Daumenbreite, Handspanne, Armlänge länger, kürzer, gleich lang"
     }
   },
-  "next_id": "page912_2064",
-  "next_step": "GS 3 ab 2064 mit 2065 und 187198 zur Addition und Subtraktion prüfen. Bereits entschiedene Unterzeilen nicht erneut zählen.",
+  "next_id": "page912_1776",
+  "next_step": "GS 1/2 Raum und Form ab 1776 zu gedanklicher Orientierung, Wegen und Figuren in zusammenhängenden Erstprüfungen fortführen; abgeschlossene Lage-/Würfelblöcke nicht erneut zählen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -5095,7 +5095,7 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_292.json",
+  "last_review_file": "review_batch_293.json",
   "open_questions": [],
   "remaining_scopes": [
     {
@@ -6948,8 +6948,9 @@
     "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   },
   "continuation_correction": {
-    "batch": "MA-067",
-    "reason": "Der bisherige Fortsetzungspunkt187133 übersprang die weiterhin ungeprüfte Zeile187132. Nach Prüfung187133 folgt nun187132,danach187134. Korrektur der Reihenfolge,kein zusätzlicher Prüfungsfortschritt."
+    "batch": "MA-293",
+    "reason": "Fünf Abschlussprüfungen und sechs Erstprüfungen getrennt bearbeitet; keine Doppelzählung.",
+    "next_id": "page912_1776"
   },
   "operator_evidence": {
     "page139_35456": {
@@ -10072,36 +10073,27 @@
     "completed_on": "2026-12-03"
   },
   "individual_review_inventory": {
-    "file": "individual_review_inventory.json",
-    "counts": {
-      "total": 489,
-      "not_individually_audited": 233,
-      "decided_with_limits": 251,
-      "closure_review_required": 5,
-      "open_connection_decision": 0,
-      "pending_row_decisions": 238,
-      "by_grade": {
-        "1/2": {
-          "not_individually_audited": 43,
-          "decided_with_limits": 152
-        },
-        "3": {
-          "decided_with_limits": 97,
-          "closure_review_required": 3,
-          "not_individually_audited": 74
-        },
-        "4": {
-          "not_individually_audited": 116,
-          "closure_review_required": 2,
-          "decided_with_limits": 2
-        }
+    "total": 489,
+    "not_individually_audited": 227,
+    "decided_with_limits": 262,
+    "closure_review_required": 0,
+    "open_connection_decision": 0,
+    "pending_row_decisions": 227,
+    "by_grade": {
+      "3": {
+        "decided_with_limits": 100,
+        "closure_review_required": 0,
+        "not_individually_audited": 74
+      },
+      "4": {
+        "decided_with_limits": 4,
+        "closure_review_required": 0,
+        "not_individually_audited": 116
+      },
+      "1/2": {
+        "decided_with_limits": 158,
+        "not_individually_audited": 37
       }
-    },
-    "policy": {
-      "not_individually_audited": "Eigenständiger Zeilenaudit fehlt; kann bereits Kartenbezug besitzen.",
-      "open_connection_decision": "Konkrete registrierte fachliche Entscheidung fehlt.",
-      "closure_review_required": "Altbestand vermischt offene Inhaltsfrage und dokumentierte Deckungsgrenze; fachliche Abschlussprüfung noch nötig. Keine Zahl tatsächlich unbelegter Anschlüsse behauptet.",
-      "decided_with_limits": "Prüfentscheidung mit Grenzen dokumentiert; keine vollständige GS-Deckung behauptet."
     }
   },
   "publication_history": [

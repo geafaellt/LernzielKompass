@@ -1,8 +1,8 @@
-# Mathematik-Abgleich · MA-292
+# Mathematik-Abgleich · MA-293
 
-**Aktueller Fortsetzungspunkt MA-292** GS 3 ab 2064 mit 2065 und 187198 zur Addition und Subtraktion prüfen. Bereits entschiedene Unterzeilen nicht erneut zählen.
+**Aktueller Fortsetzungspunkt MA-293** GS 1/2 Raum und Form ab 1776 zu gedanklicher Orientierung, Wegen und Figuren in Erstprüfungen fortführen.
 
-MA-292 schließt 2055 und 187192 bis 187196 ab. MA-118 und MA-119 präzisiert. 254 Karten unverändert. 251 von 489 Zeilen entschieden. Ausstehend 244 → 238, davon 233 Erstprüfungen und 5 Abschlussprüfungen. Keine offenen Registerfragen.
+MA-293 schließt fünf Abschlussprüfungen und sechs Erstprüfungen ab. 254 Karten unverändert. 262 von 489 Zeilen entschieden; 227 Erstprüfungen verbleiben, keine Abschlussprüfungen. Keine offenen Registerfragen.
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
@@ -3193,8 +3193,8 @@ MA-291 schließt zwölf GS-3-Zeilen ab: 2038, 2044 und 187182–187191. Beide FS
 
 Nächster Fortsetzungspunkt: GS 3 ab 187192–187196 zu Bündelungsprinzip, Stellenwert, Null, Darstellungsvernetzung und Fachbegriffen; bestehende MA-118/119-Grenzen von neuen Erstprüfungen trennen.
 
-## MA-292 · Stellenwert und Zahlendarstellungen
+## MA-293 · Addition, Kontrolle und Raum-Lage-Erstprüfungen
 
-MA-292 schließt 2055 und 187192 bis 187196 ab. MA-118 und MA-119 präzisiert. 254 Karten unverändert. 251 von 489 Zeilen entschieden. Ausstehend 244 → 238, davon 233 Erstprüfungen und 5 Abschlussprüfungen. Keine offenen Registerfragen.
+MA-293 trennt fünf Abschlussprüfungen von sechs Erstprüfungen. Die Karten MA-001, MA-084, MA-120 und MA-123 wurden erneut geprüft; keine Karte wurde neu angelegt oder verändert. 262 von 489 Zeilen sind entschieden; 227 Erstprüfungen bleiben offen, Abschlussprüfungen sind abgearbeitet.
 
-GS 3 ab 2064 mit 2065 und 187198 zur Addition und Subtraktion prüfen. Bereits entschiedene Unterzeilen nicht erneut zählen.
+Nächster Fortsetzungspunkt: GS 1/2 Raum und Form ab 1776 zu gedanklicher Orientierung, Wegen und Figuren.

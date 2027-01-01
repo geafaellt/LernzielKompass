@@ -1,5 +1,5 @@
 {
-  "version": "MA-292",
+  "version": "MA-293",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -40,25 +40,25 @@
   },
   "counts": {
     "total": 489,
-    "not_individually_audited": 233,
-    "decided_with_limits": 251,
-    "closure_review_required": 5,
+    "not_individually_audited": 227,
+    "decided_with_limits": 262,
+    "closure_review_required": 0,
     "open_connection_decision": 0,
-    "pending_row_decisions": 238,
+    "pending_row_decisions": 227,
     "by_grade": {
-      "1/2": {
-        "not_individually_audited": 43,
-        "decided_with_limits": 152
-      },
       "3": {
-        "decided_with_limits": 97,
-        "closure_review_required": 3,
+        "decided_with_limits": 100,
+        "closure_review_required": 0,
         "not_individually_audited": 74
       },
       "4": {
-        "not_individually_audited": 116,
-        "closure_review_required": 2,
-        "decided_with_limits": 2
+        "decided_with_limits": 4,
+        "closure_review_required": 0,
+        "not_individually_audited": 116
+      },
+      "1/2": {
+        "decided_with_limits": 158,
+        "not_individually_audited": 37
       }
     }
   },
@@ -72,12 +72,12 @@
       "target": "Kennen von Lagebeziehungen",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1765",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
-      "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "status": "decided_with_limits",
+      "reason": "MA-293 Erstprüfung: GS „Kennen von Lagebeziehungen“ (page912_1765), Lernzielebene Kennen. FSP1/2 37779/37786 mit Übertragen von Lagebeziehungen im Schulraum gemeinsam ausgewertet; FSP3/4 allgemeine Raum-Lage-Ziele mitgeprüft. MA-001 deckt den Objekt-Lage-Ausschnitt.",
+      "audit_present": true,
+      "audit_cards": "MA-001",
+      "audit_evidence": "MA-293 Erstprüfung: GS „Kennen von Lagebeziehungen“ (page912_1765), Lernzielebene Kennen. FSP1/2 37779/37786 mit Übertragen von Lagebeziehungen im Schulraum gemeinsam ausgewertet; FSP3/4 allgemeine Raum-Lage-Ziele mitgeprüft. MA-001 deckt den Objekt-Lage-Ausschnitt.",
+      "remaining_scope": "Keine Körper-, Weg-, Perspektiv- oder Würfelgebäudeanforderung."
     },
     {
       "gs_id": "page912_1766",
@@ -88,12 +88,12 @@
       "target": "Beschreiben von Lagebeziehungen",
       "remarks": "⇒ Kommunikationsfähigkeit ➔ SU, Kl. 1/2, LB 5",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1766",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
-      "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "status": "decided_with_limits",
+      "reason": "MA-293 Erstprüfung: GS „Beschreiben von Lagebeziehungen“ (page912_1766); Beschreiben ist Zielhandlung, Lernzielebene aus Kennen. FSP1/2 37786 nennt Benennen von Lagebeziehungen; FSP3/4 allgemeine Lagebeschreibung mitgeprüft. MA-001 unverändert.",
+      "audit_present": true,
+      "audit_cards": "MA-001",
+      "audit_evidence": "MA-293 Erstprüfung: GS „Beschreiben von Lagebeziehungen“ (page912_1766); Beschreiben ist Zielhandlung, Lernzielebene aus Kennen. FSP1/2 37786 nennt Benennen von Lagebeziehungen; FSP3/4 allgemeine Lagebeschreibung mitgeprüft. MA-001 unverändert.",
+      "remaining_scope": "Nur relative Objektlage; keine freie Raumplanung, Perspektivwechsel, Wege oder Würfelgebäude."
     },
     {
       "gs_id": "page912_1772",
@@ -104,12 +104,12 @@
       "target": "am eigenen Körper",
       "remarks": "Übungen zur Wahrnehmung der rechten und linken Körperhälfte",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1772",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-293 Erstprüfung: GS „am eigenen Körper“ (page912_1772) unter Kennen. FSP1/2 37779/37786 belegt Raum-Lage-Beziehungen am eigenen Körper und zur Umgebung; FSP3/4 gemeinsam geprüft, ohne gleichlautenden Körper-Unterpunkt. Körperorientierungsanschluss dokumentiert; MA-001 nicht erweitert.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-293 Erstprüfung: GS „am eigenen Körper“ (page912_1772) unter Kennen. FSP1/2 37779/37786 belegt Raum-Lage-Beziehungen am eigenen Körper und zur Umgebung; FSP3/4 gemeinsam geprüft, ohne gleichlautenden Körper-Unterpunkt. Körperorientierungsanschluss dokumentiert; MA-001 nicht erweitert.",
+      "remaining_scope": "Keine vollständige Lateralitäts-/Körperorientierung oder Perspektivübernahme."
     },
     {
       "gs_id": "page912_1773",
@@ -120,12 +120,12 @@
       "target": "zwischen dem eigenen Körper und Objekten",
       "remarks": "Objekte in der Realität",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1773",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-293 Erstprüfung: GS „zwischen dem eigenen Körper und Objekten“ (page912_1773) unter Kennen. FSP1/2 37779/37786 belegt links/rechts/neben dem eigenen Körper; FSP3/4 allgemeine Raum-Lage-Ziele mitgeprüft. Körper-Objekt-Lage begrenzt dokumentiert; MA-001 unverändert.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-293 Erstprüfung: GS „zwischen dem eigenen Körper und Objekten“ (page912_1773) unter Kennen. FSP1/2 37779/37786 belegt links/rechts/neben dem eigenen Körper; FSP3/4 allgemeine Raum-Lage-Ziele mitgeprüft. Körper-Objekt-Lage begrenzt dokumentiert; MA-001 unverändert.",
+      "remaining_scope": "Keine vollständige Körper-/Objektperspektive, Wege oder Würfelgebäude."
     },
     {
       "gs_id": "page912_1774",
@@ -136,12 +136,12 @@
       "target": "zwischen Objekten",
       "remarks": "bei Darstellungen in der Ebene oder im Raum visuelle Wahrnehmung und räumliche Vorstellung",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1774",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
-      "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "status": "decided_with_limits",
+      "reason": "MA-293 Erstprüfung: GS „zwischen Objekten“ (page912_1774) unter Kennen. FSP1/2 37779/37786 belegt relative Objektlage im Schulraum; FSP3/4 allgemeine Lageziele mitgeprüft. MA-001 deckt den Ausschnitt.",
+      "audit_present": true,
+      "audit_cards": "MA-001",
+      "audit_evidence": "MA-293 Erstprüfung: GS „zwischen Objekten“ (page912_1774) unter Kennen. FSP1/2 37779/37786 belegt relative Objektlage im Schulraum; FSP3/4 allgemeine Lageziele mitgeprüft. MA-001 deckt den Ausschnitt.",
+      "remaining_scope": "Keine Körperlage, Wege, Perspektivwechsel oder Würfelgebäude."
     },
     {
       "gs_id": "page912_1775",
@@ -152,12 +152,12 @@
       "target": "Beschreiben und Herstellen von Würfelgebäuden",
       "remarks": "nach verbaler Vorschrift bauen oder umbauen eigene Baupläne finden Kopfgeometrie",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1775",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-293 Erstprüfung: GS „Beschreiben und Herstellen von Würfelgebäuden“ (page912_1775) unter Kennen. FSP1/2 ohne gleichlautenden Auftrag; FSP3/4 35456/35459 trägt Nachformen und Bauen sowie Würfeltürme nach Plänen als Differenzierung. Stufenübergreifender, didaktisch begrenzter Anschluss; MA-084 bleibt auf GS3.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-293 Erstprüfung: GS „Beschreiben und Herstellen von Würfelgebäuden“ (page912_1775) unter Kennen. FSP1/2 ohne gleichlautenden Auftrag; FSP3/4 35456/35459 trägt Nachformen und Bauen sowie Würfeltürme nach Plänen als Differenzierung. Stufenübergreifender, didaktisch begrenzter Anschluss; MA-084 bleibt auf GS3.",
+      "remaining_scope": "Keine vollständige GS-Deckung, keine Pflicht zu eigenen Plänen, komplexen Bauwerken, verdeckten Würfeln, Maßstab, Volumen oder Rechenanforderungen."
     },
     {
       "gs_id": "page912_186950",
@@ -4280,12 +4280,12 @@
       "target": "Übertragen des Wissens über die Addition und Subtraktion auf das Rechnen im Zahlenraum bis 1 000",
       "remarks": "Operationsverständnis",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2064",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-293 Abschluss: GS „Übertragen des Wissens über die Addition und Subtraktion auf das Rechnen im Zahlenraum bis 1 000“ (page912_2064), Lernzielebene Übertragen. FSP1/2 und FSP3/4 gemeinsam geprüft; FSP3/4 Übertragen35470 mit Addition/Subtraktion35479 trägt nur begrenzten Transfer. Hauptziel ist Kontext für MA-120/123.",
       "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "MA-125: Hierarchie, amtliche Lernzielebene Übertragen und Zahlenraum bis1000 geprüft; nur Kontext für2065/MA-120. Keine vollständige Hauptzielentscheidung.187197–187201 und Restumfang2065 bleiben offen. MA-292 · Abschlussprüfung offen, nächster Fortsetzungspunkt.",
-      "remaining_scope": ""
+      "audit_evidence": "MA-293 Abschluss: GS „Übertragen des Wissens über die Addition und Subtraktion auf das Rechnen im Zahlenraum bis 1 000“ (page912_2064), Lernzielebene Übertragen. FSP1/2 und FSP3/4 gemeinsam geprüft; FSP3/4 Übertragen35470 mit Addition/Subtraktion35479 trägt nur begrenzten Transfer. Hauptziel ist Kontext für MA-120/123.",
+      "remaining_scope": "GS bis1000; FSP1/2 bis20, FSP3/4 bis100. Keine vollständige Hauptzieldeckung."
     },
     {
       "gs_id": "page912_2065",
@@ -4296,12 +4296,12 @@
       "target": "Lösen von Additions- und Subtraktionsaufgaben im Zahlenraum bis 1 000 durch Nutzen von Strategien",
       "remarks": "Nutzen von Lern- und Übungssoftware ⇒ Medienbildung",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2065",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-293 Abschluss: GS „Lösen von Additions- und Subtraktionsaufgaben im Zahlenraum bis 1 000 durch Nutzen von Strategien“ (page912_2065), Lernzielebene Übertragen. FSP3/4 35479/35485 unter Übertragen35470 belegt Nacheinanderausführen von Teilschritten; FSP1/2 37863/37885 mitgeprüft. MA-120 unverändert.",
       "audit_present": true,
       "audit_cards": "MA-120",
-      "audit_evidence": "MA-125: erstmals einzeln begrenzt geprüft. Begrenzter stufenbandpassender Anschluss GS3 → FSP3/4 für Addition und Subtraktion in Teilschritten durch Zerlegen des zweiten Summanden beziehungsweise des Subtrahenden. GS2065 fordert Strategieeinsatz unter Übertragen2064 bis1000. FSP35479 nennt Addieren/Subtrahieren bis100;35485 ist dessen Unterpunkt unter Übertragen35470. Das Nacheinanderausführen von Teilschritten ist in Bemerkung35485 für beide Operationen belegt. Die Auswahl dieses Strategietyps und die genaue Erfolgskriterienformulierung sind didaktische Konkretisierungen, keine zusätzlichen amtlichen Unterziele. Eine richtige Endzahl allein belegt den ausgewählten Strategieeinsatz nicht. Amtliche Lernzielebenen: GS Übertragen aus2064; FSP Übertragen aus35470. Beide Definitionstabellen (S.V/PDF5) beschreiben die Verwendung bekannter Kenntnisse und Erfahrungen in vergleichbaren Kontexten. Lösen, Nutzen, Entdecken, Zerlegen und Rechnen sind konkrete Zielhandlungen, keine Lernzielebenen. Das benachbarte FSP-Beherrschen35461 oder Kennen35498 wird nicht übernommen. Die gleiche Lernzielebene bedeutet keine vollständige inhaltliche oder zahlenräumliche Deckung. Hinweis zum Zahlenraum: GS Klasse3 bis 1 000 ausdrücklich aus Hauptziel2064 und Unterziel2065; FSP Lernen Stufenband3/4 bis 100 ausdrücklich aus Unterziel35479. Der kleinere FSP-Zahlenraum trägt den belegten fachlichen Teilanschluss. Keine vollständige GS-Zieldeckung: Zahlen oberhalb100 bis1000 sowie andere Strategien und weitere Anforderungen des GS-Zielblocks sind nicht mit abgedeckt. Voraussetzungen: Bekannte Addition/Subtraktion und bekanntes Zerlegen einer nichtnegativen ganzen Zahl in Teilbeträge. Der neue Rechenzusammenhang ist mit dem gelernten vergleichbar; die Lehrkraft beurteilt diese Übertragung, statt bloßes Wiederholen oder eine einzelne richtige Endzahl gleichzusetzen. Für FSP bleibt ein lebensweltlicher Bezug aus35470 erhalten. Die Zerlegung betrifft den zweiten Summanden oder den Subtrahenden, nicht beide Operanden zugleich. Teilbeträge ergeben zusammen genau diesen Operanden. Bei der Subtraktion ist der Subtrahend nicht größer als der Minuend; keine negativen Teilbeträge oder Zwischenergebnisse. Unsicherheit: Der GS-Strategiebegriff ist weiter als die konkrete Teilschrittstrategie. Die Auswahl ist ein fachlich belegter didaktischer Ausschnitt; keine Behauptung, GS2065 schreibe genau diesen Rechenweg oder eine bestimmte Notationsform vor. Vergleichbarkeit des Transferkontexts und Voraussetzungen bleiben von der Lehrkraft zu beurteilen. Keine einheitliche Reihenfolge oder feste Anzahl der Teilschritte wird erfunden. Rest: Nur der ausgewählte Teilschrittweg ist aufMA-120 abgedeckt. Auswahl und Beherrschung sämtlicher anderer Rechenstrategien, umfassende Flexibilität zwischen Strategien, schriftliche Algorithmen, Rechnungen mit Dezimalbrüchen/Größeneinheiten sowie Zahlen oberhalb des FSP-Raums bleiben außerhalb. MA-127 ergänzt aufMA-120 aus187197 das Beschreiben des eigenen Teilschrittwegs; Vergleich/Bewertung weiterer Wege und Notationen sowie Kontrolle187198 und187199–187201 bleiben offen. Keine erneute Erstprüfung2065.2064 ist nur Hauptzielkontext, kein vollständig abgeschlossenes Hauptziel.22 bisherige Anschlussfragen bleiben erhalten. FSP1/2:37863 und37885 unter Einblick gewinnen37851 bieten einen positiven Kandidaten für Zerlegen/individuelle Lösungsschritte und verschiedene Rechenwege, mit ausdrücklich bis20 in37885. Dieser wird nicht allein wegen des kleineren Zahlenraums abgelehnt. FSP3/4:35479/35485 unter Übertragen35470 nennen Addition/Subtraktion bis100 und Teilschritte beider Operationen in der Bemerkung unmittelbar; deshalb wird dieser stufenbandpassende Anschluss bevorzugt. Keine zusätzliche stufenübergreifende Karte. Die allgemeine Sachaufgabenstrategie35504/35509 unter Einblick gewinnen ist breiter und ersetzt nicht den spezifischen Teilschrittbeleg. Schriftliche Verfahren35498–35503 unter Kennen bleiben eigene Inhalte und liefern weder die Lernzielebene noch den hier verwendeten Zahlenraum.",
-      "remaining_scope": "Nur der ausgewählte Teilschrittweg ist aufMA-120 abgedeckt. Auswahl und Beherrschung sämtlicher anderer Rechenstrategien, umfassende Flexibilität zwischen Strategien, schriftliche Algorithmen, Rechnungen mit Dezimalbrüchen/Größeneinheiten sowie Zahlen oberhalb des FSP-Raums bleiben außerhalb. MA-127 ergänzt aus187197 das Beschreiben des eigenen Teilschrittwegs. Vergleich/Bewertung weiterer Wege und Notationen, Kontrolle187198 und187199–187201 bleiben offen.2064 ist nur Hauptzielkontext, kein vollständig abgeschlossenes Hauptziel.22 bisherige Anschlussfragen bleiben erhalten."
+      "audit_evidence": "MA-293 Abschluss: GS „Lösen von Additions- und Subtraktionsaufgaben im Zahlenraum bis 1 000 durch Nutzen von Strategien“ (page912_2065), Lernzielebene Übertragen. FSP3/4 35479/35485 unter Übertragen35470 belegt Nacheinanderausführen von Teilschritten; FSP1/2 37863/37885 mitgeprüft. MA-120 unverändert.",
+      "remaining_scope": "Gemeinsamer Gegenstand: Zerlegen des zweiten Summanden/Subtrahenden und schrittweises Rechnen. GS bis1000, FSP3/4 bis100; andere Strategien und Verfahren bleiben außerhalb."
     },
     {
       "gs_id": "page912_187197",
@@ -4328,12 +4328,12 @@
       "target": "Kontrolle von Lösungen durch Umkehroperation",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187198",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-293 Abschluss: GS „Kontrolle von Lösungen durch Umkehroperation“ (page912_187198), Lernzielebene Übertragen aus2064. FSP3/4 35487 unter Übertragen35470 belegt Kontrollieren durch Umkehren; FSP1/2 37889 als anders eingestufter Beleg mitgeprüft. MA-123 unverändert.",
       "audit_present": true,
       "audit_cards": "MA-123",
-      "audit_evidence": "MA-129: erstmals einzeln begrenzt geprüft. GS3 Unterziel 187198 wird erstmals einzeln für die Kontrolle einer Addition durch Subtraktion und einer nichtnegativen Subtraktion durch Addition begrenzt zugeordnet. FSP3/4 Unterziel 35487 nennt Kontrollieren durch Umkehren; es steht unter Addieren/Subtrahieren bis 100 (35479) und dem Hauptziel 35470. Die Bemerkung zu 35479 bestätigt die Umkehroperation zusätzlich. Die konkrete Rückführung auf einen ursprünglichen Operanden und der Vergleich zur Entscheidung über ein angegebenes Ergebnis sind didaktische Konkretisierungen des ausdrücklich belegten Kontrollzwecks. Amtliche Lernzielebenen: GS Übertragen aus Hauptziel 2064; FSP Übertragen aus Hauptziel 35470. Beide Definitionstabellen (S. V/PDF5) verlangen die Verwendung bekannter Kenntnisse und Erfahrungen in vergleichbaren Kontexten. Kontrollieren, Umkehren und Vergleichen sind Zielhandlungen, keine Ersatzangaben für die Lernzielebene. Das Kennen der benachbarten schriftlichen Verfahren (35498) und das Einblick gewinnen aus FSP1/2 (37851) werden nicht auf 35487 übertragen. GS-Zahlenraum bis 1 000 ausdrücklich aus Hauptziel 2064; FSP bis 100 ausdrücklich aus dem zugehörigen Unterziel 35479. Die Kontrollzeile 35487 ist diesem Unterziel untergeordnet; sie besitzt keinen eigenen isolierten Zahlenwert. Der Rahmen ist deshalb ausdrücklich aus dem zugehörigen Zielblock belegt, nicht aus einem übergreifenden Bandziel abgeleitet. Keine vollständige GS-Zieldeckung: Der Zahlenraum oberhalb 100 bis 1 000 ist durch diesen FSP-Anschluss nicht gedeckt. Der kleinere FSP-Zahlenraum ist kein Ausschlussgrund für den belegten Teilanschluss. Voraussetzungen: Bekannte Addition, Subtraktion und deren Umkehrbeziehung sind Voraussetzung. Der neue Rechenzusammenhang ist mit dem gelernten vergleichbar; im FSP bleibt der lebensweltliche Bezug des Hauptziels erhalten. Die Kontrolle muss sich auf die ursprünglichen Operanden und das tatsächlich zu prüfende Ergebnis beziehen. Das bloße Ableiten irgendeiner passenden Umkehraufgabe oder nochmaliges Ausführen derselben Ausgangsoperation belegt den Kontrollzweck nicht. Unsicherheit: Die beiden ausgewählten Kontrollrichtungen und das Entscheidungskriterium sind didaktische Konkretisierungen. Die Quellen geben keine Pflicht zu einer bestimmten Schreibweise, einem Hilfsmittel, einer Fehleranzahl oder einer automatisierten Kontrollroutine vor. Partner-/Selbstkontrolle und Taschenrechner stehen in der Bemerkung, nicht als zusätzliche amtliche Lernzielebenen. Eine vollständige Selbstkontrollgewohnheit wird hier nicht behauptet. Rest: 187198 ist für die beiden ausgewählten additiven Kontrollrichtungen begrenzt geprüft. Außerhalb der Karte bleiben der GS-Zahlenraum oberhalb100 bis1000, negative Zahlen, Maßzahlen/Einheiten und besondere schriftliche Algorithmen; keine vollständige GS-Zieldeckung. Vertauschen und Erfahrungswertvergleich sind weitere FSP-Kontrollarten, aber nicht Inhalt dieses GS-Unterziels zur Umkehroperation. Die noch offenen Notations-/Vergleichsfragen aus187197 bleiben im Fragenregister. Nächster Prüfpunkt187199 mit187200/187201: arithmetische Muster.23 Anschlussfragen unverändert; keine neue Frage oder ganze Nichtanschlusszeile. FSP1/2 bietet mit 37889 unter Einblick gewinnen37851 einen ausdrücklichen positiven Kontrollbeleg. Die eigene Kontrollzeile hat keine Obergrenze; MA-038 nutzt bis20 didaktisch aus dem übergreifenden Ziel37739, nicht aus der benachbarten Zeile37885. Dieser vorbereitende Anschluss wird nicht wegen seines kleineren Zahlenraums verworfen. Für GS3 wird der stufenbandpassende ausdrückliche Kontrollbeleg35487 unter Übertragen35470 und Addieren/Subtrahieren35479 bis100 bevorzugt. FSP3/4 Kontrollverfahren35503 unter Kennen35498 betreffen schriftliche Verfahren; die Bemerkung unterscheidet Umkehroperation bei Subtraktion und vertauschte Rechenrichtung bei Addition. Diese andere Kontrollart wird nicht als Umkehroperation gleichgesetzt.35447 gehört zum Divisionsblock und trägt den hier additiven Ausschnitt nicht. Keine zusätzliche stufenübergreifende Karte.",
-      "remaining_scope": "187198 ist für die beiden ausgewählten additiven Kontrollrichtungen begrenzt geprüft. Außerhalb der Karte bleiben der GS-Zahlenraum oberhalb100 bis1000, negative Zahlen, Maßzahlen/Einheiten und besondere schriftliche Algorithmen; keine vollständige GS-Zieldeckung. Vertauschen und Erfahrungswertvergleich sind weitere FSP-Kontrollarten, aber nicht Inhalt dieses GS-Unterziels zur Umkehroperation. Die noch offenen Notations-/Vergleichsfragen aus187197 bleiben im Fragenregister. Nächster Prüfpunkt187199 mit187200/187201: arithmetische Muster.23 Anschlussfragen unverändert; keine neue Frage oder ganze Nichtanschlusszeile."
+      "audit_evidence": "MA-293 Abschluss: GS „Kontrolle von Lösungen durch Umkehroperation“ (page912_187198), Lernzielebene Übertragen aus2064. FSP3/4 35487 unter Übertragen35470 belegt Kontrollieren durch Umkehren; FSP1/2 37889 als anders eingestufter Beleg mitgeprüft. MA-123 unverändert.",
+      "remaining_scope": "Gemeinsamer Gegenstand: Addition durch Subtraktion und nichtnegative Subtraktion durch Addition kontrollieren. Keine vollständige Kontrollroutine."
     },
     {
       "gs_id": "page912_187199",
@@ -6552,12 +6552,12 @@
       "target": "Beherrschen von Zahlbeziehungen und der Orientierung im Zahlenraum bis 1 000 000",
       "remarks": "Zahlbeziehung",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2267",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-293 Abschluss: GS „Beherrschen von Zahlbeziehungen und der Orientierung im Zahlenraum bis 1 000 000“ (page912_2267), Lernzielebene Beherrschen. FSP1/2 37931 und FSP3/4 35461/35463 gemeinsam geprüft; nur begrenzte Zahlvorstellungen, Zuordnung, Vergleichen und Ordnen. Keine Hauptzielkarte.",
       "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "MA-007: Kontextanker für Zahlenraum und Operator; übrige Ausschnitte offen",
-      "remaining_scope": ""
+      "audit_evidence": "MA-293 Abschluss: GS „Beherrschen von Zahlbeziehungen und der Orientierung im Zahlenraum bis 1 000 000“ (page912_2267), Lernzielebene Beherrschen. FSP1/2 37931 und FSP3/4 35461/35463 gemeinsam geprüft; nur begrenzte Zahlvorstellungen, Zuordnung, Vergleichen und Ordnen. Keine Hauptzielkarte.",
+      "remaining_scope": "GS bis1 000 000 gegenüber engeren FSP-Zahlenrahmen, FSP3/4 bis100; keine vollständige Großzahl- oder Orientierungskompetenz."
     },
     {
       "gs_id": "page912_2269",
@@ -6568,12 +6568,12 @@
       "target": "Nutzen von Strukturen in arithmetischen Zahldarstellungen und Anschauungsmitteln",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2269",
-      "status": "closure_review_required",
-      "reason": "Alte offene Rest-/Rahmenangabe: konkrete Beleglücke von bloßer Deckungsgrenze unterscheiden. Noch keine abschließende Einstufung behauptet.",
+      "status": "decided_with_limits",
+      "reason": "MA-293 Abschluss: GS „Nutzen von Strukturen in arithmetischen Zahldarstellungen und Anschauungsmitteln“ (page912_2269), Lernzielebene Beherrschen aus2267. FSP3/4 35468 unter Beherrschen35461 belegt Bündelung, Hunderterfeld/-tafel, dekadisches Positionssystem und Stellentafel; FSP1/2 gemeinsam geprüft, ohne gleichlautenden Großzahlen-Strukturauftrag. Keine neue Hauptzielkarte.",
       "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "MA-007: Kontextanker für Zahlenraum und Operator; übrige Ausschnitte offen",
-      "remaining_scope": ""
+      "audit_evidence": "MA-293 Abschluss: GS „Nutzen von Strukturen in arithmetischen Zahldarstellungen und Anschauungsmitteln“ (page912_2269), Lernzielebene Beherrschen aus2267. FSP3/4 35468 unter Beherrschen35461 belegt Bündelung, Hunderterfeld/-tafel, dekadisches Positionssystem und Stellentafel; FSP1/2 gemeinsam geprüft, ohne gleichlautenden Großzahlen-Strukturauftrag. Keine neue Hauptzielkarte.",
+      "remaining_scope": "Gemeinsamer Gegenstand: begrenzte dekadische Strukturen und Darstellungen. GS bis1 000 000, FSP3/4 bis100; keine pauschale Deckung von Großzahlen oder Fachwortpflichten."
     },
     {
       "gs_id": "page912_187294",
@@ -7887,5 +7887,6 @@
       "audit_evidence": "",
       "remaining_scope": ""
     }
-  ]
+  ],
+  "last_updated": "2027-01-01"
 }
