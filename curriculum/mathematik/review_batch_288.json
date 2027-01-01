@@ -249,9 +249,18 @@
     ]
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-288",
+    "status": "published_and_verified",
+    "commit": "e1dbf4b21ffdb2b9c993a533396e56f869a5155c",
+    "branch": "main",
+    "pages_run": 53144014975,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.542"
+    "app_version": "1.542",
+    "live_sha256": "73ce5cd128e1e55113f7c91bc7d0f29a71a94abafd5aa540f79ab2e76321eacd",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Live MA-099 bis MA-101, MA-163, MA-251 und MA-252 für Klasse 3 bis zur Planung per Tastatur bestanden.",
+    "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   },
   "previously_decided": {
     "page912_187168": "MA-243 bestätigt. 35514 und 35520 tragen geschätzte Randlängen am Dreieck, keine Flächeninhaltsschätzung. FSP 1/2 37967 und 37976 betreffen Längen. Zählen und Symmetrie belegen kein Flächenschätzen. Keine weitere Abschlusszählung."
