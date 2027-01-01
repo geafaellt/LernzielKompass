@@ -3159,3 +3159,10 @@ GS 1/2 ab 187143 Hauptziel zur Kombinatorik mit den Entscheidungen zu 187144 bis
 MA-286 schließt 187143 sowie den unmittelbar anschließenden Raum-und-Form-Rahmen 2012 und 187151–187158 mit dokumentierten Grenzen ab. Die Prüfung wertete GS- und FSP-Quellen beider Bänder gemeinsam aus und entschied jede Zeile einzeln. MA-161 bleibt als einziger begrenzter Anschluss zur Kombinatorik-Kindergruppe erhalten; für 187143 selbst entsteht keine zusätzliche Karte. Für 2012 bleibt der Hauptzieltext Kontext; die Einzelkarten MA-083 bis MA-091 tragen nur ihre jeweiligen Ausschnitte. 250 Karten, 91 stufenübergreifende Karten und 368 Quellenanker bleiben unverändert. 200 von 489 Zeilen sind entschieden; 289 Entscheidungen bleiben (233 Erstprüfungen, 56 Abschlussprüfungen), 0 Registerfragen. Keine App-Datenänderung; Lernzielebene/Operator-Begrifflichkeit und Deutsch-Abschluss DE-UZ-052 geprüft und bewahrt.
 
 Nächster Fortsetzungspunkt: GS 3 ab 187159–187161 zu Lagebeziehungen und Zeichnen mit beiden FSP-Bändern weiterführen; begrenzte Rechteck-/Zeichenbezüge von allgemeiner Raumorientierung getrennt halten.
+
+
+## MA-287 · Abschlussprüfung Lagebeziehungen, Vierecke und Flächenrahmen
+
+MA-287 schließt zwölf GS-3-Zeilen im Lernbereich Raum und Form ab: 187159, 187160, 187447–187452, 2027, 2028 und 187164–187165. Beide FSP-Bänder wurden je Zeile gemeinsam ausgewertet. MA-093 bis MA-098 bleiben unverändert; 187452 erhält keinen direkten FSP-Fachwortanschluss, 2027/2028 bleiben reine Hauptziel-/Unterzielkontexte. Keine neuen Karten. 212 von 489 Zeilen sind entschieden; 277 Entscheidungen verbleiben (233 Erstprüfungen, 44 Abschlussprüfungen), 0 Registerfragen. App und Deutsch-Abschluss DE-UZ-052 bleiben unverändert.
+
+Nächster Fortsetzungspunkt: GS 3 ab 187166–187169 zu Flächen ergänzen, Auszählen und Umfängen; den begrenzten Symmetrie-/Dreiecksbezug von allgemeiner Flächenmaßkompetenz trennen.
