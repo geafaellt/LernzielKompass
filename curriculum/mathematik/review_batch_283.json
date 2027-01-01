@@ -171,8 +171,17 @@
     "limitations": "Durchgehender Browserlauf mit 30 s Zeitlimit abgebrochen. Gruppen 2 und 3 nach Zeitüberschreitung erfolgreich wiederholt."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-283",
+    "status": "published_and_verified",
+    "commit": "7612aa9c22147c63f584058e64cb346c2192c6ef",
+    "branch": "main",
+    "pages_run": 53090009518,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.539"
+    "app_version": "1.539",
+    "live_sha256": "b9e4b0b6508356e82c491d181e8ebd09f85c1e0d426a8cbd5e5c29272d949451",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Live MA-070, MA-077, MA-231 und MA-241 bis MA-243 für Klasse 1 und 2 bis zur Planung per Tastatur bestanden.",
+    "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   }
 }
