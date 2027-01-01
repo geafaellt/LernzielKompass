@@ -220,8 +220,17 @@
     "audit": "2022 nur CSV-Quotierung des Prüfvermerks repariert. Keine zusätzliche Entscheidung. 2064 als Fortsetzung markiert. Alle übrigen Zeilen außerhalb der sechs Entscheidungen inhaltlich unverändert."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-292",
+    "status": "published_and_verified",
+    "commit": "e840f10dc2606a5d050759d88e1d1152fd76442e",
+    "branch": "main",
+    "pages_run": 53151593352,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.544"
+    "app_version": "1.544",
+    "live_sha256": "9f39214c715b817ba866dd76a6f4e3d2671c1ed0fac9707ecfede31e53009f3a",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Live MA-118 und MA-119 für Klasse 3 bis zur Planung per Tastatur bestanden.",
+    "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   }
 }
