@@ -1349,3 +1349,9 @@ GS 1/2 ab 187139 Fachbegriffe zur Zeit mit beiden FSP-Bändern und allen zugeord
 MA-283 schließt 187139 mit Teildeckung ab. MA-070 und MA-077 bestätigt, MA-231 erweitert, MA-241 bis MA-243 ergänzt. 243 Karten, davon 155 stufengleich und 88 stufenübergreifend. 184 von 489 Zeilen entschieden. Ausstehend 306 → 305, davon 233 Erstprüfungen und 72 Abschlussprüfungen. Keine offenen Registerfragen.
 
 GS 1/2 ab 1959, 1960 und 1961 zum Sammeln und Darstellen von Daten mit beiden FSP-Bändern abgleichen.
+
+## MA-284 · Daten sammeln und darstellen
+
+MA-284 schließt 1959 bis 1961 ab. MA-079 und MA-080 bestätigt, MA-244 bis MA-246 ergänzt. 246 Karten, davon 157 stufengleich und 89 stufenübergreifend. 187 von 489 Zeilen entschieden. Ausstehend 305 → 302, davon 233 Erstprüfungen und 69 Abschlussprüfungen. Keine offenen Registerfragen.
+
+GS 1/2 ab 187140 bis 187142 zum Lesen von Tabellen und Schaubildern mit beiden FSP-Bändern abgleichen.
