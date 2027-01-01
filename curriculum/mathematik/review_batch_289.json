@@ -252,9 +252,18 @@
     "note": "Temporärer Einzeltest nach falscher Erwartung null mit dem ausgewiesenen Hinweis auf fehlende Lernzielebene wiederholt."
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-289",
+    "status": "published_and_verified",
+    "commit": "eb5d6ed2930b5019068483abf18aebaa22e2b963",
+    "branch": "main",
+    "pages_run": 53144707469,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.543"
+    "app_version": "1.543",
+    "live_sha256": "427f6080d3a98e7c2214a0684a9c5a9366de890ed2ed6ea5059ef925bb1fc9ee",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Live MA-102 bis MA-105, MA-253 und MA-254 für Klasse 3 bis zur Planung per Tastatur bestanden.",
+    "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   },
   "stage_context": {
     "page139_35415": "Wechselnde Sichtweisen, Verständnis von Fachbegriffen bekannter geometrischer Objekte. Kein eigener Operator für 35456 und keine Festlegung der aktiven Fachwortliste."
