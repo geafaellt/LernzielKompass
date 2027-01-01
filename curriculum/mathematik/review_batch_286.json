@@ -293,19 +293,27 @@
   },
   "next_step": "GS 3 ab 187159–187161 zu Lagebeziehungen und Zeichnen mit beiden FSP-Bändern weiterführen; den begrenzten Rechteck-/Zeichenbezug von allgemeiner Raumorientierung getrennt halten.",
   "tests": {
-    "status": "audit_only_no_app_data_change",
+    "status": "passed",
     "checks": [
       "MA-161 im aktuellen Mathematikmodul unverändert vorhanden",
-      "App-Begrifflichkeit geprüft: UI verwendet Lernzielebene für Lehrplankategorien und Operator nur bei konkreten Aufgaben",
+      "App-Begrifflichkeit geprüft: UI verwendet Lernzielebene für Lehrplankategorien und Operator nur für konkrete Aufgaben",
       "Deutsch-Abschluss DE-UZ-052 unverändert bewahrt",
-      "GitHub-Pages-Workflow nach Commit prüfen"
+      "GitHub Pages workflow 53136044793 erfolgreich"
     ]
   },
   "publication": {
-    "status": "pending",
+    "batch": "MA-286",
+    "status": "published_and_verified",
+    "commit": "4f8cc6bf8b6807f8f99de495d80d4f8f4b42d279",
+    "branch": "main",
+    "pages_run": 53136044793,
+    "pages_status": "success",
     "app_changed": false,
     "app_version": "1.541",
-    "branch": "main"
+    "live_sha256": "2f5e9f1d2954e8dd6f93d4faa3427f86812e7d07431fac858b002f4e5c731baa",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Keine UI-Änderung; bestehende App-Begrifflichkeit und MA-161 unverändert, Pages-Workflow erfolgreich.",
+    "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   },
   "stage_context": {
     "page912_187143": "GS1/2 Daten und Zufall · Einblick gewinnen in kombinatorische Denkweisen; Hauptzielkontext, keine eigene Karte",
