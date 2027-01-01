@@ -1,5 +1,5 @@
 {
-  "version": "MA-294",
+  "version": "MA-295",
   "unit": "Eine eindeutige amtliche GS-Zielzeile, einschließlich Hauptziele und Unterziele; Bemerkungen werden separat gespeichert und nicht als zusätzliche Zeilen gezählt. Jeder Eintrag wird gegen beide FSP-Bänder geprüft.",
   "source_url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
   "source_checked_on": "2026-12-14",
@@ -40,11 +40,11 @@
   },
   "counts": {
     "total": 489,
-    "not_individually_audited": 214,
-    "decided_with_limits": 275,
+    "not_individually_audited": 202,
+    "decided_with_limits": 287,
     "closure_review_required": 0,
     "open_connection_decision": 0,
-    "pending_row_decisions": 214,
+    "pending_row_decisions": 202,
     "by_grade": {
       "3": {
         "decided_with_limits": 100,
@@ -57,8 +57,8 @@
         "not_individually_audited": 116
       },
       "1/2": {
-        "decided_with_limits": 171,
-        "not_individually_audited": 24
+        "decided_with_limits": 183,
+        "not_individually_audited": 12
       }
     }
   },
@@ -168,12 +168,12 @@
       "target": "freies Bauen",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_186950",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-295 Erstprüfung: GS „freies Bauen“ (page912_186950) unter Kennen von Würfelgebäuden. FSP1/2 wurde gemeinsam geprüft, ohne gleichlautenden Würfelbauauftrag; FSP3/4 35456/35459 belegt Nachformen und Bauen, freies Bauen als Inhalt. Begrenzter stufenübergreifender räumlicher Anschluss.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-295 Erstprüfung: GS „freies Bauen“ (page912_186950) unter Kennen von Würfelgebäuden. FSP1/2 wurde gemeinsam geprüft, ohne gleichlautenden Würfelbauauftrag; FSP3/4 35456/35459 belegt Nachformen und Bauen, freies Bauen als Inhalt. Begrenzter stufenübergreifender räumlicher Anschluss.",
+      "remaining_scope": "Keine vollständige GS-Baukompetenz, keine komplexen Bauwerke, Maß-/Volumenbezüge oder freie Planpflicht."
     },
     {
       "gs_id": "page912_186952",
@@ -184,12 +184,12 @@
       "target": "nach Plänen",
       "remarks": "➔ LB Zahl und Operation",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_186952",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-295 Erstprüfung: GS „nach Plänen“ (page912_186952) unter Kennen von Würfelgebäuden. FSP1/2 ohne gleichlautende Bauplanzeile; FSP3/4 35459 nennt Würfeltürme nach Plänen als Differenzierung. Nur vorgegebene, bekannte Planzeichen und ein überschaubarer Würfelaufbau sind anschlussfähig.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-295 Erstprüfung: GS „nach Plänen“ (page912_186952) unter Kennen von Würfelgebäuden. FSP1/2 ohne gleichlautende Bauplanzeile; FSP3/4 35459 nennt Würfeltürme nach Plänen als Differenzierung. Nur vorgegebene, bekannte Planzeichen und ein überschaubarer Würfelaufbau sind anschlussfähig.",
+      "remaining_scope": "Keine allgemeine Planlesekompetenz, eigene Planentwicklung, verdeckte Würfel oder numerische Baugrenzen aus anderen FSP-Zielen."
     },
     {
       "gs_id": "page912_186911",
@@ -200,12 +200,12 @@
       "target": "Verwenden der Fachbegriffe: oben, unten, über, unter, auf, hinten, vorn, hinter, vor, links von, rechts von, zwischen, neben",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_186911",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-295 Erstprüfung: GS aktive Fachbegriffe zu Lagebeziehungen (page912_186911) unter Kennen. FSP1/2 37786 nennt links/rechts/über/unter/vor/hinter/zwischen/im/am; FSP3/4 allgemeine Lagebeschreibung und Sprachförderung wurden mitgeprüft. Inhaltlicher Lagebezug belegt, aber kein vollständiger aktiver FSP-Wortkatalog.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-295 Erstprüfung: GS aktive Fachbegriffe zu Lagebeziehungen (page912_186911) unter Kennen. FSP1/2 37786 nennt links/rechts/über/unter/vor/hinter/zwischen/im/am; FSP3/4 allgemeine Lagebeschreibung und Sprachförderung wurden mitgeprüft. Inhaltlicher Lagebezug belegt, aber kein vollständiger aktiver FSP-Wortkatalog.",
+      "remaining_scope": "Nicht alle GS-Fachwörter und keine allgemeine produktive Fachwortpflicht sind amtlich belegt."
     },
     {
       "gs_id": "page912_1776",
@@ -424,12 +424,12 @@
       "target": "zueinander parallele Geraden und Strecken",
       "remarks": "g II h",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_186964",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-295 Erstprüfung: GS „zueinander parallele Geraden und Strecken“ (page912_186964) unter Kennen linearer Figuren. Beide FSP-Bänder 1/2 und 3/4 wurden geprüft; in den beauftragten Primarstufenzeilen ist kein eigenständiges Ziel zu Parallelität belegt. Spätere FSP-Zeilen außerhalb 1–4 wurden ausdrücklich nicht vorgezogen. Kein direkter Anschluss bestätigt.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-295 Erstprüfung: GS „zueinander parallele Geraden und Strecken“ (page912_186964) unter Kennen linearer Figuren. Beide FSP-Bänder 1/2 und 3/4 wurden geprüft; in den beauftragten Primarstufenzeilen ist kein eigenständiges Ziel zu Parallelität belegt. Spätere FSP-Zeilen außerhalb 1–4 wurden ausdrücklich nicht vorgezogen. Kein direkter Anschluss bestätigt.",
+      "remaining_scope": "Didaktische Einführung bleibt möglich; Parallelitätszeichen, Konstruktion und aktive Fachwortpflicht sind im FSP-Primarstufenrahmen nicht belegt."
     },
     {
       "gs_id": "page912_186966",
@@ -440,12 +440,12 @@
       "target": "zueinander senkrechte Geraden und Strecken",
       "remarks": "g ⊥ h",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_186966",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-295 Erstprüfung: GS „zueinander senkrechte Geraden und Strecken“ (page912_186966) unter Kennen. FSP1/2 und3/4 gemeinsam geprüft; kein eigenständiger Primarstufenbeleg für Senkrechtbeziehungen. Spätere FSP-Inhalte wurden nicht als Anschluss verwendet. Kein direkter Anschluss bestätigt.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-295 Erstprüfung: GS „zueinander senkrechte Geraden und Strecken“ (page912_186966) unter Kennen. FSP1/2 und3/4 gemeinsam geprüft; kein eigenständiger Primarstufenbeleg für Senkrechtbeziehungen. Spätere FSP-Inhalte wurden nicht als Anschluss verwendet. Kein direkter Anschluss bestätigt.",
+      "remaining_scope": "Keine Übernahme von Lot-/Senkrechtbegriff, Symbol oder Zeichenleistung aus späteren Klassenstufen."
     },
     {
       "gs_id": "page912_186974",
@@ -456,12 +456,12 @@
       "target": "rechter Winkel",
       "remarks": "Faltwinkel",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_186974",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-295 Erstprüfung: GS „rechter Winkel“ (page912_186974) unter Kennen. Beide FSP-Primarstufenbänder wurden geprüft; kein eigenständiger Zielbeleg zum rechten Winkel in 1/2 oder3/4. Spätere FSP-Winkelinhalte bleiben außerhalb. Kein direkter Anschluss bestätigt.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-295 Erstprüfung: GS „rechter Winkel“ (page912_186974) unter Kennen. Beide FSP-Primarstufenbänder wurden geprüft; kein eigenständiger Zielbeleg zum rechten Winkel in 1/2 oder3/4. Spätere FSP-Winkelinhalte bleiben außerhalb. Kein direkter Anschluss bestätigt.",
+      "remaining_scope": "Faltwinkel, Winkelmessung und aktive Fachwortpflicht sind nicht als FSP-Primarstufenziel belegt."
     },
     {
       "gs_id": "page912_186972",
@@ -472,12 +472,12 @@
       "target": "Verwenden der Fachbegriffe: Linie, Gerade, Punkt, Strahl, Strecke, zueinander parallel, zueinander senkrecht, schneiden einander, rechter Winkel",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_186972",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-295 Erstprüfung: GS aktiver Fachwortauftrag „Linie, Gerade, Punkt, Strahl, Strecke, parallel, senkrecht, schneiden, rechter Winkel“ (page912_186972). FSP1/2 und3/4 tragen einzelne Geometrie-/Lageinhalte, aber keinen gleichlautenden vollständigen Wortkatalog. Inhaltliche Teilbezüge werden nicht als aktive Wortpflicht ausgegeben.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-295 Erstprüfung: GS aktiver Fachwortauftrag „Linie, Gerade, Punkt, Strahl, Strecke, parallel, senkrecht, schneiden, rechter Winkel“ (page912_186972). FSP1/2 und3/4 tragen einzelne Geometrie-/Lageinhalte, aber keinen gleichlautenden vollständigen Wortkatalog. Inhaltliche Teilbezüge werden nicht als aktive Wortpflicht ausgegeben.",
+      "remaining_scope": "Kein vollständiger Fachwortanschluss; Einzelinhalte und spätere FSP-Belege bleiben getrennt."
     },
     {
       "gs_id": "page912_1803",
@@ -664,12 +664,12 @@
       "target": "Kennen zusammengesetzter Figuren, Muster und Ornamente",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1819",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-295 Erstprüfung: GS „Kennen zusammengesetzter Figuren, Muster und Ornamente“ (page912_1819), Lernzielebene Kennen. FSP1/2 Wahlbereich Muster und FSP3/4 35535 unter Gestalten tragen Muster-/Figurenbezüge. Gemeinsamer Gegenstand ist das Zusammensetzen und Erkennen wiederkehrender ebener Formen; kein vollständiger Ornamentanschluss.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-295 Erstprüfung: GS „Kennen zusammengesetzter Figuren, Muster und Ornamente“ (page912_1819), Lernzielebene Kennen. FSP1/2 Wahlbereich Muster und FSP3/4 35535 unter Gestalten tragen Muster-/Figurenbezüge. Gemeinsamer Gegenstand ist das Zusammensetzen und Erkennen wiederkehrender ebener Formen; kein vollständiger Ornamentanschluss.",
+      "remaining_scope": "Keine vollständige Musterklassifikation, Symmetrie- oder freie Ornamentkompetenz."
     },
     {
       "gs_id": "page912_1820",
@@ -680,12 +680,12 @@
       "target": "Erkennen, Beschreiben und Fortsetzen von einfachen geometrischen Mustern",
       "remarks": "Leitidee: Muster, Strukturen, funktionaler Zusammenhang ⇒ ästhetisches Empfinden ⇒ Kommunikationsfähigkeit ➔ KU, Kl. 1/2, LB 1",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_1820",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-295 Erstprüfung: GS „Erkennen, Beschreiben und Fortsetzen von einfachen geometrischen Mustern“ (page912_1820), Zielhandlungen unter Kennen. FSP1/2 37984 und FSP3/4 35535 belegen Musterfortsetzung bzw. Erfinden/Vervollständigen. Begrenzter Anschluss an ein endliches, wiederholbares Muster; keine allgemeine Regelkompetenz.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-295 Erstprüfung: GS „Erkennen, Beschreiben und Fortsetzen von einfachen geometrischen Mustern“ (page912_1820), Zielhandlungen unter Kennen. FSP1/2 37984 und FSP3/4 35535 belegen Musterfortsetzung bzw. Erfinden/Vervollständigen. Begrenzter Anschluss an ein endliches, wiederholbares Muster; keine allgemeine Regelkompetenz.",
+      "remaining_scope": "Wechselnde Regeln, komplexe Ornamente und vollständige Beschreibung/Fachwortpflicht bleiben außerhalb."
     },
     {
       "gs_id": "page912_186996",
@@ -696,12 +696,12 @@
       "target": "fortgesetztes Verschieben der Grund­­figur",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_186996",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-295 Erstprüfung: GS „fortgesetztes Verschieben der Grundfigur“ (page912_186996) unter Kennen geometrischer Muster. FSP1/2/3/4 tragen Musterfortsetzung, aber keine ausdrücklich benannte geometrische Translation. Die gleiche Verschiebung aufeinanderfolgender Motive ist nur didaktische Konkretisierung.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-295 Erstprüfung: GS „fortgesetztes Verschieben der Grundfigur“ (page912_186996) unter Kennen geometrischer Muster. FSP1/2/3/4 tragen Musterfortsetzung, aber keine ausdrücklich benannte geometrische Translation. Die gleiche Verschiebung aufeinanderfolgender Motive ist nur didaktische Konkretisierung.",
+      "remaining_scope": "Keine allgemeine Schiebesymmetrie, Vektornotation oder Klassifikation von Abbildungen."
     },
     {
       "gs_id": "page912_186997",
@@ -712,12 +712,12 @@
       "target": "Herstellen von Beziehungen zu arithmeti­schen Mustern",
       "remarks": "",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_186997",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-295 Erstprüfung: GS „Herstellen von Beziehungen zu arithmetischen Mustern“ (page912_186997) unter Kennen. FSP1/2 Musterbezüge und FSP3/4 Zahlenfolgen/Strukturen wurden gemeinsam geprüft; kein FSP-Ziel verlangt ausdrücklich die Verknüpfung geometrischer und arithmetischer Muster. Kein vollständiger direkter Anschluss bestätigt.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-295 Erstprüfung: GS „Herstellen von Beziehungen zu arithmetischen Mustern“ (page912_186997) unter Kennen. FSP1/2 Musterbezüge und FSP3/4 Zahlenfolgen/Strukturen wurden gemeinsam geprüft; kein FSP-Ziel verlangt ausdrücklich die Verknüpfung geometrischer und arithmetischer Muster. Kein vollständiger direkter Anschluss bestätigt.",
+      "remaining_scope": "Geometrische Muster und arithmetische Folgen bleiben getrennt; keine allgemeine Transfer- oder Begründungspflicht."
     },
     {
       "gs_id": "page912_187442",
@@ -728,12 +728,12 @@
       "target": "Auslegen und Nachlegen von ebenen Figuren",
       "remarks": "Figuren mit und ohne Hilfslinien auslegen Tangram",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187442",
-      "status": "not_individually_audited",
-      "reason": "Kein Eintrag im bisherigen Zeilenaudit; vorhandene Karte allein ersetzt keine Einzelprüfung.",
-      "audit_present": false,
+      "status": "decided_with_limits",
+      "reason": "MA-295 Erstprüfung: GS „Auslegen und Nachlegen von ebenen Figuren“ (page912_187442) unter Kennen. FSP1/2 und3/4 wurden gemeinsam geprüft; FSP3/4 geometrische Inhalte und FSP1/2 Muster-/Figurenarbeit stützen einen begrenzten handelnden Formausschnitt, aber kein gleichlautendes Tangram-/Auslegeziel. Kein eigenständiger Kartenanschluss.",
+      "audit_present": true,
       "audit_cards": "",
-      "audit_evidence": "",
-      "remaining_scope": ""
+      "audit_evidence": "MA-295 Erstprüfung: GS „Auslegen und Nachlegen von ebenen Figuren“ (page912_187442) unter Kennen. FSP1/2 und3/4 wurden gemeinsam geprüft; FSP3/4 geometrische Inhalte und FSP1/2 Muster-/Figurenarbeit stützen einen begrenzten handelnden Formausschnitt, aber kein gleichlautendes Tangram-/Auslegeziel. Kein eigenständiger Kartenanschluss.",
+      "remaining_scope": "Keine vollständige Tangramregel-, Legespiel-, Flächen- oder Konstruktionskompetenz."
     },
     {
       "gs_id": "page912_1827",
