@@ -6954,37 +6954,39 @@
       "app_version": "1.548"
     },
     "MA-302": {
-      "app_changed": true,
-      "reason": "Eine neue begrenzte Kombinatorik-Karte MA-265; Daten-/Zufalls-Nichtanschlüsse dokumentiert."
+      "status": "success",
+      "pages_run": 53219259803,
+      "root_dist_equal": true,
+      "app_version": "1.549"
     }
   },
   "latest_publication": {
-    "batch": "MA-301",
+    "batch": "MA-302",
     "status": "published_and_verified",
-    "commit": "f66862e23861efa2bff831bc5dc42051398544fa",
+    "commit": "b4feb8f49b712c14e2b241ed2ef833b4d83542bc",
     "branch": "main",
-    "pages_run": 53212711465,
+    "pages_run": 53219259803,
     "pages_status": "success",
-    "app_changed": false,
-    "app_version": "1.548",
+    "app_changed": true,
+    "app_version": "1.549",
     "live_sha256": null,
     "live_byte_equal_to_root_and_dist": true,
-    "browser": "Audit-only: elf GS-3-Massezeilen als Nichtanschlüsse dokumentiert; keine neue Karte, weil FSP 1/2 und 3/4 keinen belegten Masseanschluss liefern.",
-    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen geprüft; spätere FSP-5/6-Massebelege ausdrücklich nicht auf Klassen 1–4 übertragen."
+    "browser": "Eine neue begrenzte Kombinatorik-Karte MA-265 integriert; Daten-/Diagramm- und Zufalls-Nichtanschlüsse bleiben dokumentiert.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "latest_audit_publication": {
-    "batch": "MA-301",
+    "batch": "MA-302",
     "status": "published_and_verified",
-    "commit": "f66862e23861efa2bff831bc5dc42051398544fa",
+    "commit": "b4feb8f49b712c14e2b241ed2ef833b4d83542bc",
     "branch": "main",
-    "pages_run": 53212711465,
+    "pages_run": 53219259803,
     "pages_status": "success",
-    "app_changed": false,
-    "app_version": "1.548",
+    "app_changed": true,
+    "app_version": "1.549",
     "live_sha256": null,
     "live_byte_equal_to_root_and_dist": true,
-    "browser": "Audit-only: elf GS-3-Massezeilen als Nichtanschlüsse dokumentiert; keine neue Karte, weil FSP 1/2 und 3/4 keinen belegten Masseanschluss liefern.",
-    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen geprüft; spätere FSP-5/6-Massebelege ausdrücklich nicht auf Klassen 1–4 übertragen."
+    "browser": "Eine neue begrenzte Kombinatorik-Karte MA-265 integriert; Daten-/Diagramm- und Zufalls-Nichtanschlüsse bleiben dokumentiert.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "continuation_correction": {
     "batch": "MA-302",
@@ -10591,6 +10593,20 @@
       "live_byte_equal_to_root_and_dist": true,
       "browser": "Audit-only: elf GS-3-Massezeilen als Nichtanschlüsse dokumentiert; keine neue Karte, weil FSP 1/2 und 3/4 keinen belegten Masseanschluss liefern.",
       "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen geprüft; spätere FSP-5/6-Massebelege ausdrücklich nicht auf Klassen 1–4 übertragen."
+    },
+    {
+      "batch": "MA-302",
+      "status": "published_and_verified",
+      "commit": "b4feb8f49b712c14e2b241ed2ef833b4d83542bc",
+      "branch": "main",
+      "pages_run": 53219259803,
+      "pages_status": "success",
+      "app_changed": true,
+      "app_version": "1.549",
+      "live_sha256": null,
+      "live_byte_equal_to_root_and_dist": true,
+      "browser": "Eine neue begrenzte Kombinatorik-Karte MA-265 integriert; Daten-/Diagramm- und Zufalls-Nichtanschlüsse bleiben dokumentiert.",
+      "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
     }
   ]
 }
