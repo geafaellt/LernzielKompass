@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2027-01-02.4",
+  "version": "MA-2027-01-02.5",
   "checked_on": "2027-01-02",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -2941,6 +2941,72 @@
       "id": "Q-MA-page912_187306",
       "title": "GS Mathematik Kl. 4 · Nutzen von Mustern und Strukturen in operativen Aufgabenserien",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187306",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_2293",
+      "title": "GS Mathematik Kl. 4 · Subtrahieren von bis zu zwei Subtrahenden",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2293",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187307",
+      "title": "GS Mathematik Kl. 4 · Erklären des Bündelns und Entbündelns",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187307",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187308",
+      "title": "GS Mathematik Kl. 4 · Entscheiden zwischen halbschriftlichem und schriftlichem Lösungsweg",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187308",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_2294",
+      "title": "GS Mathematik Kl. 4 · Beherrschen des schriftlichen Verfahrens der Multiplikation im Zahlenraum bis 1 000 000",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2294",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187309",
+      "title": "GS Mathematik Kl. 4 · Multiplizieren von mehrstelligem ersten Faktor mit bis zu dreistelligem zweitem Faktor",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187309",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187310",
+      "title": "GS Mathematik Kl. 4 · Entscheiden zwischen halbschriftlichem und schriftlichem Lösungsweg",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187310",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_2295",
+      "title": "GS Mathematik Kl. 4 · Einblick gewinnen in das schriftliche Verfahren der Division im Zahlenraum bis 1 000 000",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2295",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_2297",
+      "title": "GS Mathematik Kl. 4 · Schriftliches Dividieren mit einstelligem Divisor",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2297",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187312",
+      "title": "GS Mathematik Kl. 4 · Beschreiben des Algorithmus’",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187312",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187313",
+      "title": "GS Mathematik Kl. 4 · Untersuchen der Teilbarkeit",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187313",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_187314",
+      "title": "GS Mathematik Kl. 4 · Teilbarkeitsregeln 4, 6",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187314",
       "version": "2026"
     }
   ],
@@ -25274,6 +25340,172 @@
           "Q-MA-page139_35485"
         ],
         "planning_rule": "FSP-Teilaufgaben bleiben im belegten Zahlenrahmen bis100; freie Strategiewahl, vollständiger Vergleich und GS-Zahlenraum bis1 000 000 sind nicht abgedeckt."
+      }
+    },
+    {
+      "id": "MA-276",
+      "subject": "Mathematik",
+      "theme": "Schriftliche Subtraktion und begrenztes Bündeln",
+      "app_area": "MA-page912_2202",
+      "status": "Begrenzter Anschluss · erster Prüfstand",
+      "gs_anchor": "GS Mathematik Kl. 4 · schriftliche Subtraktion und Bündelung",
+      "fsp_anchor": "FSP Lernen · page139_37851, page139_37863, page139_37885, page139_35498, page139_35499, page139_35500, page139_35501, page139_35502",
+      "gs_learning_level": "Anwenden",
+      "fsp_learning_level": "Einblick gewinnen / Kennen",
+      "gs_operator": "",
+      "fsp_operator": "",
+      "operator_relation": "Lernzielebene: Anwenden (GS); FSP-Kategorie: Einblick gewinnen / Kennen. Operator nur für konkrete Zielhandlungen. Begrenzter Anschluss an einfache schriftliche Subtraktion und Bündelung bis100 im FSP-Ausschnitt; zwei Subtrahenden, freie Verfahrenswahl und GS-Zahlenraum bis1 000 000 bleiben unbelegt.",
+      "gs_target_ids": [
+        "page912_2293",
+        "page912_187307",
+        "page912_187308"
+      ],
+      "fsp_target_ids": [
+        "page139_37851",
+        "page139_37863",
+        "page139_37885",
+        "page139_35498",
+        "page139_35499",
+        "page139_35500",
+        "page139_35501",
+        "page139_35502"
+      ],
+      "source_ids": [
+        "Q-MA-page912_2293",
+        "Q-MA-page912_187307",
+        "Q-MA-page912_187308",
+        "Q-MA-page139_37851",
+        "Q-MA-page139_37863",
+        "Q-MA-page139_37885",
+        "Q-MA-page139_35498",
+        "Q-MA-page139_35499",
+        "Q-MA-page139_35500",
+        "Q-MA-page139_35501",
+        "Q-MA-page139_35502"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "4",
+        "gs_curriculum_band": "4",
+        "fsp_curriculum_bands": [
+          "1/2",
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Begrenzter Anschluss an einfache schriftliche Subtraktion und Bündelung bis100 im FSP-Ausschnitt; zwei Subtrahenden, freie Verfahrenswahl und GS-Zahlenraum bis1 000 000 bleiben unbelegt.",
+      "shared_object_suggestion": "Schriftliche Subtraktion und begrenztes Bündeln",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind bearbeitet schriftliche subtraktion und begrenztes bündeln im begrenzten Aufgabenbestand.",
+          "criterion": "Begrenzter Anschluss an einfache schriftliche Subtraktion und Bündelung bis100 im FSP-Ausschnitt; zwei Subtrahenden, freie Verfahrenswahl und GS-Zahlenraum bis1 000 000 bleiben unbelegt.",
+          "status": "Didaktische Konkretisierung; keine vollständige GS-Zieldeckung."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind bearbeitet schriftliche subtraktion und begrenztes bündeln im belegten FSP-Ausschnitt.",
+          "criterion": "Begrenzter Anschluss an einfache schriftliche Subtraktion und Bündelung bis100 im FSP-Ausschnitt; zwei Subtrahenden, freie Verfahrenswahl und GS-Zahlenraum bis1 000 000 bleiben unbelegt.",
+          "scope_status": "domain_specific",
+          "status": "Didaktische Konkretisierung."
+        }
+      ],
+      "fsp_scope": {
+        "status": "domain_specific",
+        "summary": "Begrenzter Anschluss an einfache schriftliche Subtraktion und Bündelung bis100 im FSP-Ausschnitt; zwei Subtrahenden, freie Verfahrenswahl und GS-Zahlenraum bis1 000 000 bleiben unbelegt.",
+        "detail": "FSP 1/2 und 3/4 gemeinsam geprüft.",
+        "max_value": 100,
+        "source_ids": [
+          "Q-MA-page139_37851",
+          "Q-MA-page139_37863",
+          "Q-MA-page139_37885",
+          "Q-MA-page139_35498",
+          "Q-MA-page139_35499",
+          "Q-MA-page139_35500",
+          "Q-MA-page139_35501",
+          "Q-MA-page139_35502"
+        ],
+        "planning_rule": "Begrenzter Anschluss an einfache schriftliche Subtraktion und Bündelung bis100 im FSP-Ausschnitt; zwei Subtrahenden, freie Verfahrenswahl und GS-Zahlenraum bis1 000 000 bleiben unbelegt."
+      }
+    },
+    {
+      "id": "MA-277",
+      "subject": "Mathematik",
+      "theme": "Schriftliche Multiplikation im begrenzten Zahlenrahmen",
+      "app_area": "MA-page912_2202",
+      "status": "Begrenzter Anschluss · erster Prüfstand",
+      "gs_anchor": "GS Mathematik Kl. 4 · schriftliches Multiplizieren",
+      "fsp_anchor": "FSP Lernen · page139_37851, page139_37863, page139_37885, page139_35439, page139_35442, page139_35443",
+      "gs_learning_level": "Beherrschen",
+      "fsp_learning_level": "Einblick gewinnen / Kennen",
+      "gs_operator": "",
+      "fsp_operator": "",
+      "operator_relation": "Lernzielebene: Beherrschen (GS); FSP-Kategorie: Einblick gewinnen / Kennen. Operator nur für konkrete Zielhandlungen. Begrenzter Anschluss an einfache schriftliche Multiplikation im FSP-Ausschnitt; mehrstellige Faktoren und freie Verfahrenswahl bleiben unbelegt.",
+      "gs_target_ids": [
+        "page912_2294",
+        "page912_187309",
+        "page912_187310"
+      ],
+      "fsp_target_ids": [
+        "page139_37851",
+        "page139_37863",
+        "page139_37885",
+        "page139_35439",
+        "page139_35442",
+        "page139_35443"
+      ],
+      "source_ids": [
+        "Q-MA-page912_2294",
+        "Q-MA-page912_187309",
+        "Q-MA-page912_187310",
+        "Q-MA-page139_37851",
+        "Q-MA-page139_37863",
+        "Q-MA-page139_37885",
+        "Q-MA-page139_35439",
+        "Q-MA-page139_35442",
+        "Q-MA-page139_35443"
+      ],
+      "stage_alignment": {
+        "gs_anchor_grade": "4",
+        "gs_curriculum_band": "4",
+        "fsp_curriculum_bands": [
+          "1/2",
+          "3/4"
+        ],
+        "relation": "cross-band"
+      },
+      "content_review_required": true,
+      "app_review_message": "Begrenzter Anschluss an einfache schriftliche Multiplikation im FSP-Ausschnitt; mehrstellige Faktoren und freie Verfahrenswahl bleiben unbelegt.",
+      "shared_object_suggestion": "Schriftliche Multiplikation im begrenzten Zahlenrahmen",
+      "fine_goals": [
+        {
+          "track": "Grundschule",
+          "goal": "Das Kind bearbeitet schriftliche multiplikation im begrenzten zahlenrahmen im begrenzten Aufgabenbestand.",
+          "criterion": "Begrenzter Anschluss an einfache schriftliche Multiplikation im FSP-Ausschnitt; mehrstellige Faktoren und freie Verfahrenswahl bleiben unbelegt.",
+          "status": "Didaktische Konkretisierung; keine vollständige GS-Zieldeckung."
+        },
+        {
+          "track": "FSP Lernen",
+          "goal": "Das Kind bearbeitet schriftliche multiplikation im begrenzten zahlenrahmen im belegten FSP-Ausschnitt.",
+          "criterion": "Begrenzter Anschluss an einfache schriftliche Multiplikation im FSP-Ausschnitt; mehrstellige Faktoren und freie Verfahrenswahl bleiben unbelegt.",
+          "scope_status": "domain_specific",
+          "status": "Didaktische Konkretisierung."
+        }
+      ],
+      "fsp_scope": {
+        "status": "domain_specific",
+        "summary": "Begrenzter Anschluss an einfache schriftliche Multiplikation im FSP-Ausschnitt; mehrstellige Faktoren und freie Verfahrenswahl bleiben unbelegt.",
+        "detail": "FSP 1/2 und 3/4 gemeinsam geprüft.",
+        "max_value": 100,
+        "source_ids": [
+          "Q-MA-page139_37851",
+          "Q-MA-page139_37863",
+          "Q-MA-page139_37885",
+          "Q-MA-page139_35439",
+          "Q-MA-page139_35442",
+          "Q-MA-page139_35443"
+        ],
+        "planning_rule": "Begrenzter Anschluss an einfache schriftliche Multiplikation im FSP-Ausschnitt; mehrstellige Faktoren und freie Verfahrenswahl bleiben unbelegt."
       }
     }
   ]
