@@ -6940,7 +6940,7 @@
     "batch": "MA-296",
     "status": "resolved",
     "app_version": "1.555",
-    "commit": "82854d5e37a655b87998e33f8da6e3595a7a9ad0",
+    "commit": "fc5f954e1e16e2917f3d56fa0c52037091db41ca",
     "required_checks": [
       "Pages run for audit commit",
       "existing root/dist app bytes remain unchanged"
@@ -6987,20 +6987,36 @@
     },
     "last_batch": "MA-310",
     "root_dist_equal_expected": true,
-    "pages_run": 53262979849,
+    "pages_run": 53269229167,
     "pages_status": "success"
   },
   "latest_publication": {
     "batch": "MA-310",
-    "status": "pending_publication",
+    "status": "published_and_verified",
+    "commit": "fc5f954e1e16e2917f3d56fa0c52037091db41ca",
+    "branch": "main",
+    "pages_run": 53269229167,
+    "pages_status": "success",
     "app_changed": false,
-    "app_version": "1.555"
+    "app_version": "1.555",
+    "live_sha256": null,
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "17 GS-4-Zeilen zu Volumen und Daten/Zufall einzeln auditiert. Volumen-/Hohlmaße sowie Wahrscheinlichkeitsanforderungen bleiben begrenzte bzw. nicht belegte Anschlüsse; der Gesamt-Mathematik-Abgleich ist damit abgeschlossen.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "latest_audit_publication": {
     "batch": "MA-310",
-    "status": "pending_publication",
+    "status": "published_and_verified",
+    "commit": "fc5f954e1e16e2917f3d56fa0c52037091db41ca",
+    "branch": "main",
+    "pages_run": 53269229167,
+    "pages_status": "success",
     "app_changed": false,
-    "app_version": "1.555"
+    "app_version": "1.555",
+    "live_sha256": null,
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "17 GS-4-Zeilen zu Volumen und Daten/Zufall einzeln auditiert. Volumen-/Hohlmaße sowie Wahrscheinlichkeitsanforderungen bleiben begrenzte bzw. nicht belegte Anschlüsse; der Gesamt-Mathematik-Abgleich ist damit abgeschlossen.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "continuation_correction": {
     "batch": "MA-302",
@@ -11235,6 +11251,20 @@
       "live_sha256": null,
       "live_byte_equal_to_root_and_dist": true,
       "browser": "20 GS-4-Größenzeilen einzeln auditiert. Masse-/Tonnen- und Volumen-/Hohlmaßziele liefern in den geprüften FSP-Bändern keinen belegten Anschluss; App und Kartenbestand blieben unverändert.",
+      "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
+    },
+    {
+      "batch": "MA-310",
+      "status": "published_and_verified",
+      "commit": "fc5f954e1e16e2917f3d56fa0c52037091db41ca",
+      "branch": "main",
+      "pages_run": 53269229167,
+      "pages_status": "success",
+      "app_changed": false,
+      "app_version": "1.555",
+      "live_sha256": null,
+      "live_byte_equal_to_root_and_dist": true,
+      "browser": "17 GS-4-Zeilen zu Volumen und Daten/Zufall einzeln auditiert. Volumen-/Hohlmaße sowie Wahrscheinlichkeitsanforderungen bleiben begrenzte bzw. nicht belegte Anschlüsse; der Gesamt-Mathematik-Abgleich ist damit abgeschlossen.",
       "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
     }
   ],
