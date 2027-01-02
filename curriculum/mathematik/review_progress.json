@@ -6914,7 +6914,7 @@
     "batch": "MA-296",
     "status": "resolved",
     "app_version": "1.550",
-    "commit": "54ddc2f6f618cd41cc86b34776b51bfc720a20a6",
+    "commit": "ad2951b44d5be97fb98ef3c98a143e3ebf2198d4",
     "required_checks": [
       "Pages run for audit commit",
       "existing root/dist app bytes remain unchanged"
@@ -6960,19 +6960,37 @@
       "app_version": "1.549"
     },
     "last_batch": "MA-303",
-    "root_dist_equal_expected": true
+    "root_dist_equal_expected": true,
+    "pages_run": 53226855609,
+    "pages_status": "success"
   },
   "latest_publication": {
     "batch": "MA-303",
-    "status": "pending_publication",
+    "status": "published_and_verified",
+    "commit": "ad2951b44d5be97fb98ef3c98a143e3ebf2198d4",
+    "branch": "main",
+    "pages_run": 53226855609,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.550"
+    "app_version": "1.550",
+    "live_sha256": null,
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Drei neue Mathematik-Anschlusskarten MA-266–MA-268 integriert; 20 GS-4-Raum-und-Form-Zeilen einzeln auditiert, darunter begründete Nichtanschlüsse zu Flächeninhalt und erweiterten Vierecksanforderungen.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "latest_audit_publication": {
     "batch": "MA-303",
-    "status": "pending_publication",
+    "status": "published_and_verified",
+    "commit": "ad2951b44d5be97fb98ef3c98a143e3ebf2198d4",
+    "branch": "main",
+    "pages_run": 53226855609,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.550"
+    "app_version": "1.550",
+    "live_sha256": null,
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Drei neue Mathematik-Anschlusskarten MA-266–MA-268 integriert; 20 GS-4-Raum-und-Form-Zeilen einzeln auditiert, darunter begründete Nichtanschlüsse zu Flächeninhalt und erweiterten Vierecksanforderungen.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "continuation_correction": {
     "batch": "MA-302",
@@ -10678,6 +10696,20 @@
       "live_sha256": null,
       "live_byte_equal_to_root_and_dist": true,
       "browser": "Eine neue begrenzte Kombinatorik-Karte MA-265 integriert; Daten-/Diagramm- und Zufalls-Nichtanschlüsse bleiben dokumentiert.",
+      "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
+    },
+    {
+      "batch": "MA-303",
+      "status": "published_and_verified",
+      "commit": "ad2951b44d5be97fb98ef3c98a143e3ebf2198d4",
+      "branch": "main",
+      "pages_run": 53226855609,
+      "pages_status": "success",
+      "app_changed": true,
+      "app_version": "1.550",
+      "live_sha256": null,
+      "live_byte_equal_to_root_and_dist": true,
+      "browser": "Drei neue Mathematik-Anschlusskarten MA-266–MA-268 integriert; 20 GS-4-Raum-und-Form-Zeilen einzeln auditiert, darunter begründete Nichtanschlüsse zu Flächeninhalt und erweiterten Vierecksanforderungen.",
       "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
     }
   ]
