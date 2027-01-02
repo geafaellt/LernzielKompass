@@ -1191,7 +1191,17 @@
     ]
   },
   "publication": {
-    "status": "pending",
-    "app_version": "1.556"
+    "batch": "MA-311",
+    "status": "published_and_verified",
+    "commit": "2c9fa012cb223af724cd65d1c6c6781c523d84be",
+    "branch": "main",
+    "pages_run": 53271994439,
+    "pages_status": "success",
+    "app_changed": true,
+    "app_version": "1.556",
+    "live_sha256": "995b47a2cf642d73ae037d6129d014f6887271c50d55d761f74be215b436e1d1",
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Live 33 geänderte oder neue Karten einschließlich MA-006, MA-255 bis MA-273 und MA-275 bis MA-287 bis zur Planung geprüft. Nach Zeitüberschreitung beim ersten Abruf vollständig geladen.",
+    "source_limit": "Amtliche HTML-Fassungen geprüft, keine neue PDF-Sichtprüfung."
   }
 }
