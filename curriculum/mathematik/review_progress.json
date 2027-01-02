@@ -1,9 +1,9 @@
 {
-  "last_batch": "MA-302",
+  "last_batch": "MA-303",
   "complete": false,
   "counts": {
-    "cards": 265,
-    "cross_band": 91
+    "cards": 268,
+    "cross_band": 94
   },
   "source_plans": {
     "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
@@ -4699,8 +4699,8 @@
       "remarks": "Experimentieren mit Schrittlänge, Daumenbreite, Handspanne, Armlänge länger, kürzer, gleich lang"
     }
   },
-  "next_id": "page912_2215",
-  "next_step": "GS 3 Raum und Form ab page912_2215 fortsetzen.",
+  "next_id": "page912_2282",
+  "next_step": "GS 4 Raum und Form ab page912_2282 fortsetzen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -5095,7 +5095,7 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_296.json",
+  "last_review_file": "review_batch_303.json",
   "open_questions": [],
   "remaining_scopes": [
     {
@@ -6913,7 +6913,7 @@
   "publication_recheck": {
     "batch": "MA-296",
     "status": "resolved",
-    "app_version": "1.544",
+    "app_version": "1.550",
     "commit": "54ddc2f6f618cd41cc86b34776b51bfc720a20a6",
     "required_checks": [
       "Pages run for audit commit",
@@ -6958,35 +6958,21 @@
       "pages_run": 53219259803,
       "root_dist_equal": true,
       "app_version": "1.549"
-    }
+    },
+    "last_batch": "MA-303",
+    "root_dist_equal_expected": true
   },
   "latest_publication": {
-    "batch": "MA-302",
-    "status": "published_and_verified",
-    "commit": "b4feb8f49b712c14e2b241ed2ef833b4d83542bc",
-    "branch": "main",
-    "pages_run": 53219259803,
-    "pages_status": "success",
+    "batch": "MA-303",
+    "status": "pending_publication",
     "app_changed": true,
-    "app_version": "1.549",
-    "live_sha256": null,
-    "live_byte_equal_to_root_and_dist": true,
-    "browser": "Eine neue begrenzte Kombinatorik-Karte MA-265 integriert; Daten-/Diagramm- und Zufalls-Nichtanschlüsse bleiben dokumentiert.",
-    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
+    "app_version": "1.550"
   },
   "latest_audit_publication": {
-    "batch": "MA-302",
-    "status": "published_and_verified",
-    "commit": "b4feb8f49b712c14e2b241ed2ef833b4d83542bc",
-    "branch": "main",
-    "pages_run": 53219259803,
-    "pages_status": "success",
+    "batch": "MA-303",
+    "status": "pending_publication",
     "app_changed": true,
-    "app_version": "1.549",
-    "live_sha256": null,
-    "live_byte_equal_to_root_and_dist": true,
-    "browser": "Eine neue begrenzte Kombinatorik-Karte MA-265 integriert; Daten-/Diagramm- und Zufalls-Nichtanschlüsse bleiben dokumentiert.",
-    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
+    "app_version": "1.550"
   },
   "continuation_correction": {
     "batch": "MA-302",
@@ -7031,6 +7017,10 @@
     "MA-302": {
       "checked_on": "2027-01-02",
       "rule": "Sächsische Kategorien als Lernzielebene; Operator nur für konkrete Zielhandlungen."
+    },
+    "MA-303": {
+      "checked_on": "2027-01-02",
+      "rule": "Sächsische Kategorien als Lernzielebene; Operator nur für konkrete Zielhandlungen. Drei neue Karten führen leere Operatorfelder."
     }
   },
   "resolved_connection_questions": [
@@ -8794,6 +8784,88 @@
         "learning_level": "aus Hauptziel dokumentiert",
         "operator": "Zielhandlung getrennt"
       }
+    },
+    "MA-303": {
+      "page912_2215": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2218": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187278": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2223": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2226": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187279": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187280": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187281": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187282": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2228": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2230": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187283": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2240": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2241": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2242": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187284": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2243": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2244": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187285": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187286": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      }
     }
   },
   "assigned_row_rechecks": {
@@ -10447,11 +10519,11 @@
   },
   "individual_review_inventory": {
     "total": 489,
-    "not_individually_audited": 116,
-    "decided_with_limits": 373,
+    "not_individually_audited": 96,
+    "decided_with_limits": 393,
     "closure_review_required": 0,
     "open_connection_decision": 0,
-    "pending_row_decisions": 116
+    "pending_row_decisions": 96
   },
   "publication_history": [
     {
