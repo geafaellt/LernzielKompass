@@ -1,9 +1,9 @@
 {
-  "last_batch": "MA-310",
+  "last_batch": "MA-311",
   "complete": true,
   "counts": {
-    "cards": 277,
-    "cross_band": 108
+    "cards": 286,
+    "cross_band": 94
   },
   "source_plans": {
     "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
@@ -4723,10 +4723,959 @@
       "area": "Lernbereich 3: Größen und Messen",
       "operator": null,
       "version": "2026"
+    },
+    "page912_2089": {
+      "id": "page912_2089",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "3",
+      "level": 1,
+      "operator": "Beherrschen",
+      "parent_target_id": "page912_2089",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2089",
+      "target": "Beherrschen der Grundaufgaben der Multiplikation und Division",
+      "remarks": "arithmetische Basisfakten"
+    },
+    "page912_187222": {
+      "id": "page912_187222",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "3",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2089",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187222",
+      "target": "automatisiertes Lösen",
+      "remarks": "Lern- und Übungssoftware ⇒ Medienbildung"
+    },
+    "page912_2090": {
+      "id": "page912_2090",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "3",
+      "level": 1,
+      "operator": "Einblick gewinnen",
+      "parent_target_id": "page912_2090",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2090",
+      "target": "Einblick gewinnen in Beziehungen zwischen den Rechenoperationen",
+      "remarks": "Operationsverständnis"
+    },
+    "page912_2093": {
+      "id": "page912_2093",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "3",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2090",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2093",
+      "target": "Finden und Erklären von Rechenvorteilen und Rechenfehlern",
+      "remarks": ""
+    },
+    "page139_35449": {
+      "id": "page139_35449",
+      "area_id": "MA-page139_35416",
+      "area": "Lernbereich 1: Einer braucht den anderen",
+      "grade": "3/4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page139_35439",
+      "version": "2019",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35449",
+      "target": "Rechenhandlungen mit Hilfe digitaler Medien",
+      "remarks": "Arbeit mit Lern- und Übungssoftware"
+    },
+    "page912_2109": {
+      "id": "page912_2109",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "3",
+      "level": 1,
+      "operator": "Kennen",
+      "parent_target_id": "page912_2109",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2109",
+      "target": "Kennen des Analysierens und Mathematisierens von Texten und Spielen",
+      "remarks": ""
+    },
+    "page912_187227": {
+      "id": "page912_187227",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "3",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2109",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187227",
+      "target": "Erstellen von Lösungsansätzen",
+      "remarks": "Sachaufgaben einfache funktionale Beziehungen in Tabellen darstellen ➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
+    },
+    "page912_187229": {
+      "id": "page912_187229",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "3",
+      "level": 3,
+      "operator": "",
+      "parent_target_id": "page912_2109",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187229",
+      "target": "Skizzieren von Sachverhalten",
+      "remarks": ""
+    },
+    "page912_187230": {
+      "id": "page912_187230",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "3",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2109",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187230",
+      "target": "Realisieren von Lösungsplänen",
+      "remarks": ""
+    },
+    "page912_187231": {
+      "id": "page912_187231",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "3",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2109",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187231",
+      "target": "Interpretieren und Reflektieren von Ergebnissen",
+      "remarks": ""
+    },
+    "page912_187232": {
+      "id": "page912_187232",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "3",
+      "level": 3,
+      "operator": "",
+      "parent_target_id": "page912_2109",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187232",
+      "target": "Einordnen und Werten von Lösung und Lösungsweg",
+      "remarks": ""
+    },
+    "page912_187233": {
+      "id": "page912_187233",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "3",
+      "level": 3,
+      "operator": "",
+      "parent_target_id": "page912_2109",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187233",
+      "target": "Diskutieren von Lösungs­wegen",
+      "remarks": ""
+    },
+    "page139_35510": {
+      "id": "page139_35510",
+      "area_id": "MA-page139_35418",
+      "area": "Lernbereich 3: Natur entdecken und erleben",
+      "grade": "3/4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page139_35504",
+      "version": "2019",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35510",
+      "target": "Rückschau auf den gesamten Lösungsweg und Formulieren der Antwort",
+      "remarks": "Vergleichen mit Erfahrungswerten Prüfen des Lösungsansatzes Prüfen des Ergebnisses durch bekannte Kontrollverfahren"
+    },
+    "page912_187234": {
+      "id": "page912_187234",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "3",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2109",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187234",
+      "target": "Erkennen und Beschreiben von Zahlenspielen und Rechenstrategien",
+      "remarks": "Internetrecherche Lern- und Übungssoftware, interaktive Knobelaufgaben ⇒ Medienbildung"
+    },
+    "page912_187235": {
+      "id": "page912_187235",
+      "area_id": "MA-page912_1999",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "3",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2109",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187235",
+      "target": "Beschreiben und Demonstrieren von Lösungsstrategien für Denk-, Scherz- und Legespiele",
+      "remarks": "Lösungswege ausprobieren Spielanweisungen formulieren ⇒ Sozialkompetenz"
+    },
+    "page912_2117": {
+      "id": "page912_2117",
+      "area_id": "MA-page912_2000",
+      "area": "Lernbereich 3: Größen und Messen",
+      "grade": "3",
+      "level": 1,
+      "operator": "Beherrschen",
+      "parent_target_id": "page912_2117",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2117",
+      "target": "Beherrschen des Umgangs mit der Größe Länge in Alltagssituationen",
+      "remarks": ""
+    },
+    "page912_2118": {
+      "id": "page912_2118",
+      "area_id": "MA-page912_2000",
+      "area": "Lernbereich 3: Größen und Messen",
+      "grade": "3",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2117",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2118",
+      "target": "Erfassen, Vergleichen, Ordnen und Darstellen von Längen",
+      "remarks": "direktes und indirektes Vergleichen"
+    },
+    "page912_187242": {
+      "id": "page912_187242",
+      "area_id": "MA-page912_2000",
+      "area": "Lernbereich 3: Größen und Messen",
+      "grade": "3",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2117",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187242",
+      "target": "sachadäquates Messen von Längen",
+      "remarks": "Messrad ⇒ Medienbildung"
+    },
+    "page912_187245": {
+      "id": "page912_187245",
+      "area_id": "MA-page912_2000",
+      "area": "Lernbereich 3: Größen und Messen",
+      "grade": "3",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2117",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187245",
+      "target": "Lösen von Sachaufgaben und Rechnen mit Längen in Sachsituationen unter Nutzung von Skizzen",
+      "remarks": ""
+    },
+    "page912_187237": {
+      "id": "page912_187237",
+      "area_id": "MA-page912_2000",
+      "area": "Lernbereich 3: Größen und Messen",
+      "grade": "3",
+      "level": 3,
+      "operator": "",
+      "parent_target_id": "page912_2117",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187237",
+      "target": "Kilometer",
+      "remarks": ""
+    },
+    "page912_187243": {
+      "id": "page912_187243",
+      "area_id": "MA-page912_2000",
+      "area": "Lernbereich 3: Größen und Messen",
+      "grade": "3",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2117",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187243",
+      "target": "Aufbauen von Stützpunktvorstellungen und Stützpunktwissen zur Länge Kilometer",
+      "remarks": "typischer Repräsentant: 1 km-Punkt von der eigenen Schule entfernt"
+    },
+    "page912_2132": {
+      "id": "page912_2132",
+      "area_id": "MA-page912_2000",
+      "area": "Lernbereich 3: Größen und Messen",
+      "grade": "3",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2117",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2132",
+      "target": "Verwenden des Fachbegriffs: Kilometer (km)",
+      "remarks": ""
+    },
+    "page139_35519": {
+      "id": "page139_35519",
+      "area_id": "MA-page139_35418",
+      "area": "Lernbereich 3: Natur entdecken und erleben",
+      "grade": "3/4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page139_35511",
+      "version": "2019",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_35519",
+      "target": "Erfahrungen mit der Einheit Kilometer (km)",
+      "remarks": "Schaffen von Größenvorstellungen durch typische Repräsentanten in der Umgebung: Schulweg, Weg zur Einkaufseinrichtung, Weg zum Sportplatz keine Umwandlungen"
+    },
+    "page912_187248": {
+      "id": "page912_187248",
+      "area_id": "MA-page912_2000",
+      "area": "Lernbereich 3: Größen und Messen",
+      "grade": "3",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_187247",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187248",
+      "target": "Erfassen, Vergleichen, Ordnen, Darstellen und Schätzen von Zeitspannen",
+      "remarks": "direktes und indirektes Vergleichen"
+    },
+    "page912_187250": {
+      "id": "page912_187250",
+      "area_id": "MA-page912_2000",
+      "area": "Lernbereich 3: Größen und Messen",
+      "grade": "3",
+      "level": 3,
+      "operator": "",
+      "parent_target_id": "page912_187247",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187250",
+      "target": "Sekunden- und Minutengenauigkeit",
+      "remarks": ""
+    },
+    "page912_187255": {
+      "id": "page912_187255",
+      "area_id": "MA-page912_2000",
+      "area": "Lernbereich 3: Größen und Messen",
+      "grade": "3",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_187247",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187255",
+      "target": "Lösen von Sachaufgaben und Rechnen mit Zeitspannen in Sachsituationen unter Nutzung von Tabellen, Skizzen und Diagrammen",
+      "remarks": "⇒ Medienbildung ⇒ Werteorientierung"
+    },
+    "page912_187240": {
+      "id": "page912_187240",
+      "area_id": "MA-page912_2000",
+      "area": "Lernbereich 3: Größen und Messen",
+      "grade": "3",
+      "level": 3,
+      "operator": "",
+      "parent_target_id": "page912_2117",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187240",
+      "target": "in Kommaschreibweise",
+      "remarks": ""
+    },
+    "page912_187268": {
+      "id": "page912_187268",
+      "area_id": "MA-page912_2001",
+      "area": "Lernbereich 4: Daten und Zufall",
+      "grade": "3",
+      "level": 1,
+      "operator": "Kennen",
+      "parent_target_id": "page912_187268",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187268",
+      "target": "Kennen kombinatorischer Denkweisen",
+      "remarks": ""
+    },
+    "page912_187269": {
+      "id": "page912_187269",
+      "area_id": "MA-page912_2001",
+      "area": "Lernbereich 4: Daten und Zufall",
+      "grade": "3",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_187268",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187269",
+      "target": "Beschreiben und Vergleichen von Lösungsstrategien",
+      "remarks": "Strategien und Darstellungen anhand von eigenen Lösungen erarbeiten"
+    },
+    "page912_2215": {
+      "id": "page912_2215",
+      "area_id": "MA-page912_2201",
+      "area": "Lernbereich 1: Raum und Form",
+      "grade": "4",
+      "level": 1,
+      "operator": "Anwenden",
+      "parent_target_id": "page912_2215",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2215",
+      "target": "Anwenden des Wissens über Lagebeziehungen auf Möglichkeiten zur gedanklichen Orientierung und des Operierens im Raum",
+      "remarks": ""
+    },
+    "page912_2218": {
+      "id": "page912_2218",
+      "area_id": "MA-page912_2201",
+      "area": "Lernbereich 1: Raum und Form",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2215",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2218",
+      "target": "Erstellen von Wegeskizzen",
+      "remarks": "Schätzen von Entfernungen ➔ LB Größen und Messen ➔ SU, Kl. 4"
+    },
+    "page139_37794": {
+      "id": "page139_37794",
+      "area_id": "MA-page139_37741",
+      "area": "Lernbereich 1: Jeder ist etwas Besonderes",
+      "grade": "1/2",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page139_37779",
+      "version": "2019",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139#page139_37794",
+      "target": "gedankliche Orientierung im Raum",
+      "remarks": "Entwickeln der Fähigkeit zum räumlichen Denken Fantasiereisen"
+    },
+    "page912_2228": {
+      "id": "page912_2228",
+      "area_id": "MA-page912_2201",
+      "area": "Lernbereich 1: Raum und Form",
+      "grade": "4",
+      "level": 1,
+      "operator": "Anwenden",
+      "parent_target_id": "page912_2228",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2228",
+      "target": "Anwenden des Wissens über lineare und ebene Figuren",
+      "remarks": ""
+    },
+    "page912_2230": {
+      "id": "page912_2230",
+      "area_id": "MA-page912_2201",
+      "area": "Lernbereich 1: Raum und Form",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2228",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2230",
+      "target": "Systematisieren von Vierecken",
+      "remarks": "Haus der Vierecke auch Drachenviereck und Raute"
+    },
+    "page912_187283": {
+      "id": "page912_187283",
+      "area_id": "MA-page912_2201",
+      "area": "Lernbereich 1: Raum und Form",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2228",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187283",
+      "target": "Klassifizieren von Vierecken",
+      "remarks": ""
+    },
+    "page912_2240": {
+      "id": "page912_2240",
+      "area_id": "MA-page912_2201",
+      "area": "Lernbereich 1: Raum und Form",
+      "grade": "4",
+      "level": 1,
+      "operator": "Beherrschen",
+      "parent_target_id": "page912_2240",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2240",
+      "target": "Beherrschen des Zeichnens linearer und ebener Figuren",
+      "remarks": ""
+    },
+    "page912_2241": {
+      "id": "page912_2241",
+      "area_id": "MA-page912_2201",
+      "area": "Lernbereich 1: Raum und Form",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2240",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2241",
+      "target": "Zeichnen von Kreisen, Dreiecken, Vierecken in entsprechenden Mustern",
+      "remarks": "Genauigkeit, Sorgfalt Muster erkennen, fortsetzen, systematisch verändern Spiegelung von Kreismustern ➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
+    },
+    "page912_2243": {
+      "id": "page912_2243",
+      "area_id": "MA-page912_2201",
+      "area": "Lernbereich 1: Raum und Form",
+      "grade": "4",
+      "level": 1,
+      "operator": "Kennen",
+      "parent_target_id": "page912_2243",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2243",
+      "target": "Kennen von Möglichkeiten des Ermittelns von Flächeninhalt und Umfang ebener Figuren",
+      "remarks": ""
+    },
+    "page912_187287": {
+      "id": "page912_187287",
+      "area_id": "MA-page912_2201",
+      "area": "Lernbereich 1: Raum und Form",
+      "grade": "4",
+      "level": 3,
+      "operator": "",
+      "parent_target_id": "page912_2243",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187287",
+      "target": "Vergleichen, Messen und Berechnen des Umfangs",
+      "remarks": "➔ LB Größen und Messen ➔ LB Zahl und Operation"
+    },
+    "page912_2246": {
+      "id": "page912_2246",
+      "area_id": "MA-page912_2201",
+      "area": "Lernbereich 1: Raum und Form",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2243",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2246",
+      "target": "Schätzen von Flächeninhalten und Umfängen",
+      "remarks": "Stützpunktvorstellungen nutzen"
+    },
+    "page912_2247": {
+      "id": "page912_2247",
+      "area_id": "MA-page912_2201",
+      "area": "Lernbereich 1: Raum und Form",
+      "grade": "4",
+      "level": 1,
+      "operator": "Anwenden",
+      "parent_target_id": "page912_2247",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2247",
+      "target": "Anwenden des Wissens über geometrische Körper",
+      "remarks": ""
+    },
+    "page912_2248": {
+      "id": "page912_2248",
+      "area_id": "MA-page912_2201",
+      "area": "Lernbereich 1: Raum und Form",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2247",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2248",
+      "target": "Skizzieren von Körpern in Schrägbilddarstellungen",
+      "remarks": "Rasterpapier, Kästchenpapier mit Verkürzungsfaktor Dreitafelprojektion mit der Schattenbox"
+    },
+    "page912_2252": {
+      "id": "page912_2252",
+      "area_id": "MA-page912_2201",
+      "area": "Lernbereich 1: Raum und Form",
+      "grade": "4",
+      "level": 1,
+      "operator": "Anwenden",
+      "parent_target_id": "page912_2252",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2252",
+      "target": "Anwenden des Wissens über Ornamente auf Parkettierungen",
+      "remarks": ""
+    },
+    "page912_187291": {
+      "id": "page912_187291",
+      "area_id": "MA-page912_2201",
+      "area": "Lernbereich 1: Raum und Form",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2252",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187291",
+      "target": "Entwickeln, Beschreiben, Fortsetzen und Verändern von Parkettierungen",
+      "remarks": "symmetrische Figuren herstellen auch Fehlersuche ➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang ⇒ Medienbildung"
+    },
+    "page912_2255": {
+      "id": "page912_2255",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 1,
+      "operator": "Anwenden",
+      "parent_target_id": "page912_2255",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2255",
+      "target": "Anwenden des Wissens über Zahldarstellungen im Zahlenraum bis 1 000 000 und darüber hinaus",
+      "remarks": ""
+    },
+    "page912_2256": {
+      "id": "page912_2256",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2255",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2256",
+      "target": "Erkennen von Zahlen in der Umwelt in ihrer Bedeutungsvielfalt",
+      "remarks": "Lebensweltbezug, ganzheitliche Zugänge Recherche, Präsentation und Auswertung von Informationen mit mathematischen Inhalten"
+    },
+    "page912_187292": {
+      "id": "page912_187292",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 3,
+      "operator": "",
+      "parent_target_id": "page912_2255",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187292",
+      "target": "Lesen und Sprechen von Zahlen",
+      "remarks": ""
+    },
+    "page912_187293": {
+      "id": "page912_187293",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 3,
+      "operator": "",
+      "parent_target_id": "page912_2255",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187293",
+      "target": "Schreiben von Zahlen",
+      "remarks": ""
+    },
+    "page912_2257": {
+      "id": "page912_2257",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2255",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2257",
+      "target": "Erfassen und Darstellen des erweiterten Zahlenraums",
+      "remarks": "Technik des Annäherns durch schrittweise Vergrößerung ausgehend von einer vertrauten Zehnerpotenz, Proportionalität ➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
+    },
+    "page912_187294": {
+      "id": "page912_187294",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 3,
+      "operator": "",
+      "parent_target_id": "page912_2255",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187294",
+      "target": "Bilden, Zerlegen und Darstellen von Zahlen",
+      "remarks": ""
+    },
+    "page912_2282": {
+      "id": "page912_2282",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 1,
+      "operator": "Anwenden",
+      "parent_target_id": "page912_2282",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2282",
+      "target": "Anwenden des Wissens über die Struktur des dekadischen Positionssystems und des Prinzips der Zahlbildung im Zahlenraum bis 1 000 000",
+      "remarks": "Stellenwertverständnis"
+    },
+    "page912_2283": {
+      "id": "page912_2283",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2282",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2283",
+      "target": "Darstellen von Zahlen im dekadischen Positionssystem",
+      "remarks": ""
+    },
+    "page912_187301": {
+      "id": "page912_187301",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 3,
+      "operator": "",
+      "parent_target_id": "page912_2282",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187301",
+      "target": "Bündelungsprinzip",
+      "remarks": "mentales, dekadisches Bündeln"
+    },
+    "page912_187302": {
+      "id": "page912_187302",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 3,
+      "operator": "",
+      "parent_target_id": "page912_2282",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187302",
+      "target": "Stellenwertprinzip",
+      "remarks": "Erweitern der Stellenwerttafel Stellen verändern und die Folgen für den Wert der Zahl beschreiben Bedeutung der Null"
+    },
+    "page912_2288": {
+      "id": "page912_2288",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 1,
+      "operator": "Übertragen",
+      "parent_target_id": "page912_2288",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2288",
+      "target": "Übertragen des Wissens über die Rechenopera­tionen auf den Zahlenraum bis 1 000 000",
+      "remarks": "Operationsverständnis"
+    },
+    "page912_2289": {
+      "id": "page912_2289",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2288",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2289",
+      "target": "Nutzen von Analogieaufgaben, Grundaufgaben",
+      "remarks": "in den erweiterten Zahlenraum übertragen"
+    },
+    "page912_2290": {
+      "id": "page912_2290",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2288",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2290",
+      "target": "Nutzen von Rechengesetzen",
+      "remarks": "Kommutativ-, Distributiv-, Assoziativgesetz Klammerregel"
+    },
+    "page912_187303": {
+      "id": "page912_187303",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2288",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187303",
+      "target": "Beschreiben, Vergleichen, Bewerten unterschiedlicher Rechenwege und Rechenvorteile",
+      "remarks": "⇒ Medienbildung"
+    },
+    "page912_2293": {
+      "id": "page912_2293",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2291",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2293",
+      "target": "Subtrahieren von bis zu zwei Subtrahenden",
+      "remarks": ""
+    },
+    "page912_187307": {
+      "id": "page912_187307",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2291",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187307",
+      "target": "Erklären des Bündelns und Entbündelns",
+      "remarks": ""
+    },
+    "page912_2294": {
+      "id": "page912_2294",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 1,
+      "operator": "Beherrschen",
+      "parent_target_id": "page912_2294",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2294",
+      "target": "Beherrschen des schriftlichen Verfahrens der Multiplikation im Zahlenraum bis 1 000 000",
+      "remarks": "Rechenverfahren"
+    },
+    "page912_187309": {
+      "id": "page912_187309",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2294",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187309",
+      "target": "Multiplizieren von mehrstelligem ersten Faktor mit bis zu dreistelligem zweitem Faktor",
+      "remarks": ""
+    },
+    "page912_187318": {
+      "id": "page912_187318",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 1,
+      "operator": "Anwenden",
+      "parent_target_id": "page912_187318",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187318",
+      "target": "Anwenden des Wissens über das Analysieren und Mathematisieren von Texten",
+      "remarks": ""
+    },
+    "page912_187320": {
+      "id": "page912_187320",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_187318",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187320",
+      "target": "Untersuchen und Darstellen von funktionalen Beziehungen",
+      "remarks": "Tabellen, Diagramme, Skizzen als Bearbeitungshilfen nutzen einfache Maßstäbe 1 cm auf der Karte entspricht z. B. 1 m (1 : 100), 10 m (1 : 1000) oder 1 km (1 : 100 000) in der Wirklichkeit. ➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang ➔ LB Größen und Messen ➔ SU, Kl. 4, LB 5"
+    },
+    "page912_187321": {
+      "id": "page912_187321",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_187318",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187321",
+      "target": "Lösen von Sachaufgaben zu funktionalen Zusammenhängen",
+      "remarks": "figurierte Zahlen Wie viele Punkte sind im x-ten Bild? Menge-Peis, Zeit-Herzschlag ➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
+    },
+    "page912_187297": {
+      "id": "page912_187297",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 3,
+      "operator": "",
+      "parent_target_id": "page912_2267",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187297",
+      "target": "Vorgänger und Nachfolger, Nachbarzehner, -hunderter, -tausender, -zehntausender, -hunderttausender",
+      "remarks": "fortschreitende Verfeinerung: Zahlenstrahl unter der Lupe"
+    },
+    "page912_187299": {
+      "id": "page912_187299",
+      "area_id": "MA-page912_2202",
+      "area": "Lernbereich 2: Zahl und Operation",
+      "grade": "4",
+      "level": 3,
+      "operator": "",
+      "parent_target_id": "page912_2267",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187299",
+      "target": "das Doppelte, die Hälfte",
+      "remarks": ""
+    },
+    "page912_2340": {
+      "id": "page912_2340",
+      "area_id": "MA-page912_2204",
+      "area": "Lernbereich 4: Daten und Zufall",
+      "grade": "4",
+      "level": 1,
+      "operator": "Anwenden",
+      "parent_target_id": "page912_2340",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2340",
+      "target": "Anwenden des Wissens über das Sammeln und Darstellen von Daten",
+      "remarks": ""
+    },
+    "page912_187345": {
+      "id": "page912_187345",
+      "area_id": "MA-page912_2204",
+      "area": "Lernbereich 4: Daten und Zufall",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2340",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187345",
+      "target": "Einholen, Auswerten und Dokumentieren von Daten",
+      "remarks": "Umfragen"
+    },
+    "page912_187344": {
+      "id": "page912_187344",
+      "area_id": "MA-page912_2204",
+      "area": "Lernbereich 4: Daten und Zufall",
+      "grade": "4",
+      "level": 1,
+      "operator": "Anwenden",
+      "parent_target_id": "page912_187344",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187344",
+      "target": "Anwenden des Wissens über das Interpretieren von Tabellen und Diagrammen",
+      "remarks": ""
+    },
+    "page912_187349": {
+      "id": "page912_187349",
+      "area_id": "MA-page912_2204",
+      "area": "Lernbereich 4: Daten und Zufall",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_187344",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187349",
+      "target": "Stellen von Fragen zur Datenerhebung und fehlenden Informationen",
+      "remarks": ""
+    },
+    "page912_2310": {
+      "id": "page912_2310",
+      "area_id": "MA-page912_2203",
+      "area": "Lernbereich 3: Größen und Messen",
+      "grade": "4",
+      "level": 1,
+      "operator": "Anwenden",
+      "parent_target_id": "page912_2310",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2310",
+      "target": "Anwenden des Wissens über die Größen Geld, Länge und Zeit in Alltagssituationen",
+      "remarks": ""
+    },
+    "page912_2311": {
+      "id": "page912_2311",
+      "area_id": "MA-page912_2203",
+      "area": "Lernbereich 3: Größen und Messen",
+      "grade": "4",
+      "level": 2,
+      "operator": "",
+      "parent_target_id": "page912_2310",
+      "version": "2026",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2311",
+      "target": "Lösen von und Rechnen in komplexen Sachsituationen",
+      "remarks": "Reiseplanungen, Preistafeln, Fahrpläne und Wanderkarten ⇒ Bildung für nachhaltige Entwicklung ⇒ Werteorientierung"
     }
   },
   "next_id": null,
-  "next_step": "Gesamter Mathematik-Abgleich GS/FSP Klassen 1–4 abgeschlossen; keine offenen Zeilen.",
+  "next_step": "Abgeschlossen. Bei Lehrplanänderungen die betroffenen Zeilen neu prüfen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -5121,7 +6070,7 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_310.json",
+  "last_review_file": "review_batch_311.json",
   "open_questions": [],
   "remaining_scopes": [
     {
@@ -6272,7 +7221,41 @@
     "page912_187211",
     "page912_187127",
     "page912_187138",
-    "page912_187146"
+    "page912_187146",
+    "page912_2098",
+    "page912_187225",
+    "page912_187226",
+    "page912_187228",
+    "page912_187236",
+    "page912_187238",
+    "page912_187239",
+    "page912_187241",
+    "page912_187244",
+    "page912_187249",
+    "page912_187251",
+    "page912_187254",
+    "page912_187256",
+    "page912_187271",
+    "page912_187272",
+    "page912_2242",
+    "page912_187284",
+    "page912_2245",
+    "page912_2249",
+    "page912_187290",
+    "page912_2253",
+    "page912_2284",
+    "page912_187304",
+    "page912_187305",
+    "page912_187306",
+    "page912_187308",
+    "page912_187310",
+    "page912_187319",
+    "page912_187347",
+    "page912_187348",
+    "page912_187354",
+    "page912_187355",
+    "page912_187356",
+    "page912_187358"
   ],
   "inventory_scope": {
     "gs_blocks": [
@@ -6332,11 +7315,6 @@
       "version": "2019",
       "kind": "stage_goals",
       "grade": "3/4"
-    },
-    "MA-301": {
-      "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
-      "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139",
-      "finding": "FSP 1/2 und 3/4 Pflichtbereiche belegen Währung, Länge und Zeit; Massebelege erschienen nur in späterem 5/6-Material und wurden nicht verwendet."
     }
   },
   "fsp_scope_policy": {
@@ -10968,6 +11946,845 @@
       "cards": [],
       "status": "no_direct_connection",
       "remaining_scope": "Kein Ausschluss allein wegen des Zahlenraums. Die inhaltlichen Teilanschlüsse bleiben erhalten. Keine aktive Fachwortpflicht aus dem bloßen Gebrauch einer Schätzstrategie ableiten."
+    },
+    "page912_2089": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-255",
+        "MA-257"
+      ],
+      "remaining_scope": "35443 und 35441 sichern Grundaufgaben und Umkehrung ohne Automatisierung. MA-255 FSP 3/4 Kennen (page139_35439, page139_35443, page139_35441). Nur kleines Einmaleins und zugehörige Umkehrung ohne Division durch null. Keine Automatisierung im FSP voraussetzen. Keine schriftliche Rechnung. MA-257 FSP 3/4 Kennen (page139_35439, page139_35443, page139_35449). Nur kleines Einmaleins. Software erscheint beiderseits als Bemerkung. Kein bestimmtes Medium vorgegeben und keine Automatisierung im FSP belegt."
+    },
+    "page912_187222": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-255",
+        "MA-257"
+      ],
+      "remaining_scope": "35449 digitale Medien, Software in beiden Bemerkungen. 35444 ist Teilbarkeit. Automatisierung bleibt GS-Anforderung. MA-255 FSP 3/4 Kennen (page139_35439, page139_35443, page139_35441). Nur kleines Einmaleins und zugehörige Umkehrung ohne Division durch null. Keine Automatisierung im FSP voraussetzen. Keine schriftliche Rechnung. MA-257 FSP 3/4 Kennen (page139_35439, page139_35443, page139_35449). Nur kleines Einmaleins. Software erscheint beiderseits als Bemerkung. Kein bestimmtes Medium vorgegeben und keine Automatisierung im FSP belegt."
+    },
+    "page912_2090": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-256"
+      ],
+      "remaining_scope": "Beziehungen über Umkehrung und Lösungswege nach 35442/35447. MA-256 FSP 3/4 Kennen (page139_35439, page139_35442, page139_35447). Didaktische Eingrenzung auf restfreie Umkehrungen des kleinen Einmaleins mit Divisor ungleich null. Kontrolle bei Division, keine allgemeine Fehlererklärung oder schriftliche Probe."
+    },
+    "page912_2093": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-256"
+      ],
+      "remaining_scope": "35442 und 35447 stützen den Vorteil der Rückrechnung. Kein allgemeines Erklären von Fehlern. MA-256 FSP 3/4 Kennen (page139_35439, page139_35442, page139_35447). Didaktische Eingrenzung auf restfreie Umkehrungen des kleinen Einmaleins mit Divisor ungleich null. Kontrolle bei Division, keine allgemeine Fehlererklärung oder schriftliche Probe."
+    },
+    "page912_2098": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35447 betrifft Divisionskontrolle. Kein eigener Beleg für die Kontrolle des schriftlichen Multiplikationsverfahrens. 35503 steht im Subtraktionskontext."
+    },
+    "page912_187225": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "Überschlag bei schriftlicher Multiplikation durch 35447 und 35503 nicht gesichert."
+    },
+    "page912_187226": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "Die Umkehrung bei Division in 35447 belegt keine schriftliche Multiplikationsprobe."
+    },
+    "page912_2109": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-258",
+        "MA-259"
+      ],
+      "remaining_scope": "35504 und 35571 trennen Sachverhalte vom gewählten Wahlbereich Zahlenzauberei. MA-258 FSP 3/4 Einblick gewinnen (page139_35504, page139_35508, page139_35509, page139_35510). Einfache Sachverhalte ohne eigenständige Rechnung. Skizze nur als Bemerkung zu 35509. Keine allgemeine Diskussion, Bewertung oder Vermutung zur Lösbarkeit voraussetzen. MA-259 FSP 3/4 Kennen (page139_35571, page139_35580). Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Nur der gemeinsame Ausschnitt Denkspiel mit eigener Strategie. Kein allgemeiner Spielentwurf, keine Demonstrationspflicht und keine Rechenvorgabe."
+    },
+    "page912_187227": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-258"
+      ],
+      "remaining_scope": "35508/35509 tragen die Auswahl relevanter Angaben und Ansätze. MA-258 FSP 3/4 Einblick gewinnen (page139_35504, page139_35508, page139_35509, page139_35510). Einfache Sachverhalte ohne eigenständige Rechnung. Skizze nur als Bemerkung zu 35509. Keine allgemeine Diskussion, Bewertung oder Vermutung zur Lösbarkeit voraussetzen."
+    },
+    "page912_187228": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35509 sichert kein ausdrückliches Vermuten über Lösbarkeit und Lösung."
+    },
+    "page912_187229": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-258"
+      ],
+      "remaining_scope": "Skizzieren nur als Bemerkung zu 35509. MA-258 FSP 3/4 Einblick gewinnen (page139_35504, page139_35508, page139_35509, page139_35510). Einfache Sachverhalte ohne eigenständige Rechnung. Skizze nur als Bemerkung zu 35509. Keine allgemeine Diskussion, Bewertung oder Vermutung zur Lösbarkeit voraussetzen."
+    },
+    "page912_187230": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-258"
+      ],
+      "remaining_scope": "35509/35510 stützen den einfachen Weg zur Antwort, keinen beliebigen Planvollzug. MA-258 FSP 3/4 Einblick gewinnen (page139_35504, page139_35508, page139_35509, page139_35510). Einfache Sachverhalte ohne eigenständige Rechnung. Skizze nur als Bemerkung zu 35509. Keine allgemeine Diskussion, Bewertung oder Vermutung zur Lösbarkeit voraussetzen."
+    },
+    "page912_187231": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-258"
+      ],
+      "remaining_scope": "35510 Rückschau und Antwort, keine vollständige Interpretation. MA-258 FSP 3/4 Einblick gewinnen (page139_35504, page139_35508, page139_35509, page139_35510). Einfache Sachverhalte ohne eigenständige Rechnung. Skizze nur als Bemerkung zu 35509. Keine allgemeine Diskussion, Bewertung oder Vermutung zur Lösbarkeit voraussetzen."
+    },
+    "page912_187232": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-258"
+      ],
+      "remaining_scope": "35509/35510 Varianten abwägen und Rückschau, kein allgemeines Werturteil. MA-258 FSP 3/4 Einblick gewinnen (page139_35504, page139_35508, page139_35509, page139_35510). Einfache Sachverhalte ohne eigenständige Rechnung. Skizze nur als Bemerkung zu 35509. Keine allgemeine Diskussion, Bewertung oder Vermutung zur Lösbarkeit voraussetzen."
+    },
+    "page912_187233": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-258"
+      ],
+      "remaining_scope": "35509 Abwägen als enger inhaltlicher Anteil. Diskussion nicht gefordert. MA-258 FSP 3/4 Einblick gewinnen (page139_35504, page139_35508, page139_35509, page139_35510). Einfache Sachverhalte ohne eigenständige Rechnung. Skizze nur als Bemerkung zu 35509. Keine allgemeine Diskussion, Bewertung oder Vermutung zur Lösbarkeit voraussetzen."
+    },
+    "page912_187234": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-259"
+      ],
+      "remaining_scope": "35571/35580 nur eigene Strategien bei passenden Denkspielen im gewählten Wahlbereich. MA-259 FSP 3/4 Kennen (page139_35571, page139_35580). Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Nur der gemeinsame Ausschnitt Denkspiel mit eigener Strategie. Kein allgemeiner Spielentwurf, keine Demonstrationspflicht und keine Rechenvorgabe."
+    },
+    "page912_187235": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-259"
+      ],
+      "remaining_scope": "35580 trägt die Beschreibung, keine allgemeine Demonstration bei Scherz- und Legespielen. MA-259 FSP 3/4 Kennen (page139_35571, page139_35580). Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Nur der gemeinsame Ausschnitt Denkspiel mit eigener Strategie. Kein allgemeiner Spielentwurf, keine Demonstrationspflicht und keine Rechenvorgabe."
+    },
+    "page912_2110": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-260"
+      ],
+      "remaining_scope": "35491/35495 einfacher Einkauf, Betragsgrenzen festzulegen. MA-260 FSP 3/4 Übertragen (page139_35491, page139_35492, page139_35495). Vorab den Zahlenraum für alle Beträge, Zwischen- und Endergebnisse festlegen. Nur eine Geldeinheit, keine Umrechnung. Tabellen und Diagramme nicht vorausgesetzt."
+    },
+    "page912_2111": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-260"
+      ],
+      "remaining_scope": "35495 Rechnen mit Geld, konkret in derselben Einheit. 37927 nur Vorbezug. MA-260 FSP 3/4 Übertragen (page139_35491, page139_35492, page139_35495). Vorab den Zahlenraum für alle Beträge, Zwischen- und Endergebnisse festlegen. Nur eine Geldeinheit, keine Umrechnung. Tabellen und Diagramme nicht vorausgesetzt."
+    },
+    "page912_187236": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35509 nennt Tabelle als Bemerkung. 35495 und 37927 verlangen keine Tabellen und Diagramme beim Rechnen mit Geld. Keine eigenständige Zuordnung."
+    },
+    "page912_2117": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-261",
+        "MA-262",
+        "MA-280"
+      ],
+      "remaining_scope": "35511 stützt Strecken in der Umwelt. 37961 als Vorbezug. MA-261 FSP 3/4 Übertragen (page139_35511, page139_35514, page139_35515, page139_35520). Gleiche Einheit m oder cm. Sachbezug nur über die Streckenlänge, keine vollständige Sachrechnung mit Skizze. Keine allgemeine Obergrenze für Maßzahlen. MA-262 FSP 3/4 Übertragen (page139_35511, page139_35519). 35519 nennt Kilometer (km). Typische Bezugsstrecken und der Ausschluss von Umwandlungen stehen in der Bemerkung. Keine selbständige Fachwortpflicht im FSP. MA-280 FSP 3/4 Übertragen (page139_35511, page139_35518). Nur Meter mit zwei Dezimalstellen. Keine Einheitenumwandlung laut Bemerkung. Keine Stellenwerttafel, gemischte Einheiten oder Bruchschreibweise voraussetzen."
+    },
+    "page912_2118": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-261",
+        "MA-262",
+        "MA-280"
+      ],
+      "remaining_scope": "35514 Messen und Vergleichen, 35518 Meterdarstellung und 35519 Kilometerbezug. MA-261 FSP 3/4 Übertragen (page139_35511, page139_35514, page139_35515, page139_35520). Gleiche Einheit m oder cm. Sachbezug nur über die Streckenlänge, keine vollständige Sachrechnung mit Skizze. Keine allgemeine Obergrenze für Maßzahlen. MA-262 FSP 3/4 Übertragen (page139_35511, page139_35519). 35519 nennt Kilometer (km). Typische Bezugsstrecken und der Ausschluss von Umwandlungen stehen in der Bemerkung. Keine selbständige Fachwortpflicht im FSP. MA-280 FSP 3/4 Übertragen (page139_35511, page139_35518). Nur Meter mit zwei Dezimalstellen. Keine Einheitenumwandlung laut Bemerkung. Keine Stellenwerttafel, gemischte Einheiten oder Bruchschreibweise voraussetzen."
+    },
+    "page912_187237": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-262"
+      ],
+      "remaining_scope": "35519 Kilometerbezug, ausdrücklich keine Umwandlung in der Bemerkung. MA-262 FSP 3/4 Übertragen (page139_35511, page139_35519). 35519 nennt Kilometer (km). Typische Bezugsstrecken und der Ausschluss von Umwandlungen stehen in der Bemerkung. Keine selbständige Fachwortpflicht im FSP."
+    },
+    "page912_187238": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35514 nennt Meter und Zentimeter, 35518 Dezimalschreibweise. Keine verbindliche gemischte Darstellung."
+    },
+    "page912_187239": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35518 belegt keine Stellenwerttafel."
+    },
+    "page912_187240": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-280"
+      ],
+      "remaining_scope": "35518 nur Meter mit zwei Nachkommastellen ohne Umwandlung. MA-280 FSP 3/4 Übertragen (page139_35511, page139_35518). Nur Meter mit zwei Dezimalstellen. Keine Einheitenumwandlung laut Bemerkung. Keine Stellenwerttafel, gemischte Einheiten oder Bruchschreibweise voraussetzen."
+    },
+    "page912_187241": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35518/35519 belegen keine Bruchnotation für halbe Längeneinheiten."
+    },
+    "page912_187242": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-261"
+      ],
+      "remaining_scope": "35514 Messen, keine freie Gerätewahl. MA-261 FSP 3/4 Übertragen (page139_35511, page139_35514, page139_35515, page139_35520). Gleiche Einheit m oder cm. Sachbezug nur über die Streckenlänge, keine vollständige Sachrechnung mit Skizze. Keine allgemeine Obergrenze für Maßzahlen."
+    },
+    "page912_187243": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-262"
+      ],
+      "remaining_scope": "35519 typische Repräsentanten nur in der Bemerkung. MA-262 FSP 3/4 Übertragen (page139_35511, page139_35519). 35519 nennt Kilometer (km). Typische Bezugsstrecken und der Ausschluss von Umwandlungen stehen in der Bemerkung. Keine selbständige Fachwortpflicht im FSP."
+    },
+    "page912_187244": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35515 belegt m/cm als Einheitenbeziehung. Keine allgemeine freie Auswahl und Umrechnung. 35518/35519 schließen Umwandlungen in ihren Bemerkungen aus."
+    },
+    "page912_187245": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-261"
+      ],
+      "remaining_scope": "35520 Sachbezug über Längen, kein vollständiger Skizzen- und Rechenweg. MA-261 FSP 3/4 Übertragen (page139_35511, page139_35514, page139_35515, page139_35520). Gleiche Einheit m oder cm. Sachbezug nur über die Streckenlänge, keine vollständige Sachrechnung mit Skizze. Keine allgemeine Obergrenze für Maßzahlen."
+    },
+    "page912_2132": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-262"
+      ],
+      "remaining_scope": "35519 nennt Kilometer und km, 37974 nur Meter. Einheit als Bezugsgröße belegt. Keine vollständige Pflicht zur aktiven Verwendung des Fachbegriffs und keine km-Umwandlungen. MA-262 FSP 3/4 Übertragen (page139_35511, page139_35519). 35519 nennt Kilometer (km). Typische Bezugsstrecken und der Ausschluss von Umwandlungen stehen in der Bemerkung. Keine selbständige Fachwortpflicht im FSP."
+    },
+    "page912_187247": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-006",
+        "MA-263",
+        "MA-279",
+        "MA-264"
+      ],
+      "remaining_scope": "Zeit im Alltag als Rahmen. 37986 bietet erste Orientierung. 35539 verlangt Transfer auf die eigene Zeitplanung. Weder alle Teilziele noch identischer Anspruch. MA-006 FSP 3/4 Anwenden (page139_35539, page139_35549). Nur minutengenaues Ablesen. 24-Stunden-Angabe sowie analoge und digitale Anzeigen stehen in der Bemerkung. Kein vollständiges Ordnen und Darstellen, keine Dauerberechnung. MA-263 FSP 3/4 Anwenden (page139_35539, page139_35547). 35547 belegt die Einheitenbeziehung, die Bemerkung das Messen. Ganze Minuten sind didaktisch gewählt. 60 ist der Umrechnungsfaktor und keine Obergrenze. Keine Sekunden. MA-279 FSP 3/4 Anwenden (page139_35539, page139_35552). Volle Stunden nach der Bemerkung zu 35552. Keine pauschale Höchstdauer, keine minutengenaue Berechnung oder freie Darstellung. MA-264 FSP 3/4 Anwenden (page139_35539, page139_35552). Volle Stunden laut Bemerkung. Didaktisch auf denselben Tag ohne Tageswechsel begrenzt. Alle Zeitpunkte und Zwischenwerte in vollen Stunden. Keine Tabellen-, Skizzen- oder Diagrammpflicht im FSP."
+    },
+    "page912_187248": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-263",
+        "MA-279"
+      ],
+      "remaining_scope": "37989/37994 stützen die Vorstellung von Dauer. 35552 nennt Schätzen und Vergleichen, volle Stunden in der Bemerkung. Paarweise Reihenfolge daraus abgeleitet. Keine beliebige Darstellung. MA-263 FSP 3/4 Anwenden (page139_35539, page139_35547). 35547 belegt die Einheitenbeziehung, die Bemerkung das Messen. Ganze Minuten sind didaktisch gewählt. 60 ist der Umrechnungsfaktor und keine Obergrenze. Keine Sekunden. MA-279 FSP 3/4 Anwenden (page139_35539, page139_35552). Volle Stunden nach der Bemerkung zu 35552. Keine pauschale Höchstdauer, keine minutengenaue Berechnung oder freie Darstellung."
+    },
+    "page912_187249": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "Weder 37994/37995 noch 35547/35549/35552 nennen die Sekunde. 35697 liegt außerhalb der beiden Bänder."
+    },
+    "page912_187250": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-263"
+      ],
+      "remaining_scope": "35547 nennt h und min, Messen in der Bemerkung. Ganze Minuten didaktisch begrenzt. 35549 betrifft Zeitpunkte. 37995 nur volle Stunden. Keine Sekundengenauigkeit. MA-263 FSP 3/4 Anwenden (page139_35539, page139_35547). 35547 belegt die Einheitenbeziehung, die Bemerkung das Messen. Ganze Minuten sind didaktisch gewählt. 60 ist der Umrechnungsfaktor und keine Obergrenze. Keine Sekunden."
+    },
+    "page912_187251": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "37995 nennt halb, viertel und dreiviertel als sprachliche Differenzierung bei Uhrzeiten. 35547 belegt h und min. Beides trägt keine Bruchschreibweise für eine Dauer."
+    },
+    "page912_187252": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-006"
+      ],
+      "remaining_scope": "35549 sichert minutengenaues Ablesen bei der eigenen Zeitplanung. Anzeigen und 24-Stunden-Angabe in der Bemerkung. 37995 nur volle Stunden. Kein vollständiger Beleg für Ordnen und Darstellen. MA-006 FSP 3/4 Anwenden (page139_35539, page139_35549). Nur minutengenaues Ablesen. 24-Stunden-Angabe sowie analoge und digitale Anzeigen stehen in der Bemerkung. Kein vollständiges Ordnen und Darstellen, keine Dauerberechnung."
+    },
+    "page912_187253": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-006",
+        "MA-263"
+      ],
+      "remaining_scope": "35549 belegt Ablesen, 35547 stützt Messen in Stunden und Minuten in der Bemerkung. 37994/37995 als Vorbezug. Zeitpunkt und Dauer getrennt, keine Sekunde oder allgemeine Messgerätewahl. MA-006 FSP 3/4 Anwenden (page139_35539, page139_35549). Nur minutengenaues Ablesen. 24-Stunden-Angabe sowie analoge und digitale Anzeigen stehen in der Bemerkung. Kein vollständiges Ordnen und Darstellen, keine Dauerberechnung. MA-263 FSP 3/4 Anwenden (page139_35539, page139_35547). 35547 belegt die Einheitenbeziehung, die Bemerkung das Messen. Ganze Minuten sind didaktisch gewählt. 60 ist der Umrechnungsfaktor und keine Obergrenze. Keine Sekunden."
+    },
+    "page912_187254": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35547 sichert die benachbarte Beziehung h/min. 37989 und 37995 geben keinen übergreifenden Umrechnungsweg vor. Keine freie Einheitenwahl oder Umrechnung über Nachbareinheiten hinaus."
+    },
+    "page912_187255": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-264"
+      ],
+      "remaining_scope": "35552 trägt die Dauerberechnung in der eigenen Zeitplanung. Volle Stunden aus der Bemerkung, derselbe Tag didaktisch. 37994 nur Ereignisdauer. 35509 Tabelle als allgemeine Bemerkung, 35607 Fahrplan als gesonderter Kontext. Kein vollständiger Darstellungsverbund. MA-264 FSP 3/4 Anwenden (page139_35539, page139_35552). Volle Stunden laut Bemerkung. Didaktisch auf denselben Tag ohne Tageswechsel begrenzt. Alle Zeitpunkte und Zwischenwerte in vollen Stunden. Keine Tabellen-, Skizzen- oder Diagrammpflicht im FSP."
+    },
+    "page912_187256": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "37994 und 35552 enthalten Zeitpunkt und Zeitspanne als Inhalt. Kein Beleg für aktiven Fachwortgebrauch der gesamten Reihe, s oder die beiden Vergleichsformulierungen. 35549 zur Sprachform betrifft das Ablesen."
+    },
+    "page912_187268": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-265"
+      ],
+      "remaining_scope": "MA-265 FSP 3/4 Kennen (page139_35571, page139_35580). Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Nur Beschreibung des eigenen Weges. Keine Vollständigkeit, Listen, Netze oder allgemeine Kombinatorik."
+    },
+    "page912_187269": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-265"
+      ],
+      "remaining_scope": "MA-265 FSP 3/4 Kennen (page139_35571, page139_35580). Nur bei gewähltem FSP-Wahlbereich 2: Zahlenzauberei. Nur Beschreibung des eigenen Weges. Keine Vollständigkeit, Listen, Netze oder allgemeine Kombinatorik."
+    },
+    "page912_187271": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35580 nennt die Beschreibung, 35509 eine Tabelle als Bemerkung. Keine kombinatorische Netz- oder Listenanforderung."
+    },
+    "page912_187272": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35571 sichert keine vollständige Auszählung."
+    },
+    "page912_2215": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-266"
+      ],
+      "remaining_scope": "MA-266 FSP 1/2 Übertragen (page139_37779, page139_37786, page139_37794). Stufenübergreifend mit FSP 1/2. Nur räumliche Orientierung als Voraussetzung. Keine Wegeskizze, Entfernung oder Maßstab im FSP. 35511 betrifft Streckenlängen."
+    },
+    "page912_2218": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-266"
+      ],
+      "remaining_scope": "MA-266 FSP 1/2 Übertragen (page139_37779, page139_37786, page139_37794). Stufenübergreifend mit FSP 1/2. Nur räumliche Orientierung als Voraussetzung. Keine Wegeskizze, Entfernung oder Maßstab im FSP. 35511 betrifft Streckenlängen."
+    },
+    "page912_2228": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-267"
+      ],
+      "remaining_scope": "MA-267 FSP 3/4 Gestalten (page139_35521, page139_35525, page139_35526). Nur Rechteck und Quadrat. Keine umfassende Vierecksklassifikation."
+    },
+    "page912_2230": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-267"
+      ],
+      "remaining_scope": "MA-267 FSP 3/4 Gestalten (page139_35521, page139_35525, page139_35526). Nur Rechteck und Quadrat. Keine umfassende Vierecksklassifikation."
+    },
+    "page912_187283": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-267"
+      ],
+      "remaining_scope": "MA-267 FSP 3/4 Gestalten (page139_35521, page139_35525, page139_35526). Nur Rechteck und Quadrat. Keine umfassende Vierecksklassifikation."
+    },
+    "page912_2240": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-268"
+      ],
+      "remaining_scope": "MA-268 FSP 3/4 Gestalten (page139_35521, page139_35524, page139_35527, page139_35529). Keine Dreiecksklassifikation, Größenänderung oder allgemeine Zeichengenauigkeit aus dem Gestalten ableiten."
+    },
+    "page912_2241": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-268"
+      ],
+      "remaining_scope": "MA-268 FSP 3/4 Gestalten (page139_35521, page139_35524, page139_35527, page139_35529). Keine Dreiecksklassifikation, Größenänderung oder allgemeine Zeichengenauigkeit aus dem Gestalten ableiten."
+    },
+    "page912_2242": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35526 rechter Winkel bei Gestaltung, keine Klassifikation von Dreiecken."
+    },
+    "page912_187284": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35527 Darstellen ohne Vergrößerung oder Verkleinerung."
+    },
+    "page912_2243": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-269"
+      ],
+      "remaining_scope": "MA-269 FSP 3/4 Übertragen (page139_35511, page139_35514, page139_35515). Nur einzelne Strecken an Gegenständen der Umgebung. Keine Umfangsformel, Gesamtsumme oder Fläche."
+    },
+    "page912_187287": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-269"
+      ],
+      "remaining_scope": "MA-269 FSP 3/4 Übertragen (page139_35511, page139_35514, page139_35515). Nur einzelne Strecken an Gegenständen der Umgebung. Keine Umfangsformel, Gesamtsumme oder Fläche."
+    },
+    "page912_2245": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35514 allgemeine Strecken ohne Referenzwert für Umfang oder Fläche."
+    },
+    "page912_2246": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-269"
+      ],
+      "remaining_scope": "MA-269 FSP 3/4 Übertragen (page139_35511, page139_35514, page139_35515). Nur einzelne Strecken an Gegenständen der Umgebung. Keine Umfangsformel, Gesamtsumme oder Fläche."
+    },
+    "page912_2247": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-270"
+      ],
+      "remaining_scope": "MA-270 FSP 3/4 Anwenden (page139_35451, page139_35454). Nur die Unterscheidung nach Flächenmerkmalen als Voraussetzung. Kein Schrägbild, Körpernetz oder Volumen im FSP."
+    },
+    "page912_2248": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-270"
+      ],
+      "remaining_scope": "MA-270 FSP 3/4 Anwenden (page139_35451, page139_35454). Nur die Unterscheidung nach Flächenmerkmalen als Voraussetzung. Kein Schrägbild, Körpernetz oder Volumen im FSP."
+    },
+    "page912_2249": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35454 Körpermerkmale ohne Volumenbestimmung durch Einheitswürfel."
+    },
+    "page912_187290": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35454/35459 kein Vergleichen von Netzen."
+    },
+    "page912_2252": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-271"
+      ],
+      "remaining_scope": "MA-271 FSP 3/4 Gestalten (page139_35521, page139_35535). Nur Musterfortsetzung. Keine lückenlose Parkettierung oder Bestimmung einer Symmetrieart im FSP."
+    },
+    "page912_2253": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35535 Symmetrie als Bemerkung ohne die drei geforderten Arten und deren Eigenschaften."
+    },
+    "page912_187291": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-271"
+      ],
+      "remaining_scope": "MA-271 FSP 3/4 Gestalten (page139_35521, page139_35535). Nur Musterfortsetzung. Keine lückenlose Parkettierung oder Bestimmung einer Symmetrieart im FSP."
+    },
+    "page912_2255": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-272"
+      ],
+      "remaining_scope": "MA-272 FSP 3/4 Beherrschen (page139_35461, page139_35463). Lesen und Schreiben in der Bemerkung. Keine beliebige Zahlbedeutung oder Zerlegung. GS 4 bis 1 000 000 und darüber hinaus (page912_2255). FSP 3/4 bis 100 (page139_35461). Ausdrückliche Grenze der FSP-Zielzeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_2256": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-272"
+      ],
+      "remaining_scope": "MA-272 FSP 3/4 Beherrschen (page139_35461, page139_35463). Lesen und Schreiben in der Bemerkung. Keine beliebige Zahlbedeutung oder Zerlegung. GS 4 bis 1 000 000 und darüber hinaus (page912_2255). FSP 3/4 bis 100 (page139_35461). Ausdrückliche Grenze der FSP-Zielzeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_187292": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-272"
+      ],
+      "remaining_scope": "MA-272 FSP 3/4 Beherrschen (page139_35461, page139_35463). Lesen und Schreiben in der Bemerkung. Keine beliebige Zahlbedeutung oder Zerlegung. GS 4 bis 1 000 000 und darüber hinaus (page912_2255). FSP 3/4 bis 100 (page139_35461). Ausdrückliche Grenze der FSP-Zielzeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_187293": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-272"
+      ],
+      "remaining_scope": "MA-272 FSP 3/4 Beherrschen (page139_35461, page139_35463). Lesen und Schreiben in der Bemerkung. Keine beliebige Zahlbedeutung oder Zerlegung. GS 4 bis 1 000 000 und darüber hinaus (page912_2255). FSP 3/4 bis 100 (page139_35461). Ausdrückliche Grenze der FSP-Zielzeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_2257": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-272"
+      ],
+      "remaining_scope": "MA-272 FSP 3/4 Beherrschen (page139_35461, page139_35463). Lesen und Schreiben in der Bemerkung. Keine beliebige Zahlbedeutung oder Zerlegung. GS 4 bis 1 000 000 und darüber hinaus (page912_2255). FSP 3/4 bis 100 (page139_35461). Ausdrückliche Grenze der FSP-Zielzeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_2267": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-281",
+        "MA-282"
+      ],
+      "remaining_scope": "MA-281 FSP 3/4 Beherrschen (page139_35461, page139_35466). Nachbarzahlen in der Bemerkung. Nur Ausgangszahlen mit beiden Nachbarn innerhalb der Grenze. Keine größeren Nachbarstellen. GS 4 bis 1 000 000 (page912_2267). FSP 3/4 bis 100 (page139_35461). Ausdrückliche Grenze der FSP-Zielzeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung. MA-282 FSP 3/4 Einblick gewinnen (page139_35435, page139_35437). Nur gerade Gesamtmengen und natürliche Hälften. Auch die verdoppelte Menge bleibt im Bereich. GS 4 bis 1 000 000 (page912_2267). FSP 3/4 bis 100 (page139_35415). Didaktische Konkretisierung aus dem übergreifenden Ziel für Operationsvorstellungen. Keine Grenze der einzelnen Verfahrenszeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_2269": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-281",
+        "MA-282"
+      ],
+      "remaining_scope": "MA-281 FSP 3/4 Beherrschen (page139_35461, page139_35466). Nachbarzahlen in der Bemerkung. Nur Ausgangszahlen mit beiden Nachbarn innerhalb der Grenze. Keine größeren Nachbarstellen. GS 4 bis 1 000 000 (page912_2267). FSP 3/4 bis 100 (page139_35461). Ausdrückliche Grenze der FSP-Zielzeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung. MA-282 FSP 3/4 Einblick gewinnen (page139_35435, page139_35437). Nur gerade Gesamtmengen und natürliche Hälften. Auch die verdoppelte Menge bleibt im Bereich. GS 4 bis 1 000 000 (page912_2267). FSP 3/4 bis 100 (page139_35415). Didaktische Konkretisierung aus dem übergreifenden Ziel für Operationsvorstellungen. Keine Grenze der einzelnen Verfahrenszeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_187294": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-272"
+      ],
+      "remaining_scope": "MA-272 FSP 3/4 Beherrschen (page139_35461, page139_35463). Lesen und Schreiben in der Bemerkung. Keine beliebige Zahlbedeutung oder Zerlegung. GS 4 bis 1 000 000 und darüber hinaus (page912_2255). FSP 3/4 bis 100 (page139_35461). Ausdrückliche Grenze der FSP-Zielzeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_187297": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-281"
+      ],
+      "remaining_scope": "MA-281 FSP 3/4 Beherrschen (page139_35461, page139_35466). Nachbarzahlen in der Bemerkung. Nur Ausgangszahlen mit beiden Nachbarn innerhalb der Grenze. Keine größeren Nachbarstellen. GS 4 bis 1 000 000 (page912_2267). FSP 3/4 bis 100 (page139_35461). Ausdrückliche Grenze der FSP-Zielzeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_187299": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-282"
+      ],
+      "remaining_scope": "MA-282 FSP 3/4 Einblick gewinnen (page139_35435, page139_35437). Nur gerade Gesamtmengen und natürliche Hälften. Auch die verdoppelte Menge bleibt im Bereich. GS 4 bis 1 000 000 (page912_2267). FSP 3/4 bis 100 (page139_35415). Didaktische Konkretisierung aus dem übergreifenden Ziel für Operationsvorstellungen. Keine Grenze der einzelnen Verfahrenszeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_2282": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-273"
+      ],
+      "remaining_scope": "MA-273 FSP 3/4 Beherrschen (page139_35461, page139_35468). Bündelung und Positionssystem laut Bemerkung. Nur beim Grenzwert 100 ist die Hunderterstelle besetzt. GS 4 bis 1 000 000 (page912_2282). FSP 3/4 bis 100 (page139_35461). Ausdrückliche Grenze der FSP-Zielzeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_2283": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-273"
+      ],
+      "remaining_scope": "MA-273 FSP 3/4 Beherrschen (page139_35461, page139_35468). Bündelung und Positionssystem laut Bemerkung. Nur beim Grenzwert 100 ist die Hunderterstelle besetzt. GS 4 bis 1 000 000 (page912_2282). FSP 3/4 bis 100 (page139_35461). Ausdrückliche Grenze der FSP-Zielzeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_187301": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-273"
+      ],
+      "remaining_scope": "MA-273 FSP 3/4 Beherrschen (page139_35461, page139_35468). Bündelung und Positionssystem laut Bemerkung. Nur beim Grenzwert 100 ist die Hunderterstelle besetzt. GS 4 bis 1 000 000 (page912_2282). FSP 3/4 bis 100 (page139_35461). Ausdrückliche Grenze der FSP-Zielzeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_187302": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-273"
+      ],
+      "remaining_scope": "MA-273 FSP 3/4 Beherrschen (page139_35461, page139_35468). Bündelung und Positionssystem laut Bemerkung. Nur beim Grenzwert 100 ist die Hunderterstelle besetzt. GS 4 bis 1 000 000 (page912_2282). FSP 3/4 bis 100 (page139_35461). Ausdrückliche Grenze der FSP-Zielzeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_2284": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35468 enthält keine aktive Fachwortforderung zu großen Stellenwerten."
+    },
+    "page912_2288": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-275"
+      ],
+      "remaining_scope": "MA-275 FSP 3/4 Übertragen (page139_35470, page139_35479, page139_35485). Vertauschen in der Bemerkung. Keine allgemeine Fehleranalyse oder Bewertung aller Rechenwege. GS 4 bis 1 000 000 (page912_2288). FSP 3/4 bis 100 (page139_35479). Ausdrückliche Grenze der FSP-Zielzeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_2289": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-275"
+      ],
+      "remaining_scope": "MA-275 FSP 3/4 Übertragen (page139_35470, page139_35479, page139_35485). Vertauschen in der Bemerkung. Keine allgemeine Fehleranalyse oder Bewertung aller Rechenwege. GS 4 bis 1 000 000 (page912_2288). FSP 3/4 bis 100 (page139_35479). Ausdrückliche Grenze der FSP-Zielzeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_2290": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-275"
+      ],
+      "remaining_scope": "MA-275 FSP 3/4 Übertragen (page139_35470, page139_35479, page139_35485). Vertauschen in der Bemerkung. Keine allgemeine Fehleranalyse oder Bewertung aller Rechenwege. GS 4 bis 1 000 000 (page912_2288). FSP 3/4 bis 100 (page139_35479). Ausdrückliche Grenze der FSP-Zielzeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_187303": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-275"
+      ],
+      "remaining_scope": "MA-275 FSP 3/4 Übertragen (page139_35470, page139_35479, page139_35485). Vertauschen in der Bemerkung. Keine allgemeine Fehleranalyse oder Bewertung aller Rechenwege. GS 4 bis 1 000 000 (page912_2288). FSP 3/4 bis 100 (page139_35479). Ausdrückliche Grenze der FSP-Zielzeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_187304": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35487 Kontrolle ohne eigenständige Fehlererklärung."
+    },
+    "page912_187305": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35487 Kontrolle belegt keine eigenständige Fehlerkorrektur."
+    },
+    "page912_187306": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35485 Wege ohne geforderte operative Aufgabenserien."
+    },
+    "page912_2291": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-007",
+        "MA-276"
+      ],
+      "remaining_scope": "MA-276 FSP 3/4 Kennen (page139_35498, page139_35500, page139_35502). Ein Subtrahend. Entbündelung im Minuenden in der Bemerkung. Keine Wahl zwischen Verfahren. GS 4 bis 1 000 000 (page912_2291). FSP 3/4 bis 100 (page139_35415). Didaktische Konkretisierung aus dem übergreifenden Ziel für Operationsvorstellungen. Keine Grenze der einzelnen Verfahrenszeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_2293": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-276"
+      ],
+      "remaining_scope": "MA-276 FSP 3/4 Kennen (page139_35498, page139_35500, page139_35502). Ein Subtrahend. Entbündelung im Minuenden in der Bemerkung. Keine Wahl zwischen Verfahren. GS 4 bis 1 000 000 (page912_2291). FSP 3/4 bis 100 (page139_35415). Didaktische Konkretisierung aus dem übergreifenden Ziel für Operationsvorstellungen. Keine Grenze der einzelnen Verfahrenszeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_187307": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-276"
+      ],
+      "remaining_scope": "MA-276 FSP 3/4 Kennen (page139_35498, page139_35500, page139_35502). Ein Subtrahend. Entbündelung im Minuenden in der Bemerkung. Keine Wahl zwischen Verfahren. GS 4 bis 1 000 000 (page912_2291). FSP 3/4 bis 100 (page139_35415). Didaktische Konkretisierung aus dem übergreifenden Ziel für Operationsvorstellungen. Keine Grenze der einzelnen Verfahrenszeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_187308": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35502 Verfahrensentscheidung im schriftlichen Kontext ohne Wahl zwischen halbschriftlich und schriftlich."
+    },
+    "page912_2294": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-277"
+      ],
+      "remaining_scope": "MA-277 FSP 3/4 Kennen (page139_35439, page139_35443). Nur das isolierte Grundprodukt. Keine schriftliche Multiplikation, Teilproduktaddition oder Überträge im FSP. GS 4 bis 1 000 000 (page912_2294). FSP 3/4 bis 100 (page139_35415). Didaktische Konkretisierung aus dem übergreifenden Ziel für Operationsvorstellungen. Keine Grenze der einzelnen Verfahrenszeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_187309": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-277"
+      ],
+      "remaining_scope": "MA-277 FSP 3/4 Kennen (page139_35439, page139_35443). Nur das isolierte Grundprodukt. Keine schriftliche Multiplikation, Teilproduktaddition oder Überträge im FSP. GS 4 bis 1 000 000 (page912_2294). FSP 3/4 bis 100 (page139_35415). Didaktische Konkretisierung aus dem übergreifenden Ziel für Operationsvorstellungen. Keine Grenze der einzelnen Verfahrenszeile. Alle Ausgangswerte, Stellenanteile, Zwischen- und Endergebnisse bleiben bei natürlichen Zahlen bis 100. Keine vollständige GS-Zieldeckung."
+    },
+    "page912_187310": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35443 Grundaufgaben ohne Verfahrenswahl."
+    },
+    "page912_187318": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-278"
+      ],
+      "remaining_scope": "MA-278 FSP 3/4 Einblick gewinnen (page139_35504, page139_35508, page139_35509). Tabelle nur als Bemerkung. Keine Berechnung, allgemeine Funktionsregel oder Maßstabsübertragung."
+    },
+    "page912_187319": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35508/35509 keine arithmetische Strukturentnahme aus geometrischen Mustern."
+    },
+    "page912_187320": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-278"
+      ],
+      "remaining_scope": "MA-278 FSP 3/4 Einblick gewinnen (page139_35504, page139_35508, page139_35509). Tabelle nur als Bemerkung. Keine Berechnung, allgemeine Funktionsregel oder Maßstabsübertragung."
+    },
+    "page912_187321": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-278"
+      ],
+      "remaining_scope": "MA-278 FSP 3/4 Einblick gewinnen (page139_35504, page139_35508, page139_35509). Tabelle nur als Bemerkung. Keine Berechnung, allgemeine Funktionsregel oder Maßstabsübertragung."
+    },
+    "page912_2310": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-285",
+        "MA-286",
+        "MA-287"
+      ],
+      "remaining_scope": "MA-285 FSP 3/4 Übertragen (page139_35491, page139_35495). Geldbeträge nur in einer Einheit ohne Wechsel oder Umrechnung. Zahlenraum vorab für alle Ausgangs-, Zwischen- und Endwerte festlegen. Keine komplexe Gesamtmodellierung. MA-286 FSP 3/4 Übertragen (page139_35511, page139_35520). Nur Strecken in derselben Einheit, keine Umrechnung von Kilometern. Zahlenraum vorab für alle Ausgangs-, Zwischen- und Endwerte festlegen. Keine komplexe Gesamtmodellierung. MA-287 FSP 3/4 Anwenden (page139_35539, page139_35552). Volle Stunden nach der Bemerkung, didaktisch innerhalb desselben Tages einschließlich aller Zwischenzeitpunkte. Keine komplexe Gesamtplanung."
+    },
+    "page912_2311": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-285",
+        "MA-286",
+        "MA-287"
+      ],
+      "remaining_scope": "MA-285 FSP 3/4 Übertragen (page139_35491, page139_35495). Geldbeträge nur in einer Einheit ohne Wechsel oder Umrechnung. Zahlenraum vorab für alle Ausgangs-, Zwischen- und Endwerte festlegen. Keine komplexe Gesamtmodellierung. MA-286 FSP 3/4 Übertragen (page139_35511, page139_35520). Nur Strecken in derselben Einheit, keine Umrechnung von Kilometern. Zahlenraum vorab für alle Ausgangs-, Zwischen- und Endwerte festlegen. Keine komplexe Gesamtmodellierung. MA-287 FSP 3/4 Anwenden (page139_35539, page139_35552). Volle Stunden nach der Bemerkung, didaktisch innerhalb desselben Tages einschließlich aller Zwischenzeitpunkte. Keine komplexe Gesamtplanung."
+    },
+    "page912_2340": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-283"
+      ],
+      "remaining_scope": "MA-283 FSP 1/2 Beherrschen (page139_37931, page139_37959). FSP 1/2 stufenübergreifend. Nur vorhandene Angaben ohne Rechnung. Keine bestimmte Diagrammform oder vollständige Erhebung im FSP."
+    },
+    "page912_187345": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-283"
+      ],
+      "remaining_scope": "MA-283 FSP 1/2 Beherrschen (page139_37931, page139_37959). FSP 1/2 stufenübergreifend. Nur vorhandene Angaben ohne Rechnung. Keine bestimmte Diagrammform oder vollständige Erhebung im FSP."
+    },
+    "page912_187347": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "37959 Daten darstellen ohne Balken und gestapelte Säulen."
+    },
+    "page912_187344": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-284"
+      ],
+      "remaining_scope": "MA-284 FSP 1/2 Beherrschen (page139_37931, page139_37959). FSP 1/2 stufenübergreifend. Nur Deuten vorhandener Daten als Voraussetzung. Kein Fragen über den Datensatz hinaus und keine spezifische Diagrammform."
+    },
+    "page912_187348": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "37959 Daten deuten ohne ausdrücklich über den Datensatz hinausgehende Fragen."
+    },
+    "page912_187349": {
+      "review": "MA-311",
+      "status": "reviewed_with_documented_limits",
+      "cards": [
+        "MA-284"
+      ],
+      "remaining_scope": "MA-284 FSP 1/2 Beherrschen (page139_37931, page139_37959). FSP 1/2 stufenübergreifend. Nur Deuten vorhandener Daten als Voraussetzung. Kein Fragen über den Datensatz hinaus und keine spezifische Diagrammform."
+    },
+    "page912_187354": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35571 und 37980 belegen weder Wahrscheinlichkeit noch den kombinatorischen Transfer zum Zufall."
+    },
+    "page912_187355": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35439 Rechenhandlungen ohne multiplikative Auszählung aller Möglichkeiten."
+    },
+    "page912_187356": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "35509 Tabelle nur als Bemerkung ohne Vollständigkeitsverfahren."
+    },
+    "page912_187358": {
+      "review": "MA-311",
+      "status": "no_direct_connection",
+      "cards": [],
+      "remaining_scope": "37980 Spielhandlungen ohne Vergleich von Wahrscheinlichkeiten."
     }
   },
   "user_requested_priority": {
@@ -10993,12 +12810,26 @@
     "completed_on": "2026-12-03"
   },
   "individual_review_inventory": {
-    "total": 489,
-    "not_individually_audited": 0,
-    "decided_with_limits": 489,
-    "closure_review_required": 0,
-    "open_connection_decision": 0,
-    "pending_row_decisions": 0
+    "counts": {
+      "total": 489,
+      "decided_with_limits": 489,
+      "open_connection_decision": 0,
+      "pending_row_decisions": 0,
+      "by_grade": {
+        "1/2": {
+          "decided_with_limits": 195
+        },
+        "3": {
+          "decided_with_limits": 174
+        },
+        "4": {
+          "decided_with_limits": 120
+        }
+      },
+      "not_individually_audited": 0,
+      "closure_review_required": 0
+    },
+    "file": "individual_review_inventory.json"
   },
   "publication_history": [
     {
@@ -11341,5 +13172,10 @@
       "remaining_open_rows": 0,
       "weekly_comparison_note": "17 einzeln geprüfte Zeilen; Daten-/Diagramm- und Zufallsgrenzen dokumentiert, keine neue Karte."
     }
-  ]
+  ],
+  "mass_review_301": {
+    "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
+    "fsp": "https://www.schulportal.sachsen.de/lplandb/lehrplan/139",
+    "finding": "FSP 1/2 und 3/4 Pflichtbereiche belegen Währung, Länge und Zeit; Massebelege erschienen nur in späterem 5/6-Material und wurden nicht verwendet."
+  }
 }

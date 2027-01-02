@@ -24,9 +24,13 @@ for r in rows:
         assert r['status'] == 'not_individually_audited', 'Inventoried is not reviewed'
 questions = {q['gs_id'] for q in progress['open_questions']}
 assert questions == {r['gs_id'] for r in rows if r['status'] == 'open_connection_decision'}
-assert by_id[progress['next_id']]['status'] != 'decided_with_limits' or progress['complete']
+if progress['complete']:
+    assert progress['next_id'] is None and not questions
+else:
+    assert by_id[progress['next_id']]['status'] != 'decided_with_limits'
 counts = dict(Counter(r['status'] for r in rows))
-counts.setdefault('open_connection_decision', 0)  # Keep the explicit zero when the register is empty.
+for status in allowed:
+    counts.setdefault(status, 0)  # Keep the explicit zero when the register is empty.
 expected = {'total': len(rows), **counts,
             'pending_row_decisions': len(rows) - counts.get('decided_with_limits', 0),
             'by_grade': {g: dict(Counter(r['status'] for r in rows if r['grade'] == g))

@@ -1,8 +1,18 @@
-# Mathematik-Abgleich · MA-296
+# Mathematik-Abgleich · abgeschlossen
 
-**Aktueller Fortsetzungspunkt MA-296** GS 3 Zahl und Operation ab 2089 zu Multiplikation und Division fortführen.
+## Abschlussbericht Mathematik · MA-311
 
-MA-293 schließt fünf Abschlussprüfungen und sechs Erstprüfungen ab. 254 Karten unverändert. 262 von 489 Zeilen entschieden; 227 Erstprüfungen verbleiben, keine Abschlussprüfungen. Keine offenen Registerfragen.
+Alle 489 GS-Zeilen sind einzeln entschieden, davon 195 in 1/2, 174 in Klasse 3 und 120 in Klasse 4. Es verbleiben 0 Erstprüfungen, 0 Abschlussprüfungen und 0 konkrete Registerfragen. Die ältere Summe von 116 offenen Zeilen war nach MA-310 veraltet. MA-311 zählt keine Erstprüfung hinzu. Das Paket dokumentiert 111 überarbeitete Zeilenvermerke, darunter Korrekturen von Verweisen und Geltungsbereichen.
+
+Die App enthält 286 Mathematikkarten, davon 192 im passenden Stufenband und 94 stufenübergreifend. Die IDs bleiben erhalten. MA-274 war im Ausgangsbestand unbesetzt. MA-279 bis MA-287 trennen Zeitspannen, Meterangaben, Zahlbeziehungen, Umweltdaten und einzelne Größen in Sachsituationen. Die Zahl der Karten misst weder den Anteil vollständig abgedeckter Ziele noch die Zahl der Einzelprüfungen.
+
+Die Entscheidungen gelten für GS Sachsen 1/2, 3 und 4 gegenüber FSP Lernen 1/2 und 3/4. Teilanschlüsse und begründete Nichtanschlüsse sind abgeschlossene Ergebnisse. Volle Stunden stehen bei 35552 in der Bemerkung. Die Beziehung zwischen Stunde und Minute ist keine Höchstdauer. Bei schriftlicher Subtraktion ist die Grenze bis 100 aus dem übergreifenden FSP-Ziel didaktisch abgeleitet. Die GS-Anforderung bis 1 000 000 bleibt darüber hinaus bestehen.
+
+Alle Zieltexte des Inventars wurden mit den amtlichen HTML-Zeilen abgeglichen. Die Nachprüfung stützt sich für frühere Entscheidungen zusätzlich auf die Einzelvermerke. Nicht für jedes ältere Paket liegt eine eigene Datei vor. Keine erneute PDF-Sichtprüfung oder amtliche Freigabe. Die technischen Prüfungen ersetzen keine fachliche Prüfung individueller Entwürfe. Der umgekehrte Vergleich FSP → GS ist ein eigener Auftrag.
+
+Maßgeblich sind review_batch_311.json, row_audit.csv und individual_review_inventory.json im Mathematikverzeichnis. Frühere Fortsetzungspunkte sind historisch.
+
+## Historische Arbeitsstände
 
 [Einzelzeilenzähler mit vollständiger Liste](individual_review_inventory.json): Restumfang allein ist kein offener Anschluss. Die Kategorie Abschlussprüfung bleibt offen, bis alte uneindeutige Statusangaben fachlich entschieden sind.
 
