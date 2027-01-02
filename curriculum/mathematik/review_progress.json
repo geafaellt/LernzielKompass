@@ -1,5 +1,5 @@
 {
-  "last_batch": "MA-308",
+  "last_batch": "MA-309",
   "complete": false,
   "counts": {
     "cards": 277,
@@ -4699,8 +4699,8 @@
       "remarks": "Experimentieren mit Schrittlänge, Daumenbreite, Handspanne, Armlänge länger, kürzer, gleich lang"
     }
   },
-  "next_id": "page912_187323",
-  "next_step": "GS 4 Größen und Messen ab page912_187323 fortsetzen.",
+  "next_id": "page912_187338",
+  "next_step": "GS 4 Größen und Messen ab page912_187338 fortsetzen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -5095,7 +5095,7 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_308.json",
+  "last_review_file": "review_batch_309.json",
   "open_questions": [],
   "remaining_scopes": [
     {
@@ -6959,38 +6959,22 @@
       "root_dist_equal": true,
       "app_version": "1.549"
     },
-    "last_batch": "MA-308",
+    "last_batch": "MA-309",
     "root_dist_equal_expected": true,
     "pages_run": 53257268042,
     "pages_status": "success"
   },
   "latest_publication": {
-    "batch": "MA-308",
-    "status": "published_and_verified",
-    "commit": "014de5551d49e1fe673cdfb3b8cb11028b6a64a1",
-    "branch": "main",
-    "pages_run": 53257268042,
-    "pages_status": "success",
-    "app_changed": true,
-    "app_version": "1.555",
-    "live_sha256": null,
-    "live_byte_equal_to_root_and_dist": true,
-    "browser": "Eine neue Karte MA-278 integriert; 11 GS-4-Zeilen einzeln auditiert. Textmathematisierung und einfache funktionale Beziehungen sind begrenzt angeschlossen; Überschlagsrechnung, allgemeine Bruchteile und Masse/Tonne bleiben dokumentierte Nichtanschlüsse bzw. Grenzen.",
-    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
+    "batch": "MA-309",
+    "status": "pending_publication",
+    "app_changed": false,
+    "app_version": "1.555"
   },
   "latest_audit_publication": {
-    "batch": "MA-308",
-    "status": "published_and_verified",
-    "commit": "014de5551d49e1fe673cdfb3b8cb11028b6a64a1",
-    "branch": "main",
-    "pages_run": 53257268042,
-    "pages_status": "success",
-    "app_changed": true,
-    "app_version": "1.555",
-    "live_sha256": null,
-    "live_byte_equal_to_root_and_dist": true,
-    "browser": "Eine neue Karte MA-278 integriert; 11 GS-4-Zeilen einzeln auditiert. Textmathematisierung und einfache funktionale Beziehungen sind begrenzt angeschlossen; Überschlagsrechnung, allgemeine Bruchteile und Masse/Tonne bleiben dokumentierte Nichtanschlüsse bzw. Grenzen.",
-    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
+    "batch": "MA-309",
+    "status": "pending_publication",
+    "app_changed": false,
+    "app_version": "1.555"
   },
   "continuation_correction": {
     "batch": "MA-302",
@@ -7059,6 +7043,10 @@
     "MA-308": {
       "checked_on": "2027-01-02",
       "rule": "Sächsische Kategorien als Lernzielebene; Operator nur für konkrete Zielhandlungen. MA-278 führt leere Operatorfelder."
+    },
+    "MA-309": {
+      "checked_on": "2027-01-02",
+      "rule": "Sächsische Kategorien als Lernzielebene; Operator nur für konkrete Arbeitsaufträge. Audit-only: keine neue Karte, App unverändert."
     }
   },
   "resolved_connection_questions": [
@@ -9150,6 +9138,88 @@
         "learning_level": "aus Hauptziel dokumentiert",
         "operator": "Zielhandlung getrennt"
       }
+    },
+    "MA-309": {
+      "page912_187323": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187324": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187325": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187326": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2318": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2320": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187327": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187328": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187329": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2323": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2324": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187330": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187331": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187332": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187333": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2327": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187334": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187335": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187336": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187337": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      }
     }
   },
   "assigned_row_rechecks": {
@@ -10803,11 +10873,11 @@
   },
   "individual_review_inventory": {
     "total": 489,
-    "not_individually_audited": 37,
-    "decided_with_limits": 452,
+    "not_individually_audited": 17,
+    "decided_with_limits": 472,
     "closure_review_required": 0,
     "open_connection_decision": 0,
-    "pending_row_decisions": 37
+    "pending_row_decisions": 17
   },
   "publication_history": [
     {
@@ -11103,6 +11173,15 @@
       "previous_open_rows": 48,
       "remaining_open_rows": 37,
       "weekly_comparison_note": "11 einzeln geprüfte Zeilen und 1 neue Karte; Textmathematisierung sowie Geld/Länge/Zeit- und Massegrenzen getrennt geprüft."
+    },
+    {
+      "batch": "MA-309",
+      "date": "2027-01-02",
+      "individually_decided_rows": 20,
+      "new_cards": 0,
+      "previous_open_rows": 37,
+      "remaining_open_rows": 17,
+      "weekly_comparison_note": "20 einzeln geprüfte Zeilen; Masse- und Volumen-Nichtanschlüsse dokumentiert, keine neue Karte."
     }
   ]
 }
