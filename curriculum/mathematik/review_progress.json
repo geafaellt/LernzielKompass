@@ -4697,6 +4697,32 @@
       "version": "2019",
       "target": "Messen, Vergleichen und Ordnen mit körpereigenen Maßen",
       "remarks": "Experimentieren mit Schrittlänge, Daumenbreite, Handspanne, Armlänge länger, kürzer, gleich lang"
+    },
+    "page912_2110": {
+      "id": "page912_2110",
+      "level": 1,
+      "parent_target_id": "page912_2110",
+      "target": "Beherrschen des Umgangs mit der Größe Geld in Alltagssituationen",
+      "remarks": "",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2110",
+      "grade": "3",
+      "area_id": "MA-page912_2000",
+      "area": "Lernbereich 3: Größen und Messen",
+      "operator": "Beherrschen",
+      "version": "2026"
+    },
+    "page912_2111": {
+      "id": "page912_2111",
+      "level": 2,
+      "parent_target_id": "page912_2110",
+      "target": "Lösen von Sachaufgaben und Rechnen mit Geldbeträgen in Sachsituationen",
+      "remarks": "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang ⇒ Bildung für nachhaltige Entwicklung",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2111",
+      "grade": "3",
+      "area_id": "MA-page912_2000",
+      "area": "Lernbereich 3: Größen und Messen",
+      "operator": null,
+      "version": "2026"
     }
   },
   "next_id": "page912_187338",
@@ -8503,6 +8529,9 @@
     },
     "page139_37981": {
       "MA-162": "Amtliche Lernzielebenen: GS Übertragen aus dem Hauptziel zu linearen und ebenen Figuren; FSP Gestalten aus dem Hauptziel zu Fantasieformen in der Ebene. Übertragen meint bekannte Kenntnisse in vergleichbaren Kontexten verwenden. Gestalten umfasst selbstständiges Planen, Durchführen und Kontrollieren auf der Grundlage komplexer Kenntnisse (Definitionen beider Lehrpläne S. V/PDF 5). Zeichnen und Freihandzeichnen sind Zielhandlungen, keine Lernzielebenen. Die begrenzte Formdarstellung belegt nicht das gesamte Hauptziel Gestalten oder Übertragen."
+    },
+    "page912_2110": {
+      "MA-260": "GS 3, Lernbereich 3: Beherrschen aus Hauptziel page912_2110. Das Unterziel page912_2111 konkretisiert das Lösen von Sachaufgaben und Rechnen mit Geldbeträgen. FSP 1/2: Einblick gewinnen aus page139_37913. FSP 3/4: Übertragen aus page139_35491."
     }
   },
   "single_row_operator_evidence": {
@@ -8611,12 +8640,14 @@
         "operator": "Zielhandlung getrennt"
       },
       "page912_2110": {
-        "learning_level": "aus Hauptziel dokumentiert",
-        "operator": "Zielhandlung getrennt"
+        "learning_level": "Beherrschen",
+        "operator": "Zielhandlung getrennt",
+        "learning_level_source": "page912_2110"
       },
       "page912_2111": {
-        "learning_level": "aus Hauptziel dokumentiert",
-        "operator": "Zielhandlung getrennt"
+        "learning_level": "Beherrschen",
+        "operator": "Zielhandlung getrennt",
+        "learning_level_source": "page912_2110"
       }
     },
     "MA-299": {

@@ -1,6 +1,6 @@
 {
   "schema_version": "mathematik-1.0",
-  "version": "MA-2027-01-02.6",
+  "version": "MA-2027-01-02.7",
   "checked_on": "2027-01-02",
   "status": "Erster begrenzter Abgleich zur fachlichen Erprobung",
   "scope": "GS Mathematik 1/2, 3, 4 (2026) und FSP Lernen Mathematik 1/2, 3/4 (2019)",
@@ -3073,6 +3073,18 @@
       "id": "Q-MA-page912_187322",
       "title": "GS Mathematik Kl. 4 · Tonne",
       "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_187322",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_2110",
+      "title": "GS Mathematik Kl. 3 · Größen und Messen · Beherrschen des Umgangs mit der Größe Geld in Alltagssituationen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2110",
+      "version": "2026"
+    },
+    {
+      "id": "Q-MA-page912_2111",
+      "title": "GS Mathematik Kl. 3 · Größen und Messen · Lösen von Sachaufgaben und Rechnen mit Geldbeträgen in Sachsituationen",
+      "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912#page912_2111",
       "version": "2026"
     }
   ],
@@ -24189,15 +24201,15 @@
       "id": "MA-260",
       "subject": "Mathematik",
       "theme": "Geldbeträge in Alltagssachaufgaben",
-      "app_area": "MA-page912_1999",
+      "app_area": "MA-page912_2000",
       "status": "Begrenzter Anschluss · erster Prüfstand",
       "gs_anchor": "GS Mathematik Kl. 3 · Beherrschen des Umgangs mit der Größe Geld in Alltagssituationen; Lösen von Sachaufgaben und Rechnen mit Geldbeträgen in Sachsituationen",
       "fsp_anchor": "FSP Lernen · page139_37913, page139_37921, page139_37926, page139_37927, page139_35491, page139_35492, page139_35495",
-      "gs_learning_level": "Kennen",
-      "fsp_learning_level": "Einblick gewinnen / Kennen / Übertragen",
+      "gs_learning_level": "Beherrschen",
+      "fsp_learning_level": "Einblick gewinnen / Übertragen",
       "gs_operator": "",
       "fsp_operator": "",
-      "operator_relation": "Lernzielebene statt Operator: Kennen. Konkrete Zielhandlungen bleiben getrennt. Konkrete Münzen/Scheine und einfache Beträge; keine vollständige Kommaschreibweise, Umrechnung oder mehrschrittige Finanzplanung.",
+      "operator_relation": "Grundschule Klasse 3: Beherrschen. FSP Lernen 1/2: Einblick gewinnen in den Wert des Geldes. FSP Lernen 3/4: Übertragen von Mengen- und Zahlvorstellungen auf den Umgang mit Geld. Der gemeinsame Ausschnitt umfasst konkrete Münzen und Scheine, einfache Beträge und das Rechnen in vertrauten Sachsituationen.",
       "gs_target_ids": [
         "page912_2110",
         "page912_2111"
@@ -24237,13 +24249,13 @@
       "fine_goals": [
         {
           "track": "Grundschule",
-          "goal": "Das Kind bearbeitet geldbeträge in alltagssachaufgaben im begrenzten Aufgabenbestand.",
+          "goal": "Das Kind bearbeitet Geldbeträge in Alltagssachaufgaben im begrenzten Aufgabenbestand.",
           "criterion": "Konkrete Münzen/Scheine und einfache Beträge; keine vollständige Kommaschreibweise, Umrechnung oder mehrschrittige Finanzplanung.",
           "status": "Didaktische Konkretisierung; keine vollständige GS-Zieldeckung."
         },
         {
           "track": "FSP Lernen",
-          "goal": "Das Kind bearbeitet geldbeträge in alltagssachaufgaben im belegten FSP-Ausschnitt.",
+          "goal": "Das Kind bearbeitet Geldbeträge in Alltagssachaufgaben im belegten FSP-Ausschnitt.",
           "criterion": "Konkrete Münzen/Scheine und einfache Beträge; keine vollständige Kommaschreibweise, Umrechnung oder mehrschrittige Finanzplanung.",
           "scope_status": "domain_specific",
           "status": "Didaktische Konkretisierung."
