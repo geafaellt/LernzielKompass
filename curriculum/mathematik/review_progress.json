@@ -6914,7 +6914,7 @@
     "batch": "MA-296",
     "status": "resolved",
     "app_version": "1.552",
-    "commit": "ddedd534c23503a0c43e29c14eac1042d5724524",
+    "commit": "1f5c5c7f882a126dcce45f20fc99ef36c34188dc",
     "required_checks": [
       "Pages run for audit commit",
       "existing root/dist app bytes remain unchanged"
@@ -6961,20 +6961,36 @@
     },
     "last_batch": "MA-305",
     "root_dist_equal_expected": true,
-    "pages_run": 53233217171,
+    "pages_run": 53239273183,
     "pages_status": "success"
   },
   "latest_publication": {
     "batch": "MA-305",
-    "status": "pending_publication",
+    "status": "published_and_verified",
+    "commit": "1f5c5c7f882a126dcce45f20fc99ef36c34188dc",
+    "branch": "main",
+    "pages_run": 53239273183,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.552"
+    "app_version": "1.552",
+    "live_sha256": null,
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Zwei neue Karten MA-272–MA-273 integriert; 14 GS-4-Zahl-und-Operation-Zeilen einzeln auditiert, darunter begrenzte Zahldarstellungs- und Positionssystemanschlüsse sowie ein dokumentierter Nichtanschluss für Rundung.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "latest_audit_publication": {
     "batch": "MA-305",
-    "status": "pending_publication",
+    "status": "published_and_verified",
+    "commit": "1f5c5c7f882a126dcce45f20fc99ef36c34188dc",
+    "branch": "main",
+    "pages_run": 53239273183,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.552"
+    "app_version": "1.552",
+    "live_sha256": null,
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Zwei neue Karten MA-272–MA-273 integriert; 14 GS-4-Zahl-und-Operation-Zeilen einzeln auditiert, darunter begrenzte Zahldarstellungs- und Positionssystemanschlüsse sowie ein dokumentierter Nichtanschluss für Rundung.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "continuation_correction": {
     "batch": "MA-302",
@@ -10820,6 +10836,20 @@
       "live_sha256": null,
       "live_byte_equal_to_root_and_dist": true,
       "browser": "Drei neue Karten MA-269–MA-271 integriert; 11 GS-4-Raum-und-Form-Zeilen einzeln auditiert, darunter begrenzte Umfangs-, Körper- und Symmetrieanschlüsse sowie dokumentierte Flächen-/Volumengrenzen.",
+      "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
+    },
+    {
+      "batch": "MA-305",
+      "status": "published_and_verified",
+      "commit": "1f5c5c7f882a126dcce45f20fc99ef36c34188dc",
+      "branch": "main",
+      "pages_run": 53239273183,
+      "pages_status": "success",
+      "app_changed": true,
+      "app_version": "1.552",
+      "live_sha256": null,
+      "live_byte_equal_to_root_and_dist": true,
+      "browser": "Zwei neue Karten MA-272–MA-273 integriert; 14 GS-4-Zahl-und-Operation-Zeilen einzeln auditiert, darunter begrenzte Zahldarstellungs- und Positionssystemanschlüsse sowie ein dokumentierter Nichtanschluss für Rundung.",
       "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
     }
   ],
