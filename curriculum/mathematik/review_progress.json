@@ -6914,7 +6914,7 @@
     "batch": "MA-296",
     "status": "resolved",
     "app_version": "1.555",
-    "commit": "014de5551d49e1fe673cdfb3b8cb11028b6a64a1",
+    "commit": "82854d5e37a655b87998e33f8da6e3595a7a9ad0",
     "required_checks": [
       "Pages run for audit commit",
       "existing root/dist app bytes remain unchanged"
@@ -6961,20 +6961,36 @@
     },
     "last_batch": "MA-309",
     "root_dist_equal_expected": true,
-    "pages_run": 53257268042,
+    "pages_run": 53262979849,
     "pages_status": "success"
   },
   "latest_publication": {
     "batch": "MA-309",
-    "status": "pending_publication",
+    "status": "published_and_verified",
+    "commit": "82854d5e37a655b87998e33f8da6e3595a7a9ad0",
+    "branch": "main",
+    "pages_run": 53262979849,
+    "pages_status": "success",
     "app_changed": false,
-    "app_version": "1.555"
+    "app_version": "1.555",
+    "live_sha256": null,
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "20 GS-4-Größenzeilen einzeln auditiert. Masse-/Tonnen- und Volumen-/Hohlmaßziele liefern in den geprüften FSP-Bändern keinen belegten Anschluss; App und Kartenbestand blieben unverändert.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "latest_audit_publication": {
     "batch": "MA-309",
-    "status": "pending_publication",
+    "status": "published_and_verified",
+    "commit": "82854d5e37a655b87998e33f8da6e3595a7a9ad0",
+    "branch": "main",
+    "pages_run": 53262979849,
+    "pages_status": "success",
     "app_changed": false,
-    "app_version": "1.555"
+    "app_version": "1.555",
+    "live_sha256": null,
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "20 GS-4-Größenzeilen einzeln auditiert. Masse-/Tonnen- und Volumen-/Hohlmaßziele liefern in den geprüften FSP-Bändern keinen belegten Anschluss; App und Kartenbestand blieben unverändert.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "continuation_correction": {
     "batch": "MA-302",
@@ -11116,6 +11132,20 @@
       "live_sha256": null,
       "live_byte_equal_to_root_and_dist": true,
       "browser": "Eine neue Karte MA-278 integriert; 11 GS-4-Zeilen einzeln auditiert. Textmathematisierung und einfache funktionale Beziehungen sind begrenzt angeschlossen; Überschlagsrechnung, allgemeine Bruchteile und Masse/Tonne bleiben dokumentierte Nichtanschlüsse bzw. Grenzen.",
+      "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
+    },
+    {
+      "batch": "MA-309",
+      "status": "published_and_verified",
+      "commit": "82854d5e37a655b87998e33f8da6e3595a7a9ad0",
+      "branch": "main",
+      "pages_run": 53262979849,
+      "pages_status": "success",
+      "app_changed": false,
+      "app_version": "1.555",
+      "live_sha256": null,
+      "live_byte_equal_to_root_and_dist": true,
+      "browser": "20 GS-4-Größenzeilen einzeln auditiert. Masse-/Tonnen- und Volumen-/Hohlmaßziele liefern in den geprüften FSP-Bändern keinen belegten Anschluss; App und Kartenbestand blieben unverändert.",
       "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
     }
   ],
