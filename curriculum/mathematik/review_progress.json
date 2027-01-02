@@ -6914,7 +6914,7 @@
     "batch": "MA-296",
     "status": "resolved",
     "app_version": "1.554",
-    "commit": "006ae4e84b7f0340f3deb6049c0d946fb05a7dba",
+    "commit": "899249becc2c84a455b4044c115e7399aa028dd2",
     "required_checks": [
       "Pages run for audit commit",
       "existing root/dist app bytes remain unchanged"
@@ -6961,20 +6961,36 @@
     },
     "last_batch": "MA-307",
     "root_dist_equal_expected": true,
-    "pages_run": 53244858545,
+    "pages_run": 53250908784,
     "pages_status": "success"
   },
   "latest_publication": {
     "batch": "MA-307",
-    "status": "pending_publication",
+    "status": "published_and_verified",
+    "commit": "899249becc2c84a455b4044c115e7399aa028dd2",
+    "branch": "main",
+    "pages_run": 53250908784,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.554"
+    "app_version": "1.554",
+    "live_sha256": null,
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Zwei neue Karten MA-276–MA-277 integriert; 11 GS-4-Verfahrenszeilen einzeln auditiert. Schriftliche Subtraktion und Multiplikation sind begrenzt angeschlossen; schriftliche Division, Teilbarkeitsregeln 4/6 und Überschlagsrechnung bleiben als Nichtanschlüsse dokumentiert.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "latest_audit_publication": {
     "batch": "MA-307",
-    "status": "pending_publication",
+    "status": "published_and_verified",
+    "commit": "899249becc2c84a455b4044c115e7399aa028dd2",
+    "branch": "main",
+    "pages_run": 53250908784,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.554"
+    "app_version": "1.554",
+    "live_sha256": null,
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Zwei neue Karten MA-276–MA-277 integriert; 11 GS-4-Verfahrenszeilen einzeln auditiert. Schriftliche Subtraktion und Multiplikation sind begrenzt angeschlossen; schriftliche Division, Teilbarkeitsregeln 4/6 und Überschlagsrechnung bleiben als Nichtanschlüsse dokumentiert.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "continuation_correction": {
     "batch": "MA-302",
@@ -10952,6 +10968,20 @@
       "live_sha256": null,
       "live_byte_equal_to_root_and_dist": true,
       "browser": "Eine neue Karte MA-275 integriert; 12 GS-4-Zahl-und-Operation-Zeilen einzeln auditiert, darunter Nichtanschlüsse zu Adam Ries/römischen Zahlzeichen und ein begrenzter Rechenoperations-/Fehlerkontrollanschluss. Bestehende Karte MA-007 für schriftliche Addition wurde nur abschließend geprüft.",
+      "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
+    },
+    {
+      "batch": "MA-307",
+      "status": "published_and_verified",
+      "commit": "899249becc2c84a455b4044c115e7399aa028dd2",
+      "branch": "main",
+      "pages_run": 53250908784,
+      "pages_status": "success",
+      "app_changed": true,
+      "app_version": "1.554",
+      "live_sha256": null,
+      "live_byte_equal_to_root_and_dist": true,
+      "browser": "Zwei neue Karten MA-276–MA-277 integriert; 11 GS-4-Verfahrenszeilen einzeln auditiert. Schriftliche Subtraktion und Multiplikation sind begrenzt angeschlossen; schriftliche Division, Teilbarkeitsregeln 4/6 und Überschlagsrechnung bleiben als Nichtanschlüsse dokumentiert.",
       "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
     }
   ],
