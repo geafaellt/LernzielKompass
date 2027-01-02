@@ -1,9 +1,9 @@
 {
-  "last_batch": "MA-303",
+  "last_batch": "MA-304",
   "complete": false,
   "counts": {
-    "cards": 268,
-    "cross_band": 94
+    "cards": 271,
+    "cross_band": 97
   },
   "source_plans": {
     "gs": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
@@ -4699,8 +4699,8 @@
       "remarks": "Experimentieren mit Schrittlänge, Daumenbreite, Handspanne, Armlänge länger, kürzer, gleich lang"
     }
   },
-  "next_id": "page912_2282",
-  "next_step": "GS 4 Raum und Form ab page912_2282 fortsetzen.",
+  "next_id": "page912_2255",
+  "next_step": "GS 4 Raum und Form / Zahl und Operation ab page912_2255 fortsetzen.",
   "cross_band_review": {
     "MA-002": {
       "same_band_candidate_ids": [
@@ -5095,7 +5095,7 @@
       "decision": "FSP1/2-37961/37967/37974/37976 nennt Meter, Messen und Längenrechnen. Körper-/willkürliche Maße ermöglichen Größenvergleiche, bestimmen jedoch keine Beziehung zwischen den benachbarten metrischen GS-Einheiten. Kein Ausschluss wegen Zahlenraum20. FSP3/4-35515 liefert den konkreten m/cm-Bezug;35516 Messen ganzer cm,35518 Kommaschreibweise,35519 Kilometererfahrungen und35520 Längenrechnen bestimmen keine allgemeine Einheitenwahl oder ein Verfahren für mm/cm,cm/dm,dm/m. Allgemeine Messkontexte ersetzen keine eigens belegte Zweckmäßigkeitsentscheidung. Die stärkeren Umrechnungsziele in5/6 bleiben außerhalb des Auftrags. Kein globales Umwandlungsverbot aus35518/35519."
     }
   },
-  "last_review_file": "review_batch_303.json",
+  "last_review_file": "review_batch_304.json",
   "open_questions": [],
   "remaining_scopes": [
     {
@@ -6913,7 +6913,7 @@
   "publication_recheck": {
     "batch": "MA-296",
     "status": "resolved",
-    "app_version": "1.550",
+    "app_version": "1.551",
     "commit": "ad2951b44d5be97fb98ef3c98a143e3ebf2198d4",
     "required_checks": [
       "Pages run for audit commit",
@@ -6959,38 +6959,22 @@
       "root_dist_equal": true,
       "app_version": "1.549"
     },
-    "last_batch": "MA-303",
+    "last_batch": "MA-304",
     "root_dist_equal_expected": true,
     "pages_run": 53226855609,
     "pages_status": "success"
   },
   "latest_publication": {
-    "batch": "MA-303",
-    "status": "published_and_verified",
-    "commit": "ad2951b44d5be97fb98ef3c98a143e3ebf2198d4",
-    "branch": "main",
-    "pages_run": 53226855609,
-    "pages_status": "success",
+    "batch": "MA-304",
+    "status": "pending_publication",
     "app_changed": true,
-    "app_version": "1.550",
-    "live_sha256": null,
-    "live_byte_equal_to_root_and_dist": true,
-    "browser": "Drei neue Mathematik-Anschlusskarten MA-266–MA-268 integriert; 20 GS-4-Raum-und-Form-Zeilen einzeln auditiert, darunter begründete Nichtanschlüsse zu Flächeninhalt und erweiterten Vierecksanforderungen.",
-    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
+    "app_version": "1.551"
   },
   "latest_audit_publication": {
-    "batch": "MA-303",
-    "status": "published_and_verified",
-    "commit": "ad2951b44d5be97fb98ef3c98a143e3ebf2198d4",
-    "branch": "main",
-    "pages_run": 53226855609,
-    "pages_status": "success",
+    "batch": "MA-304",
+    "status": "pending_publication",
     "app_changed": true,
-    "app_version": "1.550",
-    "live_sha256": null,
-    "live_byte_equal_to_root_and_dist": true,
-    "browser": "Drei neue Mathematik-Anschlusskarten MA-266–MA-268 integriert; 20 GS-4-Raum-und-Form-Zeilen einzeln auditiert, darunter begründete Nichtanschlüsse zu Flächeninhalt und erweiterten Vierecksanforderungen.",
-    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
+    "app_version": "1.551"
   },
   "continuation_correction": {
     "batch": "MA-302",
@@ -7037,6 +7021,10 @@
       "rule": "Sächsische Kategorien als Lernzielebene; Operator nur für konkrete Zielhandlungen."
     },
     "MA-303": {
+      "checked_on": "2027-01-02",
+      "rule": "Sächsische Kategorien als Lernzielebene; Operator nur für konkrete Zielhandlungen. Drei neue Karten führen leere Operatorfelder."
+    },
+    "MA-304": {
       "checked_on": "2027-01-02",
       "rule": "Sächsische Kategorien als Lernzielebene; Operator nur für konkrete Zielhandlungen. Drei neue Karten führen leere Operatorfelder."
     }
@@ -8884,6 +8872,52 @@
         "learning_level": "aus Hauptziel dokumentiert",
         "operator": "Zielhandlung getrennt"
       }
+    },
+    "MA-304": {
+      "page912_187287": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2245": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2246": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187288": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2247": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2248": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2249": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187290": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2252": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_2253": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      },
+      "page912_187291": {
+        "learning_level": "aus Hauptziel dokumentiert",
+        "operator": "Zielhandlung getrennt"
+      }
     }
   },
   "assigned_row_rechecks": {
@@ -10537,11 +10571,11 @@
   },
   "individual_review_inventory": {
     "total": 489,
-    "not_individually_audited": 96,
-    "decided_with_limits": 393,
+    "not_individually_audited": 85,
+    "decided_with_limits": 404,
     "closure_review_required": 0,
     "open_connection_decision": 0,
-    "pending_row_decisions": 96
+    "pending_row_decisions": 85
   },
   "publication_history": [
     {
@@ -10722,6 +10756,15 @@
       "previous_open_rows": 116,
       "remaining_open_rows": 96,
       "weekly_comparison_note": "20 einzeln geprüfte Zeilen und 3 neue Karten; Nichtanschlüsse separat dokumentiert."
+    },
+    {
+      "batch": "MA-304",
+      "date": "2027-01-02",
+      "individually_decided_rows": 11,
+      "new_cards": 3,
+      "previous_open_rows": 96,
+      "remaining_open_rows": 85,
+      "weekly_comparison_note": "11 einzeln geprüfte Zeilen und 3 neue Karten; Umfang, Körper und Parkettierung getrennt dokumentiert."
     }
   ]
 }
