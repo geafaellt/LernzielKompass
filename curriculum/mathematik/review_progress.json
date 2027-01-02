@@ -6914,7 +6914,7 @@
     "batch": "MA-296",
     "status": "resolved",
     "app_version": "1.553",
-    "commit": "1f5c5c7f882a126dcce45f20fc99ef36c34188dc",
+    "commit": "006ae4e84b7f0340f3deb6049c0d946fb05a7dba",
     "required_checks": [
       "Pages run for audit commit",
       "existing root/dist app bytes remain unchanged"
@@ -6961,20 +6961,36 @@
     },
     "last_batch": "MA-306",
     "root_dist_equal_expected": true,
-    "pages_run": 53239273183,
+    "pages_run": 53244858545,
     "pages_status": "success"
   },
   "latest_publication": {
     "batch": "MA-306",
-    "status": "pending_publication",
+    "status": "published_and_verified",
+    "commit": "006ae4e84b7f0340f3deb6049c0d946fb05a7dba",
+    "branch": "main",
+    "pages_run": 53244858545,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.553"
+    "app_version": "1.553",
+    "live_sha256": null,
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Eine neue Karte MA-275 integriert; 12 GS-4-Zahl-und-Operation-Zeilen einzeln auditiert, darunter Nichtanschlüsse zu Adam Ries/römischen Zahlzeichen und ein begrenzter Rechenoperations-/Fehlerkontrollanschluss. Bestehende Karte MA-007 für schriftliche Addition wurde nur abschließend geprüft.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "latest_audit_publication": {
     "batch": "MA-306",
-    "status": "pending_publication",
+    "status": "published_and_verified",
+    "commit": "006ae4e84b7f0340f3deb6049c0d946fb05a7dba",
+    "branch": "main",
+    "pages_run": 53244858545,
+    "pages_status": "success",
     "app_changed": true,
-    "app_version": "1.553"
+    "app_version": "1.553",
+    "live_sha256": null,
+    "live_byte_equal_to_root_and_dist": true,
+    "browser": "Eine neue Karte MA-275 integriert; 12 GS-4-Zahl-und-Operation-Zeilen einzeln auditiert, darunter Nichtanschlüsse zu Adam Ries/römischen Zahlzeichen und ein begrenzter Rechenoperations-/Fehlerkontrollanschluss. Bestehende Karte MA-007 für schriftliche Addition wurde nur abschließend geprüft.",
+    "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
   },
   "continuation_correction": {
     "batch": "MA-302",
@@ -10888,6 +10904,20 @@
       "live_sha256": null,
       "live_byte_equal_to_root_and_dist": true,
       "browser": "Zwei neue Karten MA-272–MA-273 integriert; 14 GS-4-Zahl-und-Operation-Zeilen einzeln auditiert, darunter begrenzte Zahldarstellungs- und Positionssystemanschlüsse sowie ein dokumentierter Nichtanschluss für Rundung.",
+      "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
+    },
+    {
+      "batch": "MA-306",
+      "status": "published_and_verified",
+      "commit": "006ae4e84b7f0340f3deb6049c0d946fb05a7dba",
+      "branch": "main",
+      "pages_run": 53244858545,
+      "pages_status": "success",
+      "app_changed": true,
+      "app_version": "1.553",
+      "live_sha256": null,
+      "live_byte_equal_to_root_and_dist": true,
+      "browser": "Eine neue Karte MA-275 integriert; 12 GS-4-Zahl-und-Operation-Zeilen einzeln auditiert, darunter Nichtanschlüsse zu Adam Ries/römischen Zahlzeichen und ein begrenzter Rechenoperations-/Fehlerkontrollanschluss. Bestehende Karte MA-007 für schriftliche Addition wurde nur abschließend geprüft.",
       "source_limit": "Amtliche Lehrplan-HTML/PDF-Fassungen für GS und FSP 1/2 sowie 3/4 gemeinsam ausgewertet."
     }
   ],
